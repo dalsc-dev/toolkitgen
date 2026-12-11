@@ -2,7 +2,7 @@
   "id": "device_motion_logger",
   "name": "Gyroscope & Accelerometer Test",
   "title": "Gyroscope & Accelerometer Test | Toolkit Gen",
-  "description": "The Definitive Guide to Inertial Measurement Units (IMUs): Physics, Fusion, and Applications We live in an era defined by spatial awareness.",
+  "description": "Test and log smartphone gyroscope, accelerometer, and orientation sensor telemetry in real time. Export IMU readings to CSV directly from your browser.",
   "category": "Hardware / Diagnostics",
   "tags": [
     "gyroscope test online",

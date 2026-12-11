@@ -1,8 +1,8 @@
 {
   "id": "iphone_mobile_capability_report",
   "name": "iPhone & Mobile Browser Capability Checker",
-  "title": "iPhone & Mobile Browser Capability Checker (ProMotion, DPR, Safe Areas) | Toolkit Gen",
-  "description": "Benchmark mobile browser display capabilities: test physical pixels vs CSS points, Display P3 color gamut, ProMotion 120Hz refresh rates, notch/safe-area insets, and Safari Web API support.",
+  "title": "iPhone & Mobile Display Capability Checker | Toolkit Gen",
+  "description": "Inspect iPhone and mobile browser specs: physical pixels, DPR, Display P3 gamut, ProMotion 120Hz support, safe-area insets, and Web API compatibility.",
   "category": "Display / Screen",
   "tags": [
     "iphone capability test",

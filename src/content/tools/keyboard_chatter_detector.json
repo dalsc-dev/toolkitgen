@@ -2,7 +2,7 @@
   "id": "keyboard_chatter_detector",
   "name": "Mechanical Keyboard Chatter Detector",
   "title": "Mechanical Keyboard Chatter Detector | Toolkit Gen",
-  "description": "Mechanical Keyboard Chatter Detector: Measure monitor latency, input drift, and peripheral hardware metrics using high-frequency browser APIs.",
+  "description": "Detect mechanical keyboard key chatter and double-typing switch bounce in milliseconds. Diagnose faulty switches live in your web browser.",
   "category": "Gaming / Input",
   "tags": [
     "Keyboard",

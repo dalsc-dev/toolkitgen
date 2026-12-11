@@ -2,7 +2,7 @@
   "id": "haptic_rhythm_designer",
   "name": "Web-Haptic Feedback Vibration Designer",
   "title": "Web-Haptic Feedback Vibration Designer | Toolkit Gen",
-  "description": "Mastering the Physics of Digital Touch: A Comprehensive Guide to Haptic Technology Welcome to the forefront of tactile design.",
+  "description": "Design, preview, and export custom vibration patterns using the Web Vibration API. Craft mobile haptic feedback sequences directly in your browser.",
   "category": "Hardware / Diagnostics",
   "tags": [
     "vibration api",

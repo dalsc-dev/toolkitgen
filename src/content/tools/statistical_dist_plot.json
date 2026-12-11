@@ -2,7 +2,7 @@
   "id": "statistical_dist_plot",
   "name": "Probability Distribution Calculator",
   "title": "Probability Distribution Calculator | Toolkit Gen",
-  "description": "Uncertainty: A Masterclass in Probability Modeling Randomness is not chaos; it is a clinical structure governed by deterministic mathematical laws.",
+  "description": "Plot Normal, Student-t, Binomial, Poisson, and Chi-Square probability distributions with interactive PDF/CDF curves and z-score areas in your browser.",
   "category": "Developer / Data",
   "tags": [
     "probability distribution visualizer",

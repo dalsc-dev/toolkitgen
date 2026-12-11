@@ -2,7 +2,7 @@
   "id": "battery_discharge_monitor",
   "name": "Battery Discharge & Drain Curve Monitor",
   "title": "Battery Discharge & Drain Curve Monitor | Toolkit Gen",
-  "description": "Track real-time battery percentage discharge rates, discharge duration estimates, and charging status using the Battery Status API in Chromium on Windows and Android.",
+  "description": "Track real-time laptop and Android battery discharge curves, drain rate, and remaining time using the Battery Status API directly in Chromium browsers.",
   "category": "Hardware / Diagnostics",
   "tags": [
     "battery discharge monitor",

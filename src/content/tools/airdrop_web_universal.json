@@ -2,9 +2,16 @@
   "id": "airdrop_web_universal",
   "name": "Universal 'AirDrop' (P2P WebRTC)",
   "title": "Universal 'AirDrop' (P2P WebRTC) | Toolkit Gen",
-  "description": "Universal 'AirDrop' (P2P WebRTC): Format, encrypt, and convert document data locally on your device with complete processing privacy.",
+  "description": "Transfer files directly between phones and computers over local Wi-Fi using P2P WebRTC. Share photos and documents across platforms directly in your browser.",
   "category": "System / Network",
-  "tags": [],
+  "tags": [
+    "webrtc file transfer",
+    "p2p airdrop",
+    "cross platform file share",
+    "local wifi transfer",
+    "browser file transfer",
+    "send files without cloud"
+  ],
   "featured": true,
   "datePublished": "2025-01-15T00:00:00Z",
   "dateModified": "2026-11-06T08:27:44Z",

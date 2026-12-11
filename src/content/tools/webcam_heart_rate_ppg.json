@@ -2,7 +2,7 @@
   "id": "webcam_heart_rate_ppg",
   "name": "Webcam Heart Rate (rPPG)",
   "title": "Webcam Heart Rate (rPPG) | Toolkit Gen",
-  "description": "Remote photoplethysmography (rPPG) captures these microscopic optical fluctuations using standard consumer webcams without touching your body.",
+  "description": "Explore experimental contactless webcam pulse estimation via rPPG facial color analysis. Video processes locally in your browser; informational only.",
   "category": "Camera / Sensor",
   "tags": [
     "heart rate monitor",

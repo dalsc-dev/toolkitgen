@@ -2,7 +2,7 @@
   "id": "audio_latency_loopback",
   "name": "Audio Latency Test",
   "title": "Audio Latency Test | Toolkit Gen",
-  "description": "Audio Latency Test: Analyze audio latency, acoustic spectra, and soundstage profiles with the Web Audio API in your browser.",
+  "description": "Measure round-trip audio loopback latency in milliseconds using the Web Audio API. Benchmark microphones, speakers, and interfaces directly in your browser.",
   "category": "Audio / Sound",
   "tags": [
     "audio latency test",

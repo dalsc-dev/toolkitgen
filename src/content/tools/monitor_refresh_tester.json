@@ -2,7 +2,7 @@
   "id": "monitor_refresh_tester",
   "name": "Monitor Refresh Rate Test",
   "title": "Monitor Refresh Rate Test | Toolkit Gen",
-  "description": "The Pursuit of Fluidity: A Masterclass in Refresh Rates and Motion Artifacts In the digital era, the monitor is our primary window into virtual reality.",
+  "description": "Verify your display true refresh rate (60Hz, 120Hz, 144Hz, 240Hz) and check frame skipping or motion blur online in real time inside your web browser.",
   "category": "Display / Screen",
   "tags": [
     "ufo test",

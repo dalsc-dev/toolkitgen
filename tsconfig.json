@@ -1,10 +1,8 @@
 {
   "extends": "astro/tsconfigs/strict",
-  "include": ["src/**/*", "env.d.ts", ".astro/types.d.ts"],
-  "exclude": ["node_modules", "dist", "legacy", "scripts", "scratch"],
+  "include": [".astro/types.d.ts", "**/*"],
+  "exclude": ["dist", "legacy", "blog", "scratch"],
   "compilerOptions": {
-    "strict": true,
-    "strictNullChecks": true,
     "jsx": "react-jsx",
     "jsxImportSource": "preact",
     "baseUrl": ".",
@@ -13,7 +11,9 @@
       "@layouts/*": ["src/layouts/*"],
       "@lib/*": ["src/lib/*"],
       "@tools/*": ["src/tools/*"],
-      "@content/*": ["src/content/*"]
+      "@config/*": ["src/config/*"],
+      "@styles/*": ["src/styles/*"],
+      "@/*": ["src/*"]
     }
   }
 }

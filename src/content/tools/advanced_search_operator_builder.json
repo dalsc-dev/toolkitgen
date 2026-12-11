@@ -2,7 +2,7 @@
   "id": "advanced_search_operator_builder",
   "name": "Search Query Formatter",
   "title": "Search Query Formatter | Toolkit Gen",
-  "description": "Mastering search engine indexing algorithms, deterministic boolean query filters, Google Hacking Database (GHDB) dorking, and OSINT investigative techniques.",
+  "description": "Build advanced Google search operator queries visually. Combine site, filetype, intitle, and boolean filters for SEO audits and OSINT research in your browser.",
   "category": "Developer / Data",
   "tags": [
     "Search",

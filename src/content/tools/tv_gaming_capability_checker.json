@@ -1,10 +1,19 @@
 {
   "id": "tv_gaming_capability_checker",
   "name": "TV & Gaming Display Capability Checker",
-  "title": "TV and Gaming Display Capability Checker (120Hz, VRR, HDR) | Toolkit Gen",
-  "description": "Test television and monitor gaming capabilities: detect real-time 60Hz and 120Hz refresh rates, inspect HDR dynamic range, verify HDMI 2.1 bandwidth, and calibrate HGiG game settings.",
+  "title": "TV & Gaming Display Checker (120Hz, VRR, HDR) | Toolkit Gen",
+  "description": "Check TV and gaming monitor refresh rates (60Hz/120Hz), HDR range, color gamut, and HDMI 2.1 readiness online directly inside your web browser.",
   "category": "Games & Interactive",
-  "tags": ["gaming", "tv", "monitors", "120hz", "vrr", "hdr", "hdmi-2-1", "display"],
+  "tags": [
+    "gaming",
+    "tv",
+    "monitors",
+    "120hz",
+    "vrr",
+    "hdr",
+    "hdmi-2-1",
+    "display"
+  ],
   "featured": false,
   "datePublished": "2026-11-20T00:00:00Z",
   "dateModified": "2026-11-20T00:00:00Z",

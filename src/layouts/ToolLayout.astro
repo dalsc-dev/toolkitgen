@@ -32,6 +32,8 @@ interface Props {
   title: string;
   description: string;
   category: string;
+  tags?: string[];
+  features?: string[];
   quickAnswer: string;
   faq?: FAQItem[];
   howTo?: HowToStep[];
@@ -55,6 +57,8 @@ const {
   title,
   description,
   category,
+  tags = [],
+  features = [],
   quickAnswer,
   faq = [],
   howTo = [],
@@ -101,6 +105,8 @@ const jsonLd = generateJsonLd({
   description,
   url: canonicalUrl,
   category,
+  tags,
+  features,
   datePublished,
   dateModified,
   howTo,
@@ -108,12 +114,28 @@ const jsonLd = generateJsonLd({
   breadcrumbs: [
     { name: 'Home', url: '/' },
     { name: 'Directory', url: '/tool' },
+    { name: category, url: `/category/${categorySlug}` },
     { name: cleanName, url: `/tool/${id}` },
   ],
 });
 
+const EXCLUDED_AD_TOOL_IDS = new Set([
+  'stroboscope_tachometer',
+  'seizure_flash_check',
+  'flicker_fusion_threshold',
+  'oled_burn_in_fixer',
+  'oled_burnin_protector',
+  'monitor_refresh_tester',
+  'pwm_flicker_eye_health_scanner',
+  'cpr_metronome_bpm',
+  'iv_drip_rate_tapper',
+]);
+const allowManualAds = !EXCLUDED_AD_TOOL_IDS.has(id);
+
 const encodedTitle = encodeURIComponent(cleanName);
 const encodedUrl = encodeURIComponent(canonicalUrl);
+const markdownCitation = `[${cleanName} — Toolkit Gen](${canonicalUrl})`;
+const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`;
 ---
 
 <BaseLayout
@@ -121,6 +143,9 @@ const encodedUrl = encodeURIComponent(canonicalUrl);
   description={description}
   canonical={canonicalUrl}
   ogType="article"
+  datePublished={datePublished}
+  dateModified={dateModified}
+  keywords={tags}
   jsonLd={jsonLd}
   hasMath={hasMath}
 >
@@ -321,12 +346,79 @@ const encodedUrl = encodeURIComponent(canonicalUrl);
           <slot name="tool-ui" />
         </section>
 
+        <!-- Post-Stage Voluntary Support & Ad-Blocker Friendly Strip (Excludes medical & emergency tools) -->
+        <SupportCallout toolId={id} toolName={cleanName} canonicalUrl={canonicalUrl} />
+
+        <!-- High-Viewability Post-Tool Display Unit (Strictly below interactive stage, separated from controls) -->
+        {allowManualAds && <AdSlot slotId="toolMidBanner" />}
+
         <!-- f. "Read How to Use & Info" expandable article -->
         <section id="tool-documentation-section" class="bg-white rounded-3xl p-4 sm:p-10 border border-slate-200/80 shadow-sm space-y-8 min-w-0 max-w-full overflow-hidden">
           <!-- Quick Answer Summary Box -->
           <Callout variant="note" title="Quick Summary">
             <div set:html={quickAnswer} />
           </Callout>
+
+          <!-- AEO / RAO At-a-Glance Specifications & Key Capabilities -->
+          <div id="tool-quick-specs" class="rounded-2xl bg-slate-50 border border-slate-200/80 p-5 sm:p-6 space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200/70 pb-3">
+              <h2 class="text-sm font-black uppercase tracking-wider text-slate-900">
+                {cleanName} Specifications &amp; Key Capabilities
+              </h2>
+              <a
+                href={`/category/${categorySlug}`}
+                class="text-xs font-bold text-[#C44322] hover:underline"
+              >
+                All {category} Tools
+              </a>
+            </div>
+            <dl class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
+              <div class="bg-white rounded-xl p-3 border border-slate-200/70">
+                <dt class="font-bold uppercase tracking-wider text-[10px] text-slate-400">Category</dt>
+                <dd class="font-bold text-slate-800 mt-1">{category}</dd>
+              </div>
+              <div class="bg-white rounded-xl p-3 border border-slate-200/70">
+                <dt class="font-bold uppercase tracking-wider text-[10px] text-slate-400">Execution</dt>
+                <dd class="font-bold text-slate-800 mt-1">In-Browser (Local)</dd>
+              </div>
+              <div class="bg-white rounded-xl p-3 border border-slate-200/70">
+                <dt class="font-bold uppercase tracking-wider text-[10px] text-slate-400">Access &amp; Price</dt>
+                <dd class="font-bold text-slate-800 mt-1">Free, No Account</dd>
+              </div>
+              <div class="bg-white rounded-xl p-3 border border-slate-200/70">
+                <dt class="font-bold uppercase tracking-wider text-[10px] text-slate-400">Compatibility</dt>
+                <dd class="font-bold text-slate-800 mt-1">Desktop &amp; Mobile Web</dd>
+              </div>
+            </dl>
+            {features && features.length > 0 && (
+              <div class="space-y-2">
+                <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500">Key Capabilities</h3>
+                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-slate-700 list-none p-0 m-0">
+                  {features.slice(0, 6).map((feat) => (
+                    <li class="flex items-start gap-2 bg-white rounded-xl px-3 py-2 border border-slate-200/60">
+                      <svg class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                      </svg>
+                      <span>{feat}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+            {tags && tags.length > 0 && (
+              <div class="flex flex-wrap items-center gap-1.5 pt-2 border-t border-slate-200/60">
+                <span class="text-[11px] font-bold text-slate-500 mr-1">Related topics:</span>
+                {tags.slice(0, 8).map((tag) => (
+                  <a
+                    href={`/category/${categorySlug}`}
+                    class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-[11px] font-medium text-slate-600 hover:text-[#C44322] hover:border-orange-200 transition-colors"
+                  >
+                    {tag}
+                  </a>
+                ))}
+              </div>
+            )}
+          </div>
 
           <!-- How to Use Steps -->
           {howTo && howTo.length > 0 && (
@@ -348,7 +440,7 @@ const encodedUrl = encodeURIComponent(canonicalUrl);
           </article>
 
           <!-- In-Article Editorial Unit (Google AdSense in-article native unit: 2437137864) -->
-          <AdSlot slotId="inArticle1" />
+          {allowManualAds && <AdSlot slotId="inArticle1" />}
 
           <!-- Unified Contained Tool CTA -->
           <ToolCTA
@@ -369,7 +461,7 @@ const encodedUrl = encodeURIComponent(canonicalUrl);
         </section>
       </div>
 
-      <!-- Desktop Sidebar: Recommended Tool & Sticky Sidebar Ad (4 cols) -->
+      <!-- Desktop Sidebar: Recommended Tool & Sticky Sidebar Ads (4 cols) -->
       <aside class="lg:col-span-4 space-y-6 lg:sticky lg:top-24">
         <!-- g. "Recommended Tool" card -->
         {recommendedTool && (
@@ -396,6 +488,12 @@ const encodedUrl = encodeURIComponent(canonicalUrl);
             </a>
           </section>
         )}
+
+        <!-- Desktop Sticky Sidebar Display Unit (High viewability, never blocks tool stage) -->
+        {allowManualAds && <AdSlot slotId="sidebarBanner" className="hidden lg:block !my-0" />}
+
+        <!-- Desktop Tall Vertical Skyscraper Unit (High RPM for long-session editorial dwell time) -->
+        {allowManualAds && <AdSlot slotId="sidebarVertical" className="hidden xl:block !my-0" />}
       </aside>
     </div>
 
@@ -519,37 +617,71 @@ const encodedUrl = encodeURIComponent(canonicalUrl);
           </p>
         </div>
 
-        <!-- k. "Share Your Workspace" (Reddit, X, Snap for IG) -->
+        <!-- k. "Share & Cite Tool" (Direct non-redirecting share intents + Backlink citation snippets) -->
         <div id="share-workspace" class="space-y-3">
           <div class="space-y-1">
-            <h4 class="text-sm font-bold text-slate-900">Share Tool</h4>
-            <p class="text-xs text-slate-500">Share this utility with colleagues or export your current tool parameters.</p>
+            <h4 class="text-sm font-bold text-slate-900">Share &amp; Cite Tool</h4>
+            <p class="text-xs text-slate-500">Share this utility with colleagues or copy a ready-to-paste citation link for docs, GitHub, or blogs.</p>
           </div>
-          <div class="flex flex-wrap items-center gap-2.5">
+          <div class="flex flex-wrap items-center gap-2">
             <a
-              href={`https://reddit.com/submit?url=${encodedUrl}&title=${encodedTitle}`}
+              href={`https://www.reddit.com/submit?url=${encodedUrl}&title=${encodedTitle}`}
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Share on Reddit"
-              class="px-3.5 py-2 bg-white border border-slate-200 hover:bg-orange-50 hover:border-orange-300 hover:text-orange-700 text-slate-700 rounded-xl text-xs font-bold transition-all shadow-2xs flex items-center gap-1.5"
+              class="px-3 py-2 bg-white border border-slate-200 hover:bg-orange-50 hover:border-orange-300 hover:text-orange-700 text-slate-700 rounded-xl text-xs font-bold transition-all shadow-2xs"
             >
               Reddit
             </a>
             <a
-              href={`https://twitter.com/intent/tweet?url=${encodedUrl}&text=${encodedTitle}`}
+              href={`https://x.com/intent/post?url=${encodedUrl}&text=${encodedTitle}`}
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Share on X"
-              class="px-3.5 py-2 bg-white border border-slate-200 hover:bg-slate-100 text-slate-700 rounded-xl text-xs font-bold transition-all shadow-2xs flex items-center gap-1.5"
+              class="px-3 py-2 bg-white border border-slate-200 hover:bg-slate-100 text-slate-700 rounded-xl text-xs font-bold transition-all shadow-2xs"
             >
-              Post
+              Post on X
+            </a>
+            <a
+              href={`https://news.ycombinator.com/submitlink?u=${encodedUrl}&t=${encodedTitle}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Share on Hacker News"
+              class="px-3 py-2 bg-white border border-slate-200 hover:bg-orange-50 hover:border-orange-300 hover:text-orange-700 text-slate-700 rounded-xl text-xs font-bold transition-all shadow-2xs"
+            >
+              Hacker News
+            </a>
+            <a
+              href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodedUrl}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Share on LinkedIn"
+              class="px-3 py-2 bg-white border border-slate-200 hover:bg-blue-50 hover:border-blue-300 hover:text-blue-700 text-slate-700 rounded-xl text-xs font-bold transition-all shadow-2xs"
+            >
+              LinkedIn
             </a>
             <button
               type="button"
-              id="btn-snap-ig"
-              class="px-3.5 py-2 bg-white border border-slate-200 hover:bg-slate-100 text-slate-700 rounded-xl text-xs font-bold transition-all shadow-2xs flex items-center gap-1.5"
+              id="btn-copy-md-cite"
+              data-cite={markdownCitation}
+              class="px-3 py-2 bg-white border border-slate-200 hover:bg-slate-100 text-slate-700 rounded-xl text-xs font-bold transition-all shadow-2xs cursor-pointer"
             >
-              Snap for IG
+              Copy Markdown
+            </button>
+            <button
+              type="button"
+              id="btn-copy-html-cite"
+              data-cite={htmlCitation}
+              class="px-3 py-2 bg-white border border-slate-200 hover:bg-slate-100 text-slate-700 rounded-xl text-xs font-bold transition-all shadow-2xs cursor-pointer"
+            >
+              Copy HTML Link
+            </button>
+            <button
+              type="button"
+              id="btn-snap-ig"
+              class="px-3 py-2 bg-white border border-slate-200 hover:bg-slate-100 text-slate-700 rounded-xl text-xs font-bold transition-all shadow-2xs cursor-pointer"
+            >
+              Print / Save PDF
             </button>
           </div>
         </div>
@@ -583,11 +715,8 @@ const encodedUrl = encodeURIComponent(canonicalUrl);
       </div>
     </div>
 
-    <!-- Subtle Post-Action Voluntary Support Line (Excludes medical & emergency tools) -->
-    <SupportCallout toolId={id} />
-
-    <!-- Optional bottom manual ad unit (never above the tool) -->
-    <AdSlot slotId="toolBottomBanner" />
+    <!-- Optional bottom manual multiplex ad unit (never above the tool) -->
+    {allowManualAds && <AdSlot slotId="toolBottomBanner" />}
   </div>
 
   <script is:inline define:vars={{ toolId: id, canonicalUrl }}>
@@ -670,14 +799,19 @@ const encodedUrl = encodeURIComponent(canonicalUrl);
       } catch (e) {}
     });
 
-    // Share Button
+    // Share Button (no window.alert)
     const shareBtn = document.getElementById('tool-share-btn');
     shareBtn?.addEventListener('click', () => {
       if (navigator.share) {
         navigator.share({ title: document.title, url: canonicalUrl }).catch(() => {});
-      } else {
-        navigator.clipboard.writeText(canonicalUrl);
-        alert('Link copied to clipboard!');
+      } else if (navigator.clipboard?.writeText) {
+        navigator.clipboard.writeText(canonicalUrl).catch(() => {});
+        const orig = shareBtn.lastChild;
+        if (orig && orig.nodeType === 3) {
+          const prev = orig.textContent;
+          orig.textContent = ' Copied!';
+          setTimeout(() => { orig.textContent = prev; }, 1600);
+        }
       }
     });
 
@@ -685,12 +819,25 @@ const encodedUrl = encodeURIComponent(canonicalUrl);
     const copyBtn = document.getElementById('tool-copy-link-btn');
     const copyText = document.getElementById('copy-link-text');
     copyBtn?.addEventListener('click', () => {
-      navigator.clipboard.writeText(canonicalUrl);
+      navigator.clipboard?.writeText(canonicalUrl).catch(() => {});
       if (copyText) {
         copyText.textContent = 'Copied!';
         setTimeout(() => (copyText.textContent = 'Copy Link'), 1500);
       }
     });
+
+    // Backlink Citation Copy Buttons (Markdown & HTML)
+    function bindCiteBtn(btnId, defaultLabel) {
+      const btn = document.getElementById(btnId);
+      btn?.addEventListener('click', () => {
+        const cite = btn.getAttribute('data-cite') || canonicalUrl;
+        navigator.clipboard?.writeText(cite).catch(() => {});
+        btn.textContent = 'Copied!';
+        setTimeout(() => { btn.textContent = defaultLabel; }, 1600);
+      });
+    }
+    bindCiteBtn('btn-copy-md-cite', 'Copy Markdown');
+    bindCiteBtn('btn-copy-html-cite', 'Copy HTML Link');
 
     // Documentation helpful feedback (Yes/No with localStorage)
     const btnYes = document.getElementById('btn-feedback-yes');
@@ -713,7 +860,7 @@ const encodedUrl = encodeURIComponent(canonicalUrl);
     btnYes?.addEventListener('click', () => recordFeedback('yes'));
     btnNo?.addEventListener('click', () => recordFeedback('no'));
 
-    // Snap for IG Screenshot
+    // Print / Save PDF
     const snapBtn = document.getElementById('btn-snap-ig');
     snapBtn?.addEventListener('click', () => {
       window.print();

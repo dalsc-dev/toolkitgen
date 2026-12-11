@@ -3,8 +3,11 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import BaseLayout from '@layouts/BaseLayout.astro';
 import Breadcrumbs from '@components/Breadcrumbs.astro';
 import Callout from '@components/Callout.astro';
+import AdSlot from '@components/AdSlot.astro';
+import SupportCallout from '@components/SupportCallout.astro';
 import { generateJsonLd } from '@lib/schema';
 import { processMath } from '@lib/math';
+import { getCanonicalCategoryBySlug } from '@lib/taxonomy';
 
 export async function getStaticPaths() {
   const guides = await getCollection('guides');
@@ -43,6 +46,8 @@ const {
 
 const canonicalUrl = `https://toolkitgen.com/guide/${slug}`;
 const browserTitle = `${title} | Toolkit Gen`;
+const canonicalCategory = getCanonicalCategoryBySlug(hubSlug);
+const hubHref = canonicalCategory ? `/category/${canonicalCategory.slug}` : `/hubs/${hubSlug}`;
 
 const { html: processedArticleHtml, hasMath: articleHasMath } = processMath(articleHtml || '');
 const { html: processedQuickAnswer, hasMath: qaHasMath } = processMath(quickAnswer || '');
@@ -50,7 +55,7 @@ const hasMath = articleHasMath || qaHasMath;
 
 const breadcrumbs = [
   { name: 'Directory', url: '/tool' },
-  { name: category, url: `/category/${hubSlug}` },
+  { name: category, url: hubHref },
   { name: title, url: canonicalUrl },
 ];
 
@@ -65,10 +70,13 @@ const jsonLd = generateJsonLd({
   faq,
   breadcrumbs: [
     { name: 'Home', url: '/' },
-    { name: category, url: `/category/${hubSlug}` },
+    { name: category, url: hubHref },
     { name: title, url: canonicalUrl },
   ],
 });
+const encodedTitle = encodeURIComponent(title);
+const encodedUrl = encodeURIComponent(canonicalUrl);
+const markdownCitation = `[${title} — Toolkit Gen](${canonicalUrl})`;
 ---
 
 <BaseLayout
@@ -76,6 +84,8 @@ const jsonLd = generateJsonLd({
   description={description}
   canonical={canonicalUrl}
   ogType="article"
+  datePublished={datePublished}
+  dateModified={dateModified}
   jsonLd={jsonLd}
   hasMath={hasMath}
 >
@@ -87,7 +97,7 @@ const jsonLd = generateJsonLd({
       <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
         <div class="flex items-center gap-2">
           <a
-            href={`/category/${hubSlug}`}
+            href={hubHref}
             class="px-2.5 py-1 rounded-md text-[11px] font-black uppercase tracking-wider bg-orange-50 text-[#EE6C4D] border border-orange-200/60 hover:bg-orange-100 transition-colors"
           >
             {category} Hub
@@ -154,6 +164,12 @@ const jsonLd = generateJsonLd({
       <div set:html={processedArticleHtml} />
     </article>
 
+    <!-- Policy-Compliant In-Article Ad Placement -->
+    <AdSlot slotId="inArticle1" />
+
+    <!-- Voluntary Reader Support & Ad-Blocker Friendly Strip -->
+    <SupportCallout toolId={`guide_${slug}`} toolName={title} canonicalUrl={canonicalUrl} />
+
     <!-- Frequently Asked Questions -->
     {faq && faq.length > 0 && (
       <section id="guide-faq" class="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200/80 shadow-sm space-y-6">
@@ -176,18 +192,93 @@ const jsonLd = generateJsonLd({
       </section>
     )}
 
+    <!-- Secondary In-Article Native Unit -->
+    <AdSlot slotId="inArticle2" />
+
+    <!-- Share & Cite Guide Bar (Backlink & Reach Growth) -->
+    <section class="bg-slate-50 border border-slate-200/80 rounded-3xl p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+      <div>
+        <h2 class="text-xs font-black uppercase tracking-wider text-slate-900">Share or Cite This Guide</h2>
+        <p class="text-xs text-slate-500 mt-1">Reference this guide in forums, GitHub issues, or technical documentation.</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <button
+          type="button"
+          id="btn-copy-guide-md"
+          data-citation={markdownCitation}
+          class="px-3.5 py-2 rounded-xl bg-white hover:bg-slate-100 text-slate-800 text-xs font-bold border border-slate-200 transition-colors cursor-pointer"
+        >
+          Copy Markdown Link
+        </button>
+        <a
+          href={`https://www.reddit.com/submit?url=${encodedUrl}&title=${encodedTitle}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="px-3 py-2 rounded-xl bg-white hover:bg-orange-50 text-slate-700 hover:text-[#EE6C4D] text-xs font-bold border border-slate-200 transition-colors"
+        >
+          Reddit
+        </a>
+        <a
+          href={`https://x.com/intent/post?text=${encodedTitle}&url=${encodedUrl}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="px-3 py-2 rounded-xl bg-white hover:bg-slate-900 hover:text-white text-slate-700 text-xs font-bold border border-slate-200 transition-colors"
+        >
+          X
+        </a>
+        <a
+          href={`https://news.ycombinator.com/submitlink?u=${encodedUrl}&t=${encodedTitle}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="px-3 py-2 rounded-xl bg-white hover:bg-orange-50 text-slate-700 hover:text-[#EE6C4D] text-xs font-bold border border-slate-200 transition-colors"
+        >
+          Hacker News
+        </a>
+        <a
+          href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodedUrl}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="px-3 py-2 rounded-xl bg-white hover:bg-blue-50 text-slate-700 hover:text-blue-700 text-xs font-bold border border-slate-200 transition-colors"
+        >
+          LinkedIn
+        </a>
+      </div>
+    </section>
+
+    <!-- Bottom Multiplex / Banner Ad Placement -->
+    <AdSlot slotId="toolBottomBanner" />
+
     <!-- Return to Category Hub Footer -->
     <div class="bg-slate-900 text-white rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-4">
       <div>
         <h3 class="text-lg font-bold text-white">Explore More in {category}</h3>
-        <p class="text-xs text-slate-400 mt-1">Access all free client-side diagnostics and guides in this category.</p>
+        <p class="text-xs text-slate-400 mt-1">Access all free in-browser diagnostics and guides in this category.</p>
       </div>
       <a
-        href={`/category/${hubSlug}`}
+        href={hubHref}
         class="px-5 py-2.5 bg-[#EE6C4D] hover:bg-orange-600 text-white text-xs font-bold rounded-xl transition-all shadow-md shrink-0"
       >
         View {category} Hub
       </a>
     </div>
   </div>
+
+  <script is:inline>
+    (function () {
+      var btn = document.getElementById('btn-copy-guide-md');
+      if (!btn) return;
+      btn.addEventListener('click', function () {
+        var citation = btn.getAttribute('data-citation') || window.location.href;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(citation).then(function () {
+            var prev = btn.textContent;
+            btn.textContent = 'Copied Markdown';
+            setTimeout(function () {
+              btn.textContent = prev;
+            }, 1800);
+          }).catch(function () {});
+        }
+      });
+    })();
+  </script>
 </BaseLayout>

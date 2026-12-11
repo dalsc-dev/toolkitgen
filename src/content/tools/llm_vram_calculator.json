@@ -1,10 +1,20 @@
 {
   "id": "llm_vram_calculator",
   "name": "Local LLM VRAM Calculator",
-  "title": "Local LLM VRAM & Quantization Calculator (GGUF, FP16, KV Cache) | Toolkit Gen",
+  "title": "Local LLM VRAM & Quantization Calculator | Toolkit Gen",
   "description": "Calculate exact VRAM memory requirements for running local LLMs: analyze model weights, quantization formats (Q4_K_M, Q8, FP16), and KV cache context length.",
   "category": "Developer / Data",
-  "tags": ["ai", "llm", "vram", "gpu", "quantization", "gguf", "llama", "deepseek", "cuda"],
+  "tags": [
+    "ai",
+    "llm",
+    "vram",
+    "gpu",
+    "quantization",
+    "gguf",
+    "llama",
+    "deepseek",
+    "cuda"
+  ],
   "featured": false,
   "datePublished": "2026-11-20T00:00:00Z",
   "dateModified": "2026-11-20T00:00:00Z",

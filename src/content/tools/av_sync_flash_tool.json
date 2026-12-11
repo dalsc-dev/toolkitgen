@@ -2,7 +2,7 @@
   "id": "av_sync_flash_tool",
   "name": "Audio Video Sync Test",
   "title": "Audio Video Sync Test | Toolkit Gen",
-  "description": "Monitor Latency In the high-fidelity world of professional video post-production, broadcast engineering, and gaming, synchronicity is the silent standard.",
+  "description": "Check audio-video lip-sync delay with a synchronized flash and beep test. Calibrate Bluetooth headphones, TVs, and capture cards online in your browser.",
   "category": "Audio / Sound",
   "tags": [
     "av sync tool",

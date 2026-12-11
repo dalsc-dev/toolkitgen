@@ -2,7 +2,7 @@
   "id": "prompt_template_builder",
   "name": "LLM Prompt Engineering Builder",
   "title": "LLM Prompt Engineering Builder | Toolkit Gen",
-  "description": "Large Language Model (LLM) , where the quality of your career, business, and education is increasingly dictated by the quality of your instructions.",
+  "description": "Design reusable structured LLM prompt templates with variables, system roles, and token previews. Organize and export prompts locally in your browser.",
   "category": "Productivity / Utility",
   "tags": [
     "prompt engineering tool",

@@ -2,7 +2,7 @@
   "id": "data_anonymizer_local",
   "name": "Data Anonymization Tool",
   "title": "Data Anonymization Tool | Toolkit Gen",
-  "description": "The Sovereign Data Standard: Mastering Local PII Anonymization for GDPR and HIPAA In the information economy, data is often compared to oil.",
+  "description": "Mask emails, phone numbers, names, and PII inside CSV or text datasets locally. Sanitize sensitive records for GDPR and HIPAA workflows in your browser.",
   "category": "Crypto / Security",
   "tags": [
     "pii scrubber",

@@ -2,7 +2,7 @@
   "id": "text_token_reducer",
   "name": "Text Token Usage Calculator",
   "title": "Text Token Usage Calculator | Toolkit Gen",
-  "description": "The Token Economy: Mastering LLM Context Efficiency In the era of Generative AI, Large Language Models (LLMs) like GPT-4, Claude 3.",
+  "description": "Count and trim LLM prompt tokens for GPT, Claude, and Gemini models online. Strip redundant whitespace and compress JSON locally in your web browser.",
   "category": "Developer / Data",
   "tags": [
     "token compressor",

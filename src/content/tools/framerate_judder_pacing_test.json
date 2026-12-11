@@ -2,7 +2,7 @@
   "id": "framerate_judder_pacing_test",
   "name": "Frame Rate Judder & Pacing Test",
   "title": "Frame Rate Judder, 40 FPS Pacing & Display Refresh Test | Toolkit Gen",
-  "description": "Benchmark display motion judder and frame pacing: test 30 FPS vs 40 FPS vs 60 FPS raster sweeps, detect 120Hz refresh rates, calculate cadence dividers, and diagnose OLED stutter.",
+  "description": "Test display motion judder and frame pacing at 30, 40, and 60 FPS on 60Hz-240Hz screens. Calculate refresh dividers and spot OLED stutter in your browser.",
   "category": "Games & Interactive",
   "tags": [
     "framerate judder test",

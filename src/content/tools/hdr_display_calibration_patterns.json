@@ -1,10 +1,19 @@
 {
   "id": "hdr_display_calibration_patterns",
   "name": "HDR & OLED Calibration Patterns",
-  "title": "HDR and OLED Calibration Patterns (10-Bit Banding & 5% Gray) | Toolkit Gen",
+  "title": "HDR & OLED Calibration Patterns (10-Bit Test) | Toolkit Gen",
   "description": "Generate high-precision display test patterns: detect 8-bit FRC color banding, test 5% near-black OLED panel uniformity, and check Mini-LED blooming.",
   "category": "Games & Interactive",
-  "tags": ["gaming", "hdr", "oled", "monitors", "tv", "banding", "calibration", "display"],
+  "tags": [
+    "gaming",
+    "hdr",
+    "oled",
+    "monitors",
+    "tv",
+    "banding",
+    "calibration",
+    "display"
+  ],
   "featured": false,
   "datePublished": "2026-11-20T00:00:00Z",
   "dateModified": "2026-11-20T00:00:00Z",

@@ -2,7 +2,7 @@
   "id": "rhythm_synchronization_test",
   "name": "Rhythm Synchronization Test",
   "title": "Rhythm Synchronization Test | Toolkit Gen",
-  "description": "Why Some People Dance Better Than Others Have you ever wondered why some people can naturally keep perfect time while others struggle to clap along with music?",
+  "description": "Test your musical rhythm timing accuracy in milliseconds against steady BPM beats. Measure early or late tap drift interactively in your web browser.",
   "category": "Audio / Sound",
   "tags": [
     "rhythm synchronization",

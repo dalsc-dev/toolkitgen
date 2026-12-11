@@ -43,11 +43,32 @@ interface Props {
 const { categoryName, categorySlug, tools, guides = [] } = Astro.props;
 const canonicalUrl = `https://toolkitgen.com/category/${categorySlug}`;
 
+const categoryFaq = [
+  {
+    q: `Are all ${categoryName} tools on Toolkit Gen free to use?`,
+    a: `Yes. All ${tools.length} interactive utilities in the ${categoryName} hub are free to use in your browser with no account registration or paywall.`,
+  },
+  {
+    q: `How is my data processed when using ${categoryName} utilities?`,
+    a: `Calculations run in your browser using client-side JavaScript and standard Web APIs. Your inputs and files are not uploaded to our servers.`,
+  },
+  {
+    q: `Which ${categoryName} tools are included in this collection?`,
+    a: `This hub includes ${tools.slice(0, 5).map((t) => (t.data.name || t.data.title).replace(/\s*\|\s*Toolkit Gen.*$/i, '')).join(', ')}${tools.length > 5 ? `, and ${tools.length - 5} additional specialized browser diagnostics` : ''}.`,
+  },
+];
+
 const jsonLd = generateJsonLd({
-  type: 'website',
+  type: 'hub',
   title: `${categoryName} Tools & Troubleshooting Hub | Toolkit Gen`,
-  description: `Browse all free client-side tools and diagnostic guides under ${categoryName}. Calculations run in your browser. Inputs are not uploaded.`,
+  description: `Browse ${tools.length} free online tools and diagnostic guides in ${categoryName}. Calculations run in your browser, and inputs are not uploaded.`,
   url: canonicalUrl,
+  itemList: tools.map((t) => ({
+    name: (t.data.name || t.data.title).replace(/\s*\|\s*Toolkit Gen.*$/i, '').trim(),
+    url: `/tool/${t.data.id}`,
+    description: t.data.description,
+  })),
+  faq: categoryFaq,
   breadcrumbs: [
     { name: 'Home', url: '/' },
     { name: 'Directory', url: '/tool' },
@@ -58,7 +79,7 @@ const jsonLd = generateJsonLd({
 
 <BaseLayout
   title={`${categoryName} Tools & Diagnostic Hub | Toolkit Gen`}
-  description={`Browse free online utilities, calculators, and symptom troubleshooting guides in ${categoryName}. Calculations run in your browser, and inputs are not uploaded.`}
+  description={`Browse ${tools.length} free online utilities, calculators, and troubleshooting guides in ${categoryName}. Calculations run locally in your browser.`}
   canonical={canonicalUrl}
   jsonLd={jsonLd}
 >
@@ -151,5 +172,30 @@ const jsonLd = generateJsonLd({
 
     <!-- In-Article Editorial Unit -->
     <AdSlot slotId="inArticle2" />
+
+    <!-- Category AEO FAQ Block -->
+    <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/80 shadow-xs space-y-5">
+      <h2 class="text-xl font-black text-slate-900 tracking-tight">
+        {categoryName} Frequently Asked Questions
+      </h2>
+      <div class="space-y-3">
+        {categoryFaq.map((item) => (
+          <details class="group bg-slate-50 rounded-2xl border border-slate-200/80 open:bg-white open:shadow-sm transition-all">
+            <summary class="flex justify-between items-center font-bold text-slate-800 p-4 cursor-pointer list-none select-none text-sm">
+              <span>{item.q}</span>
+              <span class="transition-transform group-open:rotate-180 text-slate-400">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+              </span>
+            </summary>
+            <div class="text-slate-600 px-4 pb-4 pt-1 text-xs leading-relaxed border-t border-slate-100">
+              {item.a}
+            </div>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <!-- Bottom Multiplex Unit -->
+    <AdSlot slotId="bottomMultiplex" />
   </div>
 </BaseLayout>

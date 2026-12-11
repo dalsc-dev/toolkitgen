@@ -25,7 +25,7 @@
 /tool/inflation_purchasing_power_calc /hubs/freelancer 301
 /tool/meeting_fatigue_calculator /hubs/freelancer 301
 /tool/neural_fatigue_tracker /hubs/wellness 301
-/tool/ninja_cam_freeze /tool/motion_detector_cam 301
+/tool/ninja_cam_freeze /category/camera-sensor 301
 /tool/optical_lens_law_depth_meter /tool/focal_length_sim 301
 /tool/oxygen_tank_duration /hubs/wellness 301
 /tool/pcb_trace_width_calc /tool/resistor_camera_id 301
@@ -34,7 +34,7 @@
 /tool/postural_sway_analyzer /hubs/wellness 301
 /tool/pupillary_light_reflex /tool/pupillary_distance_cam 301
 /tool/pursuit_tracking_test /tool/eye_tracking_cognitive_load 301
-/tool/reynolds_number_calc /tool/beam_deflection_calc 301
+/tool/reynolds_number_calc /category/productivity-utility 301
 /tool/saliva_hydration_index /hubs/wellness 301
 /tool/screen_to_eye_lux_calibrator /tool/screen_pixel_ruler 301
 /tool/sleep_apnea_breathing_analyzer /hubs/wellness 301

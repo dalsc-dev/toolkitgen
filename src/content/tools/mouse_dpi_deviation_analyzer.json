@@ -2,7 +2,7 @@
   "id": "mouse_dpi_deviation_analyzer",
   "name": "Mouse True DPI & CPI Deviation Benchmark",
   "title": "Mouse True DPI & CPI Deviation Benchmark | Toolkit Gen",
-  "description": "The Science of Mouse CPI Deviation, Optical Sensor Focal Planes, and Angle Snapping Direct Answer: What is Mouse CPI Deviation?",
+  "description": "Measure true mouse DPI and CPI deviation against advertised sensor specs. Test optical mouse accuracy and tracking consistency directly in your browser.",
   "category": "Gaming / Input",
   "tags": [
     "Mouse",

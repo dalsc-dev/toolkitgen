@@ -2,6 +2,8 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import BaseLayout from '@layouts/BaseLayout.astro';
 import Breadcrumbs from '@components/Breadcrumbs.astro';
+import AdSlot from '@components/AdSlot.astro';
+import SupportCallout from '@components/SupportCallout.astro';
 import { generateJsonLd } from '@lib/schema';
 
 export async function getStaticPaths() {
@@ -37,7 +39,7 @@ const jsonLd = generateJsonLd({
   title={title}
   description={description}
   canonical={canonicalUrl}
-  ogType="article"
+  ogType="website"
   jsonLd={jsonLd}
 >
   <Breadcrumbs items={[
@@ -47,6 +49,12 @@ const jsonLd = generateJsonLd({
 
   <!-- Pre-Rendered Hub Stage -->
   <div class="hub-stage-container" set:html={hubHtml} />
+
+  <!-- Voluntary Support Strip & Compliant Bottom Multiplex Unit -->
+  <div class="mt-10 space-y-8">
+    <SupportCallout toolId={`hub_${id}`} toolName={title} canonicalUrl={canonicalUrl} />
+    <AdSlot slotId="bottomMultiplex" />
+  </div>
 
   <!-- Hub Client Engine Logic -->
   {hubScript && (

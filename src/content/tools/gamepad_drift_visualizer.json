@@ -2,7 +2,7 @@
   "id": "gamepad_drift_visualizer",
   "name": "Gamepad & Stick Drift Tester",
   "title": "Gamepad & Stick Drift Tester | Toolkit Gen",
-  "description": "The Physics of Precision: A Masterclass in Controller Drift and Axis Geometry In the digital domain, \"drift\" is the silent killer of competitive performance.",
+  "description": "Test Xbox, PlayStation, and Switch controllers for analog stick drift, deadzone size, and circularity error online using the browser Gamepad API.",
   "category": "Gaming / Input",
   "tags": [
     "stick drift test",

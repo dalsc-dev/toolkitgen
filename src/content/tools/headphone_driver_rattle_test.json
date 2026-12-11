@@ -2,7 +2,7 @@
   "id": "headphone_driver_rattle_test",
   "name": "Headphone Driver Rattle Test",
   "title": "Headphone Driver Rattle Test | Toolkit Gen",
-  "description": "Harmonic Distortion A buzzing, rattling, or clicking sound in one ear of your headphones during bass-heavy music is one of the most frustrating acoustic defects.",
+  "description": "Sweep low-frequency bass tones from 10Hz to 500Hz to detect headphone driver rattle, buzzing, or voice-coil distortion directly in your web browser.",
   "category": "Audio / Sound",
   "tags": [
     "headphone test",

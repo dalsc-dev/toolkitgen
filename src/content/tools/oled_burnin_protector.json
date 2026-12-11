@@ -2,7 +2,7 @@
   "id": "oled_burnin_protector",
   "name": "OLED Screen Uniformity Test",
   "title": "OLED Screen Uniformity Test | Toolkit Gen",
-  "description": "Panel Lottery: A Scientific Guide to OLED Diagnostics OLED (Organic Light Emitting Diode) technology represents the current pinnacle of consumer display science.",
+  "description": "Test OLED and AMOLED screens for burn-in, 5% gray banding, tint shift, and panel uniformity using full-screen diagnostic sweeps in your browser.",
   "category": "Display / Screen",
   "tags": [
     "oled burn in test",

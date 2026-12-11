@@ -2,7 +2,7 @@
   "id": "hand_tremor_stability",
   "name": "Hand Tremor Stability Analyzer",
   "title": "Hand Tremor Stability Analyzer | Toolkit Gen",
-  "description": "Hand Tremors: Biomechanics, Classification, and Digital Screening Hand tremors are rhythmic, involuntary oscillatory movements of one or more body parts.",
+  "description": "Measure hand steadiness and micro-tremor frequency using phone motion sensors or pointer tracking. View stability metrics locally in your web browser.",
   "category": "Wellness / Biofeedback",
   "tags": [
     "hand tremor test",

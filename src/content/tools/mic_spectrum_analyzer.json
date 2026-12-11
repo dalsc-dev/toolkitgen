@@ -2,7 +2,7 @@
   "id": "mic_spectrum_analyzer",
   "name": "Microphone Frequency Analyzer",
   "title": "Microphone Frequency Analyzer | Toolkit Gen",
-  "description": "Real-Time Audio Spectrum Analysis Sound is more than what we hear—it is a measurable physical phenomenon governed by the laws of oscillation and pressure.",
+  "description": "Visualize live microphone frequencies with a real-time FFT audio spectrum analyzer and dB waveform display directly in your browser via Web Audio API.",
   "category": "Audio / Sound",
   "tags": [
     "spectrum analyzer online",

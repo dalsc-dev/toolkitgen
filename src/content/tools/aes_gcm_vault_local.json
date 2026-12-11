@@ -2,7 +2,7 @@
   "id": "aes_gcm_vault_local",
   "name": "File Protection Utility",
   "title": "File Protection Utility | Toolkit Gen",
-  "description": "In an era of centralized surveillance and massive data breaches, the concept of Data Sovereignty has moved from a niche concern to a professional necessity.",
+  "description": "Encrypt and decrypt files locally using Web Crypto AES-256-GCM. Protect sensitive documents directly in your browser with no account or server uploads.",
   "category": "Crypto / Security",
   "tags": [
     "aes encryption",

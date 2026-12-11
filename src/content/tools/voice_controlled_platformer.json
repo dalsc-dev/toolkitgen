@@ -2,7 +2,7 @@
   "id": "voice_controlled_platformer",
   "name": "Scream to Jump",
   "title": "Scream to Jump | Toolkit Gen",
-  "description": "Strategy of Audio-Input Gaming Traditional gaming has always relied on tactile feedback—the press of a button, the flick of a joystick, or the swipe of a screen.",
+  "description": "Play a voice-controlled platformer game where your microphone volume controls jump height and movement. Audio processes locally in your browser.",
   "category": "Gaming / Input",
   "tags": [
     "scream to jump",

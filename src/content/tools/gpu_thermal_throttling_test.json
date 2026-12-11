@@ -2,7 +2,7 @@
   "id": "gpu_thermal_throttling_test",
   "name": "Browser-Based GPU Stress & Thermal Test",
   "title": "Browser-Based GPU Stress & Thermal Test | Toolkit Gen",
-  "description": "Down It is a common scenario for gamers and creative professionals: you launch a demanding application, and for the first 15 minutes, performance is flawless.",
+  "description": "Stress test your graphics card in the browser with WebGL/WebGPU shaders to detect frame-rate drops and GPU thermal throttling over sustained workloads.",
   "category": "Hardware / Diagnostics",
   "tags": [
     "gpu stress test",

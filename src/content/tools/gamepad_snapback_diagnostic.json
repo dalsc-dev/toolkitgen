@@ -2,7 +2,7 @@
   "id": "gamepad_snapback_diagnostic",
   "name": "Pro Controller 'Snap-Back' & Jitter Map",
   "title": "Pro Controller 'Snap-Back' & Jitter Map | Toolkit Gen",
-  "description": "Pro Controller 'Snap-Back' & Jitter Map: Measure monitor latency, input drift, and peripheral hardware metrics using high-frequency browser APIs.",
+  "description": "Detect analog stick snap-back spikes, axis overshoot, and return-to-center jitter on gaming controllers in real time using the browser Gamepad API.",
   "category": "Gaming / Input",
   "tags": [
     "controller snapback test",

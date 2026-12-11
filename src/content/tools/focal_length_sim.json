@@ -2,7 +2,7 @@
   "id": "focal_length_sim",
   "name": "Camera Field of View Simulator",
   "title": "Camera Field of View Simulator | Toolkit Gen",
-  "description": "The Lens Field-of-View Sim on this Canvas platform is designed to provide a deterministic, mathematical preview of how light interacts with silicon.",
+  "description": "Simulate camera lens focal lengths from 14mm to 400mm across full-frame, APS-C, and Micro Four Thirds sensors. Compare field of view live in your browser.",
   "category": "Camera / Sensor",
   "tags": [
     "lens simulator",

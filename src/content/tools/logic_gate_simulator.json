@@ -2,7 +2,7 @@
   "id": "logic_gate_simulator",
   "name": "Logic Gate Simulator",
   "title": "Logic Gate Simulator | Toolkit Gen",
-  "description": "Logic Gate Simulator: Validate, format, and debug configuration syntax, tokens, and data formats directly in your browser.",
+  "description": "Build and simulate digital logic circuits with AND, OR, XOR, NAND, and flip-flop gates online. Test truth tables interactively directly in your browser.",
   "category": "Hardware / Diagnostics",
   "tags": [
     "logic gate simulator",

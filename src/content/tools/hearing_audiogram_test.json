@@ -2,7 +2,7 @@
   "id": "hearing_audiogram_test",
   "name": "Audio Frequency Response Test",
   "title": "Audio Frequency Response Test | Toolkit Gen",
-  "description": "The Complete Science of Human Hearing: From Acoustics to Audiometry Hearing is one of the most sophisticated biological processes in nature.",
+  "description": "Plot an interactive left and right ear frequency response curve from 125Hz to 8000Hz online. Informational Web Audio tone generator in your browser.",
   "category": "Audio / Sound",
   "tags": [
     "online hearing test",

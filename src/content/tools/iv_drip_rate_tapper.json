@@ -2,7 +2,7 @@
   "id": "iv_drip_rate_tapper",
   "name": "IV Drip Rate Tapper / Calculator",
   "title": "IV Drip Rate Tapper / Calculator | Toolkit Gen",
-  "description": "This guide details the foundational formulas, drop factor classifications, and best practice verification steps for nurses, paramedics, and clinical students.",
+  "description": "Calculate IV drip rates in gtt/min and mL/hr by tapping along with drops or entering drop factor presets. Educational reference tool in your browser.",
   "category": "Wellness / Biofeedback",
   "tags": [
     "IV drip rate calculator",

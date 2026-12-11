@@ -23,10 +23,15 @@ const categorizedTools = CANONICAL_CATEGORIES.map((cat) => {
 });
 
 const jsonLd = generateJsonLd({
-  type: 'website',
+  type: 'hub',
   title: 'All Tools & Utilities Directory | Toolkit Gen',
   description: `Browse our complete directory of ${totalTools} free online tools, calculators, and converters categorized across 13 core disciplines. Calculations run in your browser.`,
   url: 'https://toolkitgen.com/tool',
+  itemList: tools.map((t) => ({
+    name: (t.data.name || t.data.title).replace(/\s*\|\s*Toolkit Gen.*$/i, '').trim(),
+    url: `/tool/${t.data.id}`,
+    description: t.data.description,
+  })),
   breadcrumbs: [
     { name: 'Home', url: '/' },
     { name: 'Directory', url: '/tool' },

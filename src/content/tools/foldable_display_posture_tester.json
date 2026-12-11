@@ -1,8 +1,8 @@
 {
   "id": "foldable_display_posture_tester",
   "name": "Foldable & Dual-Screen Device Posture Tester",
-  "title": "Foldable & Dual-Screen Device Posture Tester (Device Posture API) | Toolkit Gen",
-  "description": "Test foldable smartphones and dual-screen devices: inspect Device Posture API states (folded vs continuous), visualize CSS viewport segments, and test touch continuity across the crease.",
+  "title": "Foldable & Dual-Screen Device Posture Tester | Toolkit Gen",
+  "description": "Test foldable phones and dual-screen displays: inspect Device Posture API states, visualize CSS viewport segments, and check hinge touch continuity online.",
   "category": "Display / Screen",
   "tags": [
     "foldable screen tester",

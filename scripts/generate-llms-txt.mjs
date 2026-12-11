@@ -30,6 +30,27 @@ for (const file of files) {
   }
 }
 
+const contentGuidesDir = path.join(rootDir, 'src', 'content', 'guides');
+const contentHubsDir = path.join(rootDir, 'src', 'content', 'hubs');
+
+const guides = [];
+if (fs.existsSync(contentGuidesDir)) {
+  for (const file of fs.readdirSync(contentGuidesDir).filter(f => f.endsWith('.json'))) {
+    try {
+      guides.push(JSON.parse(fs.readFileSync(path.join(contentGuidesDir, file), 'utf8')));
+    } catch {}
+  }
+}
+
+const hubs = [];
+if (fs.existsSync(contentHubsDir)) {
+  for (const file of fs.readdirSync(contentHubsDir).filter(f => f.endsWith('.json'))) {
+    try {
+      hubs.push(JSON.parse(fs.readFileSync(path.join(contentHubsDir, file), 'utf8')));
+    } catch {}
+  }
+}
+
 // Group tools by category
 const categoryMap = new Map();
 for (const tool of tools) {
@@ -43,12 +64,22 @@ for (const tool of tools) {
 // 1. Generate llms.txt (Concise agent directory)
 let llmsTxt = `# ToolkitGen
 
-> Free, high-performance browser-based tools, calculators, and hardware diagnostics. Every tool executes client-side in browser memory with no server uploads.
+> Free, high-performance browser-based tools, calculators, and hardware diagnostics. Calculations run in your browser, and inputs are not uploaded to our servers.
 
 ## Documentation & AI Manifests
-- [Machine-Readable Tools Registry](https://toolkitgen.com/tools.json): JSON catalog of all tools, capabilities, parameters, and input/output contracts.
-- [Full Documentation Manifest](https://toolkitgen.com/llms-full.txt): Comprehensive technical descriptions, feature specifications, and procedures.
-- [XML Sitemap Index](https://toolkitgen.com/sitemap-index.xml): Authoritative index of all static tool and guide endpoints.
+- [Machine-Readable Tools Registry](https://toolkitgen.com/tools.json): JSON catalog of all ${tools.length} tools, capabilities, tags, and procedures.
+- [Full Documentation Manifest](https://toolkitgen.com/llms-full.txt): Comprehensive technical descriptions, feature specifications, and FAQs.
+- [XML Sitemap Index](https://toolkitgen.com/sitemap-index.xml): Authoritative index of all static tool, category, hub, and guide endpoints.
+- [All Tools Directory](https://toolkitgen.com/tool): Complete categorized browser utility directory.
+
+## Specialized Hubs (${hubs.length} Suites)
+${hubs.map(h => `- [${h.title}](https://toolkitgen.com/hubs/${h.id}): ${h.description}`).join('\n')}
+
+## Category Hubs (${categoryMap.size} Categories)
+${Array.from(categoryMap.entries()).map(([cat, list]) => `- [${cat}](https://toolkitgen.com/category/${cat.toLowerCase().replace(/[^a-z0-9]+/g, '-')}): ${list.length} interactive in-browser utilities`).join('\n')}
+
+## Hardware & Technical Diagnostic Guides (${guides.length} Guides)
+${guides.sort((a, b) => a.title.localeCompare(b.title)).map(g => `- [${g.title}](https://toolkitgen.com/guide/${g.slug}): ${g.description}`).join('\n')}
 
 `;
 
@@ -65,13 +96,15 @@ for (const [category, catTools] of categoryMap.entries()) {
 // 2. Generate llms-full.txt (In-depth reference for LLM agents)
 let llmsFullTxt = `# ToolkitGen - Full System Manifest
 
-> Complete directory of browser-based utilities, hardware benchmarks, and client-side calculators. All processing occurs locally in browser memory with no server telemetry.
+> Complete directory of browser-based utilities, hardware benchmarks, and client-side calculators. Calculations run in your browser, and inputs are not uploaded to our servers.
 
 ## System Details
 - Homepage: https://toolkitgen.com
 - Framework: Static Astro Architecture
 - Execution Boundary: Client-side JavaScript / WebAssembly / Web APIs (WebHID, WebCodecs, WebGPU, WebCrypto)
 - Total Active Tools: ${tools.length}
+- Total Technical Guides: ${guides.length}
+- Total Specialized Hubs: ${hubs.length}
 
 `;
 

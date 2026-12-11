@@ -2,7 +2,7 @@
   "id": "keyboard_latency_test",
   "name": "Keyboard Latency Test",
   "title": "Keyboard Latency Test | Toolkit Gen",
-  "description": "The Physics of Presence: A Masterclass in Input Latency In the digital domain, \"lag\" is the primary friction point between human intent and machine execution.",
+  "description": "Measure keyboard keypress hold duration, repeat rate, and input scan latency online. Benchmark mechanical and gaming keyboards directly in your browser.",
   "category": "Gaming / Input",
   "tags": [
     "keyboard latency test",

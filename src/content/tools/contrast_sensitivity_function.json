@@ -2,7 +2,7 @@
   "id": "contrast_sensitivity_function",
   "name": "Contrast Sensitivity Function Test",
   "title": "Contrast Sensitivity Function Test | Toolkit Gen",
-  "description": "Acuity: The Missing Half of Vision Standard ophthalmological exams rely almost universally on high-contrast letter charts (such as the Snellen or ETDRS chart).",
+  "description": "Measure visual contrast sensitivity across spatial frequencies using interactive Gabor patches. Evaluate low-contrast perception locally in your browser.",
   "category": "Vision / Optometry",
   "tags": [
     "contrast sensitivity function",

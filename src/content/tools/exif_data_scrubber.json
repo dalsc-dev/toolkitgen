@@ -2,7 +2,7 @@
   "id": "exif_data_scrubber",
   "name": "Photo Metadata Cleaner",
   "title": "Photo Metadata Cleaner | Toolkit Gen",
-  "description": "Every smartphone camera and modern DSLR embeds a complex metadata header known as EXIF (Exchangeable Image File Format) .",
+  "description": "Inspect and remove GPS coordinates, camera model, and EXIF metadata from JPEG and PNG photos locally in your browser before sharing images online.",
   "category": "Crypto / Security",
   "tags": [
     "exif remover",

@@ -2,7 +2,7 @@
   "id": "wifi_dead_zone_logger",
   "name": "Manual AR Wi-Fi Heatmap Planner & Signal Drop Estimator",
   "title": "Wi-Fi Heatmap Planner & Signal Drop Estimator | Toolkit Gen",
-  "description": "Map domestic Wi-Fi coverage by plotting estimated signal drop across floor plans. Modern web browsers cannot read raw Wi-Fi RSSI or BSSID directly due to OS isolation.",
+  "description": "Plan indoor Wi-Fi coverage by mapping estimated router signal drop across rooms and walls. Visual home network attenuation planner inside your browser.",
   "category": "System / Network",
   "tags": [
     "wifi dead zone mapper",

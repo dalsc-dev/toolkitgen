@@ -2,7 +2,7 @@
   "id": "webgpu_compute_flops_benchmark",
   "name": "WebGPU Compute & TFLOPs Benchmark",
   "title": "WebGPU Compute & TFLOPs Benchmark | Toolkit Gen",
-  "description": "WebGPU Compute Architecture: GPGPU Shaders, FP32 TFLOPs, and Thermal Throttling Direct Answer: What is a WebGPU Compute Benchmark?",
+  "description": "Benchmark your GPU WebGPU compute shader throughput in FP32 GFLOPs/TFLOPs directly inside Chrome or Edge with no software download required.",
   "category": "Hardware / Diagnostics",
   "tags": [
     "WebGPU",

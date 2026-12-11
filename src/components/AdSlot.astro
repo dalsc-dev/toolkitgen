@@ -12,20 +12,36 @@ const {
 } = Astro.props;
 
 const resolved = resolveSlot(slotId);
-// Only render if a real numeric slot ID is configured
 const hasNumericId = Boolean(resolved && resolved.slotId && /^\d+$/.test(resolved.slotId));
+const isInArticle = resolved?.layout === 'in-article';
+const reservedMinHeight = resolved?.minHeight || 250;
+const insStyle = isInArticle
+  ? `display:block; text-align:center; min-height:${reservedMinHeight}px;`
+  : `display:block; min-height:${reservedMinHeight}px;`;
+const kebabSlotId = slotId.replace(/([a-z0-9])([A-Z])/g, '$1-$2').toLowerCase();
 ---
 
 {hasNumericId && (
-  <div class={`manual-ad-wrapper my-8 ${className}`}>
-    <p class="ad-label" style="display:none; font-size:11px; color:#94a3b8; text-align:center; margin:0 0 6px 0; font-family:sans-serif; text-transform:uppercase; letter-spacing:0.05em;">Advertisement</p>
+  <div
+    id={`ad-slot-${kebabSlotId}`}
+    class={`ad-container manual-ad-wrapper my-8 ${className}`}
+    data-slot-key={slotId}
+    style={`min-height:${reservedMinHeight}px;`}
+  >
+    <p
+      class="ad-label"
+      style="display:none; font-size:11px; color:#94a3b8; text-align:center; margin:0 0 6px 0; font-family:sans-serif; text-transform:uppercase; letter-spacing:0.05em;"
+    >
+      Advertisement
+    </p>
     <ins
       class="adsbygoogle"
-      style="display:block"
+      style={insStyle}
       data-ad-client={ADSENSE_CONFIG.publisherId}
       data-ad-slot={resolved!.slotId}
-      data-ad-format="auto"
-      data-full-width-responsive="true"
+      data-ad-format={resolved!.format}
+      data-ad-layout={resolved!.layout}
+      data-full-width-responsive={resolved!.fullWidthResponsive ? 'true' : undefined}
     ></ins>
     <script is:inline>
       (function() {
@@ -37,13 +53,34 @@ const hasNumericId = Boolean(resolved && resolved.slotId && /^\d+$/.test(resolve
         var label = parent.querySelector('.ad-label');
         if (!ins) return;
 
-        // Never push on non-production hosts
+        function collapseSlot() {
+          if (label) label.style.display = 'none';
+          parent.style.minHeight = '0';
+          parent.style.margin = '0';
+          parent.style.display = 'none';
+        }
+
+        // Collapse gracefully on non-production hosts (no empty boxes in dev/preview)
         var isProd = window.location.hostname === 'toolkitgen.com' || window.location.hostname.endsWith('.toolkitgen.com');
-        if (!isProd) return;
+        if (!isProd) {
+          collapseSlot();
+          return;
+        }
+
+        // Collapse gracefully when passive adblock signal fires
+        if (window.__tgAdBlocked) {
+          collapseSlot();
+          return;
+        }
+        window.addEventListener('tg:ads-blocked', collapseSlot, { once: true });
 
         function checkStatus() {
-          if (ins.getAttribute('data-ad-status') === 'filled') {
+          var status = ins.getAttribute('data-ad-status');
+          if (status === 'filled') {
+            parent.style.display = '';
             if (label) label.style.display = 'block';
+          } else if (status === 'unfilled') {
+            collapseSlot();
           } else {
             if (label) label.style.display = 'none';
           }
@@ -55,8 +92,17 @@ const hasNumericId = Boolean(resolved && resolved.slotId && /^\d+$/.test(resolve
         }
 
         function pushAd() {
+          if (window.__tgAdBlocked) return;
           if (ins.getAttribute('data-adsbygoogle-status')) return;
           try {
+            // Respect saved GDPR consent preference via Google's official non-personalized flag
+            var rawConsent = localStorage.getItem('tg_cookie_consent_v2');
+            if (rawConsent) {
+              var parsed = JSON.parse(rawConsent);
+              if (parsed && parsed.ads === false) {
+                (window.adsbygoogle = window.adsbygoogle || []).requestNonPersonalizedAds = 1;
+              }
+            }
             (window.adsbygoogle = window.adsbygoogle || []).push({});
           } catch (e) {}
         }
@@ -70,11 +116,15 @@ const hasNumericId = Boolean(resolved && resolved.slotId && /^\d+$/.test(resolve
                 break;
               }
             }
-          }, { rootMargin: '200px 0px' });
+          }, { rootMargin: '350px 0px' });
           io.observe(ins);
         } else {
           pushAd();
         }
+
+        window.addEventListener('tg:consent-updated', function() {
+          if (!ins.getAttribute('data-adsbygoogle-status')) pushAd();
+        });
       })();
     </script>
   </div>

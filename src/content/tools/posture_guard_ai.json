@@ -2,7 +2,7 @@
   "id": "posture_guard_ai",
   "name": "AI Posture Corrector",
   "title": "AI Posture Corrector | Toolkit Gen",
-  "description": "Posture Analysis Posture is not merely a physical state; it is a dynamic interaction between your skeletal structure, proprioception, and digital environment.",
+  "description": "Monitor sitting posture and slouching alerts via webcam landmark geometry while working. Video stays in local browser memory with no uploads or storage.",
   "category": "Wellness / Biofeedback",
   "tags": [
     "posture corrector ai",

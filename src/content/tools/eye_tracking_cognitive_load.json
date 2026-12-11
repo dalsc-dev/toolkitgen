@@ -2,7 +2,7 @@
   "id": "eye_tracking_cognitive_load",
   "name": "Eye Tracking Cognitive Load",
   "title": "Eye Tracking Cognitive Load | Toolkit Gen",
-  "description": "Cognitive Load Your eyes don't just help you see—the way they move, blink, and focus provides remarkable insight into what's happening inside your brain.",
+  "description": "Monitor blink rate and gaze stability via webcam to explore visual fatigue and focus patterns. Video processes locally in your browser with no uploads.",
   "category": "Camera / Sensor",
   "tags": [
     "eye tracking",

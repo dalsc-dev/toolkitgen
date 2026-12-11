@@ -2,7 +2,7 @@
   "id": "webcam_hardware_fps_test",
   "name": "Webcam True FPS & Sensor Benchmark",
   "title": "Webcam True FPS & Sensor Benchmark | Toolkit Gen",
-  "description": "Shutter Latency Millions of remote workers, streamers, and students rely on webcams daily for Zoom meetings, Twitch broadcasting, and proctored examinations.",
+  "description": "Measure your webcam true frame rate (FPS), resolution, and shutter smoothness online. Verify 30fps or 60fps camera output locally in your browser.",
   "category": "Camera / Sensor",
   "tags": [
     "Webcam",

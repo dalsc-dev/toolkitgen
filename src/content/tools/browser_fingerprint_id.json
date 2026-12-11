@@ -2,7 +2,7 @@
   "id": "browser_fingerprint_id",
   "name": "Browser Configuration Analyzer",
   "title": "Browser Configuration Analyzer | Toolkit Gen",
-  "description": "Can Be Tracked Without Cookies For decades, the public's understanding of digital tracking was confined to the \"Cookie\"—a small text file saved in the browser.",
+  "description": "Inspect your browser fingerprint entropy across Canvas, WebGL, AudioContext, fonts, and hardware signals. Audit tracking exposure locally in your browser.",
   "category": "Crypto / Security",
   "tags": [
     "browser fingerprint test",

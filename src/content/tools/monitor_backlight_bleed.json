@@ -2,7 +2,7 @@
   "id": "monitor_backlight_bleed",
   "name": "Backlight Bleed Test",
   "title": "Backlight Bleed Test | Toolkit Gen",
-  "description": "Most modern LCDs—including IPS, VA, and TN panels—rely on a background lighting array that must be filtered through layers of liquid crystals and polarizers.",
+  "description": "Inspect LCD, IPS, and VA monitors for backlight bleed, IPS glow, and dark-room uniformity defects using full-screen calibration patterns in your browser.",
   "category": "Display / Screen",
   "tags": [
     "backlight bleed test",

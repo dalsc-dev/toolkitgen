@@ -2,7 +2,7 @@
   "id": "cron_job_visualizer",
   "name": "Crontab Generator & Visualizer",
   "title": "Crontab Generator & Visualizer | Toolkit Gen",
-  "description": "The Logic of Cron: Mastering the Pulse of Unix Automation In the intricate infrastructure of Unix-based systems, Cron is the heartbeat of the machine.",
+  "description": "Build, validate, and decode cron schedule expressions online with plain-English explanations and upcoming execution timestamps directly in your browser.",
   "category": "Developer / Data",
   "tags": [
     "cron visualizer",

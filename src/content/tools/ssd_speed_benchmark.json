@@ -2,7 +2,7 @@
   "id": "ssd_speed_benchmark",
   "name": "SSD & Storage Speed Benchmark",
   "title": "SSD & Storage Speed Benchmark | Toolkit Gen",
-  "description": "IOPS Solid-State Drives (SSDs) and Non-Volatile Memory Express (NVMe) modules represent the single most impactful hardware upgrade for computer responsiveness.",
+  "description": "Benchmark browser OPFS and local storage read/write throughput in MB/s and latency. Compare SSD and NVMe responsiveness locally inside your web browser.",
   "category": "Hardware / Diagnostics",
   "tags": [
     "Hardware",

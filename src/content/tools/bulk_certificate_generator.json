@@ -2,7 +2,7 @@
   "id": "bulk_certificate_generator",
   "name": "Bulk Certificate & PDF Editor",
   "title": "Bulk Certificate & PDF Editor | Toolkit Gen",
-  "description": "Best Practices Generating certificates or custom reports for dozens of recipients is a standard task for modern businesses, educators, and community organizers.",
+  "description": "Generate and download personalized PDF certificates in bulk from CSV lists. Design layouts and export files locally in your browser without server uploads.",
   "category": "Productivity / Utility",
   "tags": [
     "bulk certificate generator",

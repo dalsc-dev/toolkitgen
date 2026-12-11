@@ -2,7 +2,7 @@
   "id": "dead_pixel_check",
   "name": "Dead Pixel Checker",
   "title": "Dead Pixel Checker | Toolkit Gen",
-  "description": "Resource The Forensic Science of Display Defects: A Comprehensive Guide to Dead and Stuck Pixels A modern 4K monitor contains exactly 8,294,400 pixels.",
+  "description": "Check your monitor, laptop, or phone screen for dead, stuck, or hot pixels using full-screen solid color sweeps and uniformity tests in your browser.",
   "category": "Display / Screen",
   "tags": [
     "dead pixel test",

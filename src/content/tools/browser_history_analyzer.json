@@ -2,7 +2,7 @@
   "id": "browser_history_analyzer",
   "name": "Productivity Time Analyzer",
   "title": "Productivity Time Analyzer | Toolkit Gen",
-  "description": "Attention Economy\" treats your time as a harvestable commodity, understanding where your focus actually flows is the first step toward cognitive sovereignty .",
+  "description": "Analyze exported Chrome or Firefox browsing history JSON locally to visualize daily focus hours, top domains, and productivity trends in your browser.",
   "category": "System / Network",
   "tags": [
     "browser history analyzer",

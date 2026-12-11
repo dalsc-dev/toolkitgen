@@ -2,7 +2,7 @@
   "id": "monitor_gamma_calibrator",
   "name": "Monitor Calibration Tool",
   "title": "Monitor Calibration Tool | Toolkit Gen",
-  "description": "Perception: A Master Guide to Monitor Calibration and Gamma Ramps A display is a window into a digital reality, but that window is rarely clean out of the box.",
+  "description": "Calibrate monitor gamma (2.2), black levels, white saturation, and grayscale linearity using interactive visual test charts directly in your web browser.",
   "category": "Display / Screen",
   "tags": [
     "monitor calibration",

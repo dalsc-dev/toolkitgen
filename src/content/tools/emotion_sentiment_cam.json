@@ -2,7 +2,7 @@
   "id": "emotion_sentiment_cam",
   "name": "Real-Time Emotion Detector",
   "title": "Real-Time Emotion Detector | Toolkit Gen",
-  "description": "High-Precision Micro-Expression Mapping: How Local AI Resolves Human Sentiment Humans express emotions through subtle muscular shifts known as micro-expressions .",
+  "description": "Detect facial expressions and sentiment scores in real time using your webcam. Frames are analyzed locally inside your browser without recording or uploads.",
   "category": "Camera / Sensor",
   "tags": [
     "live emotion ai",

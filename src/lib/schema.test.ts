@@ -75,26 +75,74 @@ describe('Schema.org Structured Data Generator', () => {
       ],
     });
 
-    const article = jsonLd['@graph'].find((item: any) => item['@type'] === 'TechArticle');
+    const article = jsonLd['@graph'].find((item: any) =>
+      Array.isArray(item['@type'])
+        ? item['@type'].includes('Article') && item['@type'].includes('TechArticle')
+        : item['@type'] === 'TechArticle'
+    );
     expect(article).toBeDefined();
     expect(article.headline).toBe('iPhone ProMotion 120Hz Safari Web Troubleshooting Guide');
     expect(article.mainEntityOfPage['@type']).toBe('WebPage');
+    expect(article.image['@type']).toBe('ImageObject');
+    expect(article.speakable['@type']).toBe('SpeakableSpecification');
 
     const faq = jsonLd['@graph'].find((item: any) => item['@type'] === 'FAQPage');
     expect(faq).toBeDefined();
     expect(faq.mainEntity[0].name).toBe('Why does Safari cap at 60Hz?');
   });
 
-  it('generates CollectionPage schema for hubs', () => {
+  it('generates CollectionPage with ItemList and FAQPage schema for hubs and categories', () => {
     const jsonLd = generateJsonLd({
       type: 'hub',
       title: 'Gaming & Display Diagnostics Hub',
       description: 'Free client-side diagnostics for display latency, gamepad jitter, and frame pacing.',
       url: 'https://toolkitgen.com/hubs/gaming',
+      itemList: [
+        { name: 'Mouse Polling Rate Checker', url: '/tool/mouse_polling_rate_hz', description: 'Measure mouse Hz.' },
+        { name: 'Monitor Refresh Rate Test', url: '/tool/monitor_refresh_tester' },
+      ],
+      faq: [
+        { q: 'Are these diagnostics free?', a: 'Yes, all browser diagnostics are free.' },
+      ],
     });
 
     const collection = jsonLd['@graph'].find((item: any) => item['@type'] === 'CollectionPage');
     expect(collection).toBeDefined();
     expect(collection.name).toBe('Gaming & Display Diagnostics Hub');
+    expect(collection.mainEntity['@id']).toBe('https://toolkitgen.com/hubs/gaming#itemlist');
+
+    const itemList = jsonLd['@graph'].find((item: any) => item['@type'] === 'ItemList');
+    expect(itemList).toBeDefined();
+    expect(itemList.numberOfItems).toBe(2);
+    expect(itemList.itemListElement[0].url).toBe('https://toolkitgen.com/tool/mouse_polling_rate_hz');
+
+    const faq = jsonLd['@graph'].find((item: any) => item['@type'] === 'FAQPage');
+    expect(faq).toBeDefined();
+    expect(faq.mainEntity.length).toBe(1);
+  });
+
+  it('wires tool tags, features, and UseAction into SoftwareApplication and Article schemas', () => {
+    const jsonLd = generateJsonLd({
+      type: 'tool',
+      title: 'Mouse Polling Rate Checker',
+      description: 'Measure real-time mouse polling rate in Hz.',
+      url: 'https://toolkitgen.com/tool/mouse_polling_rate_hz',
+      category: 'Gaming / Input',
+      tags: ['mouse polling rate', 'hz tester'],
+      features: ['Real-time Hz meter', 'CSV export'],
+    });
+
+    const webapp = jsonLd['@graph'].find((item: any) =>
+      Array.isArray(item['@type']) && item['@type'].includes('SoftwareApplication')
+    );
+    expect(webapp.featureList).toEqual(['Real-time Hz meter', 'CSV export']);
+    expect(webapp.keywords).toBe('mouse polling rate, hz tester');
+    expect(webapp.potentialAction['@type']).toBe('UseAction');
+
+    const article = jsonLd['@graph'].find((item: any) =>
+      Array.isArray(item['@type']) && item['@type'].includes('Article')
+    );
+    expect(article.keywords).toBe('mouse polling rate, hz tester');
+    expect(article.speakable.cssSelector).toContain('#tool-quick-specs');
   });
 });

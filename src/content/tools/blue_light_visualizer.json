@@ -16,32 +16,32 @@
   ],
   "featured": false,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-12-11T00:00:00Z",
+  "dateModified": "2026-12-12T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
-  "quickAnswer": "Blue Light Detector is a free vision / optometry web tool. Compare display color temperatures from 1900K to 9000K and inspect blue-light emission ratios. Tune evening screen comfort visually inside your browser.",
+  "quickAnswer": "Use Blue Light Detector to preview display color temperatures from 1900K (warm candle amber) to 9000K (cool daylight blue) and inspect relative 450–480 nm blue-light emission ratios. Adjusting evening displays toward 2700K–3400K lowers circadian melatonin suppression without installing extra software; all visual simulations run locally in your browser.",
   "features": [
     "No server uploads & Zero Logging",
     "Works Offline in Browser Memory",
-    "Blue Light Filter Test Support",
-    "Circadian Rhythm Lighting Support",
+    "1900K to 9000K Kelvin Color Temperature Comparison",
+    "Circadian Rhythm & Evening Blue-Light Ratio Reference",
     "Calibrated Visual Screening & Optical Charts"
   ],
   "howTo": [
     {
-      "name": "Open Tool",
-      "text": "Launch Blue Light Detector directly in your browser on ToolkitGen. No account creation or installation needed."
+      "name": "Select Baseline Color Temperature",
+      "text": "Start at 6500K (standard D65 daylight white) to benchmark your current monitor or smartphone white point in normal room lighting."
     },
     {
-      "name": "Configure Input",
-      "text": "Input your data, adjust slider parameters, or upload files directly into the client-side workspace."
+      "name": "Sweep Evening Kelvin Presets",
+      "text": "Slide between 1900K and 9000K to inspect how warmer amber tints reduce short-wavelength blue output relative to neutral white."
     },
     {
-      "name": "Instant Calculation",
-      "text": "Review real-time calculations or interactive visualizations generated on-device with instant local execution."
+      "name": "Match OS Night Shift or Night Light",
+      "text": "Compare the simulated warm target (typically 2700K–3400K after sunset) with your operating system Night Light, Night Shift, or monitor Low Blue Light OSD preset."
     },
     {
-      "name": "Export or Copy",
-      "text": "Copy results to clipboard or download files with direct browser download and no data upload."
+      "name": "Verify Eye-Strain Comfort",
+      "text": "Pair your evening white-point check with our Screen Flicker (PWM) Detector and Monitor Gamma Calibrator to rule out backlight flicker or harsh contrast."
     }
   ],
   "faq": [

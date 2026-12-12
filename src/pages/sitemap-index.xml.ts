@@ -1,23 +1,41 @@
 import type { APIRoute } from 'astro';
+import { getCollection } from 'astro:content';
+
+function maxIsoDate(dates: Array<string | undefined>, fallback: string): string {
+  const valid = dates
+    .filter((d): d is string => Boolean(d))
+    .map((d) => d.split('T')[0])
+    .sort();
+  return valid.length > 0 ? valid[valid.length - 1] : fallback;
+}
 
 export const GET: APIRoute = async () => {
+  const [tools, hubs, guides] = await Promise.all([
+    getCollection('tools'),
+    getCollection('hubs'),
+    getCollection('guides'),
+  ]);
   const site = 'https://toolkitgen.com';
-  const lastmod = '2026-11-19';
+
+  const toolsLastmod = maxIsoDate(tools.map((t) => t.data.dateModified), '2026-12-12');
+  const hubsLastmod = maxIsoDate(hubs.map((h) => h.data.dateModified), '2026-12-12');
+  const guidesLastmod = maxIsoDate(guides.map((g) => g.data.dateModified), '2026-12-12');
+  const coreLastmod = maxIsoDate([toolsLastmod, '2026-12-12'], '2026-12-12');
 
   const sitemaps = [
-    `${site}/sitemap-core.xml`,
-    `${site}/sitemap-hubs.xml`,
-    `${site}/sitemap-tools.xml`,
-    `${site}/sitemap-guides.xml`,
+    { loc: `${site}/sitemap-core.xml`, lastmod: coreLastmod },
+    { loc: `${site}/sitemap-hubs.xml`, lastmod: hubsLastmod },
+    { loc: `${site}/sitemap-tools.xml`, lastmod: toolsLastmod },
+    { loc: `${site}/sitemap-guides.xml`, lastmod: guidesLastmod },
   ];
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${sitemaps
   .map(
-    (loc) => `  <sitemap>
-    <loc>${loc}</loc>
-    <lastmod>${lastmod}</lastmod>
+    (sm) => `  <sitemap>
+    <loc>${sm.loc}</loc>
+    <lastmod>${sm.lastmod}</lastmod>
   </sitemap>`
   )
   .join('\n')}

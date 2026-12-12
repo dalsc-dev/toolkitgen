@@ -80,6 +80,10 @@
   ],
   "related": [
     {
+      "id": "zfs_raid_calculator",
+      "name": "ZFS RAID Capacity Calculator"
+    },
+    {
       "id": "webgpu_vram_thermal_check",
       "name": "WebGPU VRAM & Thermal Stability Stressor"
     },

@@ -8,19 +8,52 @@ import SupportBox from '@components/SupportBox.astro';
 import { generateJsonLd } from '@lib/schema';
 import { processMath } from '@lib/math';
 import { getCanonicalCategoryBySlug } from '@lib/taxonomy';
+import { getMaxManualAdSlots } from '@lib/ads';
 
 export async function getStaticPaths() {
   const guides = await getCollection('guides');
   const allTools = await getCollection('tools');
+
+  function hashSlug(str: string): number {
+    let h = 2166136261;
+    for (let i = 0; i < str.length; i++) {
+      h ^= str.charCodeAt(i);
+      h = Math.imul(h, 16777619);
+    }
+    return h >>> 0;
+  }
 
   return guides.map((guide) => {
     const relatedToolObjects = guide.data.relatedTools
       .map((slug) => allTools.find((t) => t.data.id === slug))
       .filter(Boolean);
 
+    const guideTools = new Set(guide.data.relatedTools || []);
+    const seed = hashSlug(guide.data.slug);
+    const siblingGuides = guides
+      .filter((other) => other.data.slug !== guide.data.slug)
+      .map((other) => {
+        let score = 0;
+        if (other.data.hubSlug === guide.data.hubSlug) score += 10;
+        if (other.data.category === guide.data.category) score += 6;
+        for (const rt of other.data.relatedTools || []) {
+          if (guideTools.has(rt)) score += 5;
+        }
+        const tieBreak = (hashSlug(other.data.slug) ^ seed) % 97;
+        return { other, score, tieBreak };
+      })
+      .sort((a, b) => (b.score - a.score) || (a.tieBreak - b.tieBreak))
+      .slice(0, 3)
+      .map((entry) => ({
+        title: entry.other.data.title,
+        slug: entry.other.data.slug,
+        category: entry.other.data.category,
+        description: entry.other.data.description,
+      }));
+
     return {
       params: { slug: guide.data.slug },
-      props: { guide, relatedTools: relatedToolObjects },
+      props: { guide, relatedTools: relatedToolObjects, siblingGuides },
     };
   });
 }
@@ -28,9 +61,15 @@ export async function getStaticPaths() {
 interface Props {
   guide: CollectionEntry<'guides'>;
   relatedTools: Array<CollectionEntry<'tools'>>;
+  siblingGuides?: Array<{
+    title: string;
+    slug: string;
+    category: string;
+    description: string;
+  }>;
 }
 
-const { guide, relatedTools } = Astro.props;
+const { guide, relatedTools, siblingGuides = [] } = Astro.props;
 const {
   title,
   slug,
@@ -87,7 +126,8 @@ const guidePlainText = [
   .replace(/\s+/g, ' ')
   .trim();
 const guideWordCount = guidePlainText ? guidePlainText.split(' ').length : 0;
-const allowGuideAds = guideWordCount >= 300;
+const maxGuideSlots = getMaxManualAdSlots(`/guide/${slug}`, guideWordCount, false);
+const allowGuideAds = maxGuideSlots >= 1;
 ---
 
 <BaseLayout
@@ -171,16 +211,16 @@ const allowGuideAds = guideWordCount >= 300;
       </section>
     )}
 
-    <!-- Slot 1 (Phase 5B): Below Answer Block & Related Diagnostics, before Longform Article -->
-    {allowGuideAds && <AdSlot slotId="inArticle1" />}
+    <!-- Slot 1 (Phase C): Below Answer Block & Related Diagnostics, before Longform Article -->
+    {maxGuideSlots >= 1 && <AdSlot slotId="inArticle1" position="guide-top" />}
 
     <!-- Longform Article Body -->
     <article class="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200/80 shadow-sm prose max-w-none prose-slate">
       <div set:html={processedArticleHtml} />
     </article>
 
-    <!-- Slot 2 (Phase 5B): High-viewability unit directly before FAQ -->
-    {allowGuideAds && <AdSlot slotId="inArticle2" />}
+    <!-- Slot 2 (Phase C): High-viewability unit directly before FAQ -->
+    {maxGuideSlots >= 2 && <AdSlot slotId="inArticle2" position="guide-pre-faq" />}
 
     <!-- Frequently Asked Questions -->
     {faq && faq.length > 0 && (
@@ -206,6 +246,45 @@ const allowGuideAds = guideWordCount >= 300;
 
     <!-- Post-FAQ Voluntary Support Card (separated from Slot 2 ad by the FAQ block) -->
     <SupportBox variant="card" placement="post-faq" />
+
+    <!-- Related Sibling Diagnostic Guides (Internal Link Equity & Session Depth) -->
+    {siblingGuides.length > 0 && (
+      <section class="space-y-4">
+        <div class="flex items-center justify-between border-b border-slate-200/80 pb-3">
+          <h2 class="text-xs font-black uppercase tracking-wider text-slate-900">
+            Related Troubleshooting &amp; Engineering Guides
+          </h2>
+          <span class="text-xs text-slate-400">Further Reading</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          {siblingGuides.map((sg) => (
+            <a
+              href={`/guide/${sg.slug}`}
+              class="group p-5 bg-white rounded-2xl border border-slate-200/80 shadow-2xs hover:shadow-md hover:border-[#EE6C4D]/40 transition-all flex flex-col justify-between"
+            >
+              <div>
+                <span class="text-[10px] font-bold uppercase tracking-wider text-[#EE6C4D] bg-orange-50 px-2 py-0.5 rounded border border-orange-200/60">
+                  {sg.category}
+                </span>
+                <h3 class="text-sm font-bold text-slate-900 group-hover:text-[#EE6C4D] transition-colors mt-2 leading-snug">
+                  {sg.title}
+                </h3>
+                <p class="text-xs text-slate-500 mt-1 line-clamp-2 leading-relaxed">
+                  {sg.description}
+                </p>
+              </div>
+              <span class="text-xs font-bold text-[#EE6C4D] mt-3 flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+                <span>Read Guide</span>
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
+              </span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <!-- Slot 3 (Phase C): Longform >=800w guides only, strictly <= 3 manual units per page -->
+    {maxGuideSlots >= 3 && <AdSlot slotId="toolBottomBanner" position="guide-bottom" />}
 
     <!-- Share & Cite Guide Bar (Backlink & Reach Growth) -->
     <section class="bg-slate-50 border border-slate-200/80 rounded-3xl p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">

@@ -24,7 +24,12 @@ export async function getStaticPaths() {
   }
 
   return Array.from(catMap.entries()).map(([slug, data]) => {
-    const categoryGuides = guides.filter((g) => g.data.hubSlug === slug);
+    const catToolIds = new Set(data.tools.map((t) => t.data.id));
+    const categoryGuides = guides.filter(
+      (g) =>
+        g.data.hubSlug === slug ||
+        (Array.isArray(g.data.relatedTools) && g.data.relatedTools.some((tid) => catToolIds.has(tid))),
+    );
     return {
       params: { cat: slug },
       props: {
@@ -62,11 +67,20 @@ const categoryFaq = [
   },
 ];
 
+const categoryDateModified = [
+  ...tools.map((t) => t.data.dateModified),
+  ...guides.map((g) => g.data.dateModified),
+]
+  .filter((d): d is string => Boolean(d))
+  .sort()
+  .pop() || '2026-12-12T00:00:00Z';
+
 const jsonLd = generateJsonLd({
   type: 'hub',
   title: `${categoryName} Tools & Troubleshooting Hub | Toolkit Gen`,
   description: `Browse ${tools.length} free online tools and diagnostic guides in ${categoryName}. Calculations run in your browser, and inputs are not uploaded.`,
   url: canonicalUrl,
+  dateModified: categoryDateModified,
   itemList: tools.map((t) => ({
     name: (t.data.name || t.data.title).replace(/\s*\|\s*Toolkit Gen.*$/i, '').trim(),
     url: `/tool/${t.data.id}`,
@@ -82,9 +96,10 @@ const jsonLd = generateJsonLd({
 ---
 
 <BaseLayout
-  title={`${categoryName} Tools & Diagnostic Hub | Toolkit Gen`}
+  title={`${categoryName} Tools & Hub | Toolkit Gen`}
   description={`Browse ${tools.length} free online utilities, calculators, and troubleshooting guides in ${categoryName}. Calculations run locally in your browser.`}
   canonical={canonicalUrl}
+  dateModified={categoryDateModified}
   jsonLd={jsonLd}
   disableAds={true}
 >

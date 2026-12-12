@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "ASTRO_TELEMETRY_DISABLED=1 astro dev --host 0.0.0.0 --port 3000",
     "start": "ASTRO_TELEMETRY_DISABLED=1 astro preview --host 0.0.0.0 --port 3000",
-    "build": "node scripts/check-copy.mjs && node scripts/check-html-tags.mjs && node scripts/generate-llms-txt.mjs && node scripts/generate-tools-json.mjs && ASTRO_TELEMETRY_DISABLED=1 astro build && node scripts/check-limits.mjs && node scripts/check-tool-count.mjs && node scripts/check-emoji.mjs && node scripts/check-raw-latex.mjs && node scripts/check-titles.mjs && node scripts/check-left-borders.mjs && node scripts/check-perf-budgets.mjs && node scripts/ping-indexnow.mjs",
+    "build": "node scripts/check-copy.mjs && node scripts/check-html-tags.mjs && node scripts/generate-llms-txt.mjs && node scripts/generate-tools-json.mjs && ASTRO_TELEMETRY_DISABLED=1 astro build && node scripts/check-limits.mjs && node scripts/check-tool-count.mjs && node scripts/check-emoji.mjs && node scripts/check-raw-latex.mjs && node scripts/check-titles.mjs && node scripts/check-left-borders.mjs && node scripts/check-perf-budgets.mjs && node qa/linkcheck.mjs",
     "preview": "ASTRO_TELEMETRY_DISABLED=1 astro preview --host 0.0.0.0 --port 3000",
     "check": "ASTRO_TELEMETRY_DISABLED=1 astro check",
     "test": "vitest run",
@@ -21,6 +21,7 @@
     "check:borders": "node scripts/check-left-borders.mjs",
     "check:audit": "node scripts/verify-all-tools.mjs",
     "check:perf": "node scripts/check-perf-budgets.mjs",
+    "check:links": "node qa/linkcheck.mjs",
     "check:lighthouse": "node scripts/check-mobile-lighthouse.mjs",
     "check:e2e": "node scripts/test-e2e-tools.mjs",
     "check:url": "node scripts/check-url-parity.mjs",
@@ -28,7 +29,9 @@
     "check:hang": "node scripts/hang-guard.mjs",
     "check:soak": "node scripts/soak-test.mjs",
     "ping:indexnow": "node scripts/ping-indexnow.mjs",
-    "audit:seo": "node scripts/audit-seo-aeo.mjs"
+    "audit:seo": "node scripts/audit-seo-aeo.mjs",
+    "growth:run": "python3 growth/ingest.py && python3 growth/model.py && python3 growth/decide.py",
+    "growth:test": "python3 -m unittest growth/test_pipeline.py -v"
   },
   "browserslist": ["defaults and fully supports es6-module"],
   "dependencies": {

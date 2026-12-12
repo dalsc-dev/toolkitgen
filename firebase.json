@@ -610,6 +610,51 @@
         "type": 301
       },
       {
+        "source": "/tool/glitch_art_generator",
+        "destination": "/category/display-screen",
+        "type": 301
+      },
+      {
+        "source": "/tool/payload_encoder_hacker",
+        "destination": "/category/crypto-security",
+        "type": 301
+      },
+      {
+        "source": "/sitemap.xml",
+        "destination": "/sitemap-index.xml",
+        "type": 301
+      },
+      {
+        "source": "/sitemap.html",
+        "destination": "/sitemap",
+        "type": 301
+      },
+      {
+        "source": "/category/games-interactive",
+        "destination": "/category/gaming-input",
+        "type": 301
+      },
+      {
+        "source": "/category/developer-security",
+        "destination": "/category/crypto-security",
+        "type": 301
+      },
+      {
+        "source": "/category/display-graphics",
+        "destination": "/category/display-screen",
+        "type": 301
+      },
+      {
+        "source": "/category/input-peripherals",
+        "destination": "/category/gaming-input",
+        "type": 301
+      },
+      {
+        "source": "/category/hardware-storage",
+        "destination": "/category/hardware-diagnostics",
+        "type": 301
+      },
+      {
         "regex": "^/tool/([a-z0-9_]+).html$",
         "destination": "/tool/:1",
         "type": 301

@@ -9,28 +9,34 @@ export interface SeoProps {
 
 export function formatTitle(title: string): string {
   const brand = 'Toolkit Gen';
-  if (!title) return `Toolkit Gen | Free Online Tools and Calculators`;
+  if (!title) return `Toolkit Gen | Free Online Tools & Calculators`;
 
   const trimmed = title.trim();
 
-  // If already ends with brand suffix and length <= 70, return as-is
-  if ((trimmed.endsWith(`| ${brand}`) || trimmed.endsWith(`- ${brand}`)) && trimmed.length <= 70) {
+  // If already ends with brand suffix and length <= 60, return as-is
+  if ((trimmed.endsWith(`| ${brand}`) || trimmed.endsWith(`- ${brand}`)) && trimmed.length <= 60) {
     return trimmed;
   }
 
   // Remove existing trailing brand suffix if present
-  let clean = trimmed.replace(/\s*[|\-]\s*Toolkit Gen.*$/i, '').trim();
+  const clean = trimmed.replace(/\s*[|\-]\s*Toolkit Gen.*$/i, '').trim();
   if (!clean || clean === brand) {
-    return `Toolkit Gen | Free Online Tools and Calculators`;
+    return `Toolkit Gen | Free Online Tools & Calculators`;
   }
 
-  // Target length <= 70 chars including " | Toolkit Gen" (14 chars)
-  const maxPrefixLen = 70 - (` | ${brand}`).length; // 56 chars
-  const truncatedPrefix = clean.length > maxPrefixLen
-    ? clean.slice(0, maxPrefixLen - 1).trim() + '…'
-    : clean;
+  // Target length <= 60 chars including " | Toolkit Gen" (14 chars)
+  const suffix = ` | ${brand}`;
+  const maxPrefixLen = 60 - suffix.length; // 46 chars
+  if (clean.length <= maxPrefixLen) {
+    return `${clean}${suffix}`;
+  }
 
-  return `${truncatedPrefix} | ${brand}`;
+  // Trim on word boundary when possible to avoid awkward mid-word truncation
+  const slice = clean.slice(0, maxPrefixLen - 1);
+  const lastSpace = slice.lastIndexOf(' ');
+  const prefix = (lastSpace >= 24 ? slice.slice(0, lastSpace) : slice).replace(/[\s,:\-–—&]+$/, '').trim();
+
+  return `${prefix}…${suffix}`;
 }
 
 export function formatDescription(desc: string): string {

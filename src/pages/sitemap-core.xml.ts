@@ -1,31 +1,50 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
+import { CANONICAL_13_CATEGORIES, getCanonicalCategory } from '@lib/taxonomy';
+
+function maxIsoDate(dates: Array<string | undefined>, fallback: string): string {
+  const valid = dates
+    .filter((d): d is string => Boolean(d))
+    .map((d) => d.split('T')[0])
+    .sort();
+  return valid.length > 0 ? valid[valid.length - 1] : fallback;
+}
 
 export const GET: APIRoute = async () => {
   const tools = await getCollection('tools');
   const site = 'https://toolkitgen.com';
-  const lastmod = '2026-11-19';
+  const latestToolDate = maxIsoDate(
+    tools.map((t) => t.data.dateModified),
+    '2026-12-12'
+  );
+  const coreUpdatedDate = '2026-12-12';
 
   const coreUrls = [
-    { loc: `${site}/`, lastmod, priority: '1.0', changefreq: 'daily' },
-    { loc: `${site}/tool`, lastmod, priority: '0.9', changefreq: 'daily' },
-    { loc: `${site}/about`, lastmod, priority: '0.6', changefreq: 'monthly' },
-    { loc: `${site}/contact`, lastmod, priority: '0.6', changefreq: 'monthly' },
-    { loc: `${site}/privacy`, lastmod, priority: '0.5', changefreq: 'monthly' },
-    { loc: `${site}/terms`, lastmod, priority: '0.5', changefreq: 'monthly' },
-    { loc: `${site}/disclaimer`, lastmod, priority: '0.5', changefreq: 'monthly' },
-    { loc: `${site}/support`, lastmod, priority: '0.6', changefreq: 'monthly' },
-    { loc: `${site}/sitemap`, lastmod, priority: '0.7', changefreq: 'weekly' },
+    { loc: `${site}/`, lastmod: latestToolDate, priority: '1.0', changefreq: 'daily' },
+    { loc: `${site}/tool`, lastmod: latestToolDate, priority: '0.9', changefreq: 'daily' },
+    { loc: `${site}/about`, lastmod: '2026-11-19', priority: '0.6', changefreq: 'monthly' },
+    { loc: `${site}/contact`, lastmod: coreUpdatedDate, priority: '0.6', changefreq: 'monthly' },
+    { loc: `${site}/privacy`, lastmod: coreUpdatedDate, priority: '0.5', changefreq: 'monthly' },
+    { loc: `${site}/terms`, lastmod: '2026-11-19', priority: '0.5', changefreq: 'monthly' },
+    { loc: `${site}/disclaimer`, lastmod: '2026-11-19', priority: '0.5', changefreq: 'monthly' },
+    { loc: `${site}/support`, lastmod: '2026-11-19', priority: '0.6', changefreq: 'monthly' },
+    { loc: `${site}/sitemap`, lastmod: coreUpdatedDate, priority: '0.7', changefreq: 'weekly' },
   ];
 
-  // Categories
-  const categories: string[] = Array.from(new Set(tools.map((t) => t.data.category)));
-  const categoryUrls = categories.map((cat: string) => ({
-    loc: `${site}/category/${cat.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`,
-    lastmod,
-    priority: '0.7',
-    changefreq: 'weekly',
-  }));
+  // Canonical 13 categories only (zero 404 legacy category slugs)
+  const categoryUrls = CANONICAL_13_CATEGORIES.map((cat) => {
+    const catTools = tools.filter((t) => getCanonicalCategory(t.data.category).slug === cat.slug);
+    const catLastmod = maxIsoDate(
+      catTools.map((t) => t.data.dateModified),
+      latestToolDate
+    );
+    return {
+      loc: `${site}/category/${cat.slug}`,
+      lastmod: catLastmod,
+      priority: '0.7',
+      changefreq: 'weekly',
+    };
+  });
 
   const allEntries = [...coreUrls, ...categoryUrls];
 

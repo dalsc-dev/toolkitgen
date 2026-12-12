@@ -18,6 +18,7 @@ describe('Schema.org Structured Data Generator', () => {
 
     const website = jsonLd['@graph'].find((item: any) => item['@type'] === 'WebSite');
     expect(website).toBeDefined();
+    expect(website.dateModified).toBeDefined();
     expect(website.potentialAction['@type']).toBe('SearchAction');
   });
 

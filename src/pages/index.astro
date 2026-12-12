@@ -41,11 +41,18 @@ const popularSidebarTools = popularSidebarItems
   })
   .filter(Boolean);
 
+const latestDateModified = tools
+  .map((t) => t.data.dateModified)
+  .filter((d): d is string => Boolean(d))
+  .sort()
+  .pop() || '2026-12-12T00:00:00Z';
+
 const jsonLd = generateJsonLd({
   type: 'website',
   title: 'Toolkit Gen | Professional Online Tools and Calculators',
   description: HERO_COPY.sub,
   url: 'https://toolkitgen.com',
+  dateModified: latestDateModified,
 });
 ---
 
@@ -53,6 +60,7 @@ const jsonLd = generateJsonLd({
   title="Toolkit Gen | Professional Online Tools and Calculators"
   description={HERO_COPY.sub}
   canonical="https://toolkitgen.com"
+  dateModified={latestDateModified}
   jsonLd={jsonLd}
   containerClass="w-full"
 >

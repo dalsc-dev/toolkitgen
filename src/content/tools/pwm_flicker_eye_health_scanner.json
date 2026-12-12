@@ -64,6 +64,10 @@
   ],
   "related": [
     {
+      "id": "blue_light_visualizer",
+      "name": "Blue Light Detector"
+    },
+    {
       "id": "visual_acuity_snellen",
       "name": "Online Eye Chart"
     },

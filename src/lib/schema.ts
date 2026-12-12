@@ -55,6 +55,7 @@ export function generateJsonLd(options: SchemaOptions) {
       name: 'Toolkit Gen',
       description: options.description,
       inLanguage: 'en-US',
+      dateModified: options.dateModified || '2026-12-12T00:00:00Z',
       publisher: { '@id': `${baseUrl}/#organization` },
       potentialAction: {
         '@type': 'SearchAction',
@@ -85,6 +86,7 @@ export function generateJsonLd(options: SchemaOptions) {
       description: options.description,
       url: options.url,
       inLanguage: 'en-US',
+      dateModified: options.dateModified || '2026-12-12T00:00:00Z',
       isPartOf: { '@id': `${baseUrl}/#website` },
       publisher: { '@id': `${baseUrl}/#organization` },
     };

@@ -18,7 +18,7 @@ interface Props {
 }
 
 const { hub } = Astro.props;
-const { id, title, description, hubHtml, hubScript } = hub.data;
+const { id, title, description, hubHtml, hubScript, dateModified = '2026-12-12T00:00:00Z' } = hub.data;
 const canonicalUrl = `https://toolkitgen.com/hubs/${id}`;
 
 const jsonLd = generateJsonLd({
@@ -26,6 +26,7 @@ const jsonLd = generateJsonLd({
   title,
   description,
   url: canonicalUrl,
+  dateModified,
   breadcrumbs: [
     { name: 'Home', url: '/' },
     { name: 'Directory', url: '/tool' },
@@ -39,6 +40,7 @@ const jsonLd = generateJsonLd({
   description={description}
   canonical={canonicalUrl}
   ogType="website"
+  dateModified={dateModified}
   jsonLd={jsonLd}
   disableAds={true}
 >

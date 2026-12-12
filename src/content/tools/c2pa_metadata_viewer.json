@@ -64,16 +64,20 @@
   ],
   "related": [
     {
-      "id": "screenshot_secret_scanner",
-      "name": "Screenshot Secret Redactor"
+      "id": "x509_certificate_decoder",
+      "name": "X.509 Certificate Decoder & Validator"
     },
     {
-      "id": "har_sanitizer_viewer",
-      "name": "HAR Sanitizer and Viewer"
+      "id": "password_strength_visual_analyzer",
+      "name": "Password Strength Visual Analyzer"
     },
     {
-      "id": "jwt_debugger_offline",
-      "name": "Offline JWT Debugger"
+      "id": "invisible_watermark_steno",
+      "name": "Invisible Image Watermarker"
+    },
+    {
+      "id": "nfc_data_ghost_eraser",
+      "name": "NDEF Tag Content Overwriter & Sanitizer"
     }
   ],
   "adSlots": {

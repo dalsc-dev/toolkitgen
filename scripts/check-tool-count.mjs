@@ -36,23 +36,35 @@ if (fs.existsSync(distToolsDir)) {
   console.log('Note: dist/tool directory not found. Run astro build first to verify built pages.');
 }
 
-// 3. Old Sitemap Union Check
+// 3. Old Sitemap Union Check (with firebase.json 301 redirect awareness)
 if (fs.existsSync(legacySitemapHtml)) {
   const sitemapHtmlContent = fs.readFileSync(legacySitemapHtml, 'utf8');
   const sitemapHtmlMatches = [...sitemapHtmlContent.matchAll(/href="\/tool\/([a-zA-Z0-9_-]+)(?:\.html)?"/g)].map(m => m[1]);
   const sitemapHtmlUnique = new Set(sitemapHtmlMatches);
   console.log(`Legacy sitemap.html unique tool URLs: ${sitemapHtmlUnique.size}`);
 
-  // Check for any legacy tool missing in collection
+  // Load 301 redirected tool slugs from firebase.json
+  const redirectedSlugs = new Set();
+  const firebaseJsonPath = path.join(rootDir, 'firebase.json');
+  if (fs.existsSync(firebaseJsonPath)) {
+    const firebaseConfig = JSON.parse(fs.readFileSync(firebaseJsonPath, 'utf8'));
+    for (const red of firebaseConfig?.hosting?.redirects || []) {
+      if (red.type === 301 && typeof red.source === 'string' && red.source.startsWith('/tool/')) {
+        redirectedSlugs.add(red.source.replace(/^\/tool\//, '').replace(/\/$/, ''));
+      }
+    }
+  }
+
+  // Check for any legacy tool missing in BOTH collection AND 301 redirects
   const missingFromCollection = [];
   for (const slug of sitemapHtmlUnique) {
-    if (!fs.existsSync(path.join(contentToolsDir, `${slug}.json`))) {
+    if (!fs.existsSync(path.join(contentToolsDir, `${slug}.json`)) && !redirectedSlugs.has(slug)) {
       missingFromCollection.push(slug);
     }
   }
 
   if (missingFromCollection.length > 0) {
-    console.error(`FAILURE: Found ${missingFromCollection.length} legacy tools missing in content collection:`, missingFromCollection);
+    console.error(`FAILURE: Found ${missingFromCollection.length} legacy tools missing in content collection and firebase.json 301 redirects:`, missingFromCollection);
     process.exit(1);
   }
 }

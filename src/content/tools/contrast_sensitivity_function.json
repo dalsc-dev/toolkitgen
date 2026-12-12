@@ -14,14 +14,15 @@
   ],
   "featured": false,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-11-06T08:27:44Z",
+  "dateModified": "2026-12-11T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
-  "quickAnswer": "Contrast Sensitivity Function Test is a browser-based utility developed for professionals requiring immediate results without server dependencies. It executes all calculations locally on your client device using modern Web APIs, ensuring that your inputs, files, and diagnostic data remain within browser memory. No registration or software installation is required.",
+  "quickAnswer": "Contrast Sensitivity Function Test is a free vision / optometry web tool. Measure visual contrast sensitivity across spatial frequencies using interactive Gabor patches. Evaluate low-contrast perception locally in your browser.",
   "features": [
-    "Local Browser Processing",
-    "Instant Calculation",
     "Browser Execution & Local Privacy",
-    "Works Offline in Browser Memory"
+    "Works Offline in Browser Memory",
+    "Contrast Sensitivity Function Support",
+    "Local Calculator Support",
+    "Calibrated Visual Screening & Optical Charts"
   ],
   "howTo": [
     {
@@ -61,12 +62,20 @@
   ],
   "related": [
     {
-      "id": "duochrome_vision_balance",
-      "name": "Duochrome Vision Balance Test"
+      "id": "visual_acuity_snellen",
+      "name": "Online Eye Chart"
     },
     {
-      "id": "flicker_fusion_threshold",
-      "name": "Critical Flicker Fusion Threshold"
+      "id": "pupillary_distance_cam",
+      "name": "Glasses PD Scanner"
+    },
+    {
+      "id": "astigmatism_fan_chart",
+      "name": "Visual Contrast Chart"
+    },
+    {
+      "id": "amsler_grid_macular",
+      "name": "Amsler Grid (Macular Degeneration)"
     }
   ],
   "adSlots": {

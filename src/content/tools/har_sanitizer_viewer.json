@@ -58,16 +58,20 @@
   ],
   "related": [
     {
-      "id": "screen_gpu_capability_report",
-      "name": "Screen and GPU Capability Report"
+      "id": "text_token_reducer",
+      "name": "AI Prompt Token Optimizer & Compressor"
     },
     {
-      "id": "frametime_csv_analyzer",
-      "name": "Frame-Time CSV Benchmark Analyzer"
+      "id": "sqlite_wasm_explorer",
+      "name": "SQLite WASM Explorer & In-Browser SQL Sandbox"
     },
     {
-      "id": "zfs_raid_calculator",
-      "name": "ZFS RAID Capacity Calculator"
+      "id": "llm_vram_calculator",
+      "name": "Local LLM VRAM Calculator"
+    },
+    {
+      "id": "cron_job_visualizer",
+      "name": "Cron Expression Parser & Schedule Visualizer"
     }
   ],
   "toolHtml": "\n<div id=\"tool-app-stage\" class=\"bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/80 shadow-md space-y-6\">\n  <div class=\"border-b border-slate-100 pb-4\">\n    <div class=\"flex items-center justify-between\">\n      <div>\n        <h3 class=\"text-lg font-bold text-slate-900\">HAR File Sanitizer and Filter</h3>\n        <p class=\"text-xs text-slate-500 mt-1\">Strip session cookies, auth tokens, and sensitive headers locally before sharing.</p>\n      </div>\n      <span class=\"inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200\">Local Processing</span>\n    </div>\n  </div>\n\n  <div id=\"har-dropzone\" class=\"border-2 border-dashed border-slate-300 hover:border-slate-400 rounded-2xl p-8 text-center transition-colors cursor-pointer bg-slate-50/50\">\n    <input type=\"file\" id=\"har-file-input\" accept=\".har,application/json\" class=\"hidden\" />\n    <div class=\"space-y-2\">\n      <div class=\"w-12 h-12 mx-auto rounded-full bg-slate-100 flex items-center justify-center text-slate-400 font-bold text-sm\">HAR</div>\n      <div class=\"text-sm font-semibold text-slate-700\">Drop .har file here, or <span class=\"text-[#EE6C4D] underline\">browse file</span></div>\n      <p class=\"text-xs text-slate-500\">Supports HTTP Archive captures from Chrome, Firefox, Safari, and Edge up to 100 MB</p>\n    </div>\n  </div>\n\n  <div id=\"har-review-stage\" class=\"space-y-4 hidden\">\n    <div class=\"grid grid-cols-2 sm:grid-cols-4 gap-3 text-center\">\n      <div class=\"p-3 bg-slate-50 border border-slate-200 rounded-2xl\">\n        <div class=\"text-[10px] font-bold text-slate-500 uppercase\">Requests In Log</div>\n        <div id=\"har-total-reqs\" class=\"text-xl font-black text-slate-900 mt-1\">0</div>\n      </div>\n      <div class=\"p-3 bg-slate-50 border border-slate-200 rounded-2xl\">\n        <div class=\"text-[10px] font-bold text-slate-500 uppercase\">Stripped Headers</div>\n        <div id=\"har-stripped-headers\" class=\"text-xl font-black text-amber-600 mt-1\">0</div>\n      </div>\n      <div class=\"p-3 bg-slate-50 border border-slate-200 rounded-2xl\">\n        <div class=\"text-[10px] font-bold text-slate-500 uppercase\">Purged Cookies</div>\n        <div id=\"har-stripped-cookies\" class=\"text-xl font-black text-rose-600 mt-1\">0</div>\n      </div>\n      <div class=\"p-3 bg-slate-50 border border-slate-200 rounded-2xl\">\n        <div class=\"text-[10px] font-bold text-slate-500 uppercase\">Sanitization Status</div>\n        <div id=\"har-clean-status\" class=\"text-sm font-black text-emerald-600 mt-2\">Ready</div>\n      </div>\n    </div>\n  </div>\n\n  <div class=\"flex flex-col sm:flex-row items-center justify-between gap-4 pt-2\">\n    <div id=\"har-status-text\" class=\"text-xs text-slate-500\">Awaiting HAR file upload</div>\n    <button type=\"button\" id=\"har-download-btn\" disabled class=\"w-full sm:w-auto px-6 py-2.5 bg-emerald-600 hover:bg-emerald-700 disabled:opacity-50 text-white font-bold text-xs rounded-xl transition shadow-xs\">\n      Download Sanitized HAR\n    </button>\n  </div>\n</div>\n",

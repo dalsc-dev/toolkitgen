@@ -4,7 +4,14 @@
   "title": "Console Storage Planner and Free Space Checker | Toolkit Gen",
   "description": "Plan console SSD capacity, calculate available internal storage, and verify game installation fit across PlayStation and Xbox systems.",
   "category": "Games & Interactive",
-  "tags": ["gaming", "storage", "ssd", "playstation", "xbox", "calculators"],
+  "tags": [
+    "gaming",
+    "storage",
+    "ssd",
+    "playstation",
+    "xbox",
+    "calculators"
+  ],
   "featured": false,
   "datePublished": "2026-11-19T00:00:00Z",
   "dateModified": "2026-11-20T00:00:00Z",
@@ -63,8 +70,12 @@
       "name": "Frame Time Calculator"
     },
     {
-      "id": "ssd_speed_benchmark",
-      "name": "SSD Speed Benchmark"
+      "id": "tv_gaming_capability_checker",
+      "name": "TV & Gaming Display Capability Checker"
+    },
+    {
+      "id": "hdr_display_calibration_patterns",
+      "name": "HDR & OLED Calibration Patterns"
     }
   ],
   "adSlots": {

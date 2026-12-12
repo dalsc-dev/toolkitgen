@@ -15,14 +15,15 @@
   ],
   "featured": false,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-11-20T00:00:00Z",
+  "dateModified": "2026-12-11T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
   "quickAnswer": "Convert cURL terminal commands into production-ready Fetch API, Axios, Node.js, and Python code instantly in your browser. Correctly handles HTTP methods, auth headers, JSON payloads, and form data with local syntax formatting.",
   "features": [
-    "Local Browser Processing",
-    "Instant Calculation",
-    "no server uploads & Zero Logging",
-    "Works Offline in Browser Memory"
+    "No server uploads & Zero Logging",
+    "Works Offline in Browser Memory",
+    "Paste cURL Command",
+    "Select Target Language",
+    "Inspect Parsed Components"
   ],
   "howTo": [
     {
@@ -62,24 +63,20 @@
   ],
   "related": [
     {
-      "id": "cron_job_visualizer",
-      "name": "Crontab Generator & Visualizer"
+      "id": "duckdb_wasm_analytics",
+      "name": "DuckDB-WASM Parquet & CSV SQL Explorer"
+    },
+    {
+      "id": "text_token_reducer",
+      "name": "AI Prompt Token Optimizer & Compressor"
     },
     {
       "id": "regex_flowchart_gen",
       "name": "Regex Visualizer & Debugger"
     },
     {
-      "id": "sqlite_wasm_explorer",
-      "name": "Online SQLite Viewer"
-    },
-    {
-      "id": "docker_compose_linter",
-      "name": "Docker Compose Validator"
-    },
-    {
-      "id": "web_serial_terminal",
-      "name": "Web Serial Terminal"
+      "id": "statistical_dist_plot",
+      "name": "Probability Distribution Calculator"
     }
   ],
   "adSlots": {

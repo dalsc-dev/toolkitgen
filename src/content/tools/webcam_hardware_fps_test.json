@@ -14,14 +14,15 @@
   ],
   "featured": true,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-11-06T08:27:44Z",
+  "dateModified": "2026-12-11T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
-  "quickAnswer": "Webcam True FPS & Sensor Benchmark is a browser-based utility developed for professionals requiring immediate results without server dependencies. It executes all calculations locally on your client device using modern Web APIs, ensuring that your inputs, files, and diagnostic data remain within browser memory. No registration or software installation is required.",
+  "quickAnswer": "Webcam True FPS & Sensor Benchmark is a free camera / sensor web tool. Measure your webcam true frame rate (FPS), resolution, and shutter smoothness online. Verify 30fps or 60fps camera output locally in your browser.",
   "features": [
-    "Local Browser Processing",
-    "Instant Calculation",
-    "no server uploads & Zero Logging",
-    "Works Offline in Browser Memory"
+    "No server uploads & Zero Logging",
+    "Works Offline in Browser Memory",
+    "Webcam Support",
+    "Camera Support",
+    "Live Optical & Hardware Sensor Telemetry"
   ],
   "howTo": [
     {
@@ -61,24 +62,20 @@
   ],
   "related": [
     {
-      "id": "ssd_speed_benchmark",
-      "name": "SSD & Storage Speed Benchmark"
+      "id": "focal_length_sim",
+      "name": "Camera Focal Length & Depth of Field Simulator"
     },
     {
-      "id": "keyboard_chatter_detector",
-      "name": "Mechanical Keyboard Chatter Detector"
+      "id": "stroboscope_tachometer",
+      "name": "Online Stroboscope"
     },
     {
-      "id": "mouse_dpi_deviation_analyzer",
-      "name": "Mouse True DPI & CPI Deviation Benchmark"
+      "id": "magnetometer_metal_find",
+      "name": "Magnetic Compass Anomaly & Stud Locator"
     },
     {
-      "id": "webgpu_compute_flops_benchmark",
-      "name": "WebGPU Compute & TFLOPs Benchmark"
-    },
-    {
-      "id": "display_color_gamut_visualizer",
-      "name": "Display Color Gamut Visualizer"
+      "id": "ai_face_age_scanner",
+      "name": "Face Age Detector"
     }
   ],
   "adSlots": {

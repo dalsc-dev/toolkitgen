@@ -176,7 +176,7 @@
       },
       {
         "source": "/tool/ninja_cam_freeze",
-        "destination": "/tool/motion_detector_cam",
+        "destination": "/category/camera-sensor",
         "type": 301
       },
       {
@@ -216,12 +216,12 @@
       },
       {
         "source": "/tool/pursuit_tracking_test",
-        "destination": "/tool/eye_tracking_cognitive_load",
+        "destination": "/category/camera-sensor",
         "type": 301
       },
       {
         "source": "/tool/reynolds_number_calc",
-        "destination": "/tool/beam_deflection_calc",
+        "destination": "/category/productivity-utility",
         "type": 301
       },
       {
@@ -251,6 +251,81 @@
       },
       {
         "source": "/tool/tongue_coating_scanner",
+        "destination": "/hubs/wellness",
+        "type": 301
+      },
+      {
+        "source": "/tool/long_gaming_session_planner",
+        "destination": "/hubs/gaming",
+        "type": 301
+      },
+      {
+        "source": "/tool/screenshot_secret_scanner",
+        "destination": "/tool/data_anonymizer_local",
+        "type": 301
+      },
+      {
+        "source": "/tool/satellite_view_guesser",
+        "destination": "/category/everyday-fun",
+        "type": 301
+      },
+      {
+        "source": "/tool/wiki_speed_racer",
+        "destination": "/category/everyday-fun",
+        "type": 301
+      },
+      {
+        "source": "/tool/ring_size_calibrator",
+        "destination": "/tool/screen_pixel_ruler",
+        "type": 301
+      },
+      {
+        "source": "/tool/color_mixer_challenge",
+        "destination": "/tool/css_oklch_palette_studio",
+        "type": 301
+      },
+      {
+        "source": "/tool/gyro_balance_challenge",
+        "destination": "/tool/device_motion_logger",
+        "type": 301
+      },
+      {
+        "source": "/tool/beat_maker_typing",
+        "destination": "/category/audio-sound",
+        "type": 301
+      },
+      {
+        "source": "/tool/rhythm_synchronization_test",
+        "destination": "/tool/audio_latency_loopback",
+        "type": 301
+      },
+      {
+        "source": "/tool/digital_dementia_risk_test",
+        "destination": "/hubs/wellness",
+        "type": 301
+      },
+      {
+        "source": "/tool/bionic_reading_engine",
+        "destination": "/hubs/wellness",
+        "type": 301
+      },
+      {
+        "source": "/tool/emotion_sentiment_cam",
+        "destination": "/category/camera-sensor",
+        "type": 301
+      },
+      {
+        "source": "/tool/eye_contact_tracker",
+        "destination": "/category/camera-sensor",
+        "type": 301
+      },
+      {
+        "source": "/tool/eye_tracking_cognitive_load",
+        "destination": "/category/camera-sensor",
+        "type": 301
+      },
+      {
+        "source": "/tool/posture_guard_ai",
         "destination": "/hubs/wellness",
         "type": 301
       },

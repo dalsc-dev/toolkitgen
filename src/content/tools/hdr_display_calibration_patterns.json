@@ -68,12 +68,16 @@
       "name": "TV & Gaming Display Capability Checker"
     },
     {
-      "id": "screen_gpu_capability_report",
-      "name": "Screen and GPU Capability Report"
+      "id": "tv_game_mode_input_lag_tester",
+      "name": "TV Game Mode & Input Lag Tester"
     },
     {
-      "id": "dead_pixel_check",
-      "name": "Dead Pixel Checker"
+      "id": "slowmo_latency_meter",
+      "name": "Slow-Motion Video Input Lag Meter"
+    },
+    {
+      "id": "frame_time_calculator",
+      "name": "Frame Time Calculator"
     }
   ],
   "adSlots": {

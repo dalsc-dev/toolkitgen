@@ -16,14 +16,15 @@
   ],
   "featured": false,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-11-06T08:27:44Z",
+  "dateModified": "2026-12-11T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
-  "quickAnswer": "Photo Metadata Cleaner is a browser-based utility developed for professionals requiring immediate results without server dependencies. It executes all calculations locally on your client device using modern Web APIs, ensuring that your inputs, files, and diagnostic data remain within browser memory. No registration or software installation is required.",
+  "quickAnswer": "Photo Metadata Cleaner is a free crypto / security web tool. Inspect and remove GPS coordinates, camera model, and EXIF metadata from JPEG and PNG photos locally in your browser before sharing images online.",
   "features": [
-    "Local Browser Processing",
-    "Instant Calculation",
-    "no server uploads & Zero Logging",
-    "Works Offline in Browser Memory"
+    "No server uploads & Zero Logging",
+    "Works Offline in Browser Memory",
+    "EXIF Remover Support",
+    "Remove Metadata From Photo Support",
+    "Local Web Crypto & Security Verification"
   ],
   "howTo": [
     {
@@ -63,20 +64,20 @@
   ],
   "related": [
     {
-      "id": "browser_fingerprint_id",
-      "name": "Browser Configuration Analyzer"
+      "id": "nfc_data_ghost_eraser",
+      "name": "NDEF Tag Content Overwriter & Sanitizer"
     },
     {
-      "id": "google_takeout_visualizer",
-      "name": "Map Data Visualizer"
+      "id": "invisible_watermark_steno",
+      "name": "Invisible Image Watermarker"
     },
     {
-      "id": "chat_timeline_visualizer",
-      "name": "Communication History Graph"
+      "id": "offline_qr_airgap",
+      "name": "Offline QR File Transfer"
     },
     {
-      "id": "browser_history_analyzer",
-      "name": "Productivity Time Analyzer"
+      "id": "aes_gcm_vault_local",
+      "name": "File Protection Utility"
     }
   ],
   "adSlots": {

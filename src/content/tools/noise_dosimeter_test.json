@@ -16,14 +16,15 @@
   ],
   "featured": false,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-11-06T08:27:44Z",
+  "dateModified": "2026-12-11T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
-  "quickAnswer": "Noise Level Meter (Decibels) is a browser-based utility developed for professionals requiring immediate results without server dependencies. It executes all calculations locally on your client device using modern Web APIs, ensuring that your inputs, files, and diagnostic data remain within browser memory. No registration or software installation is required.",
+  "quickAnswer": "Noise Level Meter (Decibels) is a free audio / sound web tool. Measure ambient room sound levels and track decibel (dB) exposure estimates using your device microphone locally in your browser without recording audio.",
   "features": [
-    "Local Browser Processing",
-    "Instant Calculation",
-    "no server uploads & Zero Logging",
-    "Works Offline in Browser Memory"
+    "No server uploads & Zero Logging",
+    "Works Offline in Browser Memory",
+    "Noise Dosimeter Support",
+    "Osha Noise Limits Support",
+    "Real-Time Web Audio Analysis & Calibration"
   ],
   "howTo": [
     {
@@ -63,20 +64,16 @@
   ],
   "related": [
     {
-      "id": "audio_latency_loopback",
-      "name": "Audio Latency Test"
+      "id": "spatial_audio_seal_tester",
+      "name": "Acoustic Earbud Seal & Sub-Bass Isolation Test"
     },
     {
-      "id": "mic_spectrum_analyzer",
-      "name": "Microphone Frequency Analyzer"
+      "id": "hrtf_spatial_audio_profiler",
+      "name": "Spatial Audio HRTF Simulator & Virtual Surround Calibrator"
     },
     {
-      "id": "stereo_left_right_test",
-      "name": "Left/Right Stereo Speaker Test"
-    },
-    {
-      "id": "stereo_phase_test",
-      "name": "Speaker Phase & Polarity Test"
+      "id": "cpr_metronome_bpm",
+      "name": "CPR Metronome (100-120 BPM) & Chest Pace Coach"
     },
     {
       "id": "mic_latency_loopback",

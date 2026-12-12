@@ -16,14 +16,15 @@
   ],
   "featured": false,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-11-06T08:27:44Z",
+  "dateModified": "2026-12-11T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
-  "quickAnswer": "Browser-Based GPU Stress & Thermal Test is a browser-based utility developed for professionals requiring immediate results without server dependencies. It executes all calculations locally on your client device using modern Web APIs, ensuring that your inputs, files, and diagnostic data remain within browser memory. No registration or software installation is required.",
+  "quickAnswer": "Browser-Based GPU Stress & Thermal Test is a free hardware / diagnostics web tool. Stress test your graphics card in the browser with WebGL/WebGPU shaders to detect frame-rate drops and GPU thermal throttling over sustained workloads.",
   "features": [
-    "Local Browser Processing",
-    "Instant Calculation",
-    "no server uploads & Zero Logging",
-    "Works Offline in Browser Memory"
+    "No server uploads & Zero Logging",
+    "Works Offline in Browser Memory",
+    "GPU Stress Test Support",
+    "Thermal Throttling Test Support",
+    "Direct Browser Hardware Benchmarking"
   ],
   "howTo": [
     {
@@ -61,7 +62,24 @@
       "a": "Yes. The interface is responsive and works across all modern mobile, tablet, and desktop web browsers."
     }
   ],
-  "related": [],
+  "related": [
+    {
+      "id": "haptic_rhythm_designer",
+      "name": "Web-Haptic Feedback Vibration Designer"
+    },
+    {
+      "id": "ble_rssi_meter",
+      "name": "Bluetooth RSSI Signal Strength & Beacon Tracker"
+    },
+    {
+      "id": "usb_c_pd_negotiator_sniffer",
+      "name": "USB-C Power Delivery Sniffer & Protocol Simulator"
+    },
+    {
+      "id": "web_bluetooth_scan",
+      "name": "Bluetooth LE Device Scanner & GATT Explorer"
+    }
+  ],
   "adSlots": {
     "top": true,
     "sidebar": true,

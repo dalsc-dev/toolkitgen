@@ -16,14 +16,15 @@
   ],
   "featured": false,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-11-20T00:00:00Z",
+  "dateModified": "2026-12-11T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
   "quickAnswer": "Record battery discharge curves and calculate runtime projections via the Battery Status API. Supported in Chrome and Edge on Windows, Linux, Android, and ChromeOS to audit background battery drain without installing native utilities.",
   "features": [
-    "Local Browser Processing",
-    "Instant Calculation",
-    "no server uploads & Zero Logging",
-    "Works Offline in Browser Memory"
+    "No server uploads & Zero Logging",
+    "Works Offline in Browser Memory",
+    "Unplug Power Adapter",
+    "Initialize Monitoring Session",
+    "Run Target Workload"
   ],
   "howTo": [
     {
@@ -63,24 +64,20 @@
   ],
   "related": [
     {
-      "id": "keyboard_latency_test",
-      "name": "Keyboard Latency Test"
+      "id": "haptic_rhythm_designer",
+      "name": "Web-Haptic Feedback Vibration Designer"
     },
     {
-      "id": "mouse_polling_rate_hz",
-      "name": "Mouse Polling Rate Tester"
+      "id": "ble_rssi_meter",
+      "name": "Bluetooth RSSI Signal Strength & Beacon Tracker"
     },
     {
-      "id": "gamepad_drift_visualizer",
-      "name": "Gamepad & Stick Drift Tester"
+      "id": "gpu_thermal_throttling_test",
+      "name": "Browser-Based GPU Stress & Thermal Test"
     },
     {
-      "id": "nkey_rollover_tester",
-      "name": "Keyboard Ghosting Test"
-    },
-    {
-      "id": "device_motion_logger",
-      "name": "Gyroscope & Accelerometer Test"
+      "id": "web_bluetooth_scan",
+      "name": "Bluetooth LE Device Scanner & GATT Explorer"
     }
   ],
   "adSlots": {

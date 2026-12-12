@@ -48,6 +48,8 @@ interface Props {
   }>;
   datePublished?: string;
   dateModified?: string;
+  author?: string;
+  contentWordCount?: number;
   hasMath?: boolean;
 }
 
@@ -69,6 +71,8 @@ const {
   relatedGuides = [],
   datePublished = '2025-01-15T00:00:00Z',
   dateModified = '2026-11-19T00:00:00Z',
+  author = 'ToolkitGen Engineering Team',
+  contentWordCount = 500,
   hasMath = false,
 } = Astro.props;
 
@@ -86,6 +90,25 @@ const categorySlug = category.toLowerCase().replace(/[^a-z0-9]+/g, '-');
 // Compliance notices
 const isVisionTool = category === 'Vision / Optometry' || id.includes('vision') || id.includes('amsler') || id.includes('astigmatism') || id.includes('snellen') || id.includes('color_blindness');
 const isHearingTool = id.includes('hearing') || id.includes('audiogram') || id.includes('tinnitus') || id.includes('noise_dosimeter');
+const MEDICAL_TOOL_IDS = new Set([
+  'cpr_metronome_bpm',
+  'iv_drip_rate_tapper',
+  'capillary_refill_test',
+  'webcam_heart_rate_ppg',
+  'oxygen_tank_duration',
+  'sleep_apnea_breathing_analyzer',
+  'tongue_coating_scanner',
+  'saliva_hydration_index',
+  'tdee_macro_calculator',
+  'postural_sway_analyzer',
+  'hand_tremor_stability',
+  'box_breathing_haptic',
+]);
+const isMedicalHealthTool = !isVisionTool && !isHearingTool && (
+  category === 'Wellness / Biofeedback' ||
+  category === 'Health & Biometrics' ||
+  MEDICAL_TOOL_IDS.has(id)
+);
 const isCameraOrMicTool = category === 'Camera / Sensor' || id.includes('cam') || id.includes('camera') || id.includes('mic') || id.includes('voice') || id.includes('eye_') || id.includes('posture');
 const isWebSerialTool = id === 'usb_c_pd_negotiator_sniffer' || id === 'web_serial_terminal';
 const isWebBluetoothTool = id === 'web_bluetooth_scan' || id === 'ble_rssi_meter';
@@ -130,7 +153,9 @@ const EXCLUDED_AD_TOOL_IDS = new Set([
   'cpr_metronome_bpm',
   'iv_drip_rate_tapper',
 ]);
-const allowManualAds = !EXCLUDED_AD_TOOL_IDS.has(id);
+// Phase 5 AdSense layout rules: 0 ads under 300 real content words; max 1 ad on thin pages (300-499 words); max 3 ads on full content pages
+const allowManualAds = !EXCLUDED_AD_TOOL_IDS.has(id) && contentWordCount >= 300;
+const allowFullAdDensity = allowManualAds && contentWordCount >= 500;
 
 const encodedTitle = encodeURIComponent(cleanName);
 const encodedUrl = encodeURIComponent(canonicalUrl);
@@ -311,6 +336,12 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
           </Callout>
         )}
 
+        {isMedicalHealthTool && (
+          <Callout variant="warning" title="Medical &amp; Health Disclaimer">
+            Informational and educational use only — not a medical diagnosis, emergency instruction, or substitute for professional care. Consult a qualified healthcare professional.
+          </Callout>
+        )}
+
         {isCameraOrMicTool && (
           <Callout variant="info" title="Browser Privacy Notice">
             Audio and video are processed locally in your browser and are not recorded or transmitted.
@@ -349,8 +380,8 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
         <!-- Post-Stage Voluntary Support & Ad-Blocker Friendly Strip (Excludes medical & emergency tools) -->
         <SupportCallout toolId={id} toolName={cleanName} canonicalUrl={canonicalUrl} />
 
-        <!-- High-Viewability Post-Tool Display Unit (Strictly below interactive stage, separated from controls) -->
-        {allowManualAds && <AdSlot slotId="toolMidBanner" />}
+        <!-- High-Viewability Post-Tool Display Unit (Strictly below interactive stage, separated from controls; full content pages only) -->
+        {allowFullAdDensity && <AdSlot slotId="toolMidBanner" />}
 
         <!-- f. "Read How to Use & Info" expandable article -->
         <section id="tool-documentation-section" class="bg-white rounded-3xl p-4 sm:p-10 border border-slate-200/80 shadow-sm space-y-8 min-w-0 max-w-full overflow-hidden">
@@ -454,8 +485,8 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
             targetId="tool-app-stage"
           />
 
-          <div class="pt-4 border-t border-slate-100 text-xs text-slate-400 flex items-center justify-between">
-            <span>Last updated: {new Date(dateModified).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</span>
+          <div class="pt-4 border-t border-slate-100 text-xs text-slate-500 flex flex-wrap items-center justify-between gap-2">
+            <span>Last updated: {new Date(dateModified).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })} &middot; Reviewed by {author}</span>
             <span>Calculations execute locally in browser memory.</span>
           </div>
         </section>
@@ -489,11 +520,8 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
           </section>
         )}
 
-        <!-- Desktop Sticky Sidebar Display Unit (High viewability, never blocks tool stage) -->
-        {allowManualAds && <AdSlot slotId="sidebarBanner" className="hidden lg:block !my-0" />}
-
-        <!-- Desktop Tall Vertical Skyscraper Unit (High RPM for long-session editorial dwell time) -->
-        {allowManualAds && <AdSlot slotId="sidebarVertical" className="hidden xl:block !my-0" />}
+        <!-- Desktop Sticky Sidebar Display Unit (Max 3 units per page; high viewability without touching tool stage) -->
+        {allowFullAdDensity && <AdSlot slotId="sidebarBanner" className="hidden lg:block !my-0" />}
       </aside>
     </div>
 

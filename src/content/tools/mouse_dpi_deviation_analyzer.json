@@ -15,14 +15,15 @@
   ],
   "featured": true,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-11-06T08:27:44Z",
+  "dateModified": "2026-12-11T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
-  "quickAnswer": "Mouse True DPI & CPI Deviation Benchmark is a browser-based utility developed for professionals requiring immediate results without server dependencies. It executes all calculations locally on your client device using modern Web APIs, ensuring that your inputs, files, and diagnostic data remain within browser memory. No registration or software installation is required.",
+  "quickAnswer": "Mouse True DPI & CPI Deviation Benchmark is a free gaming / input web tool. Measure true mouse DPI and CPI deviation against advertised sensor specs. Test optical mouse accuracy and tracking consistency directly in your browser.",
   "features": [
-    "Local Browser Processing",
-    "Instant Calculation",
-    "no server uploads & Zero Logging",
-    "Works Offline in Browser Memory"
+    "No server uploads & Zero Logging",
+    "Works Offline in Browser Memory",
+    "Mouse Support",
+    "Hardware Support",
+    "Sub-Millisecond Input Polling & Latency Measurement"
   ],
   "howTo": [
     {
@@ -62,24 +63,20 @@
   ],
   "related": [
     {
-      "id": "ssd_speed_benchmark",
-      "name": "SSD & Storage Speed Benchmark"
+      "id": "gamepad_snapback_diagnostic",
+      "name": "Pro Controller 'Snap-Back' & Jitter Map"
     },
     {
       "id": "keyboard_chatter_detector",
       "name": "Mechanical Keyboard Chatter Detector"
     },
     {
-      "id": "webcam_hardware_fps_test",
-      "name": "Webcam True FPS & Sensor Benchmark"
+      "id": "touchpad_gesture_heatmap",
+      "name": "Touchpad 'Dead Zone' & Gesture Heatmap"
     },
     {
-      "id": "webgpu_compute_flops_benchmark",
-      "name": "WebGPU Compute & TFLOPs Benchmark"
-    },
-    {
-      "id": "display_color_gamut_visualizer",
-      "name": "Display Color Gamut Visualizer"
+      "id": "vibration_motor_test",
+      "name": "Phone Vibration Test"
     }
   ],
   "adSlots": {

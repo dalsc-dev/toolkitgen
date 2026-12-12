@@ -4,7 +4,16 @@
   "title": "X.509 Certificate Decoder & SSL/TLS Validator | Toolkit Gen",
   "description": "Decode PEM and DER SSL/TLS X.509 certificates locally. Inspect SANs, validity expiration, ASN.1 structures, and calculate SHA-256 fingerprints.",
   "category": "Developer / Security",
-  "tags": ["security", "ssl", "tls", "x509", "certificate", "crypto", "asn1", "developer"],
+  "tags": [
+    "security",
+    "ssl",
+    "tls",
+    "x509",
+    "certificate",
+    "crypto",
+    "asn1",
+    "developer"
+  ],
   "featured": false,
   "datePublished": "2026-11-20T00:00:00Z",
   "dateModified": "2026-11-20T00:00:00Z",
@@ -55,16 +64,20 @@
   ],
   "related": [
     {
-      "id": "jwt_debugger_offline",
-      "name": "Offline JWT Debugger"
-    },
-    {
       "id": "c2pa_metadata_viewer",
-      "name": "C2PA Provenance Viewer"
+      "name": "C2PA Content Credentials Viewer"
     },
     {
-      "id": "screenshot_secret_scanner",
-      "name": "Screenshot Secret Redactor"
+      "id": "password_strength_visual_analyzer",
+      "name": "Password Strength Visual Analyzer"
+    },
+    {
+      "id": "nfc_data_ghost_eraser",
+      "name": "NDEF Tag Content Overwriter & Sanitizer"
+    },
+    {
+      "id": "invisible_watermark_steno",
+      "name": "Invisible Image Watermarker"
     }
   ],
   "adSlots": {

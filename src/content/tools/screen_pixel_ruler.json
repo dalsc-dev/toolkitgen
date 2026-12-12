@@ -16,14 +16,15 @@
   ],
   "featured": false,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-11-06T08:27:44Z",
+  "dateModified": "2026-12-11T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
-  "quickAnswer": "On-Screen Ruler is a browser-based utility developed for professionals requiring immediate results without server dependencies. It executes all calculations locally on your client device using modern Web APIs, ensuring that your inputs, files, and diagnostic data remain within browser memory. No registration or software installation is required.",
+  "quickAnswer": "On-Screen Ruler is a free display / screen web tool. Measure on-screen distances in pixels, millimeters, and inches with an interactive calibrated pixel ruler for web designers and developers in your browser.",
   "features": [
-    "Local Browser Processing",
-    "Instant Calculation",
-    "no server uploads & Zero Logging",
-    "Works Offline in Browser Memory"
+    "No server uploads & Zero Logging",
+    "Works Offline in Browser Memory",
+    "Pixel Ruler Support",
+    "Measure Padding CSS Support",
+    "Pixel-Accurate Viewport & Panel Diagnostics"
   ],
   "howTo": [
     {
@@ -63,16 +64,20 @@
   ],
   "related": [
     {
-      "id": "lut_previewer_webgl",
-      "name": "Online LUT Previewer"
+      "id": "oled_burnin_protector",
+      "name": "OLED Screen Uniformity Test"
     },
     {
-      "id": "color_blindness_sim",
-      "name": "Color Blindness Simulator"
+      "id": "flicker_fusion_threshold",
+      "name": "Critical Flicker Fusion Threshold"
     },
     {
-      "id": "invisible_watermark_steno",
-      "name": "Invisible Image Watermarker"
+      "id": "seizure_flash_check",
+      "name": "Video Flashing Test (Epilepsy)"
+    },
+    {
+      "id": "sensor_dust_visualizer",
+      "name": "Sensor Dust Checker"
     }
   ],
   "adSlots": {

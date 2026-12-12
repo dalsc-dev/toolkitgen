@@ -8,29 +8,31 @@ import { HERO_COPY, HOME_INTRO } from '@lib/copy';
 
 const tools = await getCollection('tools');
 
-// Build real build-time subsets
+// Build real build-time subsets anchored to top GA4 Tier A revenue & RPM winners
 const trendingIds = [
-  'docker_compose_linter',
-  'amsler_grid_macular',
-  'black_scholes_heatmap',
-  'airdrop_web_universal',
-  'voice_pitch_monitor',
-  'sqlite_wasm_explorer',
+  'pupillary_distance_cam',
+  'visual_acuity_snellen',
+  'astigmatism_fan_chart',
+  'ble_rssi_meter',
+  'oled_burnin_protector',
+  'flicker_fusion_threshold',
 ];
-const trendingTools = tools.filter((t) => trendingIds.includes(t.data.id));
+const trendingTools = trendingIds
+  .map((tid) => tools.find((t) => t.data.id === tid))
+  .filter(Boolean);
 
 // New arrivals (sorted by datePublished descending to showcase fresh additions)
 const newArrivalTools = [...tools]
   .sort((a, b) => new Date(b.data.datePublished || '2025-01-01').getTime() - new Date(a.data.datePublished || '2025-01-01').getTime())
   .slice(0, 4);
 
-// Top highlighted utilities in the sidebar (5 verified utilities with category labels, no dummy counts)
+// Top highlighted utilities in the sidebar (ranked Tier A winners with category focus)
 const popularSidebarItems = [
-  { id: 'amsler_grid_macular', rank: 1, focus: 'Vision & Retina' },
-  { id: 'docker_compose_linter', rank: 2, focus: 'DevOps & Containers' },
-  { id: 'black_scholes_heatmap', rank: 3, focus: 'Derivatives Pricing' },
-  { id: 'airdrop_web_universal', rank: 4, focus: 'P2P WebRTC Transfer' },
-  { id: 'voice_pitch_monitor', rank: 5, focus: 'Acoustic Frequency' },
+  { id: 'haptic_rhythm_designer', rank: 1, focus: 'Hardware & Haptics' },
+  { id: 'spatial_audio_seal_tester', rank: 2, focus: 'Acoustic Seal Check' },
+  { id: 'gamepad_snapback_diagnostic', rank: 3, focus: 'Controller Telemetry' },
+  { id: 'focal_length_sim', rank: 4, focus: 'Optics & Depth of Field' },
+  { id: 'webcam_heart_rate_ppg', rank: 5, focus: 'rPPG Pulse Biofeedback' },
 ];
 const popularSidebarTools = popularSidebarItems
   .map((p) => {

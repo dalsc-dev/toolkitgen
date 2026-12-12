@@ -16,14 +16,15 @@
   ],
   "featured": false,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-11-06T08:27:44Z",
+  "dateModified": "2026-12-11T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
-  "quickAnswer": "IV Drip Rate Tapper / Calculator is a browser-based utility developed for professionals requiring immediate results without server dependencies. It executes all calculations locally on your client device using modern Web APIs, ensuring that your inputs, files, and diagnostic data remain within browser memory. No registration or software installation is required.",
+  "quickAnswer": "IV Drip Rate Tapper / Calculator is a free wellness / biofeedback web tool. Calculate IV drip rates in gtt/min and mL/hr by tapping along with drops or entering drop factor presets. Educational reference tool in your browser.",
   "features": [
-    "Local Browser Processing",
-    "Instant Calculation",
-    "no server uploads & Zero Logging",
-    "Works Offline in Browser Memory"
+    "No server uploads & Zero Logging",
+    "Works Offline in Browser Memory",
+    "Iv Drip Rate Calculator Support",
+    "Iv Flow Rate Support",
+    "Interactive Pacing & Biometric Feedback Timers"
   ],
   "howTo": [
     {
@@ -61,7 +62,24 @@
       "a": "Yes. The interface is responsive and works across all modern mobile, tablet, and desktop web browsers."
     }
   ],
-  "related": [],
+  "related": [
+    {
+      "id": "breathing_coherence_trainer",
+      "name": "Breathing Assessment Suite"
+    },
+    {
+      "id": "health_metrics_dashboard",
+      "name": "Wellness & Bio-Tracking Dashboard"
+    },
+    {
+      "id": "hrv_biofeedback_trainer",
+      "name": "HRV Biofeedback Trainer"
+    },
+    {
+      "id": "hand_tremor_stability",
+      "name": "Hand Tremor Stability Analyzer"
+    }
+  ],
   "adSlots": {
     "top": true,
     "sidebar": true,

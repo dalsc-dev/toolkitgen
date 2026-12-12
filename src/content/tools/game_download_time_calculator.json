@@ -4,7 +4,13 @@
   "title": "Game Download Time and Data Usage Calculator | Toolkit Gen",
   "description": "Calculate download duration, transfer rates, and ISP data allowance impact for console and PC games based on bandwidth and network overhead.",
   "category": "Games & Interactive",
-  "tags": ["gaming", "bandwidth", "download-speed", "data-cap", "calculators"],
+  "tags": [
+    "gaming",
+    "bandwidth",
+    "download-speed",
+    "data-cap",
+    "calculators"
+  ],
   "featured": false,
   "datePublished": "2026-11-19T00:00:00Z",
   "dateModified": "2026-11-19T00:00:00Z",
@@ -58,12 +64,16 @@
       "name": "Console Storage Planner"
     },
     {
-      "id": "game_ping_stability_test",
-      "name": "Game Ping Stability Test"
-    },
-    {
       "id": "frame_time_calculator",
       "name": "Frame Time Calculator"
+    },
+    {
+      "id": "slowmo_latency_meter",
+      "name": "Slow-Motion Video Input Lag Meter"
+    },
+    {
+      "id": "tv_game_mode_input_lag_tester",
+      "name": "TV Game Mode & Input Lag Tester"
     }
   ],
   "adSlots": {

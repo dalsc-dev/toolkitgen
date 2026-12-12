@@ -13,14 +13,15 @@
   ],
   "featured": false,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-11-06T08:27:44Z",
+  "dateModified": "2026-12-11T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
   "quickAnswer": "Display Gamut Visualizer (sRGB) is a free online utility built for developers, designers, and professionals. It runs directly on your device using standard HTML5 APIs and WebAssembly. No signup or account is required. Calculations run locally in your browser, and your input parameters or files are not uploaded to our servers.",
   "features": [
-    "Local Browser Processing",
-    "Instant Calculation",
-    "no server uploads & Zero Logging",
-    "Works Offline in Browser Memory"
+    "No server uploads & Zero Logging",
+    "Works Offline in Browser Memory",
+    "Color Gamut Visualizer Support",
+    "Srgb Coverage Support",
+    "Pixel-Accurate Viewport & Panel Diagnostics"
   ],
   "howTo": [
     {
@@ -64,24 +65,20 @@
   ],
   "related": [
     {
-      "id": "ssd_speed_benchmark",
-      "name": "SSD & Storage Speed Benchmark"
+      "id": "oled_burnin_protector",
+      "name": "OLED Screen Uniformity Test"
     },
     {
-      "id": "keyboard_chatter_detector",
-      "name": "Mechanical Keyboard Chatter Detector"
+      "id": "flicker_fusion_threshold",
+      "name": "Critical Flicker Fusion Threshold"
     },
     {
-      "id": "webcam_hardware_fps_test",
-      "name": "Webcam True FPS & Sensor Benchmark"
+      "id": "sensor_dust_visualizer",
+      "name": "Sensor Dust Checker"
     },
     {
-      "id": "mouse_dpi_deviation_analyzer",
-      "name": "Mouse True DPI & CPI Deviation Benchmark"
-    },
-    {
-      "id": "webgpu_compute_flops_benchmark",
-      "name": "WebGPU Compute & TFLOPs Benchmark"
+      "id": "oled_burn_in_fixer",
+      "name": "OLED Burn-In Remover"
     }
   ],
   "adSlots": {

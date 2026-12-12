@@ -68,12 +68,16 @@
   ],
   "related": [
     {
-      "id": "mouse_polling_rate_hz",
-      "name": "Mouse Polling Rate Tester"
+      "id": "gamepad_button_input_tester",
+      "name": "Gamepad Button & Input Tester"
     },
     {
-      "id": "keyboard_latency_test",
-      "name": "Keyboard Latency Test"
+      "id": "slowmo_latency_meter",
+      "name": "Slow-Motion Video Input Lag Meter"
+    },
+    {
+      "id": "tv_game_mode_input_lag_tester",
+      "name": "TV Game Mode & Input Lag Tester"
     },
     {
       "id": "tv_gaming_capability_checker",

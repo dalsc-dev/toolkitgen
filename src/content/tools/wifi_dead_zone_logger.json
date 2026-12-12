@@ -16,14 +16,15 @@
   ],
   "featured": false,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-11-20T00:00:00Z",
+  "dateModified": "2026-12-11T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
   "quickAnswer": "Calculate domestic Wi-Fi signal attenuation and chart dead zones through visual distance estimation and browser downlink telemetry. Web browsers cannot access raw Wi-Fi chipsets or RSSI dBm values directly due to operating system security isolation.",
   "features": [
-    "Local Browser Processing",
-    "Instant Calculation",
-    "no server uploads & Zero Logging",
-    "Works Offline in Browser Memory"
+    "No server uploads & Zero Logging",
+    "Works Offline in Browser Memory",
+    "Camera and Distance Setup",
+    "Map Signal Attenuation",
+    "Evaluate Attenuation Table"
   ],
   "howTo": [
     {
@@ -63,12 +64,20 @@
   ],
   "related": [
     {
+      "id": "airdrop_web_universal",
+      "name": "Universal 'AirDrop' (P2P WebRTC)"
+    },
+    {
+      "id": "browser_history_analyzer",
+      "name": "Productivity Time Analyzer"
+    },
+    {
       "id": "wifi_speed_stability",
       "name": "Internet Stability Test"
     },
     {
-      "id": "ble_rssi_meter",
-      "name": "Find Lost Bluetooth Device"
+      "id": "docker_compose_linter",
+      "name": "Docker Compose Validator"
     }
   ],
   "adSlots": {

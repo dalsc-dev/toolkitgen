@@ -68,16 +68,20 @@
   ],
   "related": [
     {
-      "id": "console_storage_planner",
-      "name": "Console Storage Planner"
+      "id": "hdr_display_calibration_patterns",
+      "name": "HDR & OLED Calibration Patterns"
     },
     {
-      "id": "frame_time_calculator",
-      "name": "Frame Time Calculator"
+      "id": "tv_game_mode_input_lag_tester",
+      "name": "TV Game Mode & Input Lag Tester"
     },
     {
-      "id": "screen_gpu_capability_report",
-      "name": "Screen and GPU Capability Report"
+      "id": "slowmo_latency_meter",
+      "name": "Slow-Motion Video Input Lag Meter"
+    },
+    {
+      "id": "game_download_time_calculator",
+      "name": "Game Download Time Calculator"
     }
   ],
   "adSlots": {

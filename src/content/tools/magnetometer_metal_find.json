@@ -16,14 +16,15 @@
   ],
   "featured": false,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-11-20T00:00:00Z",
+  "dateModified": "2026-12-11T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
   "quickAnswer": "Detect magnetic field disturbances and locate ferromagnetic wall studs using device compass orientation sensors. Mobile browsers read heading flux anomalies to identify structural nails, screws, and conduits behind drywall without requiring native app installations.",
   "features": [
-    "Local Browser Processing",
-    "Instant Calculation",
-    "no server uploads & Zero Logging",
-    "Works Offline in Browser Memory"
+    "No server uploads & Zero Logging",
+    "Works Offline in Browser Memory",
+    "Calibrate Compass Sensor",
+    "Establish Ambient Baseline",
+    "Slowly Sweep Wall Surface"
   ],
   "howTo": [
     {
@@ -63,12 +64,20 @@
   ],
   "related": [
     {
-      "id": "cpr_metronome_bpm",
-      "name": "CPR Metronome (110 BPM)"
+      "id": "focal_length_sim",
+      "name": "Camera Focal Length & Depth of Field Simulator"
     },
     {
-      "id": "seizure_flash_check",
-      "name": "Video Flashing Test (Epilepsy)"
+      "id": "stroboscope_tachometer",
+      "name": "Online Stroboscope"
+    },
+    {
+      "id": "ai_face_age_scanner",
+      "name": "Face Age Detector"
+    },
+    {
+      "id": "resistor_camera_id",
+      "name": "Resistor Color Code Scanner"
     }
   ],
   "adSlots": {

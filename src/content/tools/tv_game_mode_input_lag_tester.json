@@ -61,16 +61,20 @@
   ],
   "related": [
     {
-      "id": "monitor_refresh_tester",
-      "name": "Monitor Refresh Rate Tester"
+      "id": "tv_gaming_capability_checker",
+      "name": "TV & Gaming Display Capability Checker"
     },
     {
-      "id": "gamepad_button_input_tester",
-      "name": "Gamepad Button Input Tester"
+      "id": "hdr_display_calibration_patterns",
+      "name": "HDR & OLED Calibration Patterns"
     },
     {
-      "id": "frame_time_calculator",
-      "name": "Frame Time Calculator"
+      "id": "slowmo_latency_meter",
+      "name": "Slow-Motion Video Input Lag Meter"
+    },
+    {
+      "id": "webhid_gamepad_diagnostics",
+      "name": "Gamepad Drift & Input Diagnostic Suite"
     }
   ],
   "adSlots": {

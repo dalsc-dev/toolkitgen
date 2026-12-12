@@ -60,16 +60,20 @@
   ],
   "related": [
     {
-      "id": "gamepad_drift_visualizer",
-      "name": "Gamepad Drift Visualizer"
+      "id": "webhid_gamepad_diagnostics",
+      "name": "Gamepad Drift & Input Diagnostic Suite"
     },
     {
-      "id": "gamepad_snapback_diagnostic",
-      "name": "Gamepad Snapback Diagnostic"
+      "id": "console_storage_planner",
+      "name": "Console Storage Planner"
     },
     {
-      "id": "keyboard_latency_test",
-      "name": "Keyboard Latency Test"
+      "id": "slowmo_latency_meter",
+      "name": "Slow-Motion Video Input Lag Meter"
+    },
+    {
+      "id": "frame_time_calculator",
+      "name": "Frame Time Calculator"
     }
   ],
   "adSlots": {

@@ -15,14 +15,15 @@
   ],
   "featured": false,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-11-06T08:27:44Z",
+  "dateModified": "2026-12-11T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
-  "quickAnswer": "Productivity Time Analyzer is a browser-based utility developed for professionals requiring immediate results without server dependencies. It executes all calculations locally on your client device using modern Web APIs, ensuring that your inputs, files, and diagnostic data remain within browser memory. No registration or software installation is required.",
+  "quickAnswer": "Productivity Time Analyzer is a free system / network web tool. Analyze exported Chrome or Firefox browsing history JSON locally to visualize daily focus hours, top domains, and productivity trends in your browser.",
   "features": [
-    "Local Browser Processing",
-    "Instant Calculation",
-    "no server uploads & Zero Logging",
-    "Works Offline in Browser Memory"
+    "No server uploads & Zero Logging",
+    "Works Offline in Browser Memory",
+    "Browser History Analyzer Support",
+    "Productivity Tracker Support",
+    "Network Diagnostics & Protocol Inspection"
   ],
   "howTo": [
     {
@@ -62,20 +63,20 @@
   ],
   "related": [
     {
-      "id": "exif_data_scrubber",
-      "name": "Photo Metadata Cleaner"
+      "id": "airdrop_web_universal",
+      "name": "Universal 'AirDrop' (P2P WebRTC)"
     },
     {
-      "id": "browser_fingerprint_id",
-      "name": "Browser Configuration Analyzer"
+      "id": "docker_compose_linter",
+      "name": "Docker Compose Validator"
     },
     {
-      "id": "google_takeout_visualizer",
-      "name": "Map Data Visualizer"
+      "id": "wifi_dead_zone_logger",
+      "name": "Manual AR Wi-Fi Heatmap Planner & Signal Drop Estimator"
     },
     {
-      "id": "chat_timeline_visualizer",
-      "name": "Communication History Graph"
+      "id": "wifi_speed_stability",
+      "name": "Internet Stability Test"
     }
   ],
   "adSlots": {

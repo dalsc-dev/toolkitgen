@@ -16,14 +16,15 @@
   ],
   "featured": false,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-11-20T00:00:00Z",
+  "dateModified": "2026-12-11T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
   "quickAnswer": "Scan for nearby Bluetooth Low Energy (BLE) peripherals and inspect GATT services and characteristics in real time. Runs via the Web Bluetooth API in Chrome and Edge on desktop and Android with user-granted Bluetooth permissions.",
   "features": [
-    "Local Browser Processing",
-    "Instant Calculation",
-    "no server uploads & Zero Logging",
-    "Works Offline in Browser Memory"
+    "No server uploads & Zero Logging",
+    "Works Offline in Browser Memory",
+    "Verify Browser Support",
+    "Request Bluetooth Device",
+    "Connect to GATT Server"
   ],
   "howTo": [
     {
@@ -63,16 +64,20 @@
   ],
   "related": [
     {
+      "id": "haptic_rhythm_designer",
+      "name": "Web-Haptic Feedback Vibration Designer"
+    },
+    {
+      "id": "ble_rssi_meter",
+      "name": "Bluetooth RSSI Signal Strength & Beacon Tracker"
+    },
+    {
+      "id": "gpu_thermal_throttling_test",
+      "name": "Browser-Based GPU Stress & Thermal Test"
+    },
+    {
       "id": "gerber_file_viewer",
       "name": "Online Gerber Viewer"
-    },
-    {
-      "id": "resistor_camera_id",
-      "name": "Resistor Color Code Scanner"
-    },
-    {
-      "id": "logic_gate_simulator",
-      "name": "Logic Gate Simulator"
     }
   ],
   "adSlots": {

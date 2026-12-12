@@ -16,14 +16,15 @@
   ],
   "featured": false,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-11-06T08:27:44Z",
+  "dateModified": "2026-12-11T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
-  "quickAnswer": "Token Format Viewer is a browser-based utility developed for professionals requiring immediate results without server dependencies. It executes all calculations locally on your client device using modern Web APIs, ensuring that your inputs, files, and diagnostic data remain within browser memory. No registration or software installation is required.",
+  "quickAnswer": "Token Format Viewer is a free crypto / security web tool. Decode, inspect, and verify JSON Web Token (JWT) headers, payloads, and expiration timestamps offline in your browser without sending tokens to a server.",
   "features": [
-    "Local Browser Processing",
-    "Instant Calculation",
-    "no server uploads & Zero Logging",
-    "Works Offline in Browser Memory"
+    "No server uploads & Zero Logging",
+    "Works Offline in Browser Memory",
+    "JWT Debugger Support",
+    "JWT Decoder Support",
+    "Local Web Crypto & Security Verification"
   ],
   "howTo": [
     {
@@ -63,16 +64,20 @@
   ],
   "related": [
     {
-      "id": "aes_gcm_vault_local",
-      "name": "File Protection Utility"
+      "id": "nfc_data_ghost_eraser",
+      "name": "NDEF Tag Content Overwriter & Sanitizer"
     },
     {
-      "id": "password_strength_visual_analyzer",
-      "name": "Password Strength Visual Analyzer"
+      "id": "invisible_watermark_steno",
+      "name": "Invisible Image Watermarker"
     },
     {
-      "id": "advanced_search_operator_builder",
-      "name": "Search Query Formatter"
+      "id": "offline_qr_airgap",
+      "name": "Offline QR File Transfer"
+    },
+    {
+      "id": "data_anonymizer_local",
+      "name": "Data Anonymization Tool"
     }
   ],
   "adSlots": {

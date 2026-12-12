@@ -14,14 +14,15 @@
   ],
   "featured": false,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-11-06T08:27:44Z",
+  "dateModified": "2026-12-11T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
-  "quickAnswer": "Docker Compose Validator is a browser-based utility developed for professionals requiring immediate results without server dependencies. It executes all calculations locally on your client device using modern Web APIs, ensuring that your inputs, files, and diagnostic data remain within browser memory. No registration or software installation is required.",
+  "quickAnswer": "Docker Compose Validator is a free system / network web tool. Validate and lint docker-compose.yml files online for YAML syntax errors, deprecated keys, port conflicts, and security risks locally in your browser.",
   "features": [
-    "Local Browser Processing",
-    "Instant Calculation",
-    "no server uploads & Zero Logging",
-    "Works Offline in Browser Memory"
+    "No server uploads & Zero Logging",
+    "Works Offline in Browser Memory",
+    "Docker Compose Linter Support",
+    "Docker Compose Validator Support",
+    "Network Diagnostics & Protocol Inspection"
   ],
   "howTo": [
     {
@@ -62,15 +63,19 @@
   "related": [
     {
       "id": "airdrop_web_universal",
-      "name": "Universal 'AirDrop'"
+      "name": "Universal 'AirDrop' (P2P WebRTC)"
     },
     {
-      "id": "docker_compose_linter",
-      "name": "Docker Compose Validator"
+      "id": "wifi_dead_zone_logger",
+      "name": "Manual AR Wi-Fi Heatmap Planner & Signal Drop Estimator"
     },
     {
-      "id": "amsler_grid_macular",
-      "name": "Amsler Grid Test"
+      "id": "wifi_speed_stability",
+      "name": "Internet Stability Test"
+    },
+    {
+      "id": "browser_history_analyzer",
+      "name": "Productivity Time Analyzer"
     }
   ],
   "adSlots": {

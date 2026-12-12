@@ -16,14 +16,15 @@
   ],
   "featured": false,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-11-06T08:27:44Z",
+  "dateModified": "2026-12-11T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
-  "quickAnswer": "Instagram Follower Insights is a browser-based utility developed for professionals requiring immediate results without server dependencies. It executes all calculations locally on your client device using modern Web APIs, ensuring that your inputs, files, and diagnostic data remain within browser memory. No registration or software installation is required.",
+  "quickAnswer": "Instagram Follower Insights is a free everyday / fun web tool. Compare exported Instagram followers and following JSON files locally to find non-followers and mutuals safely in your browser without login credentials.",
   "features": [
-    "Local Browser Processing",
-    "Instant Calculation",
-    "no server uploads & Zero Logging",
-    "Works Offline in Browser Memory"
+    "No server uploads & Zero Logging",
+    "Works Offline in Browser Memory",
+    "Check Who Unfollowed Me On Instagram Support",
+    "Instagram Follower Analyzer Support",
+    "Interactive Everyday Calculators & Estimators"
   ],
   "howTo": [
     {
@@ -61,7 +62,24 @@
       "a": "Please don't! If you try to unfollow hundreds of people in just a few minutes, the social media app will think you are a robot and might lock your account. It is best to take it slow. Unfollow maybe 10 to 20 people a day. Keep this list open on your screen and use it as a guide over the next week to safely clean up your feed."
     }
   ],
-  "related": [],
+  "related": [
+    {
+      "id": "mandi_chest_lucky_picker",
+      "name": "Random Name Picker"
+    },
+    {
+      "id": "life_stats_dashboard",
+      "name": "Your Life in Numbers"
+    },
+    {
+      "id": "wrist_watch_visualizer",
+      "name": "Watch & Bracelet Sizer"
+    },
+    {
+      "id": "chat_timeline_visualizer",
+      "name": "Communication History Graph"
+    }
+  ],
   "adSlots": {
     "top": true,
     "sidebar": true,

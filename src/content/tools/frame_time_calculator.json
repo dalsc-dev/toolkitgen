@@ -4,7 +4,14 @@
   "title": "Frame Time Calculator and 1% Low Analyzer | Toolkit Gen",
   "description": "Convert frame rates to frame times, calculate frame budget tolerances, and evaluate 1% low and 0.1% low pacing stability.",
   "category": "Games & Interactive",
-  "tags": ["gaming", "frame-time", "fps", "1-percent-low", "benchmarking", "calculators"],
+  "tags": [
+    "gaming",
+    "frame-time",
+    "fps",
+    "1-percent-low",
+    "benchmarking",
+    "calculators"
+  ],
   "featured": false,
   "datePublished": "2026-11-19T00:00:00Z",
   "dateModified": "2026-11-19T00:00:00Z",
@@ -54,12 +61,16 @@
   ],
   "related": [
     {
-      "id": "game_ping_stability_test",
-      "name": "Game Ping Stability Test"
+      "id": "console_storage_planner",
+      "name": "Console Storage Planner"
     },
     {
-      "id": "monitor_refresh_tester",
-      "name": "Monitor Refresh Rate Tester"
+      "id": "slowmo_latency_meter",
+      "name": "Slow-Motion Video Input Lag Meter"
+    },
+    {
+      "id": "game_download_time_calculator",
+      "name": "Game Download Time Calculator"
     },
     {
       "id": "tv_game_mode_input_lag_tester",

@@ -4,7 +4,15 @@
   "title": "Slow-Motion Video Input Lag Meter (120fps / 240fps) | Toolkit Gen",
   "description": "Measure end-to-end display latency and controller input lag using smartphone slow-motion video recordings with frame-by-frame timestamp analysis.",
   "category": "Games & Interactive",
-  "tags": ["gaming", "input-lag", "slow-motion", "latency", "monitors", "video", "fps"],
+  "tags": [
+    "gaming",
+    "input-lag",
+    "slow-motion",
+    "latency",
+    "monitors",
+    "video",
+    "fps"
+  ],
   "featured": false,
   "datePublished": "2026-11-20T00:00:00Z",
   "dateModified": "2026-11-20T00:00:00Z",
@@ -59,16 +67,20 @@
   ],
   "related": [
     {
-      "id": "keyboard_latency_test",
-      "name": "Keyboard Latency Test"
-    },
-    {
-      "id": "mouse_polling_rate_hz",
-      "name": "Mouse Polling Rate Tester"
+      "id": "tv_game_mode_input_lag_tester",
+      "name": "TV Game Mode & Input Lag Tester"
     },
     {
       "id": "tv_gaming_capability_checker",
       "name": "TV & Gaming Display Capability Checker"
+    },
+    {
+      "id": "hdr_display_calibration_patterns",
+      "name": "HDR & OLED Calibration Patterns"
+    },
+    {
+      "id": "webhid_gamepad_diagnostics",
+      "name": "Gamepad Drift & Input Diagnostic Suite"
     }
   ],
   "adSlots": {

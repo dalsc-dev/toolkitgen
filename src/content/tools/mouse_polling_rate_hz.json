@@ -16,14 +16,15 @@
   ],
   "featured": false,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-11-20T00:00:00Z",
+  "dateModified": "2026-12-11T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
   "quickAnswer": "Test your mouse polling rate in Hertz (Hz) and interval jitter directly in your browser. Move your cursor continuously across the canvas to sample high-resolution hardware timestamps, verify sensor stability, and identify USB micro-stutter without installing background software.",
   "features": [
-    "Local Browser Processing",
-    "Instant Calculation",
-    "no server uploads & Zero Logging",
-    "Works Offline in Browser Memory"
+    "No server uploads & Zero Logging",
+    "Works Offline in Browser Memory",
+    "Select Target Polling Rate",
+    "Move Mouse in Circles",
+    "Inspect Real-Time Readout"
   ],
   "howTo": [
     {
@@ -63,24 +64,20 @@
   ],
   "related": [
     {
-      "id": "keyboard_latency_test",
-      "name": "Keyboard Latency Test"
+      "id": "gamepad_snapback_diagnostic",
+      "name": "Pro Controller 'Snap-Back' & Jitter Map"
     },
     {
-      "id": "gamepad_drift_visualizer",
-      "name": "Gamepad & Stick Drift Tester"
+      "id": "touchpad_gesture_heatmap",
+      "name": "Touchpad 'Dead Zone' & Gesture Heatmap"
     },
     {
-      "id": "nkey_rollover_tester",
-      "name": "Keyboard Ghosting Test"
+      "id": "vibration_motor_test",
+      "name": "Phone Vibration Test"
     },
     {
-      "id": "device_motion_logger",
-      "name": "Gyroscope & Accelerometer Test"
-    },
-    {
-      "id": "battery_discharge_monitor",
-      "name": "Battery Drain Test"
+      "id": "voice_controlled_platformer",
+      "name": "Scream to Jump"
     }
   ],
   "adSlots": {

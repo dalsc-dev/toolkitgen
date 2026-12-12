@@ -16,14 +16,15 @@
   ],
   "featured": false,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-11-20T00:00:00Z",
+  "dateModified": "2026-12-11T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
   "quickAnswer": "Inspect SQLite database files and execute SQL queries directly in your browser using official SQLite WebAssembly. Drag and drop any .db, .sqlite, or .sqlite3 file to analyze schemas, run queries, and export datasets without server uploads.",
   "features": [
-    "Local Browser Processing",
-    "Instant Calculation",
-    "no server uploads & Zero Logging",
-    "Works Offline in Browser Memory"
+    "No server uploads & Zero Logging",
+    "Works Offline in Browser Memory",
+    "Load Database File",
+    "Inspect Schema Tables",
+    "Execute SQL Query"
   ],
   "howTo": [
     {
@@ -63,24 +64,20 @@
   ],
   "related": [
     {
+      "id": "text_token_reducer",
+      "name": "AI Prompt Token Optimizer & Compressor"
+    },
+    {
       "id": "cron_job_visualizer",
-      "name": "Crontab Generator & Visualizer"
-    },
-    {
-      "id": "regex_flowchart_gen",
-      "name": "Regex Visualizer & Debugger"
-    },
-    {
-      "id": "docker_compose_linter",
-      "name": "Docker Compose Validator"
-    },
-    {
-      "id": "web_serial_terminal",
-      "name": "Web Serial Terminal"
+      "name": "Cron Expression Parser & Schedule Visualizer"
     },
     {
       "id": "curl_to_fetch_axios",
-      "name": "cURL to Fetch/Axios Converter"
+      "name": "cURL to Fetch, Axios, Node & Python Converter"
+    },
+    {
+      "id": "advanced_search_operator_builder",
+      "name": "Search Query Formatter"
     }
   ],
   "adSlots": {

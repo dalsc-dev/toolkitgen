@@ -16,14 +16,15 @@
   ],
   "featured": false,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-11-20T00:00:00Z",
+  "dateModified": "2026-12-11T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
   "quickAnswer": "Identify pulse-width modulation (PWM) display flicker by observing rolling shutter dark interference bands through your camera. Provides a rapid visual presence test to detect screen flicker without needing dedicated laboratory photodiode equipment.",
   "features": [
-    "Local Browser Processing",
-    "Instant Calculation",
-    "no server uploads & Zero Logging",
-    "Works Offline in Browser Memory"
+    "No server uploads & Zero Logging",
+    "Works Offline in Browser Memory",
+    "Prepare Display Screen",
+    "Align Smartphone Camera",
+    "Observe Rolling Shutter Banding"
   ],
   "howTo": [
     {
@@ -61,7 +62,24 @@
       "a": "Displays with DC dimming (analog voltage regulation) or flicker-free LED backlights adjust LED current amplitude rather than pulsing power. High-frequency PWM displays (over 2160Hz) are also significantly more comfortable than low-frequency 240Hz PWM panels."
     }
   ],
-  "related": [],
+  "related": [
+    {
+      "id": "visual_acuity_snellen",
+      "name": "Online Eye Chart"
+    },
+    {
+      "id": "pupillary_distance_cam",
+      "name": "Glasses PD Scanner"
+    },
+    {
+      "id": "astigmatism_fan_chart",
+      "name": "Visual Contrast Chart"
+    },
+    {
+      "id": "duochrome_vision_balance",
+      "name": "Duochrome Vision Balance Test"
+    }
+  ],
   "adSlots": {
     "top": true,
     "sidebar": true,

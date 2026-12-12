@@ -14,14 +14,15 @@
   ],
   "featured": true,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-11-06T08:27:44Z",
+  "dateModified": "2026-12-11T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
   "quickAnswer": "Flow State Focus Dashboard is a free online utility built for developers, designers, and professionals. It runs directly on your device using standard HTML5 APIs and WebAssembly. No signup or account is required. Calculations run locally in your browser, and your input parameters or files are not uploaded to our servers.",
   "features": [
-    "Local Browser Processing",
-    "Instant Calculation",
-    "no server uploads & Zero Logging",
-    "Works Offline in Browser Memory"
+    "No server uploads & Zero Logging",
+    "Works Offline in Browser Memory",
+    "Focus Support",
+    "Adhd Support",
+    "Timed Cognitive & Reaction Benchmarking"
   ],
   "howTo": [
     {
@@ -59,7 +60,24 @@
       "a": "Yes. Many users find that layering Brown Noise *under* Lo-Fi beats or ambient soundtracks creates a perfectly textured auditory environment. The Brown Noise acts as a \"floor,\" catching any silence between tracks that might otherwise allow a distraction to enter your awareness."
     }
   ],
-  "related": [],
+  "related": [
+    {
+      "id": "dark_pattern_simulator",
+      "name": "User Interface Hell"
+    },
+    {
+      "id": "iv_drip_rate_tapper",
+      "name": "IV Drip Rate Tapper / Calculator"
+    },
+    {
+      "id": "breathing_coherence_trainer",
+      "name": "Breathing Assessment Suite"
+    },
+    {
+      "id": "health_metrics_dashboard",
+      "name": "Wellness & Bio-Tracking Dashboard"
+    }
+  ],
   "adSlots": {
     "top": true,
     "sidebar": true,

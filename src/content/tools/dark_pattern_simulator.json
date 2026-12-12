@@ -16,14 +16,15 @@
   ],
   "featured": false,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-11-06T08:27:44Z",
+  "dateModified": "2026-12-11T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
   "quickAnswer": "Dark Pattern UI Simulator is a free online utility built for developers, designers, and professionals. It runs directly on your device using standard HTML5 APIs and WebAssembly. No signup or account is required. Calculations run locally in your browser, and your input parameters or files are not uploaded to our servers.",
   "features": [
-    "Local Browser Processing",
-    "Instant Calculation",
-    "no server uploads & Zero Logging",
-    "Works Offline in Browser Memory"
+    "No server uploads & Zero Logging",
+    "Works Offline in Browser Memory",
+    "Dark Patterns Support",
+    "User Interface Hell Support",
+    "Timed Cognitive & Reaction Benchmarking"
   ],
   "howTo": [
     {
@@ -61,7 +62,24 @@
       "a": "Yes. The interface is responsive and works across all modern mobile, tablet, and desktop web browsers."
     }
   ],
-  "related": [],
+  "related": [
+    {
+      "id": "flow_state_dashboard",
+      "name": "ADHD Focus Dashboard"
+    },
+    {
+      "id": "hand_tremor_stability",
+      "name": "Hand Tremor Stability Analyzer"
+    },
+    {
+      "id": "iv_drip_rate_tapper",
+      "name": "IV Drip Rate Tapper / Calculator"
+    },
+    {
+      "id": "breathing_coherence_trainer",
+      "name": "Breathing Assessment Suite"
+    }
+  ],
   "adSlots": {
     "top": true,
     "sidebar": true,

@@ -16,14 +16,15 @@
   ],
   "featured": false,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-11-20T00:00:00Z",
+  "dateModified": "2026-12-11T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
   "quickAnswer": "Calculate theoretical option prices and sensitivity Greeks (Delta, Gamma, Theta, Vega, Rho) across a 2D volatility and expiration surface. Uses the Black-Scholes-Merton model with continuous dividend yield adjustments and exportable matrix CSV data.",
   "features": [
-    "Local Browser Processing",
-    "Instant Calculation",
-    "no server uploads & Zero Logging",
-    "Works Offline in Browser Memory"
+    "No server uploads & Zero Logging",
+    "Works Offline in Browser Memory",
+    "Enter Asset & Strike Parameters",
+    "Adjust Implied Volatility",
+    "Toggle Greek Sensitivity Surfaces"
   ],
   "howTo": [
     {
@@ -63,8 +64,20 @@
   ],
   "related": [
     {
+      "id": "google_takeout_visualizer",
+      "name": "Map Data Visualizer"
+    },
+    {
       "id": "option_strategy_builder",
       "name": "Options Strategy Builder"
+    },
+    {
+      "id": "prompt_template_builder",
+      "name": "LLM Prompt Engineering Builder"
+    },
+    {
+      "id": "screen_reader_sim",
+      "name": "Text to Speech Preview"
     }
   ],
   "adSlots": {

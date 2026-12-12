@@ -67,15 +67,19 @@
   "related": [
     {
       "id": "text_token_reducer",
-      "name": "Text Token Usage Calculator"
+      "name": "AI Prompt Token Optimizer & Compressor"
     },
     {
-      "id": "screen_gpu_capability_report",
-      "name": "Screen and GPU Capability Report"
+      "id": "advanced_search_operator_builder",
+      "name": "Search Query Formatter"
     },
     {
-      "id": "sqlite_wasm_explorer",
-      "name": "Online SQLite Viewer"
+      "id": "ai_api_cost_comparator",
+      "name": "AI LLM API Cost & Prompt Caching Calculator"
+    },
+    {
+      "id": "duckdb_wasm_analytics",
+      "name": "DuckDB-WASM Parquet & CSV SQL Explorer"
     }
   ],
   "adSlots": {

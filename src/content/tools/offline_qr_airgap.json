@@ -16,14 +16,15 @@
   ],
   "featured": false,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-11-06T08:27:44Z",
+  "dateModified": "2026-12-11T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
-  "quickAnswer": "Offline QR File Transfer is a browser-based utility developed for professionals requiring immediate results without server dependencies. It executes all calculations locally on your client device using modern Web APIs, ensuring that your inputs, files, and diagnostic data remain within browser memory. No registration or software installation is required.",
+  "quickAnswer": "Offline QR File Transfer is a free crypto / security web tool. Transfer text and small files across air-gapped devices using animated QR code sequences. Encode and scan optical data locally in your browser offline.",
   "features": [
-    "Local Browser Processing",
-    "Instant Calculation",
-    "no server uploads & Zero Logging",
-    "Works Offline in Browser Memory"
+    "No server uploads & Zero Logging",
+    "Works Offline in Browser Memory",
+    "Air Gap Data Transfer Support",
+    "Optical Data Diode Support",
+    "Local Web Crypto & Security Verification"
   ],
   "howTo": [
     {
@@ -61,7 +62,24 @@
       "a": "Yes. The interface is responsive and works across all modern mobile, tablet, and desktop web browsers."
     }
   ],
-  "related": [],
+  "related": [
+    {
+      "id": "nfc_data_ghost_eraser",
+      "name": "NDEF Tag Content Overwriter & Sanitizer"
+    },
+    {
+      "id": "invisible_watermark_steno",
+      "name": "Invisible Image Watermarker"
+    },
+    {
+      "id": "aes_gcm_vault_local",
+      "name": "File Protection Utility"
+    },
+    {
+      "id": "browser_fingerprint_id",
+      "name": "Browser Configuration Analyzer"
+    }
+  ],
   "adSlots": {
     "top": true,
     "sidebar": true,

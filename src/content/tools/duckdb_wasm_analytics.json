@@ -4,7 +4,17 @@
   "title": "DuckDB-WASM Parquet & CSV SQL Explorer | Toolkit Gen",
   "description": "Query local Parquet and CSV files using client-side SQL in browser memory. Fast columnar analytics, zero data uploads, and exportable result sets.",
   "category": "Developer / Data",
-  "tags": ["sql", "parquet", "duckdb", "csv", "analytics", "wasm", "developer", "database", "arrow"],
+  "tags": [
+    "sql",
+    "parquet",
+    "duckdb",
+    "csv",
+    "analytics",
+    "wasm",
+    "developer",
+    "database",
+    "arrow"
+  ],
   "featured": false,
   "datePublished": "2026-11-20T00:00:00Z",
   "dateModified": "2026-11-20T00:00:00Z",
@@ -55,16 +65,20 @@
   ],
   "related": [
     {
-      "id": "sqlite_wasm_explorer",
-      "name": "SQLite WASM Explorer"
+      "id": "curl_to_fetch_axios",
+      "name": "cURL to Fetch, Axios, Node & Python Converter"
     },
     {
-      "id": "frametime_csv_analyzer",
-      "name": "Frame Time CSV Analyzer"
+      "id": "text_token_reducer",
+      "name": "AI Prompt Token Optimizer & Compressor"
     },
     {
-      "id": "har_sanitizer_viewer",
-      "name": "HAR Sanitizer and Viewer"
+      "id": "regex_flowchart_gen",
+      "name": "Regex Visualizer & Debugger"
+    },
+    {
+      "id": "statistical_dist_plot",
+      "name": "Probability Distribution Calculator"
     }
   ],
   "adSlots": {

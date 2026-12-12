@@ -16,14 +16,15 @@
   ],
   "featured": false,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-11-06T08:27:44Z",
+  "dateModified": "2026-12-11T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
   "quickAnswer": "Microphone Latency Loopback Test is a free online utility built for developers, designers, and professionals. It runs directly on your device using standard HTML5 APIs and WebAssembly. No signup or account is required. Calculations run locally in your browser, and your input parameters or files are not uploaded to our servers.",
   "features": [
-    "Local Browser Processing",
-    "Instant Calculation",
-    "no server uploads & Zero Logging",
-    "Works Offline in Browser Memory"
+    "No server uploads & Zero Logging",
+    "Works Offline in Browser Memory",
+    "Mic Latency Test Support",
+    "Microphone Delay Support",
+    "Real-Time Web Audio Analysis & Calibration"
   ],
   "howTo": [
     {
@@ -63,24 +64,20 @@
   ],
   "related": [
     {
-      "id": "audio_latency_loopback",
-      "name": "Audio Latency Test"
+      "id": "spatial_audio_seal_tester",
+      "name": "Acoustic Earbud Seal & Sub-Bass Isolation Test"
     },
     {
-      "id": "mic_spectrum_analyzer",
-      "name": "Microphone Frequency Analyzer"
+      "id": "hrtf_spatial_audio_profiler",
+      "name": "Spatial Audio HRTF Simulator & Virtual Surround Calibrator"
     },
     {
-      "id": "stereo_left_right_test",
-      "name": "Left/Right Stereo Speaker Test"
+      "id": "cpr_metronome_bpm",
+      "name": "CPR Metronome (100-120 BPM) & Chest Pace Coach"
     },
     {
-      "id": "stereo_phase_test",
-      "name": "Speaker Phase & Polarity Test"
-    },
-    {
-      "id": "noise_dosimeter_test",
-      "name": "Noise Level Meter (Decibels)"
+      "id": "voice_pitch_monitor",
+      "name": "Voice Pitch Analyzer"
     }
   ],
   "adSlots": {

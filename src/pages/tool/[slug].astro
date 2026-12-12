@@ -154,6 +154,7 @@ const {
   related,
   datePublished,
   dateModified,
+  author = 'ToolkitGen Engineering Team',
   externalScripts = [],
   articleHtml,
   toolHtml = '',
@@ -174,6 +175,18 @@ const hasMath = articleHasMath || toolHasMath || qaHasMath;
 // Demote any nested <h1> tags inside the tool widget or article to <h2>
 const sanitizedToolHtml = processedToolHtml.replace(/<h1(\s|>)/gi, '<h2$1').replace(/<\/h1>/gi, '</h2>');
 const sanitizedArticleHtml = processedArticleHtml.replace(/<h1(\s|>)/gi, '<h2$1').replace(/<\/h1>/gi, '</h2>');
+
+const plainContentText = [
+  quickAnswer || '',
+  sanitizedArticleHtml || '',
+  ...(howTo || []).map((s: any) => `${s.name || ''} ${s.text || ''}`),
+  ...(faq || []).map((f: any) => `${f.q || ''} ${f.a || ''}`),
+]
+  .join(' ')
+  .replace(/<[^>]+>/g, ' ')
+  .replace(/\s+/g, ' ')
+  .trim();
+const contentWordCount = plainContentText ? plainContentText.split(' ').length : 0;
 ---
 
 <ToolLayout
@@ -194,6 +207,8 @@ const sanitizedArticleHtml = processedArticleHtml.replace(/<h1(\s|>)/gi, '<h2$1'
   relatedGuides={relatedGuides}
   datePublished={datePublished}
   dateModified={dateModified}
+  author={author}
+  contentWordCount={contentWordCount}
   hasMath={hasMath}
 >
   <div slot="tool-ui">

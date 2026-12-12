@@ -1,0 +1,3351 @@
+[
+  {
+    "slug": "visual_acuity_snellen",
+    "name": "Snellen Visual Acuity Test",
+    "title": "Snellen Eye Chart & Visual Acuity Test",
+    "category": "Vision / Optometry",
+    "inCanonical13": true,
+    "tier": "A",
+    "version": 2,
+    "filePath": "src/content/tools/visual_acuity_snellen.json",
+    "isIsland": false,
+    "wordCount": 1329,
+    "noindex": false,
+    "requiredApis": [
+      "microphone",
+      "speechsynthesis"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [
+        "gamification-header",
+        "mic-btn",
+        "mic-text",
+        "exam-overlay",
+        "xp-bar",
+        "xp-text",
+        "level-display",
+        "confetti",
+        "tutorial-card",
+        "tour-title",
+        "tour-desc",
+        "tour-step"
+      ],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "pupillary_distance_cam",
+    "name": "Pupillary Distance (PD) Measurement Tool",
+    "title": "Pupillary Distance (PD) Measurement Tool",
+    "category": "Vision / Optometry",
+    "inCanonical13": true,
+    "tier": "A",
+    "version": 2,
+    "filePath": "src/content/tools/pupillary_distance_cam.json",
+    "isIsland": false,
+    "wordCount": 1453,
+    "noindex": false,
+    "requiredApis": [
+      "camera"
+    ],
+    "needsNetwork": true,
+    "externalScripts": [
+      "https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"
+    ],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "astigmatism_fan_chart",
+    "name": "Astigmatism Fan Chart Test",
+    "title": "Astigmatism Test & Fan Dial Eye Chart",
+    "category": "Vision / Optometry",
+    "inCanonical13": true,
+    "tier": "A",
+    "version": 2,
+    "filePath": "src/content/tools/astigmatism_fan_chart.json",
+    "isIsland": false,
+    "wordCount": 1295,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [
+        "blur-filter-val",
+        "tutorial-dimmer",
+        "hint-container"
+      ],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "amsler_grid_macular",
+    "name": "Amsler Grid Central Vision Screen",
+    "title": "Amsler Grid Central Vision Screen",
+    "category": "Vision / Optometry",
+    "inCanonical13": true,
+    "tier": "A",
+    "version": 2,
+    "filePath": "src/content/tools/amsler_grid_macular.json",
+    "isIsland": true,
+    "wordCount": 1298,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "flicker_fusion_threshold",
+    "name": "Critical Flicker Fusion (CFF) Eye Test",
+    "title": "Critical Flicker Fusion (CFF) Eye Test",
+    "category": "Display / Screen",
+    "inCanonical13": true,
+    "tier": "A",
+    "version": 2,
+    "filePath": "src/content/tools/flicker_fusion_threshold.json",
+    "isIsland": false,
+    "wordCount": 1242,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "oled_burnin_protector",
+    "name": "OLED Burn-In & Gray Uniformity Test",
+    "title": "OLED Burn-In & Gray Uniformity Test",
+    "category": "Display / Screen",
+    "inCanonical13": true,
+    "tier": "A",
+    "version": 2,
+    "filePath": "src/content/tools/oled_burnin_protector.json",
+    "isIsland": false,
+    "wordCount": 1212,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "oled_burn_in_fixer",
+    "name": "OLED Image Retention Sweep & Refresher",
+    "title": "OLED Image Retention Sweep & Refresher",
+    "category": "Display / Screen",
+    "inCanonical13": true,
+    "tier": "A",
+    "version": 2,
+    "filePath": "src/content/tools/oled_burn_in_fixer.json",
+    "isIsland": false,
+    "wordCount": 1221,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "dead_pixel_check",
+    "name": "Dead & Stuck Pixel Screen Tester",
+    "title": "Dead & Stuck Pixel Screen Tester",
+    "category": "Display / Screen",
+    "inCanonical13": true,
+    "tier": "A",
+    "version": 2,
+    "filePath": "src/content/tools/dead_pixel_check.json",
+    "isIsland": false,
+    "wordCount": 1269,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "dead_pixel_strobe",
+    "name": "Stuck Pixel Color Cycle Refresher",
+    "title": "Stuck Pixel Color Cycle Refresher",
+    "category": "Display / Screen",
+    "inCanonical13": true,
+    "tier": "A",
+    "version": 2,
+    "filePath": "src/content/tools/dead_pixel_strobe.json",
+    "isIsland": false,
+    "wordCount": 1215,
+    "noindex": false,
+    "requiredApis": [
+      "audiocontext"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "monitor_backlight_bleed",
+    "name": "Monitor Backlight Bleed & IPS Glow",
+    "title": "Monitor Backlight Bleed & IPS Glow",
+    "category": "Display / Screen",
+    "inCanonical13": true,
+    "tier": "A",
+    "version": 2,
+    "filePath": "src/content/tools/monitor_backlight_bleed.json",
+    "isIsland": false,
+    "wordCount": 1294,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "monitor_refresh_tester",
+    "name": "Monitor Refresh Rate & Hz Tester",
+    "title": "Monitor Refresh Rate & Hz Tester",
+    "category": "Display / Screen",
+    "inCanonical13": true,
+    "tier": "A",
+    "version": 2,
+    "filePath": "src/content/tools/monitor_refresh_tester.json",
+    "isIsland": false,
+    "wordCount": 1260,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [
+        "side-hz",
+        "side-vsync"
+      ],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "monitor_gamma_calibrator",
+    "name": "Monitor Gamma & Contrast Calibrator",
+    "title": "Monitor Gamma & Contrast Calibrator",
+    "category": "Display / Screen",
+    "inCanonical13": true,
+    "tier": "A",
+    "version": 2,
+    "filePath": "src/content/tools/monitor_gamma_calibrator.json",
+    "isIsland": false,
+    "wordCount": 1278,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "ble_rssi_meter",
+    "name": "Bluetooth LE RSSI Signal & Beacon Meter",
+    "title": "Bluetooth LE RSSI Signal & Beacon Meter",
+    "category": "Hardware / Diagnostics",
+    "inCanonical13": true,
+    "tier": "A",
+    "version": 2,
+    "filePath": "src/content/tools/ble_rssi_meter.json",
+    "isIsland": false,
+    "wordCount": 1289,
+    "noindex": false,
+    "requiredApis": [
+      "audiocontext",
+      "bluetooth"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [
+        "tour-overlay",
+        "tour-tooltip",
+        "tour-title",
+        "tour-desc",
+        "tour-step-count"
+      ],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "haptic_rhythm_designer",
+    "name": "Haptic Vibration Pattern Designer",
+    "title": "Haptic Vibration Pattern Designer (Web)",
+    "category": "Hardware / Diagnostics",
+    "inCanonical13": true,
+    "tier": "A",
+    "version": 2,
+    "filePath": "src/content/tools/haptic_rhythm_designer.json",
+    "isIsland": false,
+    "wordCount": 1283,
+    "noindex": false,
+    "requiredApis": [
+      "gamepad",
+      "vibration"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [
+        "device-status",
+        "spec-vib-api",
+        "spec-gamepad-api"
+      ],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "gamepad_snapback_diagnostic",
+    "name": "Gamepad Snapback & Stick Jitter Test",
+    "title": "Gamepad Snapback & Stick Jitter Test",
+    "category": "Gaming / Input",
+    "inCanonical13": true,
+    "tier": "A",
+    "version": 2,
+    "filePath": "src/content/tools/gamepad_snapback_diagnostic.json",
+    "isIsland": false,
+    "wordCount": 1246,
+    "noindex": false,
+    "requiredApis": [
+      "gamepad"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [
+        "device-status",
+        "gamepad-id-short",
+        "timestamp-disp",
+        "poll-rate-disp"
+      ],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "cpr_metronome_bpm",
+    "name": "CPR Metronome (100-120 BPM) & Compression Timer",
+    "title": "CPR Metronome (100-120 BPM) & Pacing Timer",
+    "category": "Audio / Sound",
+    "inCanonical13": true,
+    "tier": "A",
+    "version": 2,
+    "filePath": "src/content/tools/cpr_metronome_bpm.json",
+    "isIsland": false,
+    "wordCount": 1305,
+    "noindex": false,
+    "requiredApis": [
+      "audiocontext"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [
+        "connection-status",
+        "tutorial-overlay",
+        "tutorial-spotlight",
+        "tutorial-card",
+        "tut-title",
+        "tut-desc",
+        "tut-step"
+      ],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "pwm_flicker_eye_health_scanner",
+    "name": "Screen Flicker & Rolling Shutter Banding Detector",
+    "title": "Screen Flicker & Rolling Shutter Banding Detector | Toolkit Gen",
+    "category": "Vision / Optometry",
+    "inCanonical13": true,
+    "tier": "A",
+    "version": 1,
+    "filePath": "src/content/tools/pwm_flicker_eye_health_scanner.json",
+    "isIsland": false,
+    "wordCount": 2002,
+    "noindex": false,
+    "requiredApis": [
+      "camera"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [
+        "sensor-status-text",
+        "sensor-dot"
+      ],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "color_blindness_sim",
+    "name": "Color Blindness & WCAG Simulator",
+    "title": "Color Blindness & WCAG Simulator",
+    "category": "Vision / Optometry",
+    "inCanonical13": true,
+    "tier": "A",
+    "version": 2,
+    "filePath": "src/content/tools/color_blindness_sim.json",
+    "isIsland": false,
+    "wordCount": 1238,
+    "noindex": false,
+    "requiredApis": [
+      "filesystem"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "eye_dominance_test",
+    "name": "Eye Dominance Test (Miles & Porta)",
+    "title": "Eye Dominance Test (Miles & Porta)",
+    "category": "Vision / Optometry",
+    "inCanonical13": true,
+    "tier": "A",
+    "version": 2,
+    "filePath": "src/content/tools/eye_dominance_test.json",
+    "isIsland": false,
+    "wordCount": 1241,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "near_vision_jaeger_chart",
+    "name": "Near Vision Reading & Jaeger Chart",
+    "title": "Near Vision Reading & Jaeger Chart",
+    "category": "Vision / Optometry",
+    "inCanonical13": true,
+    "tier": "A",
+    "version": 2,
+    "filePath": "src/content/tools/near_vision_jaeger_chart.json",
+    "isIsland": false,
+    "wordCount": 1201,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "audio_latency_loopback",
+    "name": "Audio Round-Trip Latency Tester",
+    "title": "Audio Round-Trip Latency Tester",
+    "category": "Audio / Sound",
+    "inCanonical13": true,
+    "tier": "B",
+    "version": 2,
+    "filePath": "src/content/tools/audio_latency_loopback.json",
+    "isIsland": false,
+    "wordCount": 1241,
+    "noindex": false,
+    "requiredApis": [
+      "camera",
+      "microphone",
+      "audiocontext"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "battery_discharge_monitor",
+    "name": "Battery Discharge & Drain Monitor",
+    "title": "Battery Discharge & Drain Monitor",
+    "category": "Hardware / Diagnostics",
+    "inCanonical13": true,
+    "tier": "B",
+    "version": 2,
+    "filePath": "src/content/tools/battery_discharge_monitor.json",
+    "isIsland": false,
+    "wordCount": 1245,
+    "noindex": false,
+    "requiredApis": [
+      "battery"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "contrast_sensitivity_function",
+    "name": "Contrast Sensitivity Function Test",
+    "title": "Contrast Sensitivity Function Test",
+    "category": "Vision / Optometry",
+    "inCanonical13": true,
+    "tier": "B",
+    "version": 2,
+    "filePath": "src/content/tools/contrast_sensitivity_function.json",
+    "isIsland": false,
+    "wordCount": 1224,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "dark_pattern_simulator",
+    "name": "Dark Pattern UI Simulator & Audit Lab",
+    "title": "Dark Pattern UI Simulator & Audit Lab",
+    "category": "Brain / Cognition",
+    "inCanonical13": true,
+    "tier": "B",
+    "version": 2,
+    "filePath": "src/content/tools/dark_pattern_simulator.json",
+    "isIsland": false,
+    "wordCount": 1268,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "display_color_gamut_visualizer",
+    "name": "Display Color Gamut Visualizer",
+    "title": "Display Color Gamut Visualizer",
+    "category": "Display / Screen",
+    "inCanonical13": true,
+    "tier": "B",
+    "version": 2,
+    "filePath": "src/content/tools/display_color_gamut_visualizer.json",
+    "isIsland": false,
+    "wordCount": 1253,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "duochrome_vision_balance",
+    "name": "Duochrome Red-Green Vision Test",
+    "title": "Duochrome Red-Green Vision Test",
+    "category": "Vision / Optometry",
+    "inCanonical13": true,
+    "tier": "B",
+    "version": 2,
+    "filePath": "src/content/tools/duochrome_vision_balance.json",
+    "isIsland": false,
+    "wordCount": 1264,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "focal_length_sim",
+    "name": "Focal Length & Depth of Field Simulator",
+    "title": "Focal Length & Depth of Field Calculator",
+    "category": "Camera / Sensor",
+    "inCanonical13": true,
+    "tier": "B",
+    "version": 2,
+    "filePath": "src/content/tools/focal_length_sim.json",
+    "isIsland": false,
+    "wordCount": 1220,
+    "noindex": false,
+    "requiredApis": [
+      "clipboard"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "gpu_thermal_throttling_test",
+    "name": "Browser GPU Stress & Thermal Test",
+    "title": "Browser GPU Stress & Thermal Test",
+    "category": "Hardware / Diagnostics",
+    "inCanonical13": true,
+    "tier": "B",
+    "version": 2,
+    "filePath": "src/content/tools/gpu_thermal_throttling_test.json",
+    "isIsland": false,
+    "wordCount": 1268,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "hearing_age_test",
+    "name": "High-Frequency Hearing Age Test",
+    "title": "High-Frequency Hearing Age Test",
+    "category": "Audio / Sound",
+    "inCanonical13": true,
+    "tier": "B",
+    "version": 2,
+    "filePath": "src/content/tools/hearing_age_test.json",
+    "isIsland": false,
+    "wordCount": 1260,
+    "noindex": false,
+    "requiredApis": [
+      "audiocontext"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "hearing_audiogram_test",
+    "name": "Online Hearing Audiogram Screen",
+    "title": "Online Hearing Audiogram Screen",
+    "category": "Audio / Sound",
+    "inCanonical13": true,
+    "tier": "B",
+    "version": 2,
+    "filePath": "src/content/tools/hearing_audiogram_test.json",
+    "isIsland": false,
+    "wordCount": 1306,
+    "noindex": false,
+    "requiredApis": [
+      "audiocontext"
+    ],
+    "needsNetwork": true,
+    "externalScripts": [
+      "https://cdn.jsdelivr.net/npm/chart.js"
+    ],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "hrtf_spatial_audio_profiler",
+    "name": "Spatial Audio HRTF 3D Sound Test",
+    "title": "Spatial Audio HRTF 3D Sound Test",
+    "category": "Audio / Sound",
+    "inCanonical13": true,
+    "tier": "B",
+    "version": 2,
+    "filePath": "src/content/tools/hrtf_spatial_audio_profiler.json",
+    "isIsland": false,
+    "wordCount": 1274,
+    "noindex": false,
+    "requiredApis": [
+      "camera"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "keyboard_latency_test",
+    "name": "Keyboard Latency & Scan Rate Test",
+    "title": "Keyboard Latency & Scan Rate Test",
+    "category": "Gaming / Input",
+    "inCanonical13": true,
+    "tier": "B",
+    "version": 2,
+    "filePath": "src/content/tools/keyboard_latency_test.json",
+    "isIsland": false,
+    "wordCount": 1270,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "life_stats_dashboard",
+    "name": "Life in Numbers & Exact Age Calculator",
+    "title": "Life in Numbers & Exact Age Calculator",
+    "category": "Everyday / Fun",
+    "inCanonical13": true,
+    "tier": "B",
+    "version": 2,
+    "filePath": "src/content/tools/life_stats_dashboard.json",
+    "isIsland": false,
+    "wordCount": 1236,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "lufs_loudness_meter",
+    "name": "LUFS Loudness & True Peak Meter",
+    "title": "LUFS Loudness & True Peak Meter",
+    "category": "Audio / Sound",
+    "inCanonical13": true,
+    "tier": "B",
+    "version": 2,
+    "filePath": "src/content/tools/lufs_loudness_meter.json",
+    "isIsland": false,
+    "wordCount": 1262,
+    "noindex": false,
+    "requiredApis": [
+      "audiocontext",
+      "filesystem"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "mouse_polling_rate_hz",
+    "name": "Mouse Polling Rate & Hz Jitter Test",
+    "title": "Mouse Polling Rate & Hz Jitter Test",
+    "category": "Gaming / Input",
+    "inCanonical13": true,
+    "tier": "B",
+    "version": 2,
+    "filePath": "src/content/tools/mouse_polling_rate_hz.json",
+    "isIsland": false,
+    "wordCount": 1238,
+    "noindex": false,
+    "requiredApis": [
+      "clipboard"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "offline_qr_airgap",
+    "name": "Air-Gapped Animated QR Transfer",
+    "title": "Air-Gapped Animated QR Transfer",
+    "category": "Crypto / Security",
+    "inCanonical13": true,
+    "tier": "B",
+    "version": 2,
+    "filePath": "src/content/tools/offline_qr_airgap.json",
+    "isIsland": false,
+    "wordCount": 1242,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": true,
+    "externalScripts": [
+      "https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js",
+      "https://cdn.jsdelivr.net/npm/html5-qrcode@2.3.8/html5-qrcode.min.js",
+      "https://cdn.jsdelivr.net/npm/fflate@0.8.0/umd/index.js"
+    ],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [
+        "cyber-input"
+      ],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "ppi_viewing_distance_calc",
+    "name": "Monitor PPI & Retina Distance Calc",
+    "title": "Monitor PPI & Retina Distance Calc",
+    "category": "Display / Screen",
+    "inCanonical13": true,
+    "tier": "B",
+    "version": 2,
+    "filePath": "src/content/tools/ppi_viewing_distance_calc.json",
+    "isIsland": false,
+    "wordCount": 1219,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "seizure_flash_check",
+    "name": "Video Flashing & Photosensitivity Analyzer",
+    "title": "Video Flashing & Photosensitivity Test",
+    "category": "Display / Screen",
+    "inCanonical13": true,
+    "tier": "B",
+    "version": 2,
+    "filePath": "src/content/tools/seizure_flash_check.json",
+    "isIsland": false,
+    "wordCount": 1295,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "sensor_dust_visualizer",
+    "name": "Camera Sensor Dust & Spot Visualizer",
+    "title": "Camera Sensor Dust Checker & Spot Map",
+    "category": "Display / Screen",
+    "inCanonical13": true,
+    "tier": "B",
+    "version": 2,
+    "filePath": "src/content/tools/sensor_dust_visualizer.json",
+    "isIsland": false,
+    "wordCount": 1288,
+    "noindex": false,
+    "requiredApis": [
+      "clipboard",
+      "filesystem"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "spatial_audio_seal_tester",
+    "name": "Earbud Fit & Sub-Bass Acoustic Seal Test",
+    "title": "Earbud Fit & Sub-Bass Acoustic Seal Test",
+    "category": "Audio / Sound",
+    "inCanonical13": true,
+    "tier": "B",
+    "version": 2,
+    "filePath": "src/content/tools/spatial_audio_seal_tester.json",
+    "isIsland": false,
+    "wordCount": 1252,
+    "noindex": false,
+    "requiredApis": [
+      "audiocontext"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "tinnitus_frequency_matcher",
+    "name": "Tinnitus Frequency & Pitch Matcher",
+    "title": "Tinnitus Frequency & Pitch Matcher",
+    "category": "Audio / Sound",
+    "inCanonical13": true,
+    "tier": "B",
+    "version": 2,
+    "filePath": "src/content/tools/tinnitus_frequency_matcher.json",
+    "isIsland": false,
+    "wordCount": 1211,
+    "noindex": false,
+    "requiredApis": [
+      "audiocontext"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "touchpad_gesture_heatmap",
+    "name": "Touchpad Dead Zone & Gesture Heatmap",
+    "title": "Touchpad Dead Zone & Gesture Heatmap",
+    "category": "Gaming / Input",
+    "inCanonical13": true,
+    "tier": "B",
+    "version": 2,
+    "filePath": "src/content/tools/touchpad_gesture_heatmap.json",
+    "isIsland": false,
+    "wordCount": 1245,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "webcam_heart_rate_ppg",
+    "name": "Webcam Heart Rate (rPPG) Pulse Estimator",
+    "title": "Webcam Heart Rate (rPPG) Pulse Estimator",
+    "category": "Camera / Sensor",
+    "inCanonical13": true,
+    "tier": "B",
+    "version": 2,
+    "filePath": "src/content/tools/webcam_heart_rate_ppg.json",
+    "isIsland": false,
+    "wordCount": 1249,
+    "noindex": false,
+    "requiredApis": [
+      "camera"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "webgpu_vram_thermal_check",
+    "name": "WebGPU VRAM & Thermal Stress Test",
+    "title": "WebGPU VRAM & Thermal Stress Test",
+    "category": "Hardware / Diagnostics",
+    "inCanonical13": true,
+    "tier": "B",
+    "version": 2,
+    "filePath": "src/content/tools/webgpu_vram_thermal_check.json",
+    "isIsland": false,
+    "wordCount": 1230,
+    "noindex": false,
+    "requiredApis": [
+      "webgpu"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "aes_gcm_vault_local",
+    "name": "File Protection Utility",
+    "title": "File Protection Utility | Toolkit Gen",
+    "category": "Crypto / Security",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/aes_gcm_vault_local.json",
+    "isIsland": false,
+    "wordCount": 1452,
+    "noindex": false,
+    "requiredApis": [
+      "filesystem"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "ai_api_cost_comparator",
+    "name": "AI LLM API Cost & Prompt Caching Calculator",
+    "title": "AI LLM API Cost & Prompt Caching Calculator | Toolkit Gen",
+    "category": "Developer / Data",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/ai_api_cost_comparator.json",
+    "isIsland": false,
+    "wordCount": 463,
+    "noindex": false,
+    "requiredApis": [
+      "clipboard"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "ai_face_age_scanner",
+    "name": "Face Age Detector",
+    "title": "Face Age Detector | Toolkit Gen",
+    "category": "Camera / Sensor",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/ai_face_age_scanner.json",
+    "isIsland": false,
+    "wordCount": 1117,
+    "noindex": false,
+    "requiredApis": [
+      "camera",
+      "filesystem"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "airdrop_web_universal",
+    "name": "Universal 'AirDrop' (P2P WebRTC)",
+    "title": "Universal 'AirDrop' (P2P WebRTC) | Toolkit Gen",
+    "category": "System / Network",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/airdrop_web_universal.json",
+    "isIsland": true,
+    "wordCount": 2110,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "av_sync_flash_tool",
+    "name": "Audio Video Sync Test",
+    "title": "Audio Video Sync Test | Toolkit Gen",
+    "category": "Audio / Sound",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/av_sync_flash_tool.json",
+    "isIsland": false,
+    "wordCount": 1287,
+    "noindex": false,
+    "requiredApis": [
+      "audiocontext"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "binaural_beat_brainwave_gen",
+    "name": "Binaural Beat Brainwave Generator",
+    "title": "Binaural Beat Brainwave Generator | Toolkit Gen",
+    "category": "Audio / Sound",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/binaural_beat_brainwave_gen.json",
+    "isIsland": false,
+    "wordCount": 634,
+    "noindex": false,
+    "requiredApis": [
+      "audiocontext"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "black_scholes_heatmap",
+    "name": "Black-Scholes Options Greeks & Volatility Matrix",
+    "title": "Black-Scholes Options Greeks & Volatility Matrix | Toolkit Gen",
+    "category": "Productivity / Utility",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/black_scholes_heatmap.json",
+    "isIsland": false,
+    "wordCount": 1363,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [
+        "tour-layer"
+      ],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "blue_light_visualizer",
+    "name": "Blue Light Detector",
+    "title": "Blue Light Detector | Toolkit Gen",
+    "category": "Vision / Optometry",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/blue_light_visualizer.json",
+    "isIsland": false,
+    "wordCount": 1177,
+    "noindex": false,
+    "requiredApis": [
+      "camera"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "browser_fingerprint_id",
+    "name": "Browser Configuration Analyzer",
+    "title": "Browser Configuration Analyzer | Toolkit Gen",
+    "category": "Crypto / Security",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/browser_fingerprint_id.json",
+    "isIsland": false,
+    "wordCount": 1201,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "c2pa_metadata_viewer",
+    "name": "C2PA Content Credentials Viewer",
+    "title": "C2PA Content Credentials & AI Provenance Viewer | Toolkit Gen",
+    "category": "Developer / Security",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/c2pa_metadata_viewer.json",
+    "isIsland": false,
+    "wordCount": 717,
+    "noindex": false,
+    "requiredApis": [
+      "filesystem"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "chat_timeline_visualizer",
+    "name": "Communication History Graph",
+    "title": "Communication History Graph | Toolkit Gen",
+    "category": "Everyday / Fun",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/chat_timeline_visualizer.json",
+    "isIsland": false,
+    "wordCount": 1290,
+    "noindex": false,
+    "requiredApis": [
+      "filesystem"
+    ],
+    "needsNetwork": true,
+    "externalScripts": [
+      "https://cdn.jsdelivr.net/npm/chart.js"
+    ],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "compute_pressure_monitor",
+    "name": "Compute Pressure CPU Monitor",
+    "title": "Compute Pressure CPU Monitor & Thermal State Benchmark | Toolkit Gen",
+    "category": "Hardware / Diagnostics",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/compute_pressure_monitor.json",
+    "isIsland": false,
+    "wordCount": 694,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "console_storage_planner",
+    "name": "Console Storage Planner",
+    "title": "Console Storage Planner and Free Space Checker | Toolkit Gen",
+    "category": "Games & Interactive",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/console_storage_planner.json",
+    "isIsland": false,
+    "wordCount": 863,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "css_oklch_palette_studio",
+    "name": "OKLCH Perceptual Color Palette & APCA Contrast Studio",
+    "title": "OKLCH Color Palette & APCA Contrast Studio | Toolkit Gen",
+    "category": "Developer / Data",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/css_oklch_palette_studio.json",
+    "isIsland": false,
+    "wordCount": 479,
+    "noindex": false,
+    "requiredApis": [
+      "clipboard"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "data_anonymizer_local",
+    "name": "Data Anonymization Tool",
+    "title": "Data Anonymization Tool | Toolkit Gen",
+    "category": "Crypto / Security",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/data_anonymizer_local.json",
+    "isIsland": false,
+    "wordCount": 1365,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "device_motion_logger",
+    "name": "Gyroscope & Accelerometer Test",
+    "title": "Gyroscope & Accelerometer Test | Toolkit Gen",
+    "category": "Hardware / Diagnostics",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/device_motion_logger.json",
+    "isIsland": false,
+    "wordCount": 1529,
+    "noindex": false,
+    "requiredApis": [
+      "audiocontext",
+      "devicemotion"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [
+        "tour-overlay"
+      ],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "docker_compose_linter",
+    "name": "Docker Compose Validator",
+    "title": "Docker Compose Validator | Toolkit Gen",
+    "category": "System / Network",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/docker_compose_linter.json",
+    "isIsland": true,
+    "wordCount": 794,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "duckdb_wasm_analytics",
+    "name": "DuckDB-WASM Parquet & CSV SQL Explorer",
+    "title": "DuckDB-WASM Parquet & CSV SQL Explorer | Toolkit Gen",
+    "category": "Developer / Data",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/duckdb_wasm_analytics.json",
+    "isIsland": false,
+    "wordCount": 598,
+    "noindex": false,
+    "requiredApis": [
+      "filesystem"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "exif_data_scrubber",
+    "name": "Photo Metadata Cleaner",
+    "title": "Photo Metadata Cleaner | Toolkit Gen",
+    "category": "Crypto / Security",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/exif_data_scrubber.json",
+    "isIsland": false,
+    "wordCount": 1228,
+    "noindex": false,
+    "requiredApis": [
+      "filesystem"
+    ],
+    "needsNetwork": true,
+    "externalScripts": [
+      "https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js",
+      "https://cdn.jsdelivr.net/npm/exif-reader@4.12.0/dist/exif-reader.min.js"
+    ],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "exposure_triangle_sim",
+    "name": "Exposure Triangle & ND Filter Long-Exposure Simulator",
+    "title": "Exposure Triangle & ND Filter Simulator | Toolkit Gen",
+    "category": "Camera / Sensor",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/exposure_triangle_sim.json",
+    "isIsland": false,
+    "wordCount": 608,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "foldable_display_posture_tester",
+    "name": "Foldable & Dual-Screen Device Posture Tester",
+    "title": "Foldable & Dual-Screen Device Posture Tester | Toolkit Gen",
+    "category": "Display / Screen",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/foldable_display_posture_tester.json",
+    "isIsland": false,
+    "wordCount": 1079,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "frame_time_calculator",
+    "name": "Frame Time Calculator",
+    "title": "Frame Time Calculator and 1% Low Analyzer | Toolkit Gen",
+    "category": "Games & Interactive",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/frame_time_calculator.json",
+    "isIsland": false,
+    "wordCount": 600,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "framerate_judder_pacing_test",
+    "name": "Frame Rate Judder & Pacing Test",
+    "title": "Frame Rate Judder, 40 FPS Pacing & Display Refresh Test | Toolkit Gen",
+    "category": "Games & Interactive",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/framerate_judder_pacing_test.json",
+    "isIsland": false,
+    "wordCount": 1473,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "frametime_csv_analyzer",
+    "name": "Frame-Time CSV Benchmark Analyzer",
+    "title": "Frame-Time CSV Benchmark Analyzer | Toolkit Gen",
+    "category": "Display / Graphics",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/frametime_csv_analyzer.json",
+    "isIsland": false,
+    "wordCount": 706,
+    "noindex": false,
+    "requiredApis": [
+      "clipboard",
+      "filesystem"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "game_download_time_calculator",
+    "name": "Game Download Time Calculator",
+    "title": "Game Download Time and Data Usage Calculator | Toolkit Gen",
+    "category": "Games & Interactive",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/game_download_time_calculator.json",
+    "isIsland": false,
+    "wordCount": 689,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "game_ping_stability_test",
+    "name": "Game Ping Test & Jitter",
+    "title": "Game Ping Test & Jitter | Toolkit Gen",
+    "category": "Gaming / Input",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/game_ping_stability_test.json",
+    "isIsland": false,
+    "wordCount": 736,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": true,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "gamepad_button_input_tester",
+    "name": "Gamepad Button & Input Tester",
+    "title": "Gamepad Button and Input Tester | Toolkit Gen",
+    "category": "Games & Interactive",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/gamepad_button_input_tester.json",
+    "isIsland": false,
+    "wordCount": 588,
+    "noindex": false,
+    "requiredApis": [
+      "gamepad"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "gamepad_drift_visualizer",
+    "name": "Gamepad & Stick Drift Tester",
+    "title": "Gamepad & Stick Drift Tester | Toolkit Gen",
+    "category": "Gaming / Input",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/gamepad_drift_visualizer.json",
+    "isIsland": false,
+    "wordCount": 1298,
+    "noindex": false,
+    "requiredApis": [
+      "gamepad"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "gerber_file_viewer",
+    "name": "Online Gerber Viewer",
+    "title": "Online Gerber Viewer | Toolkit Gen",
+    "category": "Hardware / Diagnostics",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/gerber_file_viewer.json",
+    "isIsland": false,
+    "wordCount": 1428,
+    "noindex": false,
+    "requiredApis": [
+      "filesystem"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "google_takeout_visualizer",
+    "name": "Map Data Visualizer",
+    "title": "Map Data Visualizer | Toolkit Gen",
+    "category": "Productivity / Utility",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/google_takeout_visualizer.json",
+    "isIsland": false,
+    "wordCount": 961,
+    "noindex": false,
+    "requiredApis": [
+      "filesystem"
+    ],
+    "needsNetwork": true,
+    "externalScripts": [
+      "https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js",
+      "https://cdnjs.cloudflare.com/ajax/libs/leaflet.heat/0.2.0/leaflet-heat.js"
+    ],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "hand_tremor_stability",
+    "name": "Hand Tremor Stability Analyzer",
+    "title": "Hand Tremor Stability Analyzer | Toolkit Gen",
+    "category": "Wellness / Biofeedback",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/hand_tremor_stability.json",
+    "isIsland": false,
+    "wordCount": 700,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "har_sanitizer_viewer",
+    "name": "HAR File Sanitizer and Filter",
+    "title": "HAR File Sanitizer and Filter | Toolkit Gen",
+    "category": "Developer / Data",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/har_sanitizer_viewer.json",
+    "isIsland": false,
+    "wordCount": 749,
+    "noindex": false,
+    "requiredApis": [
+      "filesystem"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "hdr_display_calibration_patterns",
+    "name": "HDR & OLED Calibration Patterns",
+    "title": "HDR & OLED Calibration Patterns (10-Bit Test) | Toolkit Gen",
+    "category": "Games & Interactive",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/hdr_display_calibration_patterns.json",
+    "isIsland": false,
+    "wordCount": 701,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "headphone_driver_rattle_test",
+    "name": "Headphone Driver Rattle Test",
+    "title": "Headphone Driver Rattle Test | Toolkit Gen",
+    "category": "Audio / Sound",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/headphone_driver_rattle_test.json",
+    "isIsland": false,
+    "wordCount": 713,
+    "noindex": false,
+    "requiredApis": [
+      "audiocontext"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "hrv_biofeedback_trainer",
+    "name": "HRV Biofeedback Trainer",
+    "title": "HRV Biofeedback Trainer | Toolkit Gen",
+    "category": "Wellness / Biofeedback",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/hrv_biofeedback_trainer.json",
+    "isIsland": false,
+    "wordCount": 1177,
+    "noindex": false,
+    "requiredApis": [
+      "camera"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "ig_follower_insights",
+    "name": "Instagram Follower Insights",
+    "title": "Instagram Follower Insights | Toolkit Gen",
+    "category": "Everyday / Fun",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/ig_follower_insights.json",
+    "isIsland": false,
+    "wordCount": 1703,
+    "noindex": false,
+    "requiredApis": [
+      "filesystem"
+    ],
+    "needsNetwork": true,
+    "externalScripts": [
+      "https://cdn.jsdelivr.net/npm/chart.js",
+      "https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js",
+      "https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"
+    ],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "invisible_watermark_steno",
+    "name": "Invisible Image Watermarker",
+    "title": "Invisible Image Watermarker | Toolkit Gen",
+    "category": "Crypto / Security",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/invisible_watermark_steno.json",
+    "isIsland": false,
+    "wordCount": 942,
+    "noindex": false,
+    "requiredApis": [
+      "filesystem"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "iphone_mobile_capability_report",
+    "name": "iPhone & Mobile Browser Capability Checker",
+    "title": "iPhone & Mobile Display Capability Checker | Toolkit Gen",
+    "category": "Display / Screen",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/iphone_mobile_capability_report.json",
+    "isIsland": false,
+    "wordCount": 1166,
+    "noindex": false,
+    "requiredApis": [
+      "bluetooth",
+      "webgpu",
+      "filesystem",
+      "webhid"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "iv_drip_rate_tapper",
+    "name": "IV Drip Rate Tapper / Calculator",
+    "title": "IV Drip Rate Tapper / Calculator | Toolkit Gen",
+    "category": "Wellness / Biofeedback",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/iv_drip_rate_tapper.json",
+    "isIsland": false,
+    "wordCount": 791,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "jwt_debugger_offline",
+    "name": "Token Format Viewer",
+    "title": "Token Format Viewer | Toolkit Gen",
+    "category": "Crypto / Security",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/jwt_debugger_offline.json",
+    "isIsland": false,
+    "wordCount": 1299,
+    "noindex": false,
+    "requiredApis": [
+      "clipboard"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "keyboard_chatter_detector",
+    "name": "Mechanical Keyboard Chatter Detector",
+    "title": "Mechanical Keyboard Chatter Detector | Toolkit Gen",
+    "category": "Gaming / Input",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/keyboard_chatter_detector.json",
+    "isIsland": false,
+    "wordCount": 1032,
+    "noindex": false,
+    "requiredApis": [
+      "audiocontext",
+      "clipboard"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "llm_vram_calculator",
+    "name": "Local LLM VRAM Calculator",
+    "title": "Local LLM VRAM & Quantization Calculator | Toolkit Gen",
+    "category": "Developer / Data",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/llm_vram_calculator.json",
+    "isIsland": false,
+    "wordCount": 682,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "logic_gate_simulator",
+    "name": "Logic Gate Simulator",
+    "title": "Logic Gate Simulator | Toolkit Gen",
+    "category": "Hardware / Diagnostics",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/logic_gate_simulator.json",
+    "isIsland": false,
+    "wordCount": 806,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "lut_previewer_webgl",
+    "name": "Online LUT Previewer",
+    "title": "Online LUT Previewer | Toolkit Gen",
+    "category": "Display / Screen",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/lut_previewer_webgl.json",
+    "isIsland": false,
+    "wordCount": 1369,
+    "noindex": false,
+    "requiredApis": [
+      "filesystem"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "magnetometer_metal_find",
+    "name": "Magnetic Compass Anomaly & Stud Locator",
+    "title": "Magnetic Compass Anomaly & Stud Locator | Toolkit Gen",
+    "category": "Camera / Sensor",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/magnetometer_metal_find.json",
+    "isIsland": false,
+    "wordCount": 1639,
+    "noindex": false,
+    "requiredApis": [
+      "devicemotion"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [
+        "meter-glow"
+      ],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "mandi_chest_lucky_picker",
+    "name": "Random Name Picker",
+    "title": "Random Name Picker & Fair Giveaway Wheel | Toolkit Gen",
+    "category": "Everyday / Fun",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/mandi_chest_lucky_picker.json",
+    "isIsland": false,
+    "wordCount": 2313,
+    "noindex": false,
+    "requiredApis": [
+      "vibration",
+      "clipboard",
+      "speechsynthesis"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "mic_latency_loopback",
+    "name": "Microphone Input Lag Test",
+    "title": "Microphone Latency Loopback Test | Toolkit Gen",
+    "category": "Audio / Sound",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/mic_latency_loopback.json",
+    "isIsland": false,
+    "wordCount": 1698,
+    "noindex": false,
+    "requiredApis": [
+      "camera",
+      "microphone",
+      "audiocontext"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [
+        "tutorial-tooltip",
+        "tut-title",
+        "tut-text",
+        "tut-step"
+      ],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "mic_spectrum_analyzer",
+    "name": "Microphone Frequency Analyzer",
+    "title": "Microphone Frequency Analyzer | Toolkit Gen",
+    "category": "Audio / Sound",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/mic_spectrum_analyzer.json",
+    "isIsland": false,
+    "wordCount": 1423,
+    "noindex": false,
+    "requiredApis": [
+      "camera",
+      "microphone",
+      "audiocontext"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "monitor_dead_zone_ruler",
+    "name": "The Screen Ruler",
+    "title": "The Screen Ruler | Toolkit Gen",
+    "category": "Display / Screen",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/monitor_dead_zone_ruler.json",
+    "isIsland": false,
+    "wordCount": 1040,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "mouse_dpi_deviation_analyzer",
+    "name": "Mouse True DPI & CPI Deviation Benchmark",
+    "title": "Mouse True DPI & CPI Deviation Benchmark | Toolkit Gen",
+    "category": "Gaming / Input",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/mouse_dpi_deviation_analyzer.json",
+    "isIsland": false,
+    "wordCount": 830,
+    "noindex": false,
+    "requiredApis": [
+      "audiocontext",
+      "clipboard"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "mouse_touch_tester",
+    "name": "Mouse and Touchscreen Tester",
+    "title": "Mouse and Touchscreen Tester | Toolkit Gen",
+    "category": "Input / Peripherals",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/mouse_touch_tester.json",
+    "isIsland": false,
+    "wordCount": 738,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "nfc_data_ghost_eraser",
+    "name": "NDEF Tag Content Overwriter & Sanitizer",
+    "title": "NFC Tag NDEF Eraser & Sanitizer (Android) | Toolkit Gen",
+    "category": "Crypto / Security",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/nfc_data_ghost_eraser.json",
+    "isIsland": false,
+    "wordCount": 1970,
+    "noindex": false,
+    "requiredApis": [
+      "nfc"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "nkey_rollover_tester",
+    "name": "Keyboard Ghosting Test",
+    "title": "Keyboard Ghosting Test | Toolkit Gen",
+    "category": "Gaming / Input",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/nkey_rollover_tester.json",
+    "isIsland": false,
+    "wordCount": 1098,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "noise_dosimeter_test",
+    "name": "Noise Level Meter (Decibels)",
+    "title": "Noise Level Meter (Decibels) | Toolkit Gen",
+    "category": "Audio / Sound",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/noise_dosimeter_test.json",
+    "isIsland": false,
+    "wordCount": 1315,
+    "noindex": false,
+    "requiredApis": [
+      "camera",
+      "microphone",
+      "audiocontext"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "passkey_webauthn_inspector",
+    "name": "Passkey & WebAuthn Authenticator Debugger",
+    "title": "Passkey & WebAuthn Authenticator Debugger | Toolkit Gen",
+    "category": "Crypto / Security",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/passkey_webauthn_inspector.json",
+    "isIsland": false,
+    "wordCount": 455,
+    "noindex": false,
+    "requiredApis": [
+      "clipboard",
+      "webauthn"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "password_strength_visual_analyzer",
+    "name": "Password Strength Visual Analyzer",
+    "title": "Password Strength Visual Analyzer | Toolkit Gen",
+    "category": "Crypto / Security",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/password_strength_visual_analyzer.json",
+    "isIsland": false,
+    "wordCount": 1571,
+    "noindex": false,
+    "requiredApis": [
+      "clipboard"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "printer_test_sheet",
+    "name": "Printer Test Page Generator",
+    "title": "Printer Test Page Generator | Toolkit Gen",
+    "category": "Productivity / Utility",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/printer_test_sheet.json",
+    "isIsland": false,
+    "wordCount": 1030,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "resistor_camera_id",
+    "name": "Resistor Color Code Scanner",
+    "title": "Resistor Color Code Scanner | Toolkit Gen",
+    "category": "Camera / Sensor",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/resistor_camera_id.json",
+    "isIsland": false,
+    "wordCount": 684,
+    "noindex": false,
+    "requiredApis": [
+      "camera"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "screen_gpu_capability_report",
+    "name": "Screen and GPU Capability Report",
+    "title": "Screen and GPU Capability Report | Toolkit Gen",
+    "category": "Display / Graphics",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/screen_gpu_capability_report.json",
+    "isIsland": false,
+    "wordCount": 726,
+    "noindex": false,
+    "requiredApis": [
+      "webgl",
+      "clipboard"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "screen_pixel_ruler",
+    "name": "On-Screen Ruler",
+    "title": "On-Screen Ruler | Toolkit Gen",
+    "category": "Display / Screen",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/screen_pixel_ruler.json",
+    "isIsland": false,
+    "wordCount": 937,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "slowmo_latency_meter",
+    "name": "Slow-Motion Video Input Lag Meter",
+    "title": "Slow-Motion Video Input Lag Meter (120fps / 240fps) | Toolkit Gen",
+    "category": "Games & Interactive",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/slowmo_latency_meter.json",
+    "isIsland": false,
+    "wordCount": 658,
+    "noindex": false,
+    "requiredApis": [
+      "clipboard",
+      "filesystem"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "sqlite_wasm_explorer",
+    "name": "SQLite WASM Explorer & In-Browser SQL Sandbox",
+    "title": "SQLite WASM Explorer & In-Browser SQL Sandbox | Toolkit Gen",
+    "category": "Developer / Data",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/sqlite_wasm_explorer.json",
+    "isIsland": false,
+    "wordCount": 1004,
+    "noindex": false,
+    "requiredApis": [
+      "filesystem"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "ssd_speed_benchmark",
+    "name": "SSD & Storage Speed Benchmark",
+    "title": "SSD & Storage Speed Benchmark | Toolkit Gen",
+    "category": "Hardware / Diagnostics",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/ssd_speed_benchmark.json",
+    "isIsland": false,
+    "wordCount": 1376,
+    "noindex": false,
+    "requiredApis": [
+      "clipboard"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "stereo_left_right_test",
+    "name": "Left/Right Stereo Speaker Test",
+    "title": "Left/Right Stereo Speaker Test | Toolkit Gen",
+    "category": "Audio / Sound",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/stereo_left_right_test.json",
+    "isIsland": false,
+    "wordCount": 1242,
+    "noindex": false,
+    "requiredApis": [
+      "audiocontext"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "stereo_phase_test",
+    "name": "Speaker Phase & Polarity Test",
+    "title": "Speaker Phase & Polarity Test | Toolkit Gen",
+    "category": "Audio / Sound",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/stereo_phase_test.json",
+    "isIsland": false,
+    "wordCount": 1162,
+    "noindex": false,
+    "requiredApis": [
+      "audiocontext"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [
+        "meter-bar",
+        "meter-labels"
+      ],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "stroboscope_tachometer",
+    "name": "Online Stroboscope",
+    "title": "Online Stroboscope | Toolkit Gen",
+    "category": "Camera / Sensor",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/stroboscope_tachometer.json",
+    "isIsland": false,
+    "wordCount": 1373,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "text_token_reducer",
+    "name": "AI Prompt Token Optimizer & Compressor",
+    "title": "AI Prompt Token Optimizer & Compressor | Toolkit Gen",
+    "category": "Developer / Data",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/text_token_reducer.json",
+    "isIsland": false,
+    "wordCount": 489,
+    "noindex": false,
+    "requiredApis": [
+      "clipboard"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "tv_game_mode_input_lag_tester",
+    "name": "TV Game Mode & Input Lag Tester",
+    "title": "TV Game Mode and Input Lag Tester | Toolkit Gen",
+    "category": "Games & Interactive",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/tv_game_mode_input_lag_tester.json",
+    "isIsland": false,
+    "wordCount": 641,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "tv_gaming_capability_checker",
+    "name": "TV & Gaming Display Capability Checker",
+    "title": "TV & Gaming Display Checker (120Hz, VRR, HDR) | Toolkit Gen",
+    "category": "Games & Interactive",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/tv_gaming_capability_checker.json",
+    "isIsland": false,
+    "wordCount": 865,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "usb_c_pd_negotiator_sniffer",
+    "name": "USB-C Power Delivery Sniffer & Protocol Simulator",
+    "title": "USB-C Power Delivery Sniffer & Protocol Simulator | Toolkit Gen",
+    "category": "Hardware / Diagnostics",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/usb_c_pd_negotiator_sniffer.json",
+    "isIsland": false,
+    "wordCount": 1496,
+    "noindex": false,
+    "requiredApis": [
+      "webserial"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "vibration_motor_test",
+    "name": "Phone Vibration Motor Hardware Test",
+    "title": "Phone Vibration Motor Test (Continuous & Pulse)",
+    "category": "Gaming / Input",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/vibration_motor_test.json",
+    "isIsland": false,
+    "wordCount": 859,
+    "noindex": false,
+    "requiredApis": [
+      "vibration"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "voice_controlled_platformer",
+    "name": "Scream to Jump",
+    "title": "Scream to Jump | Toolkit Gen",
+    "category": "Gaming / Input",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/voice_controlled_platformer.json",
+    "isIsland": false,
+    "wordCount": 898,
+    "noindex": false,
+    "requiredApis": [
+      "camera",
+      "microphone",
+      "audiocontext"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "voice_pitch_monitor",
+    "name": "Voice Pitch Analyzer",
+    "title": "Voice Pitch Analyzer | Toolkit Gen",
+    "category": "Audio / Sound",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/voice_pitch_monitor.json",
+    "isIsland": false,
+    "wordCount": 835,
+    "noindex": false,
+    "requiredApis": [
+      "camera",
+      "microphone",
+      "audiocontext"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "web_audio_room_eq_analyzer",
+    "name": "Room Acoustic Mode & Speaker Placement Calculator",
+    "title": "Room Acoustic Mode & Speaker Placement Calc | Toolkit Gen",
+    "category": "Audio / Sound",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/web_audio_room_eq_analyzer.json",
+    "isIsland": false,
+    "wordCount": 518,
+    "noindex": false,
+    "requiredApis": [
+      "audiocontext"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "web_bluetooth_scan",
+    "name": "Bluetooth LE Device Scanner & GATT Explorer",
+    "title": "Bluetooth LE Device Scanner & GATT Explorer | Toolkit Gen",
+    "category": "Hardware / Diagnostics",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/web_bluetooth_scan.json",
+    "isIsland": false,
+    "wordCount": 1205,
+    "noindex": false,
+    "requiredApis": [
+      "bluetooth"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [
+        "radar-sweep"
+      ],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "web_serial_terminal",
+    "name": "Web Serial Terminal",
+    "title": "Web Serial Terminal | Toolkit Gen",
+    "category": "Hardware / Diagnostics",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/web_serial_terminal.json",
+    "isIsland": false,
+    "wordCount": 1450,
+    "noindex": false,
+    "requiredApis": [
+      "webserial"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [
+        "tour-overlay"
+      ],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "webcam_hardware_fps_test",
+    "name": "Webcam True FPS & Sensor Benchmark",
+    "title": "Webcam True FPS & Sensor Benchmark | Toolkit Gen",
+    "category": "Camera / Sensor",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/webcam_hardware_fps_test.json",
+    "isIsland": false,
+    "wordCount": 892,
+    "noindex": false,
+    "requiredApis": [
+      "camera",
+      "clipboard"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "webgpu_compute_flops_benchmark",
+    "name": "WebGPU Compute & TFLOPs Benchmark",
+    "title": "WebGPU Compute & TFLOPs Benchmark | Toolkit Gen",
+    "category": "Hardware / Diagnostics",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/webgpu_compute_flops_benchmark.json",
+    "isIsland": false,
+    "wordCount": 710,
+    "noindex": false,
+    "requiredApis": [
+      "webgpu",
+      "clipboard"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "webhid_gamepad_diagnostics",
+    "name": "Gamepad Drift & Input Diagnostic Suite",
+    "title": "Gamepad Drift & WebHID Diagnostic Suite | Toolkit Gen",
+    "category": "Games & Interactive",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/webhid_gamepad_diagnostics.json",
+    "isIsland": false,
+    "wordCount": 660,
+    "noindex": false,
+    "requiredApis": [
+      "gamepad",
+      "clipboard",
+      "webhid"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "wifi_dead_zone_logger",
+    "name": "Manual AR Wi-Fi Heatmap Planner & Signal Drop Estimator",
+    "title": "Wi-Fi Heatmap Planner & Signal Drop Estimator | Toolkit Gen",
+    "category": "System / Network",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/wifi_dead_zone_logger.json",
+    "isIsland": false,
+    "wordCount": 1289,
+    "noindex": false,
+    "requiredApis": [
+      "camera"
+    ],
+    "needsNetwork": true,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": true,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "wifi_speed_stability",
+    "name": "Internet Stability Test",
+    "title": "Internet Stability Test | Toolkit Gen",
+    "category": "System / Network",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/wifi_speed_stability.json",
+    "isIsland": false,
+    "wordCount": 1342,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": true,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "wrist_watch_visualizer",
+    "name": "Watch & Bracelet Sizer",
+    "title": "Watch & Bracelet Sizer | Toolkit Gen",
+    "category": "Everyday / Fun",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/wrist_watch_visualizer.json",
+    "isIsland": false,
+    "wordCount": 884,
+    "noindex": false,
+    "requiredApis": [],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "x509_certificate_decoder",
+    "name": "X.509 Certificate Decoder & Validator",
+    "title": "X.509 Certificate Decoder & SSL/TLS Validator | Toolkit Gen",
+    "category": "Developer / Security",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/x509_certificate_decoder.json",
+    "isIsland": false,
+    "wordCount": 717,
+    "noindex": false,
+    "requiredApis": [
+      "clipboard",
+      "filesystem"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  },
+  {
+    "slug": "zfs_raid_calculator",
+    "name": "ZFS RAID Capacity Calculator",
+    "title": "ZFS RAID Capacity Calculator | Toolkit Gen",
+    "category": "Hardware / Storage",
+    "inCanonical13": true,
+    "tier": "C",
+    "version": 1,
+    "filePath": "src/content/tools/zfs_raid_calculator.json",
+    "isIsland": false,
+    "wordCount": 898,
+    "noindex": false,
+    "requiredApis": [
+      "clipboard"
+    ],
+    "needsNetwork": false,
+    "externalScripts": [],
+    "staticAudit": {
+      "missingIds": [],
+      "unguardedMissingIds": [],
+      "missingHandlerFns": [],
+      "suspectCustomCss": [],
+      "hasAlertPrompt": false,
+      "policyFlagCount": 0
+    }
+  }
+]

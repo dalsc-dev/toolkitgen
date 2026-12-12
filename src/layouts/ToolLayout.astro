@@ -4,8 +4,8 @@ import Breadcrumbs from '@components/Breadcrumbs.astro';
 import AdSlot from '@components/AdSlot.astro';
 import ToolCTA from '@components/ToolCTA.astro';
 import Callout from '@components/Callout.astro';
-import SupportCallout from '@components/SupportCallout.astro';
-import { isSupportCalloutAllowed } from '../config/support';
+import SupportBox from '@components/SupportBox.astro';
+import { isPostResultSupportAllowed } from '../config/support';
 import { generateJsonLd } from '@lib/schema';
 
 interface FAQItem {
@@ -51,6 +51,7 @@ interface Props {
   author?: string;
   contentWordCount?: number;
   hasMath?: boolean;
+  noindex?: boolean;
 }
 
 const {
@@ -74,6 +75,7 @@ const {
   author = 'ToolkitGen Engineering Team',
   contentWordCount = 500,
   hasMath = false,
+  noindex = false,
 } = Astro.props;
 
 // Clean tool name without suffix
@@ -143,17 +145,13 @@ const jsonLd = generateJsonLd({
 });
 
 const EXCLUDED_AD_TOOL_IDS = new Set([
-  'stroboscope_tachometer',
   'seizure_flash_check',
-  'flicker_fusion_threshold',
-  'oled_burn_in_fixer',
-  'oled_burnin_protector',
-  'monitor_refresh_tester',
-  'pwm_flicker_eye_health_scanner',
   'cpr_metronome_bpm',
   'iv_drip_rate_tapper',
 ]);
-// Phase 5 AdSense layout rules: 0 ads under 300 real content words; max 1 ad on thin pages (300-499 words); max 3 ads on full content pages
+// Phase 5B AdSense layout rules:
+// - 0 AdSense script / 0 page views on excluded safety tools or thin pages (< 300 real content words)
+// - 1 slot on 300-499 word pages; 3 slots on >= 500 word pages (below tool+answer, mid-content, before FAQ)
 const allowManualAds = !EXCLUDED_AD_TOOL_IDS.has(id) && contentWordCount >= 300;
 const allowFullAdDensity = allowManualAds && contentWordCount >= 500;
 
@@ -172,6 +170,8 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
   dateModified={dateModified}
   keywords={tags}
   jsonLd={jsonLd}
+  noindex={noindex}
+  disableAds={!allowManualAds || noindex}
   hasMath={hasMath}
 >
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
@@ -336,6 +336,12 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
           </Callout>
         )}
 
+        {id === 'seizure_flash_check' && (
+          <Callout variant="warning" title="Photosensitivity Warning — Read Before Starting">
+            This tool analyzes flashing video and animation frames for photosensitive seizure risk (3–60 Hz luminance and red-flash transitions). If you or someone nearby has photosensitive epilepsy or a history of visually triggered seizures, do not look directly at unscreened flashing media; use the file analysis mode with video preview paused or ask someone else to run the check. Informational screening only — not a medical device or clinical diagnosis.
+          </Callout>
+        )}
+
         {isMedicalHealthTool && (
           <Callout variant="warning" title="Medical &amp; Health Disclaimer">
             Informational and educational use only — not a medical diagnosis, emergency instruction, or substitute for professional care. Consult a qualified healthcare professional.
@@ -377,11 +383,10 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
           <slot name="tool-ui" />
         </section>
 
-        <!-- Post-Stage Voluntary Support & Ad-Blocker Friendly Strip (Excludes medical & emergency tools) -->
-        <SupportCallout toolId={id} toolName={cleanName} canonicalUrl={canonicalUrl} />
-
-        <!-- High-Viewability Post-Tool Display Unit (Strictly below interactive stage, separated from controls; full content pages only) -->
-        {allowFullAdDensity && <AdSlot slotId="toolMidBanner" />}
+        <!-- Post-Result Voluntary Support Card (Tier A/B only; separated from Slot 1 ad by Quick Summary + Specs block) -->
+        {isPostResultSupportAllowed(id) && (
+          <SupportBox variant="card" placement="post-result" />
+        )}
 
         <!-- f. "Read How to Use & Info" expandable article -->
         <section id="tool-documentation-section" class="bg-white rounded-3xl p-4 sm:p-10 border border-slate-200/80 shadow-sm space-y-8 min-w-0 max-w-full overflow-hidden">
@@ -451,6 +456,13 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
             )}
           </div>
 
+          <!-- Slot 1 (Phase 5B): Strictly below tool stage AND Quick Answer/Specs block (never adjacent to buttons, camera, sliders, or test stage) -->
+          {allowFullAdDensity && (
+            <div class="pt-4 border-t border-slate-100">
+              <AdSlot slotId="toolMidBanner" />
+            </div>
+          )}
+
           <!-- How to Use Steps -->
           {howTo && howTo.length > 0 && (
             <div class="space-y-4">
@@ -465,13 +477,13 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
             </div>
           )}
 
+          <!-- Slot 2 (Phase 5B): Mid-content editorial native unit (between How-To steps and full technical reference) -->
+          {allowManualAds && <AdSlot slotId="inArticle1" />}
+
           <!-- Full Article Markdown Documentation Slot -->
           <article class="prose max-w-none prose-slate pt-4 border-t border-slate-100">
             <slot name="article" />
           </article>
-
-          <!-- In-Article Editorial Unit (Google AdSense in-article native unit: 2437137864) -->
-          {allowManualAds && <AdSlot slotId="inArticle1" />}
 
           <!-- Unified Contained Tool CTA -->
           <ToolCTA
@@ -520,8 +532,7 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
           </section>
         )}
 
-        <!-- Desktop Sticky Sidebar Display Unit (Max 3 units per page; high viewability without touching tool stage) -->
-        {allowFullAdDensity && <AdSlot slotId="sidebarBanner" className="hidden lg:block !my-0" />}
+        <!-- Sidebar kept strictly ad-free so no ad ever sits adjacent to interactive tool controls, cameras, or sliders -->
       </aside>
     </div>
 
@@ -593,6 +604,9 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
       </section>
     )}
 
+    <!-- Slot 3 (Phase 5B): High-viewability unit directly before the FAQ section -->
+    {allowFullAdDensity && <AdSlot slotId="toolBottomBanner" />}
+
     <!-- i. FAQ: 4 to 6 tool-specific questions written from tool behavior -->
     {faq && faq.length > 0 && (
       <section id="tool-faq" class="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200/80 shadow-sm space-y-6">
@@ -613,6 +627,11 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
           ))}
         </div>
       </section>
+    )}
+
+    <!-- Post-FAQ Voluntary Support Card (300+ word pages; separated from Slot 3 ad by the FAQ block) -->
+    {contentWordCount >= 300 && (
+      <SupportBox variant="card" placement="post-faq" />
     )}
 
     <!-- Unified Utility & Feedback Panel (Consolidated Feedback, Sharing & Contact) -->
@@ -722,16 +741,6 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
           <span>Have a feature idea or spotted an issue in <strong>{cleanName}</strong>?</span>
         </div>
         <div class="flex items-center gap-2 self-start sm:self-auto flex-wrap">
-          {isSupportCalloutAllowed(id) && (
-            <a
-              href="/support"
-              class="inline-flex items-center gap-1.5 font-bold text-slate-700 hover:text-[#EE6C4D] bg-white border border-slate-200 hover:border-[#EE6C4D] px-3.5 py-1.5 rounded-lg transition-colors shadow-2xs"
-              title="Voluntary platform support"
-            >
-              <svg class="w-3.5 h-3.5 text-rose-500" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
-              <span>Support / Donate</span>
-            </a>
-          )}
           <a
             href={`mailto:toolkitgen@gmail.com?subject=Toolkit%20Gen%20Feedback:%20${encodedTitle}`}
             class="inline-flex items-center gap-1.5 font-bold text-slate-700 hover:text-[#EE6C4D] bg-white border border-slate-200 hover:border-[#EE6C4D] px-3.5 py-1.5 rounded-lg transition-colors shadow-2xs"
@@ -742,9 +751,6 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
         </div>
       </div>
     </div>
-
-    <!-- Optional bottom manual multiplex ad unit (never above the tool) -->
-    {allowManualAds && <AdSlot slotId="toolBottomBanner" />}
   </div>
 
   <script is:inline define:vars={{ toolId: id, canonicalUrl }}>

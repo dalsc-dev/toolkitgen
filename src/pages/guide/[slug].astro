@@ -4,7 +4,7 @@ import BaseLayout from '@layouts/BaseLayout.astro';
 import Breadcrumbs from '@components/Breadcrumbs.astro';
 import Callout from '@components/Callout.astro';
 import AdSlot from '@components/AdSlot.astro';
-import SupportCallout from '@components/SupportCallout.astro';
+import SupportBox from '@components/SupportBox.astro';
 import { generateJsonLd } from '@lib/schema';
 import { processMath } from '@lib/math';
 import { getCanonicalCategoryBySlug } from '@lib/taxonomy';
@@ -77,6 +77,17 @@ const jsonLd = generateJsonLd({
 const encodedTitle = encodeURIComponent(title);
 const encodedUrl = encodeURIComponent(canonicalUrl);
 const markdownCitation = `[${title} — Toolkit Gen](${canonicalUrl})`;
+const guidePlainText = [
+  quickAnswer || '',
+  processedArticleHtml || '',
+  ...(faq || []).map((item) => `${item.q || ''} ${item.a || ''}`),
+]
+  .join(' ')
+  .replace(/<[^>]+>/g, ' ')
+  .replace(/\s+/g, ' ')
+  .trim();
+const guideWordCount = guidePlainText ? guidePlainText.split(' ').length : 0;
+const allowGuideAds = guideWordCount >= 300;
 ---
 
 <BaseLayout
@@ -87,6 +98,7 @@ const markdownCitation = `[${title} — Toolkit Gen](${canonicalUrl})`;
   datePublished={datePublished}
   dateModified={dateModified}
   jsonLd={jsonLd}
+  disableAds={!allowGuideAds}
   hasMath={hasMath}
 >
   <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10 py-6">
@@ -159,16 +171,16 @@ const markdownCitation = `[${title} — Toolkit Gen](${canonicalUrl})`;
       </section>
     )}
 
+    <!-- Slot 1 (Phase 5B): Below Answer Block & Related Diagnostics, before Longform Article -->
+    {allowGuideAds && <AdSlot slotId="inArticle1" />}
+
     <!-- Longform Article Body -->
     <article class="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200/80 shadow-sm prose max-w-none prose-slate">
       <div set:html={processedArticleHtml} />
     </article>
 
-    <!-- Policy-Compliant In-Article Ad Placement -->
-    <AdSlot slotId="inArticle1" />
-
-    <!-- Voluntary Reader Support & Ad-Blocker Friendly Strip -->
-    <SupportCallout toolId={`guide_${slug}`} toolName={title} canonicalUrl={canonicalUrl} />
+    <!-- Slot 2 (Phase 5B): High-viewability unit directly before FAQ -->
+    {allowGuideAds && <AdSlot slotId="inArticle2" />}
 
     <!-- Frequently Asked Questions -->
     {faq && faq.length > 0 && (
@@ -192,8 +204,8 @@ const markdownCitation = `[${title} — Toolkit Gen](${canonicalUrl})`;
       </section>
     )}
 
-    <!-- Secondary In-Article Native Unit -->
-    <AdSlot slotId="inArticle2" />
+    <!-- Post-FAQ Voluntary Support Card (separated from Slot 2 ad by the FAQ block) -->
+    <SupportBox variant="card" placement="post-faq" />
 
     <!-- Share & Cite Guide Bar (Backlink & Reach Growth) -->
     <section class="bg-slate-50 border border-slate-200/80 rounded-3xl p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
@@ -244,9 +256,6 @@ const markdownCitation = `[${title} — Toolkit Gen](${canonicalUrl})`;
         </a>
       </div>
     </section>
-
-    <!-- Bottom Multiplex / Banner Ad Placement -->
-    <AdSlot slotId="toolBottomBanner" />
 
     <!-- Return to Category Hub Footer -->
     <div class="bg-slate-900 text-white rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-4">

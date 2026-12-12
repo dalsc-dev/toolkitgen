@@ -68,16 +68,16 @@
       "name": "Universal 'AirDrop' (P2P WebRTC)"
     },
     {
-      "id": "browser_history_analyzer",
-      "name": "Productivity Time Analyzer"
-    },
-    {
       "id": "wifi_speed_stability",
       "name": "Internet Stability Test"
     },
     {
       "id": "docker_compose_linter",
       "name": "Docker Compose Validator"
+    },
+    {
+      "id": "text_token_reducer",
+      "name": "AI Prompt Token Optimizer & Compressor"
     }
   ],
   "adSlots": {

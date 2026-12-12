@@ -70,16 +70,16 @@
       "name": "AI Prompt Token Optimizer & Compressor"
     },
     {
-      "id": "advanced_search_operator_builder",
-      "name": "Search Query Formatter"
-    },
-    {
       "id": "ai_api_cost_comparator",
       "name": "AI LLM API Cost & Prompt Caching Calculator"
     },
     {
       "id": "duckdb_wasm_analytics",
       "name": "DuckDB-WASM Parquet & CSV SQL Explorer"
+    },
+    {
+      "id": "har_sanitizer_viewer",
+      "name": "HAR File Sanitizer and Filter"
     }
   ],
   "adSlots": {

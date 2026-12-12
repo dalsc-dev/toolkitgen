@@ -1,100 +1,113 @@
 /**
  * Voluntary Support Configuration
- * Stores outbound PayPal payment link and voluntary non-charity disclosures.
- * Zero external scripts or tracking SDKs are loaded.
+ * Single source of truth for Buy Me a Coffee (primary) and optional PayPal fallback.
+ * Zero external payment SDKs, widgets, or scripts are loaded.
  */
 
+export const BUYMEACOFFEE_URL = 'https://buymeacoffee.com/dalsc';
 export const PAYPAL_BASE_HANDLE = 'dalscx';
 export const PAYPAL_SUPPORT_URL = 'https://paypal.me/dalscx';
 
+/** Single boolean flag controlling visibility of the secondary PayPal fallback link. */
+export const SHOW_PAYPAL_FALLBACK = true;
+
+export const SUPPORT_COPY =
+  'Free to use. If it helped, you can support it with a coffee.';
+
 /**
- * Generate a direct PayPal.me link with preset amount and currency code.
- * Example formats:
- * - https://www.paypal.com/paypalme/dalscx/25USD
- * - https://www.paypal.com/paypalme/dalscx/25INR
+ * Tier A & B tool slugs eligible for the post-result <SupportBox /> card.
+ * Acute emergency / seizure tools are excluded from the post-result slot and
+ * receive only the post-FAQ / footer support link.
  */
-export function getPayPalSupportUrl(amount?: number | string, currency: string = 'USD'): string {
-  if (!amount) return PAYPAL_SUPPORT_URL;
-  const cleanAmount = String(amount).replace(/[^0-9.]/g, '');
-  if (!cleanAmount) return PAYPAL_SUPPORT_URL;
-  const cleanCurrency = String(currency || 'USD').toUpperCase().replace(/[^A-Z]/g, '');
-  return `https://www.paypal.com/paypalme/${PAYPAL_BASE_HANDLE}/${cleanAmount}${cleanCurrency}`;
-}
+export const TIER_AB_TOOL_IDS = new Set([
+  // Tier A
+  'pupillary_distance_cam',
+  'visual_acuity_snellen',
+  'astigmatism_fan_chart',
+  'oled_burnin_protector',
+  'flicker_fusion_threshold',
+  'ble_rssi_meter',
+  'haptic_rhythm_designer',
+  'gamepad_snapback_diagnostic',
+  'dark_pattern_simulator',
+  'spatial_audio_seal_tester',
+  'hrtf_spatial_audio_profiler',
+  'touchpad_gesture_heatmap',
+  'life_stats_dashboard',
+  'mandi_chest_lucky_picker',
+  'oled_burn_in_fixer',
+  'sensor_dust_visualizer',
+  'gpu_thermal_throttling_test',
+  'focal_length_sim',
+  'mic_latency_loopback',
+  'invisible_watermark_steno',
+  'wrist_watch_visualizer',
+  'nfc_data_ghost_eraser',
+  'webcam_heart_rate_ppg',
+  // Tier B
+  'monitor_refresh_tester',
+  'lufs_loudness_meter',
+  'audio_latency_loopback',
+  'offline_qr_airgap',
+  'pwm_flicker_eye_health_scanner',
+  'display_color_gamut_visualizer',
+  'lut_previewer_webgl',
+  'monitor_backlight_bleed',
+  'webgpu_vram_thermal_check',
+  'keyboard_latency_test',
+  'monitor_gamma_calibrator',
+  'google_takeout_visualizer',
+  'usb_c_pd_negotiator_sniffer',
+  'ig_follower_insights',
+  'hearing_age_test',
+  'mouse_polling_rate_hz',
+  'wifi_speed_stability',
+  'battery_discharge_monitor',
+  'device_motion_logger',
+  'amsler_grid_macular',
+  'color_blindness_sim',
+  'contrast_sensitivity_function',
+  'duochrome_vision_balance',
+  'eye_dominance_test',
+  'near_vision_jaeger_chart',
+  'ppi_viewing_distance_calc',
+  'hearing_audiogram_test',
+  'tinnitus_frequency_matcher',
+  'stroboscope_tachometer',
+  'dead_pixel_check',
+  'dead_pixel_strobe',
+  'magnetometer_metal_find',
+  'sqlite_wasm_explorer',
+  'docker_compose_linter',
+  'airdrop_web_universal',
+  'aes_gcm_vault_local',
+  'exif_scrubber_local',
+]);
+
+/** Acute emergency or seizure tools excluded from post-result support prompts. */
+export const EXCLUDED_POST_RESULT_TOOL_IDS = new Set([
+  'cpr_metronome_bpm',
+  'iv_drip_rate_tapper',
+  'seizure_flash_check',
+]);
 
 export const SUPPORT_CONFIG = {
+  buyMeACoffeeUrl: BUYMEACOFFEE_URL,
   paypalUrl: PAYPAL_SUPPORT_URL,
-  buttonText: 'Support via PayPal',
-  heading: 'Support Toolkit Gen',
-  subheading: 'Voluntary contributions to keep client-side web tools and diagnostics fast, free, and accessible for everyone.',
-  tiers: [
-    {
-      amount: '$3',
-      amountNumber: 3,
-      currency: 'USD',
-      url: getPayPalSupportUrl(3, 'USD'),
-      name: 'Coffee Contribution',
-      description: 'Covers edge worker invocations and static asset delivery for hundreds of visitors.',
-    },
-    {
-      amount: '$10',
-      amountNumber: 10,
-      currency: 'USD',
-      url: getPayPalSupportUrl(10, 'USD'),
-      name: 'Serverless Hosting Tier',
-      description: 'Helps cover annual domain registrations, SSL renewals, and edge routing.',
-    },
-    {
-      amount: '$25',
-      amountNumber: 25,
-      currency: 'USD',
-      url: getPayPalSupportUrl(25, 'USD'),
-      name: 'Testing & Calibration',
-      description: 'Supports testing hardware (gamepads, displays, sensors) for accurate browser calibrations.',
-    },
-    {
-      amount: '₹250',
-      amountNumber: 250,
-      currency: 'INR',
-      url: getPayPalSupportUrl(250, 'INR'),
-      name: 'Community Fuel (INR)',
-      description: 'Supports high-availability DNS, CDN caching, and continuous regression testing.',
-    },
-    {
-      amount: '₹500',
-      amountNumber: 500,
-      currency: 'INR',
-      url: getPayPalSupportUrl(500, 'INR'),
-      name: 'Infrastructure Booster (INR)',
-      description: 'Helps cover automated performance audits and multi-browser device lab runs.',
-    },
-  ],
-  disclaimers: [
-    'Voluntary Support: Contributions are purely voluntary support for development and hosting.',
-    'Not a Charity: Toolkit Gen is an independent technology project and not a registered 501(c)(3) or charitable organization.',
-    'Not Tax-Deductible: Contributions are not tax-deductible as charitable donations under any tax jurisdiction.',
-    'No Perks or Paywalls: No premium features, accounts, badges, or paywalls are unlocked. All tools remain completely free for all users.',
-    'Payment Processing: All payments are handled securely on PayPal\'s hosted site. Toolkit Gen never collects, receives, or stores credit card or bank details.',
-  ],
-  // Designated emergency, CPR, and health screening tools that must NEVER show the support prompt
-  excludedToolIds: [
-    'cpr_metronome_bpm',
-    'iv_drip_rate_tapper',
-    'seizure_flash_check',
-    'amsler_grid_macular',
-    'visual_acuity_snellen',
-    'contrast_sensitivity_function',
-    'color_blindness_sim',
-    'hearing_frequency_range',
-    'tinnitus_frequency_matcher',
-    'webcam_heart_rate_ppg',
-    'pupillary_distance_cam',
-    'pupillary_light_reflex',
-    'blood_pressure_tracker',
-    'sleep_apnea_breathing_analyzer',
-  ],
+  showPayPalFallback: SHOW_PAYPAL_FALLBACK,
+  primaryLabel: 'Buy me a coffee',
+  secondaryLabel: 'or support via PayPal',
+  copy: SUPPORT_COPY,
+  excludedToolIds: Array.from(EXCLUDED_POST_RESULT_TOOL_IDS),
 };
+
+export function isPostResultSupportAllowed(toolId: string): boolean {
+  if (!toolId) return false;
+  if (EXCLUDED_POST_RESULT_TOOL_IDS.has(toolId)) return false;
+  return TIER_AB_TOOL_IDS.has(toolId);
+}
 
 export function isSupportCalloutAllowed(toolId: string): boolean {
   if (!toolId) return false;
-  return !SUPPORT_CONFIG.excludedToolIds.includes(toolId);
+  return !EXCLUDED_POST_RESULT_TOOL_IDS.has(toolId);
 }

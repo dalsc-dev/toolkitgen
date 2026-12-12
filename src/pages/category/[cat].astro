@@ -3,7 +3,6 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import BaseLayout from '@layouts/BaseLayout.astro';
 import ToolCard from '@components/ToolCard.astro';
 import Breadcrumbs from '@components/Breadcrumbs.astro';
-import AdSlot from '@components/AdSlot.astro';
 import { generateJsonLd } from '@lib/schema';
 
 export async function getStaticPaths() {
@@ -82,6 +81,7 @@ const jsonLd = generateJsonLd({
   description={`Browse ${tools.length} free online utilities, calculators, and troubleshooting guides in ${categoryName}. Calculations run locally in your browser.`}
   canonical={canonicalUrl}
   jsonLd={jsonLd}
+  disableAds={true}
 >
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10 py-6">
     <Breadcrumbs items={[
@@ -170,9 +170,6 @@ const jsonLd = generateJsonLd({
       </div>
     </section>
 
-    <!-- In-Article Editorial Unit -->
-    <AdSlot slotId="inArticle2" />
-
     <!-- Category AEO FAQ Block -->
     <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/80 shadow-xs space-y-5">
       <h2 class="text-xl font-black text-slate-900 tracking-tight">
@@ -194,8 +191,5 @@ const jsonLd = generateJsonLd({
         ))}
       </div>
     </section>
-
-    <!-- Bottom Multiplex Unit -->
-    <AdSlot slotId="bottomMultiplex" />
   </div>
 </BaseLayout>

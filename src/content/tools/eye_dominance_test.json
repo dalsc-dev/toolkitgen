@@ -1,0 +1,108 @@
+{
+  "id": "eye_dominance_test",
+  "name": "Eye Dominance Test (Miles & Porta)",
+  "title": "Eye Dominance Test (Miles & Porta)",
+  "description": "Find your dominant eye in 60 seconds using interactive Miles triangle and Porta pointing targets for photography, archery, and vision checks.",
+  "category": "Vision / Optometry",
+  "tags": [
+    "eye dominance test",
+    "dominant eye test online",
+    "miles test",
+    "porta test",
+    "ocular dominance",
+    "cross dominance",
+    "monovision screening"
+  ],
+  "featured": true,
+  "noindex": false,
+  "version": 2,
+  "datePublished": "2026-12-11T00:00:00Z",
+  "dateModified": "2026-12-11T00:00:00Z",
+  "author": "ToolkitGen Engineering Team",
+  "quickAnswer": "Determine whether your brain prioritizes your left or right eye for spatial alignment using guided Miles (hand-triangle) and Porta (thumb-pointing) browser sighting targets. Log 3 quick trials from 1.5 to 3 meters away to reveal right, left, or mixed ocular dominance—helpful context for photography, archery, golf, and optometric monovision discussions.",
+  "features": [
+    "Guided Miles Triangle & Porta Pointing Protocols",
+    "High-Contrast Bullseye, Crosshair & Ring Targets",
+    "3-Trial Consistency & Cross-Dominance Tally",
+    "Works Locally in Browser Without Camera Access"
+  ],
+  "howTo": [
+    {
+      "name": "Sit or stand 1.5 to 3 meters back from the centered target",
+      "text": "Choose a clear high-contrast target (Bullseye, Crosshair, or Ring) and wear your regular distance glasses or contact lenses."
+    },
+    {
+      "name": "Extend both arms fully and form a small hand triangle (Miles Test)",
+      "text": "Overlap your palms at full arm length leaving a small 2 to 3 cm triangular opening between your thumbs and index fingers."
+    },
+    {
+      "name": "Center the screen target inside the triangle with both eyes open",
+      "text": "Keep both eyes open and relaxed while framing the central dot dead-center inside your hand aperture."
+    },
+    {
+      "name": "Close one eye at a time and note which eye keeps the target centered",
+      "text": "Close your left eye first—if the target stays centered inside the opening, your right eye is sighting; if it jumps outside, your left eye is sighting."
+    },
+    {
+      "name": "Repeat 3 trials (including Porta pointing) to confirm consistency",
+      "text": "Record at least two Miles trials and one Porta thumb-pointing trial to distinguish strong unilateral dominance from mixed or alternating ocular dominance."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does being right-handed automatically mean I am right-eye dominant?",
+      "a": "No. While roughly two-thirds of people share matching hand and eye dominance (for example, right-handed and right-eye dominant), a substantial minority exhibit cross-dominance (right-handed with a dominant left eye, or vice versa). Because ocular dominance is wired in the visual cortex independently of motor handedness, you must test it directly."
+    },
+    {
+      "q": "What is the difference between the Miles test and the Porta test?",
+      "a": "In the Miles test, you extend both hands to create a small triangular peephole around a distant target and alternate closing each eye to see which eye maintains alignment. In the Porta test, you extend one arm and align your thumb or index finger directly over a distant object with both eyes open, then check which eye keeps the finger aligned."
+    },
+    {
+      "q": "Why does my dominant eye seem to switch when I test very close vs. far away?",
+      "a": "Near-distance sighting (under 60 cm) introduces strong binocular convergence and parallax angle shifts, which can make weak or mixed ocular dominance appear to flip. Testing from 2 to 3 meters away with relaxed distance focus produces the cleanest sighting-dominance reading."
+    },
+    {
+      "q": "Why do optometrists check eye dominance before fitting monovision contact lenses?",
+      "a": "In monovision correction for presbyopia, one eye is fitted for clear distance vision and the fellow eye is fitted for near reading. Optometrists typically test sensory and sighting dominance first—often assigning distance focus to the dominant eye—because the brain suppresses mild near blur in the non-dominant eye more comfortably."
+    },
+    {
+      "q": "What does it mean if my trials split between left and right eye (mixed dominance)?",
+      "a": "Mixed or weak ocular dominance is completely normal and not an eye defect. People with alternating dominance rely flexibly on either eye depending on gaze angle and target distance, though optometrists note mixed dominance carefully during monovision contact lens trials or cataract lens planning."
+    },
+    {
+      "q": "How does eye dominance affect photography, archery, golf, and microscopy?",
+      "a": "Photographers align optical viewfinders more naturally with their dominant eye without squinting fatigue; archers and clay-target shooters often match bow or stock side to eye dominance (or use slight tape occlusion if cross-dominant); and golfers use eye dominance to refine putter head alignment over the ball."
+    },
+    {
+      "q": "Can my dominant eye be the eye with weaker visual acuity?",
+      "a": "Yes. Sighting dominance and sharpness (visual acuity) are separate traits. Although many people favor their sharper eye, a mild refractive change or uncorrected astigmatism can leave your neurologically dominant eye slightly blurrier until updated with an optometric exam."
+    },
+    {
+      "q": "Does eye dominance ever change over a person lifetime?",
+      "a": "In most adults with balanced vision, sighting dominance stays stable for decades. However, significant visual changes in the dominant eye—such as a cataract, macular change, or a new monovision contact lens prescription—can gradually shift functional sighting preference toward the clearer fellow eye over time."
+    }
+  ],
+  "related": [
+    {
+      "id": "visual_acuity_snellen",
+      "name": "Snellen Visual Acuity Eye Chart"
+    },
+    {
+      "id": "near_vision_jaeger_chart",
+      "name": "Near Vision Reading & Jaeger Chart"
+    },
+    {
+      "id": "pupillary_distance_cam",
+      "name": "Pupillary Distance (PD) Measurement Tool"
+    }
+  ],
+  "adSlots": {
+    "top": true,
+    "sidebar": true,
+    "bottom": true
+  },
+  "externalScripts": [],
+  "articleHtml": "\n<h2>What Ocular Dominance Means in Neuroscience &amp; Optometry</h2>\n<p>Just as most people favor a left or right hand for writing, the human visual system typically prioritizes spatial position input from one eye over the other—a neurological preference called <strong>ocular dominance</strong> (or sighting dominance). Even though both retinas capture overlapping stereo views that merge seamlessly inside the primary visual cortex (<strong>V1 ocular dominance columns</strong>), when an object sits near your line of sight and forces a geometric parallax choice—such as sighting through a camera viewfinder, pointing a finger at a distant sign, or framing a dot through your hands—one eye consistently supplies the governing alignment ray.</p>\n<p>Vision scientists distinguish two related forms of dominance. <strong>Sighting (motor) dominance</strong>, measured by the <strong>Miles</strong> and <strong>Porta</strong> protocols in this tool, determines which eye controls spatial alignment during binocular aiming. <strong>Sensory dominance</strong>, tested clinically using rivalry filters or a +1.50 D fogging lens in an optometry lane, reveals which eye's blurred image the brain suppresses more easily during monovision contact lens or intraocular lens (IOL) adaptation.</p>\n\n<h2>Miles vs. Porta vs. Clinical Dominance Protocols</h2>\n<div class=\"overflow-x-auto my-6\">\n  <table class=\"min-w-full text-left text-sm border border-slate-200 rounded-xl overflow-hidden\">\n    <thead class=\"bg-slate-900 text-white text-xs uppercase\">\n      <tr>\n        <th class=\"px-4 py-3\">Protocol</th>\n        <th class=\"px-4 py-3\">How It Works</th>\n        <th class=\"px-4 py-3\">Type Measured</th>\n        <th class=\"px-4 py-3\">Best Use Case</th>\n      </tr>\n    </thead>\n    <tbody class=\"divide-y divide-slate-200 bg-white text-slate-700\">\n      <tr>\n        <td class=\"px-4 py-3 font-semibold\">Miles Test (Hand Triangle)</td>\n        <td class=\"px-4 py-3\">Frame target through two-hand aperture, close one eye at a time</td>\n        <td class=\"px-4 py-3\">Sighting dominance</td>\n        <td class=\"px-4 py-3\">Fast self-check; minimizes single-hand bias</td>\n      </tr>\n      <tr>\n        <td class=\"px-4 py-3 font-semibold\">Porta Test (Pointing Thumb)</td>\n        <td class=\"px-4 py-3\">Align extended thumb over target with both eyes open, then alternate</td>\n        <td class=\"px-4 py-3\">Sighting dominance</td>\n        <td class=\"px-4 py-3\">Cross-verification; archery &amp; aiming alignment</td>\n      </tr>\n      <tr>\n        <td class=\"px-4 py-3 font-semibold\">Dolman Hole-in-Card</td>\n        <td class=\"px-4 py-3\">Sight Snellen letter through a 3 cm hole in a rigid card held in both hands</td>\n        <td class=\"px-4 py-3\">Clinical sighting</td>\n        <td class=\"px-4 py-3\">Standardized optometry exam-room confirmation</td>\n      </tr>\n      <tr>\n        <td class=\"px-4 py-3 font-semibold\">+1.50 D Sensory Blur Test</td>\n        <td class=\"px-4 py-3\">Optometrist alternates a mild blur lens over each eye while viewing distance</td>\n        <td class=\"px-4 py-3\">Sensory dominance</td>\n        <td class=\"px-4 py-3\">Monovision contact lenses &amp; refractive surgery planning</td>\n      </tr>\n    </tbody>\n  </table>\n</div>\n\n<h2>Why Running Both Miles and Porta Trials Prevents Handedness Bias</h2>\n<p>A frequent pitfall of testing with a single pointing finger (Porta test alone) is subtle arm-alignment bias: right-handed testers instinctively raise their right arm slightly closer to their right visual axis, nudging ambiguous cases toward false right-eye readings. Starting with the symmetrical two-handed <strong>Miles triangle</strong> and then running a Porta check with <em>both</em> your left and right arms eliminates arm-side skew and clearly separates strong unilateral dominance from genuine mixed dominance.</p>\n\n<h2>Practical Applications: Cross-Dominance, Photography &amp; Sports</h2>\n<ul>\n  <li><strong>Cross-Dominance (Right Hand / Left Eye or Vice Versa):</strong> Common and completely healthy. In archery or target sports, knowing cross-dominance early lets coaches select left-hand equipment or gentle sighting adjustments instead of fighting persistent parallax error.</li>\n  <li><strong>Camera Viewfinders &amp; Microscopes:</strong> Framing an optical viewfinder with your dominant eye keeps your non-dominant eye relaxed and reduces nose-smudge strain on compact camera bodies.</li>\n  <li><strong>Optometric Monovision Discussions:</strong> While sighting dominance gives a helpful starting point, never select monovision contact lens powers on your own—an optometrist checks sensory blur tolerance alongside exact distance and near refraction before prescribing.</li>\n</ul>\n\n<h2>Educational Scope &amp; Clinical Disclaimer</h2>\n<p>This browser sighting target is strictly an educational self-observation aid and does not diagnose amblyopia, strabismus, binocular vision dysfunction, or refractive error. If you experience double vision (diplopia), sudden loss of depth perception, persistent eye strain, or noticeably blurred vision in one eye during alternate-eye checks, schedule a comprehensive eye exam with a licensed optometrist or ophthalmologist.</p>\n",
+  "toolHtml": "<section class=\"rounded-2xl border border-slate-200 bg-white shadow-sm overflow-hidden\">\n  <div class=\"p-6 border-b border-slate-100 flex flex-wrap items-center justify-between gap-4\">\n    <div>\n      <h2 class=\"text-xl font-extrabold text-slate-900 tracking-tight\">Interactive Miles &amp; Porta Sighting Stage</h2>\n      <p class=\"text-sm text-slate-600 mt-1\">Sit 1.5–3 m back, frame the center dot with both eyes open, then close one eye at a time.</p>\n    </div>\n    <div class=\"flex flex-wrap gap-2\">\n      <button type=\"button\" id=\"ed-mode-bullseye\" class=\"px-3 py-1.5 text-xs font-bold rounded-lg bg-slate-900 text-white\">Bullseye</button>\n      <button type=\"button\" id=\"ed-mode-cross\" class=\"px-3 py-1.5 text-xs font-bold rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200\">Crosshair</button>\n      <button type=\"button\" id=\"ed-mode-ring\" class=\"px-3 py-1.5 text-xs font-bold rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200\">Ring</button>\n    </div>\n  </div>\n  <div class=\"p-6\">\n    <div class=\"mb-4 flex flex-wrap items-center justify-between gap-4 text-xs text-slate-600\">\n      <label class=\"flex items-center gap-2 font-semibold\">\n        <span>Target Size</span>\n        <input id=\"ed-size\" type=\"range\" min=\"48\" max=\"140\" value=\"88\" class=\"accent-teal-600\" />\n        <span id=\"ed-size-val\" class=\"font-mono text-slate-900\">88 px</span>\n      </label>\n      <span id=\"ed-step-badge\" class=\"font-bold text-teal-700 bg-teal-50 px-3 py-1 rounded-full\">Trial 1 of 3 — Miles Hand Triangle</span>\n    </div>\n    <div id=\"ed-stage\" class=\"relative w-full h-72 rounded-2xl bg-slate-950 flex items-center justify-center overflow-hidden select-none\">\n      <svg id=\"ed-svg\" width=\"88\" height=\"88\" viewBox=\"0 0 100 100\" aria-label=\"Eye dominance sighting target\">\n        <circle cx=\"50\" cy=\"50\" r=\"44\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" />\n        <circle cx=\"50\" cy=\"50\" r=\"24\" fill=\"none\" stroke=\"#14b8a6\" stroke-width=\"4\" />\n        <circle cx=\"50\" cy=\"50\" r=\"8\" fill=\"#f43f5e\" />\n      </svg>\n    </div>\n    <div class=\"mt-6\">\n      <p class=\"text-sm font-bold text-slate-800 text-center mb-3\">Which open eye kept the target centered inside your hand triangle or behind your thumb?</p>\n      <div class=\"grid grid-cols-1 sm:grid-cols-3 gap-3\">\n        <button type=\"button\" id=\"ed-log-left\" class=\"py-3.5 px-4 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm transition\">Left Eye Stayed Centered</button>\n        <button type=\"button\" id=\"ed-log-center\" class=\"py-3.5 px-4 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-900 font-bold text-sm transition\">Both Shifted Equally</button>\n        <button type=\"button\" id=\"ed-log-right\" class=\"py-3.5 px-4 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-bold text-sm transition\">Right Eye Stayed Centered</button>\n      </div>\n    </div>\n    <div id=\"ed-results\" class=\"mt-6 p-5 rounded-xl bg-slate-50 border border-slate-200\">\n      <div class=\"flex flex-wrap items-center justify-between gap-2 mb-2\">\n        <span class=\"text-xs font-bold uppercase tracking-wider text-slate-500\">Dominance Tally</span>\n        <button type=\"button\" id=\"ed-reset\" class=\"text-xs font-bold text-slate-500 hover:text-slate-800 underline\">Reset Trials</button>\n      </div>\n      <div id=\"ed-result-title\" class=\"text-2xl font-black text-slate-900\">Waiting for Trial 1</div>\n      <p id=\"ed-result-desc\" class=\"text-sm text-slate-600 mt-1\">Record 3 quick sightings (2 Miles hand-triangle + 1 Porta thumb-pointing) for a consistent reading.</p>\n      <div id=\"ed-trial-chips\" class=\"mt-3 flex flex-wrap gap-2 text-xs\"></div>\n    </div>\n  </div>\n</section>",
+  "toolScript": "(function() {\n  var trials = [];\n  var stepLabels = [\n    'Trial 1 of 3 — Miles Hand Triangle (Arm Length)',\n    'Trial 2 of 3 — Miles Hand Triangle (Repeat)',\n    'Trial 3 of 3 — Porta Pointing Thumb Check'\n  ];\n  var svg = document.getElementById('ed-svg');\n  var sizeInput = document.getElementById('ed-size');\n  var sizeVal = document.getElementById('ed-size-val');\n  var stepBadge = document.getElementById('ed-step-badge');\n  var titleEl = document.getElementById('ed-result-title');\n  var descEl = document.getElementById('ed-result-desc');\n  var chipsEl = document.getElementById('ed-trial-chips');\n\n  function setTarget(mode) {\n    var modes = ['bullseye', 'cross', 'ring'];\n    modes.forEach(function(m) {\n      var btn = document.getElementById('ed-mode-' + m);\n      if (!btn) return;\n      btn.className = m === mode\n        ? 'px-3 py-1.5 text-xs font-bold rounded-lg bg-slate-900 text-white'\n        : 'px-3 py-1.5 text-xs font-bold rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200';\n    });\n    if (mode === 'bullseye') {\n      svg.innerHTML = '<circle cx=\"50\" cy=\"50\" r=\"44\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" /><circle cx=\"50\" cy=\"50\" r=\"24\" fill=\"none\" stroke=\"#14b8a6\" stroke-width=\"4\" /><circle cx=\"50\" cy=\"50\" r=\"8\" fill=\"#f43f5e\" />';\n    } else if (mode === 'cross') {\n      svg.innerHTML = '<line x1=\"50\" y1=\"6\" x2=\"50\" y2=\"94\" stroke=\"#ffffff\" stroke-width=\"4\" /><line x1=\"6\" y1=\"50\" x2=\"94\" y2=\"50\" stroke=\"#ffffff\" stroke-width=\"4\" /><circle cx=\"50\" cy=\"50\" r=\"9\" fill=\"#f43f5e\" />';\n    } else {\n      svg.innerHTML = '<circle cx=\"50\" cy=\"50\" r=\"38\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"7\" /><circle cx=\"50\" cy=\"50\" r=\"6\" fill=\"#ffffff\" />';\n    }\n  }\n\n  function renderSummary() {\n    var right = 0, left = 0, center = 0;\n    trials.forEach(function(t) {\n      if (t === 'right') right++;\n      else if (t === 'left') left++;\n      else center++;\n    });\n    var total = trials.length;\n    stepBadge.textContent = total < 3 ? stepLabels[total] : ('Completed ' + total + ' Trials — You may log more or reset');\n\n    chipsEl.innerHTML = trials.map(function(t, i) {\n      var label = t === 'right' ? 'Right Eye' : (t === 'left' ? 'Left Eye' : 'Balanced');\n      return '<span class=\"px-2.5 py-1 rounded-lg bg-white border border-slate-200 font-semibold text-slate-700\">#' + (i + 1) + ': ' + label + '</span>';\n    }).join('');\n\n    if (!total) {\n      titleEl.textContent = 'Waiting for Trial 1';\n      descEl.textContent = 'Record 3 quick sightings (2 Miles hand-triangle + 1 Porta thumb-pointing) for a consistent reading.';\n      return;\n    }\n\n    var pct = Math.round((Math.max(right, left) / total) * 100);\n    if (right > left && right / total >= 0.6) {\n      titleEl.textContent = 'Right-Eye Dominant (' + pct + '% consistency)';\n      descEl.textContent = 'Your visual system prioritized right-eye alignment across ' + right + ' of ' + total + ' trials. Educational sighting result only; confirm sensory dominance with an optometrist for monovision lenses.';\n    } else if (left > right && left / total >= 0.6) {\n      titleEl.textContent = 'Left-Eye Dominant (' + pct + '% consistency)';\n      descEl.textContent = 'Your visual system prioritized left-eye alignment across ' + left + ' of ' + total + ' trials. Right-handed users with left-eye dominance have cross-dominance—helpful for camera viewfinders and aiming.';\n    } else {\n      titleEl.textContent = 'Mixed / Alternating Dominance';\n      descEl.textContent = 'Trials split between left (' + left + '), right (' + right + '), and balanced (' + center + '). Repeat from 2 to 3 meters with relaxed distance gaze to verify.';\n    }\n  }\n\n  if (sizeInput) {\n    sizeInput.addEventListener('input', function() {\n      var v = sizeInput.value;\n      svg.setAttribute('width', v);\n      svg.setAttribute('height', v);\n      sizeVal.textContent = v + ' px';\n    });\n  }\n  document.getElementById('ed-mode-bullseye').addEventListener('click', function() { setTarget('bullseye'); });\n  document.getElementById('ed-mode-cross').addEventListener('click', function() { setTarget('cross'); });\n  document.getElementById('ed-mode-ring').addEventListener('click', function() { setTarget('ring'); });\n  document.getElementById('ed-log-left').addEventListener('click', function() { trials.push('left'); renderSummary(); });\n  document.getElementById('ed-log-center').addEventListener('click', function() { trials.push('center'); renderSummary(); });\n  document.getElementById('ed-log-right').addEventListener('click', function() { trials.push('right'); renderSummary(); });\n  document.getElementById('ed-reset').addEventListener('click', function() { trials = []; renderSummary(); });\n})();"
+}

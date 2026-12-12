@@ -69,7 +69,7 @@
   "related": [
     {
       "id": "oled_burnin_protector",
-      "name": "OLED Screen Uniformity Test"
+      "name": "OLED Screen Uniformity & Burn-In Test"
     },
     {
       "id": "flicker_fusion_threshold",

@@ -74,8 +74,8 @@
       "name": "Internet Stability Test"
     },
     {
-      "id": "browser_history_analyzer",
-      "name": "Productivity Time Analyzer"
+      "id": "text_token_reducer",
+      "name": "AI Prompt Token Optimizer & Compressor"
     }
   ],
   "adSlots": {

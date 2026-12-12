@@ -41,47 +41,47 @@
     "redirects": [
       {
         "source": "/tool/compound_interest_sim",
-        "destination": "/hubs/freelancer",
+        "destination": "/tool",
         "type": 301
       },
       {
         "source": "/tool/emergency_fund_calc",
-        "destination": "/hubs/freelancer",
+        "destination": "/tool",
         "type": 301
       },
       {
         "source": "/tool/cagr_inflation_adjusted",
-        "destination": "/hubs/freelancer",
+        "destination": "/tool",
         "type": 301
       },
       {
         "source": "/tool/dcf_valuation_model",
-        "destination": "/hubs/freelancer",
+        "destination": "/tool",
         "type": 301
       },
       {
         "source": "/tool/net_worth_tracker_local",
-        "destination": "/hubs/freelancer",
+        "destination": "/tool",
         "type": 301
       },
       {
         "source": "/tool/emi_true_cost_analyzer",
-        "destination": "/tool/finance_suite_local",
+        "destination": "/tool/black_scholes_heatmap",
         "type": 301
       },
       {
         "source": "/tool/sleep_debt_calculator",
-        "destination": "/tool/health_metrics_dashboard",
+        "destination": "/category/wellness-biofeedback",
         "type": 301
       },
       {
         "source": "/tool/blood_pressure_tracker",
-        "destination": "/tool/health_metrics_dashboard",
+        "destination": "/category/wellness-biofeedback",
         "type": 301
       },
       {
         "source": "/tool/body_fat_navy_method",
-        "destination": "/tool/health_metrics_dashboard",
+        "destination": "/category/wellness-biofeedback",
         "type": 301
       },
       {
@@ -101,22 +101,22 @@
       },
       {
         "source": "/tool/circadian_rhythm_optimizer",
-        "destination": "/hubs/wellness",
+        "destination": "/category/wellness-biofeedback",
         "type": 301
       },
       {
         "source": "/tool/box_breathing_haptic",
-        "destination": "/hubs/wellness",
+        "destination": "/category/wellness-biofeedback",
         "type": 301
       },
       {
         "source": "/tool/capillary_refill_test",
-        "destination": "/hubs/wellness",
+        "destination": "/category/wellness-biofeedback",
         "type": 301
       },
       {
         "source": "/tool/cognitive_load_manager",
-        "destination": "/tool/flow_state_dashboard",
+        "destination": "/category/wellness-biofeedback",
         "type": 301
       },
       {
@@ -126,52 +126,52 @@
       },
       {
         "source": "/tool/deep_work_session_planner",
-        "destination": "/tool/flow_state_dashboard",
+        "destination": "/category/wellness-biofeedback",
         "type": 301
       },
       {
         "source": "/tool/dopamine_detox_scheduler",
-        "destination": "/tool/flow_state_dashboard",
+        "destination": "/category/wellness-biofeedback",
         "type": 301
       },
       {
         "source": "/tool/focus_score_benchmark",
-        "destination": "/tool/flow_state_dashboard",
+        "destination": "/category/wellness-biofeedback",
         "type": 301
       },
       {
         "source": "/tool/gratitude_practice_tracker",
-        "destination": "/hubs/wellness",
+        "destination": "/category/wellness-biofeedback",
         "type": 301
       },
       {
         "source": "/tool/hydration_calculator_plus",
-        "destination": "/hubs/wellness",
+        "destination": "/category/wellness-biofeedback",
         "type": 301
       },
       {
         "source": "/tool/indoor_air_quality_estimator",
-        "destination": "/hubs/startup",
+        "destination": "/tool",
         "type": 301
       },
       {
         "source": "/tool/cable_management_planner",
-        "destination": "/hubs/startup",
+        "destination": "/tool",
         "type": 301
       },
       {
         "source": "/tool/inflation_purchasing_power_calc",
-        "destination": "/hubs/freelancer",
+        "destination": "/tool",
         "type": 301
       },
       {
         "source": "/tool/meeting_fatigue_calculator",
-        "destination": "/hubs/freelancer",
+        "destination": "/tool",
         "type": 301
       },
       {
         "source": "/tool/neural_fatigue_tracker",
-        "destination": "/hubs/wellness",
+        "destination": "/category/wellness-biofeedback",
         "type": 301
       },
       {
@@ -186,7 +186,7 @@
       },
       {
         "source": "/tool/oxygen_tank_duration",
-        "destination": "/hubs/wellness",
+        "destination": "/category/wellness-biofeedback",
         "type": 301
       },
       {
@@ -196,17 +196,17 @@
       },
       {
         "source": "/tool/pdf_local_signer",
-        "destination": "/hubs/freelancer",
+        "destination": "/tool",
         "type": 301
       },
       {
         "source": "/tool/pdf_redactor_canvas",
-        "destination": "/hubs/freelancer",
+        "destination": "/tool",
         "type": 301
       },
       {
         "source": "/tool/postural_sway_analyzer",
-        "destination": "/hubs/wellness",
+        "destination": "/category/wellness-biofeedback",
         "type": 301
       },
       {
@@ -226,7 +226,7 @@
       },
       {
         "source": "/tool/saliva_hydration_index",
-        "destination": "/hubs/wellness",
+        "destination": "/category/wellness-biofeedback",
         "type": 301
       },
       {
@@ -236,22 +236,22 @@
       },
       {
         "source": "/tool/sleep_apnea_breathing_analyzer",
-        "destination": "/hubs/wellness",
+        "destination": "/category/wellness-biofeedback",
         "type": 301
       },
       {
         "source": "/tool/sleep_quality_analyzer",
-        "destination": "/hubs/wellness",
+        "destination": "/category/wellness-biofeedback",
         "type": 301
       },
       {
         "source": "/tool/stress_level_predictor",
-        "destination": "/hubs/wellness",
+        "destination": "/category/wellness-biofeedback",
         "type": 301
       },
       {
         "source": "/tool/tongue_coating_scanner",
-        "destination": "/hubs/wellness",
+        "destination": "/category/wellness-biofeedback",
         "type": 301
       },
       {
@@ -301,12 +301,12 @@
       },
       {
         "source": "/tool/digital_dementia_risk_test",
-        "destination": "/hubs/wellness",
+        "destination": "/category/wellness-biofeedback",
         "type": 301
       },
       {
         "source": "/tool/bionic_reading_engine",
-        "destination": "/hubs/wellness",
+        "destination": "/category/wellness-biofeedback",
         "type": 301
       },
       {
@@ -326,7 +326,157 @@
       },
       {
         "source": "/tool/posture_guard_ai",
-        "destination": "/hubs/wellness",
+        "destination": "/category/wellness-biofeedback",
+        "type": 301
+      },
+      {
+        "source": "/tool/css_cubic_bezier_maker",
+        "destination": "/category/developer-data",
+        "type": 301
+      },
+      {
+        "source": "/tool/bibtex_citation_gen",
+        "destination": "/category/developer-data",
+        "type": 301
+      },
+      {
+        "source": "/tool/json_to_typescript_pro",
+        "destination": "/category/developer-data",
+        "type": 301
+      },
+      {
+        "source": "/tool/dns_propagation_check",
+        "destination": "/tool/wifi_speed_stability",
+        "type": 301
+      },
+      {
+        "source": "/tool/zscore_pvalue_calc",
+        "destination": "/category/developer-data",
+        "type": 301
+      },
+      {
+        "source": "/tool/svg_optimizer_pro",
+        "destination": "/category/developer-data",
+        "type": 301
+      },
+      {
+        "source": "/tool/uuid_v4_bulk_gen",
+        "destination": "/tool/password_strength_visual_analyzer",
+        "type": 301
+      },
+      {
+        "source": "/tool/hemingway_linter_local",
+        "destination": "/tool/text_token_reducer",
+        "type": 301
+      },
+      {
+        "source": "/tool/crypto_tax_lot_viewer",
+        "destination": "/tool/black_scholes_heatmap",
+        "type": 301
+      },
+      {
+        "source": "/tool/neumorphism_shadow_gen",
+        "destination": "/tool/css_oklch_palette_studio",
+        "type": 301
+      },
+      {
+        "source": "/hubs/freelancer",
+        "destination": "/tool",
+        "type": 301
+      },
+      {
+        "source": "/hubs/startup",
+        "destination": "/tool",
+        "type": 301
+      },
+      {
+        "source": "/hubs/wellness",
+        "destination": "/category/wellness-biofeedback",
+        "type": 301
+      },
+      {
+        "source": "/tool/prompt_template_builder",
+        "destination": "/tool/text_token_reducer",
+        "type": 301
+      },
+      {
+        "source": "/tool/finance_suite_local",
+        "destination": "/tool/black_scholes_heatmap",
+        "type": 301
+      },
+      {
+        "source": "/tool/option_strategy_builder",
+        "destination": "/tool/black_scholes_heatmap",
+        "type": 301
+      },
+      {
+        "source": "/tool/bulk_certificate_generator",
+        "destination": "/category/productivity-utility",
+        "type": 301
+      },
+      {
+        "source": "/tool/screen_reader_sim",
+        "destination": "/category/audio-sound",
+        "type": 301
+      },
+      {
+        "source": "/tool/advanced_search_operator_builder",
+        "destination": "/category/developer-data",
+        "type": 301
+      },
+      {
+        "source": "/tool/curl_to_fetch_axios",
+        "destination": "/category/developer-data",
+        "type": 301
+      },
+      {
+        "source": "/tool/statistical_dist_plot",
+        "destination": "/category/developer-data",
+        "type": 301
+      },
+      {
+        "source": "/tool/latex_equation_editor",
+        "destination": "/category/developer-data",
+        "type": 301
+      },
+      {
+        "source": "/tool/cron_job_visualizer",
+        "destination": "/category/developer-data",
+        "type": 301
+      },
+      {
+        "source": "/tool/regex_flowchart_gen",
+        "destination": "/category/developer-data",
+        "type": 301
+      },
+      {
+        "source": "/tool/flow_state_dashboard",
+        "destination": "/category/wellness-biofeedback",
+        "type": 301
+      },
+      {
+        "source": "/tool/health_metrics_dashboard",
+        "destination": "/category/wellness-biofeedback",
+        "type": 301
+      },
+      {
+        "source": "/tool/breathing_coherence_trainer",
+        "destination": "/tool/hrv_biofeedback_trainer",
+        "type": 301
+      },
+      {
+        "source": "/tool/browser_history_analyzer",
+        "destination": "/category/system-network",
+        "type": 301
+      },
+      {
+        "source": "/arcade",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/arcade/**",
+        "destination": "/",
         "type": 301
       },
       {
@@ -337,6 +487,141 @@
       {
         "source": "/blog/**",
         "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/tool/pupillary-distance-cam",
+        "destination": "/tool/pupillary_distance_cam",
+        "type": 301
+      },
+      {
+        "source": "/tool/keyboard_latency-test",
+        "destination": "/tool/keyboard_latency_test",
+        "type": 301
+      },
+      {
+        "source": "/tool/heart-rate",
+        "destination": "/tool/webcam_heart_rate_ppg",
+        "type": 301
+      },
+      {
+        "source": "/tool/pupillary_distance_cam)",
+        "destination": "/tool/pupillary_distance_cam",
+        "type": 301
+      },
+      {
+        "source": "/tool/flicker_fusion_threshold:",
+        "destination": "/tool/flicker_fusion_threshold",
+        "type": 301
+      },
+      {
+        "source": "/tool/pwm_flicker_eye_health_scanner)",
+        "destination": "/tool/pwm_flicker_eye_health_scanner",
+        "type": 301
+      },
+      {
+        "source": "/tool/flicker _fusion _threshold",
+        "destination": "/tool/flicker_fusion_threshold",
+        "type": 301
+      },
+      {
+        "source": "/tool/Z2FtZXBhZF",
+        "destination": "/tool/gamepad_snapback_diagnostic",
+        "type": 301
+      },
+      {
+        "source": "/tool/sensordustvisualizer",
+        "destination": "/tool/sensor_dust_visualizer",
+        "type": 301
+      },
+      {
+        "source": "/tool/hicker_fusion_threshold:",
+        "destination": "/tool/flicker_fusion_threshold",
+        "type": 301
+      },
+      {
+        "source": "/tool/hicker_fusion_threshold",
+        "destination": "/tool/flicker_fusion_threshold",
+        "type": 301
+      },
+      {
+        "source": "/tool/magnetometer",
+        "destination": "/tool/magnetometer_metal_find",
+        "type": 301
+      },
+      {
+        "source": "/tool/touchpad",
+        "destination": "/tool/touchpad_gesture_heatmap",
+        "type": 301
+      },
+      {
+        "source": "/tool/heartrate",
+        "destination": "/tool/webcam_heart_rate_ppg",
+        "type": 301
+      },
+      {
+        "source": "/tool/audio_frequency_gen",
+        "destination": "/tool/hearing_audiogram_test",
+        "type": 301
+      },
+      {
+        "source": "/tool/color_blindness_sim:I<b>WCAG",
+        "destination": "/tool/color_blindness_sim",
+        "type": 301
+      },
+      {
+        "source": "/tool/monitor_gamma_calibrator:G<b>Gamma</b",
+        "destination": "/tool/monitor_gamma_calibrator",
+        "type": 301
+      },
+      {
+        "source": "/tool/audio_latency_loopback:GPro",
+        "destination": "/tool/audio_latency_loopback",
+        "type": 301
+      },
+      {
+        "source": "/tool/monitor_backlight_bleed:DBacklight",
+        "destination": "/tool/monitor_backlight_bleed",
+        "type": 301
+      },
+      {
+        "source": "/stroboscope_tachometer",
+        "destination": "/tool/stroboscope_tachometer",
+        "type": 301
+      },
+      {
+        "source": "/focal_length_sim",
+        "destination": "/tool/focal_length_sim",
+        "type": 301
+      },
+      {
+        "source": "/tool/burn_in_protector",
+        "destination": "/tool/oled_burnin_protector",
+        "type": 301
+      },
+      {
+        "source": "/tool/strobescope_tachometer",
+        "destination": "/tool/stroboscope_tachometer",
+        "type": 301
+      },
+      {
+        "source": "/tool/color_mixer_color",
+        "destination": "/tool/css_oklch_palette_studio",
+        "type": 301
+      },
+      {
+        "regex": "^/tool/([a-z0-9_]+).html$",
+        "destination": "/tool/:1",
+        "type": 301
+      },
+      {
+        "regex": "^/tool/([a-z0-9_]+):.*$",
+        "destination": "/tool/:1",
+        "type": 301
+      },
+      {
+        "regex": "^/tool/([a-z0-9_]+))$",
+        "destination": "/tool/:1",
         "type": 301
       }
     ]

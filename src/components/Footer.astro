@@ -1,4 +1,5 @@
 ---
+import SupportBox from './SupportBox.astro';
 const currentYear = new Date().getFullYear();
 ---
 
@@ -32,16 +33,16 @@ const currentYear = new Date().getFullYear();
         </div>
       </div>
 
-      <!-- Col 3: Curated Hubs -->
+      <!-- Col 3: Diagnostic Labs -->
       <div class="min-w-0">
-        <h4 class="text-sm font-bold text-slate-900 uppercase tracking-wider mb-6 truncate">Curated Hubs</h4>
+        <h4 class="text-sm font-bold text-slate-900 uppercase tracking-wider mb-6 truncate">Diagnostic Labs</h4>
         <ul class="space-y-3 text-sm text-slate-600">
           <li class="truncate"><a href="/tool" class="hover:text-[#EE6C4D] transition-colors focus:ring-2 focus:ring-[#EE6C4D] outline-none rounded">All Tools Directory</a></li>
+          <li class="truncate"><a href="/category/vision-optometry" class="hover:text-[#EE6C4D] transition-colors focus:ring-2 focus:ring-[#EE6C4D] outline-none rounded">Vision &amp; Optometry</a></li>
+          <li class="truncate"><a href="/category/display-screen" class="hover:text-[#EE6C4D] transition-colors focus:ring-2 focus:ring-[#EE6C4D] outline-none rounded">Display &amp; OLED Lab</a></li>
+          <li class="truncate"><a href="/category/audio-sound" class="hover:text-[#EE6C4D] transition-colors focus:ring-2 focus:ring-[#EE6C4D] outline-none rounded">Audio &amp; Acoustic Lab</a></li>
+          <li class="truncate"><a href="/category/hardware-diagnostics" class="hover:text-[#EE6C4D] transition-colors focus:ring-2 focus:ring-[#EE6C4D] outline-none rounded">Hardware Diagnostics</a></li>
           <li class="truncate"><a href="/hubs/gaming" class="hover:text-[#EE6C4D] transition-colors focus:ring-2 focus:ring-[#EE6C4D] outline-none rounded">Gaming Lab Suite</a></li>
-          <li class="truncate"><a href="/hubs/startup" class="hover:text-[#EE6C4D] transition-colors focus:ring-2 focus:ring-[#EE6C4D] outline-none rounded">Founder's Forge</a></li>
-          <li class="truncate"><a href="/hubs/freelancer" class="hover:text-[#EE6C4D] transition-colors focus:ring-2 focus:ring-[#EE6C4D] outline-none rounded">Freelancer OS</a></li>
-          <li class="truncate"><a href="/hubs/wellness" class="hover:text-[#EE6C4D] transition-colors focus:ring-2 focus:ring-[#EE6C4D] outline-none rounded">Wellness Sanctuary</a></li>
-          <li class="truncate"><a href="/#my-hub" class="hover:text-[#EE6C4D] transition-colors focus:ring-2 focus:ring-[#EE6C4D] outline-none rounded">My Hub (Pinned)</a></li>
         </ul>
       </div>
 
@@ -61,9 +62,10 @@ const currentYear = new Date().getFullYear();
       </div>
     </div>
 
-    <!-- Copyright Row -->
-    <div class="border-t border-gray-100 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-slate-500 min-w-0 gap-3">
+    <!-- Copyright & Voluntary Support Row -->
+    <div class="border-t border-gray-100 pt-8 flex flex-col md:flex-row justify-between items-start md:items-center text-sm text-slate-500 min-w-0 gap-4">
       <p class="truncate">&copy; {currentYear} Toolkit Gen. All rights reserved. <a href="/disclaimer" class="hover:text-[#EE6C4D] underline ml-2">Disclaimer</a></p>
+      <SupportBox variant="footer" placement="footer" />
     </div>
   </div>
 

@@ -26,7 +26,7 @@ const kebabSlotId = slotId.replace(/([a-z0-9])([A-Z])/g, '$1-$2').toLowerCase();
     id={`ad-slot-${kebabSlotId}`}
     class={`ad-container manual-ad-wrapper my-8 ${className}`}
     data-slot-key={slotId}
-    style={`min-height:${reservedMinHeight}px;`}
+    style={`min-height:${reservedMinHeight}px; contain:layout style;`}
   >
     <p
       class="ad-label"
@@ -53,34 +53,46 @@ const kebabSlotId = slotId.replace(/([a-z0-9])([A-Z])/g, '$1-$2').toLowerCase();
         var label = parent.querySelector('.ad-label');
         if (!ins) return;
 
-        function collapseSlot() {
+        function collapseSlot(force) {
           if (label) label.style.display = 'none';
+          // CLS guard: never collapse height of an already-scrolled/visible slot above viewport bottom
+          if (!force) {
+            try {
+              var rect = parent.getBoundingClientRect();
+              if (rect.top < window.innerHeight && rect.bottom > -40) {
+                parent.style.visibility = 'hidden';
+                return;
+              }
+            } catch (e) {}
+          }
           parent.style.minHeight = '0';
           parent.style.margin = '0';
           parent.style.display = 'none';
         }
 
-        // Collapse gracefully on non-production hosts (no empty boxes in dev/preview)
-        var isProd = window.location.hostname === 'toolkitgen.com' || window.location.hostname.endsWith('.toolkitgen.com');
+        // Collapse immediately on non-production hosts (strict allowlist: toolkitgen.com or www.toolkitgen.com only)
+        var host = window.location.hostname;
+        var isProd = host === 'toolkitgen.com' || host === 'www.toolkitgen.com';
         if (!isProd) {
-          collapseSlot();
+          collapseSlot(true);
           return;
         }
 
         // Collapse gracefully when passive adblock signal fires
         if (window.__tgAdBlocked) {
-          collapseSlot();
+          collapseSlot(false);
           return;
         }
-        window.addEventListener('tg:ads-blocked', collapseSlot, { once: true });
+        window.addEventListener('tg:ads-blocked', function() { collapseSlot(false); }, { once: true });
 
         function checkStatus() {
           var status = ins.getAttribute('data-ad-status');
           if (status === 'filled') {
             parent.style.display = '';
+            parent.style.visibility = '';
             if (label) label.style.display = 'block';
           } else if (status === 'unfilled') {
-            collapseSlot();
+            collapseSlot(false);
           } else {
             if (label) label.style.display = 'none';
           }
@@ -91,11 +103,11 @@ const kebabSlotId = slotId.replace(/([a-z0-9])([A-Z])/g, '$1-$2').toLowerCase();
           mo.observe(ins, { attributes: true, attributeFilter: ['data-ad-status'] });
         }
 
+        var hasEnteredRange = false;
         function pushAd() {
           if (window.__tgAdBlocked) return;
           if (ins.getAttribute('data-adsbygoogle-status')) return;
           try {
-            // Respect saved GDPR consent preference via Google's official non-personalized flag
             var rawConsent = localStorage.getItem('tg_cookie_consent_v2');
             if (rawConsent) {
               var parsed = JSON.parse(rawConsent);
@@ -107,23 +119,31 @@ const kebabSlotId = slotId.replace(/([a-z0-9])([A-Z])/g, '$1-$2').toLowerCase();
           } catch (e) {}
         }
 
+        // 250px rootMargin balances >=75% Active View viewability with reliable slot fill before scroll entry
         if (typeof IntersectionObserver !== 'undefined') {
           var io = new IntersectionObserver(function(entries) {
             for (var i = 0; i < entries.length; i++) {
               if (entries[i].isIntersecting) {
+                hasEnteredRange = true;
                 pushAd();
                 io.disconnect();
                 break;
               }
             }
-          }, { rootMargin: '350px 0px' });
+          }, { rootMargin: '250px 0px' });
           io.observe(ins);
         } else {
+          hasEnteredRange = true;
           pushAd();
         }
 
+        // Ensure slots that intersected before adsbygoogle.js loaded still initialize cleanly
+        window.addEventListener('tg:ads-script-ready', function() {
+          if (hasEnteredRange && !ins.getAttribute('data-adsbygoogle-status')) pushAd();
+        });
+
         window.addEventListener('tg:consent-updated', function() {
-          if (!ins.getAttribute('data-adsbygoogle-status')) pushAd();
+          if (hasEnteredRange && !ins.getAttribute('data-adsbygoogle-status')) pushAd();
         });
       })();
     </script>

@@ -68,16 +68,16 @@
       "name": "Black-Scholes Options Greeks & Volatility Matrix"
     },
     {
-      "id": "screen_reader_sim",
-      "name": "Text to Speech Preview"
-    },
-    {
       "id": "printer_test_sheet",
       "name": "Printer Test Page Generator"
     },
     {
-      "id": "option_strategy_builder",
-      "name": "Options Strategy Builder"
+      "id": "mandi_chest_lucky_picker",
+      "name": "Random Name Picker"
+    },
+    {
+      "id": "life_stats_dashboard",
+      "name": "Life in Numbers & Milestone Calculator"
     }
   ],
   "adSlots": {

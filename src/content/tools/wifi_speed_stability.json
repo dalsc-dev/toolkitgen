@@ -68,16 +68,16 @@
       "name": "Universal 'AirDrop' (P2P WebRTC)"
     },
     {
-      "id": "browser_history_analyzer",
-      "name": "Productivity Time Analyzer"
-    },
-    {
       "id": "wifi_dead_zone_logger",
       "name": "Manual AR Wi-Fi Heatmap Planner & Signal Drop Estimator"
     },
     {
       "id": "docker_compose_linter",
       "name": "Docker Compose Validator"
+    },
+    {
+      "id": "text_token_reducer",
+      "name": "AI Prompt Token Optimizer & Compressor"
     }
   ],
   "adSlots": {

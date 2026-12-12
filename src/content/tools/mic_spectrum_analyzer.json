@@ -69,15 +69,15 @@
     },
     {
       "id": "spatial_audio_seal_tester",
-      "name": "Acoustic Earbud Seal & Sub-Bass Isolation Test"
+      "name": "Earbud Seal & Sub-Bass Isolation Test"
     },
     {
       "id": "hrtf_spatial_audio_profiler",
-      "name": "Spatial Audio HRTF Simulator & Virtual Surround Calibrator"
+      "name": "Spatial Audio HRTF & 3D Surround Calibrator"
     },
     {
       "id": "cpr_metronome_bpm",
-      "name": "CPR Metronome (100-120 BPM) & Chest Pace Coach"
+      "name": "CPR Metronome (100-120 BPM) & Pace Coach"
     }
   ],
   "adSlots": {

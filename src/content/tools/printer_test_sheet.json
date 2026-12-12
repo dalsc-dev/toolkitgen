@@ -72,12 +72,12 @@
       "name": "Map Data Visualizer"
     },
     {
-      "id": "prompt_template_builder",
-      "name": "LLM Prompt Engineering Builder"
+      "id": "mandi_chest_lucky_picker",
+      "name": "Random Name Picker"
     },
     {
-      "id": "screen_reader_sim",
-      "name": "Text to Speech Preview"
+      "id": "life_stats_dashboard",
+      "name": "Life in Numbers & Milestone Calculator"
     }
   ],
   "adSlots": {

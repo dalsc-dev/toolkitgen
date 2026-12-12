@@ -68,16 +68,16 @@
       "name": "AI Prompt Token Optimizer & Compressor"
     },
     {
-      "id": "cron_job_visualizer",
-      "name": "Cron Expression Parser & Schedule Visualizer"
+      "id": "ai_api_cost_comparator",
+      "name": "AI LLM API Cost & Prompt Caching Calculator"
     },
     {
-      "id": "curl_to_fetch_axios",
-      "name": "cURL to Fetch, Axios, Node & Python Converter"
+      "id": "duckdb_wasm_analytics",
+      "name": "DuckDB-WASM Parquet & CSV SQL Explorer"
     },
     {
-      "id": "advanced_search_operator_builder",
-      "name": "Search Query Formatter"
+      "id": "har_sanitizer_viewer",
+      "name": "HAR File Sanitizer and Filter"
     }
   ],
   "adSlots": {

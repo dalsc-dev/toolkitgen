@@ -59,16 +59,16 @@
       "name": "AI Prompt Token Optimizer & Compressor"
     },
     {
-      "id": "regex_flowchart_gen",
-      "name": "Regex Visualizer & Debugger"
+      "id": "har_sanitizer_viewer",
+      "name": "HAR File Sanitizer and Filter"
     },
     {
-      "id": "statistical_dist_plot",
-      "name": "Probability Distribution Calculator"
+      "id": "sqlite_wasm_explorer",
+      "name": "SQLite WASM Explorer & In-Browser SQL Sandbox"
     },
     {
-      "id": "latex_equation_editor",
-      "name": "Online LaTeX Equation Editor"
+      "id": "llm_vram_calculator",
+      "name": "Local LLM VRAM Calculator"
     }
   ],
   "adSlots": {

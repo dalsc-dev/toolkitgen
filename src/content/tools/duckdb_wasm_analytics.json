@@ -65,20 +65,20 @@
   ],
   "related": [
     {
-      "id": "curl_to_fetch_axios",
-      "name": "cURL to Fetch, Axios, Node & Python Converter"
-    },
-    {
       "id": "text_token_reducer",
       "name": "AI Prompt Token Optimizer & Compressor"
     },
     {
-      "id": "regex_flowchart_gen",
-      "name": "Regex Visualizer & Debugger"
+      "id": "har_sanitizer_viewer",
+      "name": "HAR File Sanitizer and Filter"
     },
     {
-      "id": "statistical_dist_plot",
-      "name": "Probability Distribution Calculator"
+      "id": "css_oklch_palette_studio",
+      "name": "OKLCH Perceptual Color Palette & APCA Contrast Studio"
+    },
+    {
+      "id": "sqlite_wasm_explorer",
+      "name": "SQLite WASM Explorer & In-Browser SQL Sandbox"
     }
   ],
   "adSlots": {

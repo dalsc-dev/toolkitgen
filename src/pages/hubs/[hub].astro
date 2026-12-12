@@ -2,8 +2,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import BaseLayout from '@layouts/BaseLayout.astro';
 import Breadcrumbs from '@components/Breadcrumbs.astro';
-import AdSlot from '@components/AdSlot.astro';
-import SupportCallout from '@components/SupportCallout.astro';
+import SupportBox from '@components/SupportBox.astro';
 import { generateJsonLd } from '@lib/schema';
 
 export async function getStaticPaths() {
@@ -29,7 +28,7 @@ const jsonLd = generateJsonLd({
   url: canonicalUrl,
   breadcrumbs: [
     { name: 'Home', url: '/' },
-    { name: 'Hubs', url: '/hubs/freelancer' },
+    { name: 'Directory', url: '/tool' },
     { name: title, url: canonicalUrl },
   ],
 });
@@ -41,19 +40,19 @@ const jsonLd = generateJsonLd({
   canonical={canonicalUrl}
   ogType="website"
   jsonLd={jsonLd}
+  disableAds={true}
 >
   <Breadcrumbs items={[
-    { name: 'Hubs', url: '/hubs/freelancer' },
+    { name: 'Directory', url: '/tool' },
     { name: title, url: canonicalUrl }
   ]} />
 
   <!-- Pre-Rendered Hub Stage -->
   <div class="hub-stage-container" set:html={hubHtml} />
 
-  <!-- Voluntary Support Strip & Compliant Bottom Multiplex Unit -->
+  <!-- Voluntary Support Card (Hubs are kept ad-free per Phase 5B policy) -->
   <div class="mt-10 space-y-8">
-    <SupportCallout toolId={`hub_${id}`} toolName={title} canonicalUrl={canonicalUrl} />
-    <AdSlot slotId="bottomMultiplex" />
+    <SupportBox variant="card" placement="hub-page" />
   </div>
 
   <!-- Hub Client Engine Logic -->

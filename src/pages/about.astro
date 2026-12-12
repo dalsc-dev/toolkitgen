@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '@layouts/BaseLayout.astro';
 import Breadcrumbs from '@components/Breadcrumbs.astro';
+import SupportBox from '@components/SupportBox.astro';
 import { getCollection } from 'astro:content';
 
 const tools = await getCollection('tools');
@@ -266,8 +267,11 @@ const jsonLd = {
 
       <h2>Platform Sustainability &amp; Voluntary Community Support</h2>
       <p>
-        Toolkit Gen is funded through a combination of non-intrusive digital advertising and voluntary community contributions. We do not operate paywalls, subscriptions, or gated premium tiers. If you find our utilities helpful in your daily workflow or engineering diagnostics, you can learn more about how to support ongoing edge compute, domain renewals, and calibration hardware on our <a href="/support" class="text-blue-600 font-bold underline">Support Toolkit Gen</a> page.
+        Toolkit Gen is an independent set of free browser utilities with no subscriptions, accounts, or gated features. Voluntary contributions help cover hosting, domain renewals, and test hardware.
       </p>
+      <div class="not-prose my-6">
+        <SupportBox variant="card" placement="about-page" />
+      </div>
 
       <h2>Privacy &amp; Terms Reference</h2>
       <p>

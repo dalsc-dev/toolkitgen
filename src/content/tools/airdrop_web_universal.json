@@ -66,16 +66,16 @@
       "name": "Docker Compose Validator"
     },
     {
-      "id": "browser_history_analyzer",
-      "name": "Productivity Time Analyzer"
-    },
-    {
       "id": "wifi_dead_zone_logger",
       "name": "Manual AR Wi-Fi Heatmap Planner & Signal Drop Estimator"
     },
     {
       "id": "wifi_speed_stability",
       "name": "Internet Stability Test"
+    },
+    {
+      "id": "text_token_reducer",
+      "name": "AI Prompt Token Optimizer & Compressor"
     }
   ],
   "adSlots": {

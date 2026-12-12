@@ -18,6 +18,7 @@ interface Props {
   containerClass?: string;
   jsonLd?: Record<string, any>;
   noindex?: boolean;
+  disableAds?: boolean;
   hasMath?: boolean;
 }
 
@@ -33,6 +34,7 @@ const {
   containerClass = 'max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 sm:pt-28 pb-16',
   jsonLd,
   noindex = false,
+  disableAds = false,
   hasMath = false,
 } = Astro.props;
 
@@ -45,27 +47,31 @@ const ogImageAlt = metaTitle.replace(/\s*\|\s*Toolkit Gen$/i, '').trim() || 'Too
 const metaDescription = formatDescription(description);
 const metaKeywords = Array.isArray(keywords) && keywords.length > 0 ? keywords.join(', ') : undefined;
 
-const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
+const currentPath = Astro.url.pathname.replace(/\.html$/i, '').replace(/\/$/, '') || '/';
 const EXCLUDED_AD_PATHS = new Set([
   '/404',
   '/404.html',
+  '/sitemap',
+  '/support',
   '/thanks',
   '/privacy',
   '/terms',
   '/disclaimer',
   '/about',
   '/contact',
-  '/tool/stroboscope_tachometer',
+  '/tool',
   '/tool/seizure_flash_check',
-  '/tool/flicker_fusion_threshold',
-  '/tool/oled_burn_in_fixer',
-  '/tool/oled_burnin_protector',
-  '/tool/monitor_refresh_tester',
-  '/tool/pwm_flicker_eye_health_scanner',
   '/tool/cpr_metronome_bpm',
   '/tool/iv_drip_rate_tapper',
 ]);
-const isAdExcluded = Boolean(noindex || EXCLUDED_AD_PATHS.has(currentPath));
+const isExcludedPrefix =
+  currentPath === '/hubs' ||
+  currentPath.startsWith('/hubs/') ||
+  currentPath === '/arcade' ||
+  currentPath.startsWith('/arcade/') ||
+  currentPath === '/category' ||
+  currentPath.startsWith('/category/');
+const isAdExcluded = Boolean(noindex || disableAds || isExcludedPrefix || EXCLUDED_AD_PATHS.has(currentPath));
 ---
 
 <!DOCTYPE html>
@@ -123,36 +129,41 @@ const isAdExcluded = Boolean(noindex || EXCLUDED_AD_PATHS.has(currentPath));
   <link rel="alternate" type="application/rss+xml" title="Toolkit Gen RSS Feed" href="/rss.xml" />
   <link rel="alternate" type="text/plain" title="Toolkit Gen LLMs Directory" href="/llms.txt" />
 
-  <!-- Google Consent Mode v2 Default + Analytics 4 -->
+  <!-- Google Consent Mode v2 Default + Analytics 4 (Production toolkitgen.com hostname only) -->
   {!noindex && (
-    <>
-      <script is:inline>
+    <script is:inline>
+      (function() {
+        var host = window.location.hostname;
+        if (host !== 'toolkitgen.com' && host !== 'www.toolkitgen.com') return;
         window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        (function() {
-          var adsGranted = false;
-          var analyticsGranted = false;
-          try {
-            var saved = localStorage.getItem('tg_cookie_consent_v2');
-            if (saved) {
-              var parsed = JSON.parse(saved);
-              adsGranted = Boolean(parsed && parsed.ads);
-              analyticsGranted = Boolean(parsed && parsed.analytics);
-            }
-          } catch (e) {}
-          gtag('consent', 'default', {
-            'ad_storage': adsGranted ? 'granted' : 'denied',
-            'ad_user_data': adsGranted ? 'granted' : 'denied',
-            'ad_personalization': adsGranted ? 'granted' : 'denied',
-            'analytics_storage': analyticsGranted ? 'granted' : 'denied',
-            'wait_for_update': 500
-          });
-        })();
+        function gtag(){window.dataLayer.push(arguments);}
+        window.gtag = gtag;
+        var adsGranted = false;
+        var analyticsGranted = false;
+        try {
+          var saved = localStorage.getItem('tg_cookie_consent_v2');
+          if (saved) {
+            var parsed = JSON.parse(saved);
+            adsGranted = Boolean(parsed && parsed.ads);
+            analyticsGranted = Boolean(parsed && parsed.analytics);
+          }
+        } catch (e) {}
+        gtag('consent', 'default', {
+          'ad_storage': adsGranted ? 'granted' : 'denied',
+          'ad_user_data': adsGranted ? 'granted' : 'denied',
+          'ad_personalization': adsGranted ? 'granted' : 'denied',
+          'analytics_storage': analyticsGranted ? 'granted' : 'denied',
+          'wait_for_update': 500
+        });
         gtag('js', new Date());
-        gtag('config', 'G-NKR6PVM0M9');
-      </script>
-      <script async src="https://www.googletagmanager.com/gtag/js?id=G-NKR6PVM0M9"></script>
-    </>
+        var cleanPath = (window.location.pathname || '/').replace(/\.html$/i, '').replace(/[:)].*$/, '').replace(/\/$/, '') || '/';
+        gtag('config', 'G-NKR6PVM0M9', { 'page_path': cleanPath });
+        var gs = document.createElement('script');
+        gs.async = true;
+        gs.src = 'https://www.googletagmanager.com/gtag/js?id=G-NKR6PVM0M9';
+        document.head.appendChild(gs);
+      })();
+    </script>
   )}
 
   <!-- Service Worker Registration with Immediate Update Check -->
@@ -262,9 +273,9 @@ const isAdExcluded = Boolean(noindex || EXCLUDED_AD_PATHS.has(currentPath));
 
         function loadAutoAds() {
           if (window.__autoAdsLoaded) return;
-          // Only load AdSense on production domains (avoid policy issues on dev/preview hosts)
+          // Strict production allowlist: load AdSense ONLY on toolkitgen.com or www.toolkitgen.com
           var host = window.location.hostname;
-          if (host !== 'toolkitgen.com' && !host.endsWith('.toolkitgen.com')) return;
+          if (host !== 'toolkitgen.com' && host !== 'www.toolkitgen.com') return;
 
           // Respect Consent Mode v2: if user explicitly declined ad personalization, request non-personalized contextual ads
           try {
@@ -291,6 +302,10 @@ const isAdExcluded = Boolean(noindex || EXCLUDED_AD_PATHS.has(currentPath));
           s.id = 'adsbygoogle-script';
           s.onerror = signalAdBlocked;
           s.onload = function() {
+            window.__tgAdsScriptReady = true;
+            try {
+              window.dispatchEvent(new CustomEvent('tg:ads-script-ready'));
+            } catch (e) {}
             setTimeout(function() {
               try {
                 if (!window.adsbygoogle || !window.adsbygoogle.loaded) {
@@ -321,12 +336,12 @@ const isAdExcluded = Boolean(noindex || EXCLUDED_AD_PATHS.has(currentPath));
         window.addEventListener('touchstart', loadAutoAds, { once: true, passive: true });
         window.addEventListener('scroll', loadAutoAds, { once: true, passive: true });
 
-        if ('requestIdleCallback' in window) {
-          window.requestIdleCallback(function() {
-            setTimeout(loadAutoAds, 1000);
-          });
+        if (document.readyState === 'complete') {
+          setTimeout(loadAutoAds, 250);
         } else {
-          setTimeout(loadAutoAds, 1500);
+          window.addEventListener('DOMContentLoaded', function() {
+            setTimeout(loadAutoAds, 250);
+          }, { once: true });
         }
       })();
     </script>

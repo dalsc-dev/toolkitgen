@@ -72,16 +72,16 @@
       "name": "IV Drip Rate Tapper / Calculator"
     },
     {
-      "id": "breathing_coherence_trainer",
-      "name": "Breathing Assessment Suite"
-    },
-    {
-      "id": "health_metrics_dashboard",
-      "name": "Wellness & Bio-Tracking Dashboard"
-    },
-    {
       "id": "hand_tremor_stability",
       "name": "Hand Tremor Stability Analyzer"
+    },
+    {
+      "id": "dark_pattern_simulator",
+      "name": "User Interface Hell"
+    },
+    {
+      "id": "visual_acuity_snellen",
+      "name": "Online Eye Chart"
     }
   ],
   "adSlots": {

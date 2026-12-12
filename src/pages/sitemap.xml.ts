@@ -2,7 +2,9 @@ import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 
 export const GET: APIRoute = async () => {
-  const tools = await getCollection('tools');
+  const tools = (await getCollection('tools')).filter(
+    (t) => !t.data.noindex && /^[a-z0-9_]+$/.test(t.data.id)
+  );
   const hubs = await getCollection('hubs');
 
   const site = 'https://toolkitgen.com';

@@ -9,20 +9,22 @@ import { processMath } from '@lib/math';
 export async function getStaticPaths() {
   const tools = await getCollection('tools');
   const guides = await getCollection('guides');
-  const catalogSummary = tools.map((t) => {
-    const cleanName = (t.data.name || t.data.title || t.data.id)
-      .replace(/\s*\|\s*Toolkit Gen.*$/i, '')
-      .trim();
-    return {
-      id: t.data.id,
-      name: cleanName,
-      title: `${cleanName} | Toolkit Gen`,
-      category: t.data.category,
-      description: t.data.description,
-      featured: t.data.featured,
-      tags: Array.isArray(t.data.tags) ? t.data.tags.map((x: string) => x.toLowerCase()) : [],
-    };
-  });
+  const catalogSummary = tools
+    .filter((t) => !t.data.noindex)
+    .map((t) => {
+      const cleanName = (t.data.name || t.data.title || t.data.id)
+        .replace(/\s*\|\s*Toolkit Gen.*$/i, '')
+        .trim();
+      return {
+        id: t.data.id,
+        name: cleanName,
+        title: `${cleanName} | Toolkit Gen`,
+        category: t.data.category,
+        description: t.data.description,
+        featured: t.data.featured,
+        tags: Array.isArray(t.data.tags) ? t.data.tags.map((x: string) => x.toLowerCase()) : [],
+      };
+    });
 
   function hashSlug(str: string): number {
     let h = 2166136261;
@@ -159,6 +161,7 @@ const {
   articleHtml,
   toolHtml = '',
   toolScript = '',
+  noindex = false,
 } = tool.data;
 
 const cleanName = (name || title || id)
@@ -210,6 +213,7 @@ const contentWordCount = plainContentText ? plainContentText.split(' ').length :
   author={author}
   contentWordCount={contentWordCount}
   hasMath={hasMath}
+  noindex={noindex}
 >
   <div slot="tool-ui">
     {externalScripts && externalScripts.length > 0 && (

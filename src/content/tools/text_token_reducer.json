@@ -55,20 +55,20 @@
   ],
   "related": [
     {
-      "id": "cron_job_visualizer",
-      "name": "Cron Expression Parser & Schedule Visualizer"
-    },
-    {
-      "id": "curl_to_fetch_axios",
-      "name": "cURL to Fetch, Axios, Node & Python Converter"
-    },
-    {
-      "id": "advanced_search_operator_builder",
-      "name": "Search Query Formatter"
-    },
-    {
       "id": "ai_api_cost_comparator",
       "name": "AI LLM API Cost & Prompt Caching Calculator"
+    },
+    {
+      "id": "duckdb_wasm_analytics",
+      "name": "DuckDB-WASM Parquet & CSV SQL Explorer"
+    },
+    {
+      "id": "har_sanitizer_viewer",
+      "name": "HAR File Sanitizer and Filter"
+    },
+    {
+      "id": "css_oklch_palette_studio",
+      "name": "OKLCH Perceptual Color Palette & APCA Contrast Studio"
     }
   ],
   "adSlots": {

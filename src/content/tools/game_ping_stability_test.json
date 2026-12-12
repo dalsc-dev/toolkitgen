@@ -65,15 +65,15 @@
   "related": [
     {
       "id": "gamepad_snapback_diagnostic",
-      "name": "Pro Controller 'Snap-Back' & Jitter Map"
+      "name": "Pro Controller Snap-Back & Jitter Analyzer"
     },
     {
       "id": "touchpad_gesture_heatmap",
-      "name": "Touchpad 'Dead Zone' & Gesture Heatmap"
+      "name": "Touchpad Dead Zone & Gesture Heatmap"
     },
     {
       "id": "vibration_motor_test",
-      "name": "Phone Vibration Test"
+      "name": "Phone Vibration Motor Hardware Test"
     },
     {
       "id": "voice_controlled_platformer",

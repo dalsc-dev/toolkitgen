@@ -107,14 +107,25 @@ for (const file of files) {
     failureNotes.push('Missing JSON-LD');
   }
 
-  // 5. AdSense Friendliness & Placement Rules
-  // - Ads must NEVER sit above the tool interactive stage
+  // 5. Phase 5B AdSense Friendliness & Placement Rules
+  // - Ads must NEVER sit above the tool interactive stage OR above the Quick Specs/Answer block
+  const posQuickSpecs = html.indexOf('id="tool-quick-specs"');
   const adMatches = [...html.matchAll(/class="[^"]*ad-container[^"]*"/gi)];
   for (const m of adMatches) {
     if (m.index < posToolStage) {
       adPlacementPass = false;
       failureNotes.push('Ad found above tool interactive stage');
     }
+    if (posQuickSpecs !== -1 && m.index < posQuickSpecs) {
+      adPlacementPass = false;
+      failureNotes.push('Ad found above Quick Answer / Specs block');
+    }
+  }
+
+  // - Max 3 ad containers per content page
+  if (adMatches.length > 3) {
+    adPlacementPass = false;
+    failureNotes.push(`Found ${adMatches.length} ad slots (max 3 allowed)`);
   }
 
   // - Every ad slot must carry the "Advertisement" label
@@ -123,10 +134,10 @@ for (const file of files) {
     failureNotes.push('Missing "Advertisement" label on ad units');
   }
 
-  // - Every ad container must have reserved min-height to prevent CLS
-  if (adMatches.length > 0 && !html.includes('min-height:')) {
+  // - Every ad container must have reserved min-height and CSS layout containment (CLS < 0.1)
+  if (adMatches.length > 0 && (!html.includes('min-height:') || !html.includes('contain:layout style'))) {
     adPlacementPass = false;
-    failureNotes.push('Ad slot missing min-height container style');
+    failureNotes.push('Ad slot missing CLS-safe min-height or layout containment');
   }
 
   // 6. Performance Budget Check
@@ -148,6 +159,35 @@ for (const file of files) {
     notes: failureNotes.length > 0 ? failureNotes.join('; ') : 'All criteria verified compliant',
   });
 }
+
+// 7. Phase 5B Zero-AdSense Verification on Hubs, Categories, Directory, 404, and Sitemap
+const zeroAdFiles = [
+  path.join(distDir, '404.html'),
+  path.join(distDir, 'sitemap.html'),
+  path.join(distDir, 'support.html'),
+  path.join(distDir, 'tool', 'index.html'),
+];
+for (const subDir of ['hubs', 'category']) {
+  const dirPath = path.join(distDir, subDir);
+  if (fs.existsSync(dirPath)) {
+    for (const f of fs.readdirSync(dirPath).filter((x) => x.endsWith('.html'))) {
+      zeroAdFiles.push(path.join(dirPath, f));
+    }
+  }
+}
+const zeroAdViolations = [];
+for (const fp of zeroAdFiles) {
+  if (!fs.existsSync(fp)) continue;
+  const html = fs.readFileSync(fp, 'utf8');
+  if (html.includes('adsbygoogle.js') || html.includes('class="adsbygoogle"')) {
+    zeroAdViolations.push(path.relative(distDir, fp));
+  }
+}
+if (zeroAdViolations.length > 0) {
+  console.error('FAILURE: Phase 5B Zero-AdSense policy violated on excluded pages:', zeroAdViolations);
+  process.exit(1);
+}
+console.log(`Phase 5B Zero-AdSense Check: PASSED across ${zeroAdFiles.length} hub, category, directory, and utility pages.`);
 
 // Generate CSV
 const headers = ['slug', 'functional_pass', 'ad_placement_pass', 'perf_pass', 'status', 'notes'];

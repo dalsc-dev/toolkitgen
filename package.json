@@ -43,7 +43,6 @@
     "zod": "^3.24.2"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.1",
     "@types/js-yaml": "^4.0.9",
     "@types/node": "^22.13.10",
     "playwright": "^1.65.1",

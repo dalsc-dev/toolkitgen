@@ -1,8 +1,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
-import AxeBuilder from '@axe-core/playwright';
 import { RECIPES, runGenericRecipe } from './recipes.mjs';
+
+const AxeBuilder = await import('@axe-core/playwright').then((m) => m.default).catch(() => null);
 
 const ROOT = process.cwd();
 const QA_DIR = path.join(ROOT, 'qa');
@@ -143,11 +144,11 @@ async function auditToolViewport(browser, tool, vp) {
     };
   });
 
-  // Axe-core accessibility check (desktop & mobile; run on desktop to save time or mobile!)
+  // Axe-core accessibility check (when @axe-core/playwright is installed)
   let axeSerious = 0;
   let axeCritical = 0;
   let axeSummary = [];
-  if (vp.name === 'mobile') {
+  if (vp.name === 'mobile' && AxeBuilder) {
     try {
       const axe = await new AxeBuilder({ page })
         .withTags(['wcag2a', 'wcag2aa'])

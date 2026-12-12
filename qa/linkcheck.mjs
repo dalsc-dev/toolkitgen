@@ -49,18 +49,43 @@ function main() {
 
   const errors = [];
 
-  // 1. Validate public/_redirects: zero broken targets, zero redirect chains
+  // 1. Validate public/_redirects: Cloudflare Workers Static Assets compliance + zero broken targets + zero chains
   const redirectRules = new Map();
+  const CF_VALID_STATUS = new Set(['200', '301', '302', '303', '307', '308']);
+  const CF_SPLAT_RE = /\*/;
+  const CF_PLACEHOLDER_RE = /:[A-Za-z]\w*/;
+  let cfStaticCount = 0;
+  let cfDynamicCount = 0;
+  let cfCanCreateStatic = true;
+
   if (fs.existsSync(redirectsPath)) {
     const lines = fs.readFileSync(redirectsPath, 'utf8').split('\n');
     lines.forEach((rawLine, idx) => {
       const line = rawLine.trim();
       if (!line || line.startsWith('#')) return;
       const parts = line.split(/\s+/);
-      if (parts.length < 2) return;
-      const [src, dst] = parts;
+      if (parts.length < 2 || parts.length > 3) {
+        errors.push(`Invalid _redirects token count at line ${idx + 1}: "${line}"`);
+        return;
+      }
+      const [src, dst, status = '302'] = parts;
+      if (!src.startsWith('/')) {
+        errors.push(`Cloudflare _redirects requires relative source URL starting with "/" at line ${idx + 1}: ${src}`);
+      }
+      if (!CF_VALID_STATUS.has(status)) {
+        errors.push(`Invalid Cloudflare _redirects status code at line ${idx + 1}: got "${status}" (allowed: 200, 301, 302, 303, 307, 308)`);
+      }
+      if (redirectRules.has(src)) {
+        errors.push(`Duplicate _redirects source path at line ${idx + 1}: ${src}`);
+      }
+      if (cfCanCreateStatic && !CF_SPLAT_RE.test(src) && !CF_PLACEHOLDER_RE.test(src)) {
+        cfStaticCount += 1;
+      } else {
+        cfCanCreateStatic = false;
+        cfDynamicCount += 1;
+      }
       redirectRules.set(src, { dst, line: idx + 1 });
-      if (src.startsWith('http://') || src.startsWith('https://') || dst.startsWith('https://') || dst.includes(':splat')) {
+      if (dst.startsWith('https://') || dst.includes(':splat')) {
         return;
       }
       const cleanDst = dst.split('#')[0].split('?')[0].replace(/\/$/, '') || '/';
@@ -68,6 +93,12 @@ function main() {
         errors.push(`Broken redirect target at _redirects:${idx + 1}: ${src} -> ${dst}`);
       }
     });
+    if (cfStaticCount > 2000) {
+      errors.push(`Cloudflare _redirects static rule limit (2000) exceeded: ${cfStaticCount}`);
+    }
+    if (cfDynamicCount > 100) {
+      errors.push(`Cloudflare _redirects dynamic rule limit (100) exceeded: ${cfDynamicCount} (move all exact static rules above the first * or :placeholder rule)`);
+    }
     for (const [src, info] of redirectRules.entries()) {
       const cleanDst = info.dst.split('#')[0].split('?')[0];
       if (redirectRules.has(cleanDst)) {

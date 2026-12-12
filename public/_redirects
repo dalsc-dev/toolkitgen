@@ -1,7 +1,10 @@
-# Canonical HTTPS & apex domain (single-hop 301)
-http://toolkitgen.com/* https://toolkitgen.com/:splat 301!
-http://www.toolkitgen.com/* https://toolkitgen.com/:splat 301!
-https://www.toolkitgen.com/* https://toolkitgen.com/:splat 301!
+# ToolkitGen Cloudflare Workers Static Assets Redirects
+# NOTE:
+# - HTTP -> HTTPS and www -> apex redirects are handled at the Cloudflare zone level
+#   (SSL/TLS "Always Use HTTPS" + Redirect Rules), because Cloudflare Workers Static Assets
+#   _redirects only allows relative source paths starting with "/".
+# - All static exact-path rules MUST stay above dynamic rules (* or :placeholder),
+#   because Cloudflare counts every rule after the first dynamic rule against the 100-rule dynamic limit.
 
 # Canonical sitemap & HTML sitemap redirects
 /sitemap.xml /sitemap-index.xml 301
@@ -19,11 +22,9 @@ https://www.toolkitgen.com/* https://toolkitgen.com/:splat 301!
 /hubs/startup /tool 301
 /hubs/wellness /category/wellness-biofeedback 301
 
-# Retired arcade & blog paths
+# Retired exact arcade & blog index paths
 /arcade / 301
-/arcade/* / 301
 /blog / 301
-/blog/* / 301
 
 # Retired Tier D & legacy typo slugs -> closest live canonical tools/categories
 /tool/burn_in_protector /tool/oled_burnin_protector 301
@@ -123,7 +124,7 @@ https://www.toolkitgen.com/* https://toolkitgen.com/:splat 301!
 /tool/cron_job_visualizer /category/developer-data 301
 /tool/regex_flowchart_gen /category/developer-data 301
 
-# Legacy slug aliases, hyphens, typos, and root paths
+# Legacy exact slug aliases, hyphens, typos, and root paths
 /tool/zfs_capacity_calc /tool/zfs_raid_calculator 301
 /tool/console_storage_calculator /tool/console_storage_planner 301
 /tool/pupillary-distance-cam /tool/pupillary_distance_cam 301
@@ -141,7 +142,11 @@ https://www.toolkitgen.com/* https://toolkitgen.com/:splat 301!
 /tool/magnetometer /tool/magnetometer_metal_find 301
 /tool/touchpad /tool/touchpad_gesture_heatmap 301
 /tool/audio_frequency_gen /tool/hearing_audiogram_test 301
-/tool/audio_latency_loopback:GPro /tool/audio_latency_loopback 301
-/tool/monitor_backlight_bleed:DBacklight /tool/monitor_backlight_bleed 301
 /stroboscope_tachometer /tool/stroboscope_tachometer 301
 /focal_length_sim /tool/focal_length_sim 301
+
+# Dynamic rules (MUST remain at bottom of file; Cloudflare limit is 100 dynamic rules)
+/arcade/* / 301
+/blog/* / 301
+/tool/audio_latency_loopback:GPro /tool/audio_latency_loopback 301
+/tool/monitor_backlight_bleed:DBacklight /tool/monitor_backlight_bleed 301

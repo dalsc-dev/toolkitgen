@@ -1,0 +1,114 @@
+[
+  {
+    "slug": "monitor_backlight_bleed",
+    "tier": "B",
+    "category": "Display / Screen",
+    "title": "Monitor Backlight Bleed & IPS Glow",
+    "route": "/tool/monitor_backlight_bleed",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [],
+    "status": "DEGRADED",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 2,
+        "critical": 0,
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": 23
+          },
+          {
+            "id": "scrollable-region-focusable",
+            "impact": "serious",
+            "nodes": 1
+          }
+        ]
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 14,
+        "smallText": 14,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 120,
+        "cls": 0,
+        "tbtProxy": 26,
+        "longTasks": 2,
+        "domContentLoaded": 103
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "78ddac6a5ad1",
+        "afterHash": "d31d87561960"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1079.5
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 39,
+        "smallText": 14,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 148,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 125
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "78ddac6a5ad1",
+        "afterHash": "d31d87561960"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 764.5
+      }
+    }
+  }
+]

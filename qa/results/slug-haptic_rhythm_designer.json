@@ -1,0 +1,117 @@
+[
+  {
+    "slug": "haptic_rhythm_designer",
+    "tier": "B",
+    "category": "Hardware / Diagnostics",
+    "title": "Haptic Vibration Pattern Designer",
+    "route": "/tool/haptic_rhythm_designer",
+    "recipeStatus": "READY",
+    "hardware": true,
+    "needsNetwork": false,
+    "browserApis": [
+      "gamepad",
+      "vibration"
+    ],
+    "status": "DEGRADED",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 2,
+        "critical": 0,
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": 27
+          },
+          {
+            "id": "scrollable-region-focusable",
+            "impact": "serious",
+            "nodes": 1
+          }
+        ]
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 18,
+        "smallText": 16,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 120,
+        "cls": 0,
+        "tbtProxy": 7,
+        "longTasks": 2,
+        "domContentLoaded": 94
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": null,
+        "beforeHash": "9d6ca33a79af",
+        "afterHash": "9d6ca33a79af"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1103
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 35,
+        "smallText": 16,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 136,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 110
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": null,
+        "beforeHash": "9d6ca33a79af",
+        "afterHash": "9d6ca33a79af"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 973
+      }
+    }
+  }
+]

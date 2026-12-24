@@ -1,0 +1,126 @@
+[
+  {
+    "slug": "game_ping_stability_test",
+    "tier": "B",
+    "category": "Gaming / Input",
+    "title": "Game Ping Test & Jitter",
+    "route": "/tool/game_ping_stability_test",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [
+      "canvas"
+    ],
+    "status": "DEGRADED",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 2,
+        "critical": 1,
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": 26
+          },
+          {
+            "id": "scrollable-region-focusable",
+            "impact": "serious",
+            "nodes": 1
+          },
+          {
+            "id": "select-name",
+            "impact": "critical",
+            "nodes": 1
+          }
+        ]
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 14,
+        "smallText": 8,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 124,
+        "cls": 0,
+        "tbtProxy": 1,
+        "longTasks": 1,
+        "domContentLoaded": 153
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "5444884a0736",
+        "afterHash": "2ed4a6d7f0cc"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 963
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 35,
+        "smallText": 8,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 136,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 161
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "5444884a0736",
+        "afterHash": "2ed4a6d7f0cc"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 971
+      }
+    }
+  }
+]

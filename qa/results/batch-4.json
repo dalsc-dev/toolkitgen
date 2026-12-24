@@ -1,0 +1,3273 @@
+[
+  {
+    "slug": "seizure_flash_check",
+    "tier": "A",
+    "category": "Display / Screen",
+    "title": "Video Flashing & Photosensitivity Analyzer",
+    "route": "/tool/seizure_flash_check",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [],
+    "status": "DEGRADED",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 13,
+        "smallText": 7,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 68,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 70
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": false,
+        "error": "locator.click: Timeout 4000ms exceeded.",
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 738
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 38,
+        "smallText": 7,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 108,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 93
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": false,
+        "error": "locator.click: Timeout 4000ms exceeded.",
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 609
+      }
+    }
+  },
+  {
+    "slug": "sensor_dust_visualizer",
+    "tier": "B",
+    "category": "Display / Screen",
+    "title": "Camera Sensor Dust & Spot Visualizer",
+    "route": "/tool/sensor_dust_visualizer",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [
+      "canvas",
+      "clipboard"
+    ],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 14,
+        "smallText": 6,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 64,
+        "cls": 0,
+        "tbtProxy": 9,
+        "longTasks": 1,
+        "domContentLoaded": 70
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "1889ebe22064",
+        "afterHash": "3a56366ca91c"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 519
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 39,
+        "smallText": 6,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 76,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 73
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "1889ebe22064",
+        "afterHash": "3a56366ca91c"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 563
+      }
+    }
+  },
+  {
+    "slug": "slowmo_latency_meter",
+    "tier": "C",
+    "category": "Games & Interactive",
+    "title": "Slow-Motion Video Input Lag Meter",
+    "route": "/tool/slowmo_latency_meter",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [
+      "clipboard"
+    ],
+    "status": "DEGRADED",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 13,
+        "smallText": 2,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 72,
+        "cls": 0,
+        "tbtProxy": 8,
+        "longTasks": 1,
+        "domContentLoaded": 80
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": false,
+        "error": "page.selectOption: Timeout 4000ms exceeded.",
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 434
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 37,
+        "smallText": 2,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 84,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 84
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": false,
+        "error": "page.selectOption: Timeout 4000ms exceeded.",
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 402
+      }
+    }
+  },
+  {
+    "slug": "spatial_audio_seal_tester",
+    "tier": "B",
+    "category": "Audio / Sound",
+    "title": "Earbud Fit & Sub-Bass Acoustic Seal Test",
+    "route": "/tool/spatial_audio_seal_tester",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [
+      "audioContext"
+    ],
+    "status": "DEGRADED",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 14,
+        "smallText": 3,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 60,
+        "cls": 0,
+        "tbtProxy": 78,
+        "longTasks": 2,
+        "domContentLoaded": 65
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": false,
+        "beforeHash": "98c1ef60b342",
+        "afterHash": "98c1ef60b342"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 807
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 39,
+        "smallText": 3,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 72,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 69
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": false,
+        "beforeHash": "98c1ef60b342",
+        "afterHash": "98c1ef60b342"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 751
+      }
+    }
+  },
+  {
+    "slug": "sqlite_wasm_explorer",
+    "tier": "A",
+    "category": "Developer / Data",
+    "title": "SQLite WASM Explorer & In-Browser SQL Sandbox",
+    "route": "/tool/sqlite_wasm_explorer",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [],
+    "status": "DEGRADED",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 15,
+        "smallText": 6,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 76,
+        "cls": 0,
+        "tbtProxy": 8,
+        "longTasks": 1,
+        "domContentLoaded": 85
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": false,
+        "error": "page.fill: Timeout 4000ms exceeded.",
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 654.5
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 40,
+        "smallText": 6,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 88,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 90
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": false,
+        "error": "page.fill: Timeout 4000ms exceeded.",
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 678
+      }
+    }
+  },
+  {
+    "slug": "ssd_speed_benchmark",
+    "tier": "A",
+    "category": "Hardware / Diagnostics",
+    "title": "SSD & Storage Speed Benchmark",
+    "route": "/tool/ssd_speed_benchmark",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [
+      "canvas",
+      "clipboard",
+      "fileSystem"
+    ],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 12,
+        "smallText": 37,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 88,
+        "cls": 0.02,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 97
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": null,
+        "beforeHash": "7a70573015b8",
+        "afterHash": "7a70573015b8"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 2060.5
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 30,
+        "smallText": 37,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 92,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 94
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": null,
+        "beforeHash": "7a70573015b8",
+        "afterHash": "7a70573015b8"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 1382
+      }
+    }
+  },
+  {
+    "slug": "stereo_left_right_test",
+    "tier": "B",
+    "category": "Audio / Sound",
+    "title": "Left/Right Stereo Speaker Test",
+    "route": "/tool/stereo_left_right_test",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [
+      "audioContext"
+    ],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 19,
+        "smallText": 16,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 84,
+        "cls": 0,
+        "tbtProxy": 10,
+        "longTasks": 1,
+        "domContentLoaded": 89
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "baef6502b4cf",
+        "afterHash": "3f67ee8c831d"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1113.25
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 40,
+        "smallText": 17,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 92,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 92
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "cc0d1ed85df0",
+        "afterHash": "563a07776b3f"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 977.5
+      }
+    }
+  },
+  {
+    "slug": "stereo_phase_test",
+    "tier": "B",
+    "category": "Audio / Sound",
+    "title": "Speaker Phase & Polarity Test",
+    "route": "/tool/stereo_phase_test",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [
+      "audioContext"
+    ],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 15,
+        "smallText": 6,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 92,
+        "cls": 0,
+        "tbtProxy": 9,
+        "longTasks": 1,
+        "domContentLoaded": 99
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": null,
+        "beforeHash": "4496712f3ae7",
+        "afterHash": "4496712f3ae7"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1114
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 40,
+        "smallText": 6,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 100,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 102
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": null,
+        "beforeHash": "4496712f3ae7",
+        "afterHash": "4496712f3ae7"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 907
+      }
+    }
+  },
+  {
+    "slug": "stroboscope_tachometer",
+    "tier": "B",
+    "category": "Camera / Sensor",
+    "title": "Online Stroboscope",
+    "route": "/tool/stroboscope_tachometer",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 19,
+        "smallText": 16,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 80,
+        "cls": 0,
+        "tbtProxy": 9,
+        "longTasks": 1,
+        "domContentLoaded": 88
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "2bd4a64dbc03",
+        "afterHash": "52cfbd22927d"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1118
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 37,
+        "smallText": 16,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 92,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 92
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "2bd4a64dbc03",
+        "afterHash": "52cfbd22927d"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 914.5
+      }
+    }
+  },
+  {
+    "slug": "text_token_reducer",
+    "tier": "B",
+    "category": "Developer / Data",
+    "title": "AI Prompt Token Optimizer & Compressor",
+    "route": "/tool/text_token_reducer",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [
+      "clipboard"
+    ],
+    "status": "DEGRADED",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 21,
+        "smallText": 30,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 68,
+        "cls": 0,
+        "tbtProxy": 7,
+        "longTasks": 1,
+        "domContentLoaded": 74
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": false,
+        "beforeHash": "aadafcf345b6",
+        "afterHash": "aadafcf345b6"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1598.5
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 45,
+        "smallText": 30,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 76,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 75
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": false,
+        "beforeHash": "aadafcf345b6",
+        "afterHash": "aadafcf345b6"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 847.5
+      }
+    }
+  },
+  {
+    "slug": "tinnitus_frequency_matcher",
+    "tier": "B",
+    "category": "Audio / Sound",
+    "title": "Tinnitus Frequency & Pitch Matcher",
+    "route": "/tool/tinnitus_frequency_matcher",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [
+      "audioContext",
+      "canvas"
+    ],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 19,
+        "smallText": 7,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 64,
+        "cls": 0,
+        "tbtProxy": 11,
+        "longTasks": 1,
+        "domContentLoaded": 67
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "3582134dec5e",
+        "afterHash": "4d3bfe66f09d"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1026
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 37,
+        "smallText": 7,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 72,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 69
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "3582134dec5e",
+        "afterHash": "4d3bfe66f09d"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 905
+      }
+    }
+  },
+  {
+    "slug": "touchpad_gesture_heatmap",
+    "tier": "B",
+    "category": "Gaming / Input",
+    "title": "Touchpad Dead Zone & Gesture Heatmap",
+    "route": "/tool/touchpad_gesture_heatmap",
+    "recipeStatus": "UNKNOWN",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [
+      "canvas"
+    ],
+    "status": "UNKNOWN",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 14,
+        "smallText": 8,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 60,
+        "cls": 0,
+        "tbtProxy": 8,
+        "longTasks": 1,
+        "domContentLoaded": 62
+      },
+      "interaction": {
+        "attempted": false,
+        "ok": null,
+        "error": null,
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 714
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 39,
+        "smallText": 8,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 72,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 69
+      },
+      "interaction": {
+        "attempted": false,
+        "ok": null,
+        "error": null,
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 704
+      }
+    }
+  },
+  {
+    "slug": "tv_game_mode_input_lag_tester",
+    "tier": "C",
+    "category": "Games & Interactive",
+    "title": "TV Game Mode & Input Lag Tester",
+    "route": "/tool/tv_game_mode_input_lag_tester",
+    "recipeStatus": "UNKNOWN",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [],
+    "status": "UNKNOWN",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 11,
+        "smallText": 23,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 72,
+        "cls": 0,
+        "tbtProxy": 3,
+        "longTasks": 1,
+        "domContentLoaded": 78
+      },
+      "interaction": {
+        "attempted": false,
+        "ok": null,
+        "error": null,
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1117
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 36,
+        "smallText": 23,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 84,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 80
+      },
+      "interaction": {
+        "attempted": false,
+        "ok": null,
+        "error": null,
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 737
+      }
+    }
+  },
+  {
+    "slug": "tv_gaming_capability_checker",
+    "tier": "C",
+    "category": "Games & Interactive",
+    "title": "TV & Gaming Display Capability Checker",
+    "route": "/tool/tv_gaming_capability_checker",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [
+      "canvas"
+    ],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 15,
+        "smallText": 43,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 52,
+        "cls": 0,
+        "tbtProxy": 6,
+        "longTasks": 1,
+        "domContentLoaded": 80
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "a016f303971c",
+        "afterHash": "21d87558240e"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 2698
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 35,
+        "smallText": 43,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 64,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 85
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "a016f303971c",
+        "afterHash": "21d87558240e"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 1307
+      }
+    }
+  },
+  {
+    "slug": "usb_c_pd_negotiator_sniffer",
+    "tier": "B",
+    "category": "Hardware / Diagnostics",
+    "title": "USB-C Power Delivery Sniffer & Protocol Simulator",
+    "route": "/tool/usb_c_pd_negotiator_sniffer",
+    "recipeStatus": "READY",
+    "hardware": true,
+    "needsNetwork": false,
+    "browserApis": [
+      "serial"
+    ],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 13,
+        "smallText": 11,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 80,
+        "cls": 0.114,
+        "tbtProxy": 3,
+        "longTasks": 1,
+        "domContentLoaded": 89
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "8129add670b8",
+        "afterHash": "02236edb67e9"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 842
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 31,
+        "smallText": 11,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 92,
+        "cls": 0.014,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 94
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "8129add670b8",
+        "afterHash": "02236edb67e9"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 690
+      }
+    }
+  },
+  {
+    "slug": "vibration_motor_test",
+    "tier": "B",
+    "category": "Gaming / Input",
+    "title": "Phone Vibration Motor Hardware Test",
+    "route": "/tool/vibration_motor_test",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [
+      "vibration"
+    ],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 11,
+        "smallText": 12,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 64,
+        "cls": 0,
+        "tbtProxy": 6,
+        "longTasks": 1,
+        "domContentLoaded": 65
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "9d292c22a0f5",
+        "afterHash": "86d35f5fc916"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1142.5
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 37,
+        "smallText": 12,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 72,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 70
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "9d292c22a0f5",
+        "afterHash": "aebef53688a7"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 829.5
+      }
+    }
+  },
+  {
+    "slug": "visual_acuity_snellen",
+    "tier": "B",
+    "category": "Vision / Optometry",
+    "title": "Snellen Visual Acuity Test",
+    "route": "/tool/visual_acuity_snellen",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [
+      "canvas"
+    ],
+    "status": "DEGRADED",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 15,
+        "smallText": 10,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 64,
+        "cls": 0,
+        "tbtProxy": 9,
+        "longTasks": 1,
+        "domContentLoaded": 70
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": false,
+        "error": "page.fill: Timeout 4000ms exceeded.",
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1108.796875
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 32,
+        "smallText": 8,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 76,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 75
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": false,
+        "error": "page.fill: Timeout 4000ms exceeded.",
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 957.796875
+      }
+    }
+  },
+  {
+    "slug": "voice_controlled_platformer",
+    "tier": "B",
+    "category": "Gaming / Input",
+    "title": "Scream to Jump",
+    "route": "/tool/voice_controlled_platformer",
+    "recipeStatus": "READY",
+    "hardware": true,
+    "needsNetwork": false,
+    "browserApis": [
+      "audioContext",
+      "canvas",
+      "microphone"
+    ],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 13,
+        "smallText": 13,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 68,
+        "cls": 0.003,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 71
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": null,
+        "beforeHash": "b6589fc6ab0d",
+        "afterHash": "b6589fc6ab0d"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 561.25
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 38,
+        "smallText": 14,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 76,
+        "cls": 0.001,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 73
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": null,
+        "beforeHash": "b6589fc6ab0d",
+        "afterHash": "b6589fc6ab0d"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 726.859375
+      }
+    }
+  },
+  {
+    "slug": "voice_pitch_monitor",
+    "tier": "A",
+    "category": "Audio / Sound",
+    "title": "Voice Pitch Analyzer",
+    "route": "/tool/voice_pitch_monitor",
+    "recipeStatus": "READY",
+    "hardware": true,
+    "needsNetwork": false,
+    "browserApis": [
+      "audioContext",
+      "canvas",
+      "microphone"
+    ],
+    "status": "WORKING_NEEDS_HARDWARE",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 11,
+        "smallText": 10,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 56,
+        "cls": 0,
+        "tbtProxy": 4,
+        "longTasks": 1,
+        "domContentLoaded": 90
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": false,
+        "error": "locator.click: Timeout 4000ms exceeded.",
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1077
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 29,
+        "smallText": 10,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 64,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 95
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": false,
+        "error": "locator.click: Timeout 4000ms exceeded.",
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 1091
+      }
+    }
+  },
+  {
+    "slug": "web_audio_room_eq_analyzer",
+    "tier": "B",
+    "category": "Audio / Sound",
+    "title": "Room Acoustic Mode & Speaker Placement Calculator",
+    "route": "/tool/web_audio_room_eq_analyzer",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [
+      "audioContext"
+    ],
+    "status": "DEGRADED",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 22,
+        "smallText": 145,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 68,
+        "cls": 0,
+        "tbtProxy": 4,
+        "longTasks": 1,
+        "domContentLoaded": 73
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": false,
+        "beforeHash": "b3f3da81fbf7",
+        "afterHash": "b3f3da81fbf7"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 2400.671875
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 51,
+        "smallText": 145,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 76,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 75
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": false,
+        "beforeHash": "b3f3da81fbf7",
+        "afterHash": "b3f3da81fbf7"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 1720.421875
+      }
+    }
+  },
+  {
+    "slug": "web_bluetooth_scan",
+    "tier": "B",
+    "category": "Hardware / Diagnostics",
+    "title": "Bluetooth LE Device Scanner & GATT Explorer",
+    "route": "/tool/web_bluetooth_scan",
+    "recipeStatus": "READY",
+    "hardware": true,
+    "needsNetwork": false,
+    "browserApis": [
+      "bluetooth"
+    ],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 12,
+        "smallText": 11,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 80,
+        "cls": 0,
+        "tbtProxy": 8,
+        "longTasks": 1,
+        "domContentLoaded": 89
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "4646e9f2b71a",
+        "afterHash": "1ad2253a376e"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 809.5
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 38,
+        "smallText": 11,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 92,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 93
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "4646e9f2b71a",
+        "afterHash": "1ad2253a376e"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 707.5
+      }
+    }
+  },
+  {
+    "slug": "web_serial_terminal",
+    "tier": "B",
+    "category": "Hardware / Diagnostics",
+    "title": "Web Serial Terminal",
+    "route": "/tool/web_serial_terminal",
+    "recipeStatus": "READY",
+    "hardware": true,
+    "needsNetwork": false,
+    "browserApis": [
+      "canvas",
+      "serial"
+    ],
+    "status": "WORKING_NEEDS_HARDWARE",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 18,
+        "smallText": 15,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 80,
+        "cls": 0,
+        "tbtProxy": 9,
+        "longTasks": 1,
+        "domContentLoaded": 89
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": false,
+        "error": "page.fill: Timeout 4000ms exceeded.",
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 909.53125
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 42,
+        "smallText": 15,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 96,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 93
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": false,
+        "error": "page.fill: Timeout 4000ms exceeded.",
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 779.375
+      }
+    }
+  },
+  {
+    "slug": "webcam_hardware_fps_test",
+    "tier": "A",
+    "category": "Camera / Sensor",
+    "title": "Webcam True FPS & Sensor Benchmark",
+    "route": "/tool/webcam_hardware_fps_test",
+    "recipeStatus": "READY",
+    "hardware": true,
+    "needsNetwork": false,
+    "browserApis": [
+      "camera",
+      "canvas",
+      "clipboard",
+      "microphone"
+    ],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 14,
+        "smallText": 24,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 80,
+        "cls": 0,
+        "tbtProxy": 9,
+        "longTasks": 1,
+        "domContentLoaded": 84
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": null,
+        "beforeHash": "38f6d7875e31",
+        "afterHash": "38f6d7875e31"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1034.25
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 32,
+        "smallText": 24,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 92,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 88
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": null,
+        "beforeHash": "38f6d7875e31",
+        "afterHash": "38f6d7875e31"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 1010.359375
+      }
+    }
+  },
+  {
+    "slug": "webcam_heart_rate_ppg",
+    "tier": "B",
+    "category": "Camera / Sensor",
+    "title": "Webcam Heart Rate (rPPG) Pulse Estimator",
+    "route": "/tool/webcam_heart_rate_ppg",
+    "recipeStatus": "READY",
+    "hardware": true,
+    "needsNetwork": false,
+    "browserApis": [
+      "camera",
+      "canvas",
+      "microphone"
+    ],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 13,
+        "smallText": 3,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 72,
+        "cls": 3.968,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 69
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": null,
+        "beforeHash": "e6a9fc04320a",
+        "afterHash": "e6a9fc04320a"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 673
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 31,
+        "smallText": 3,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 96,
+        "cls": 7.584,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 71
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": null,
+        "beforeHash": "e6a9fc04320a",
+        "afterHash": "e6a9fc04320a"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 685
+      }
+    }
+  },
+  {
+    "slug": "webgpu_compute_flops_benchmark",
+    "tier": "A",
+    "category": "Hardware / Diagnostics",
+    "title": "WebGPU Compute & TFLOPs Benchmark",
+    "route": "/tool/webgpu_compute_flops_benchmark",
+    "recipeStatus": "READY",
+    "hardware": true,
+    "needsNetwork": false,
+    "browserApis": [
+      "bluetooth",
+      "clipboard",
+      "webgpu"
+    ],
+    "status": "WORKING_NEEDS_HARDWARE",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 14,
+        "smallText": 31,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 84,
+        "cls": 0,
+        "tbtProxy": 8,
+        "longTasks": 1,
+        "domContentLoaded": 96
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": false,
+        "error": "locator.click: Timeout 4000ms exceeded.",
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1531.15625
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 32,
+        "smallText": 31,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 96,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 98
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": false,
+        "error": "locator.click: Timeout 4000ms exceeded.",
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 1100
+      }
+    }
+  },
+  {
+    "slug": "webgpu_vram_thermal_check",
+    "tier": "B",
+    "category": "Hardware / Diagnostics",
+    "title": "WebGPU VRAM & Thermal Stress Test",
+    "route": "/tool/webgpu_vram_thermal_check",
+    "recipeStatus": "READY",
+    "hardware": true,
+    "needsNetwork": false,
+    "browserApis": [
+      "bluetooth",
+      "canvas",
+      "webgpu"
+    ],
+    "status": "WORKING_NEEDS_HARDWARE",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 14,
+        "smallText": 12,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 64,
+        "cls": 0,
+        "tbtProxy": 9,
+        "longTasks": 1,
+        "domContentLoaded": 69
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": false,
+        "beforeHash": "1889ebe22064",
+        "afterHash": "1889ebe22064"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1060.5
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 31,
+        "smallText": 12,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 76,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 71
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": false,
+        "beforeHash": "1889ebe22064",
+        "afterHash": "1889ebe22064"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 1325.3125
+      }
+    }
+  },
+  {
+    "slug": "webhid_gamepad_diagnostics",
+    "tier": "B",
+    "category": "Games & Interactive",
+    "title": "Gamepad Drift & Input Diagnostic Suite",
+    "route": "/tool/webhid_gamepad_diagnostics",
+    "recipeStatus": "READY",
+    "hardware": true,
+    "needsNetwork": false,
+    "browserApis": [
+      "bluetooth",
+      "canvas",
+      "clipboard",
+      "gamepad",
+      "webhid"
+    ],
+    "status": "WORKING_NEEDS_HARDWARE",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 12,
+        "smallText": 2,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 76,
+        "cls": 0,
+        "tbtProxy": 8,
+        "longTasks": 1,
+        "domContentLoaded": 81
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": false,
+        "beforeHash": "1889ebe22064",
+        "afterHash": "1889ebe22064"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 442
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 37,
+        "smallText": 2,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 84,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 84
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": false,
+        "beforeHash": "1889ebe22064",
+        "afterHash": "1889ebe22064"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 414
+      }
+    }
+  },
+  {
+    "slug": "wifi_dead_zone_logger",
+    "tier": "B",
+    "category": "System / Network",
+    "title": "Manual AR Wi-Fi Heatmap Planner & Signal Drop Estimator",
+    "route": "/tool/wifi_dead_zone_logger",
+    "recipeStatus": "READY",
+    "hardware": true,
+    "needsNetwork": false,
+    "browserApis": [
+      "camera",
+      "microphone"
+    ],
+    "status": "WORKING_NEEDS_HARDWARE",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 11,
+        "smallText": 15,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 84,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 89
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": false,
+        "error": "locator.click: Timeout 4000ms exceeded.",
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 886.5
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 32,
+        "smallText": 15,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 92,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 92
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": false,
+        "error": "locator.click: Timeout 4000ms exceeded.",
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 737
+      }
+    }
+  },
+  {
+    "slug": "wifi_speed_stability",
+    "tier": "B",
+    "category": "System / Network",
+    "title": "Internet Stability Test",
+    "route": "/tool/wifi_speed_stability",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [
+      "canvas"
+    ],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 13,
+        "smallText": 10,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 80,
+        "cls": 0,
+        "tbtProxy": 6,
+        "longTasks": 1,
+        "domContentLoaded": 91
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "e4ba6100004d",
+        "afterHash": "527fa0cbc66e"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1162.5
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 31,
+        "smallText": 10,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 96,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 98
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "e4ba6100004d",
+        "afterHash": "527fa0cbc66e"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 901.5
+      }
+    }
+  },
+  {
+    "slug": "wrist_watch_visualizer",
+    "tier": "C",
+    "category": "Everyday / Fun",
+    "title": "Watch & Bracelet Sizer",
+    "route": "/tool/wrist_watch_visualizer",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [
+      "canvas"
+    ],
+    "status": "DEGRADED",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 13,
+        "smallText": 10,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 64,
+        "cls": 0,
+        "tbtProxy": 7,
+        "longTasks": 1,
+        "domContentLoaded": 69
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": false,
+        "beforeHash": "cf448a94cc3e",
+        "afterHash": "cf448a94cc3e"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1609
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 32,
+        "smallText": 10,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 76,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 72
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": false,
+        "beforeHash": "cf448a94cc3e",
+        "afterHash": "cf448a94cc3e"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 1471.5625
+      }
+    }
+  },
+  {
+    "slug": "x509_certificate_decoder",
+    "tier": "C",
+    "category": "Developer / Security",
+    "title": "X.509 Certificate Decoder & Validator",
+    "route": "/tool/x509_certificate_decoder",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [
+      "clipboard"
+    ],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 13,
+        "smallText": 5,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 68,
+        "cls": 0,
+        "tbtProxy": 10,
+        "longTasks": 1,
+        "domContentLoaded": 72
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": null,
+        "beforeHash": "e6a9fc04320a",
+        "afterHash": "e6a9fc04320a"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 416
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 39,
+        "smallText": 5,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 76,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 74
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": null,
+        "beforeHash": "e6a9fc04320a",
+        "afterHash": "e6a9fc04320a"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 420
+      }
+    }
+  },
+  {
+    "slug": "zfs_raid_calculator",
+    "tier": "C",
+    "category": "Hardware / Storage",
+    "title": "ZFS RAID Capacity Calculator",
+    "route": "/tool/zfs_raid_calculator",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [
+      "clipboard"
+    ],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 14,
+        "smallText": 22,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 64,
+        "cls": 0,
+        "tbtProxy": 9,
+        "longTasks": 1,
+        "domContentLoaded": 66
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": null,
+        "beforeHash": "e146c6a98953",
+        "afterHash": "e146c6a98953"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1213
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 39,
+        "smallText": 22,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 76,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 68
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": null,
+        "beforeHash": "e146c6a98953",
+        "afterHash": "e146c6a98953"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 669
+      }
+    }
+  }
+]

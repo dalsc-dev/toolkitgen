@@ -4,7 +4,7 @@
   "title": "iPhone ProMotion 120Hz in Safari: Why Web Apps Run at 60Hz and How to Fix It",
   "description": "Comprehensive technical guide explaining why Apple WebKit throttles 120Hz ProMotion displays to 60Hz in mobile Safari, the CADisplayLink rendering pipeline, and how to unlock full 120Hz web animation.",
   "category": "Mobile / Display",
-  "hubSlug": "gaming",
+  "hubSlug": "display-screen",
   "author": "ToolkitGen Engineering Team",
   "datePublished": "2026-11-20T00:00:00Z",
   "dateModified": "2026-11-20T00:00:00Z",

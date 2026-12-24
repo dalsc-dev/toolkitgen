@@ -1,14 +1,14 @@
 import type { APIRoute } from 'astro';
-import { getCollection } from 'astro:content';
+import { CANONICAL_13_CATEGORIES } from '@lib/taxonomy';
 
 export const GET: APIRoute = async () => {
-  const tools = await getCollection('tools');
   const site = 'https://toolkitgen.com';
-  const lastmod = '2026-11-19';
+  const lastmod = '2026-12-24';
 
   const coreUrls = [
     { loc: `${site}/`, lastmod, priority: '1.0', changefreq: 'daily' },
     { loc: `${site}/tool`, lastmod, priority: '0.9', changefreq: 'daily' },
+    { loc: `${site}/guide`, lastmod, priority: '0.9', changefreq: 'weekly' },
     { loc: `${site}/about`, lastmod, priority: '0.6', changefreq: 'monthly' },
     { loc: `${site}/contact`, lastmod, priority: '0.6', changefreq: 'monthly' },
     { loc: `${site}/privacy`, lastmod, priority: '0.5', changefreq: 'monthly' },
@@ -18,10 +18,9 @@ export const GET: APIRoute = async () => {
     { loc: `${site}/sitemap`, lastmod, priority: '0.7', changefreq: 'weekly' },
   ];
 
-  // Categories
-  const categories: string[] = Array.from(new Set(tools.map((t) => t.data.category)));
-  const categoryUrls = categories.map((cat: string) => ({
-    loc: `${site}/category/${cat.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`,
+  // Canonical 13 Categories
+  const categoryUrls = CANONICAL_13_CATEGORIES.map((cat) => ({
+    loc: `${site}/category/${cat.slug}`,
     lastmod,
     priority: '0.7',
     changefreq: 'weekly',

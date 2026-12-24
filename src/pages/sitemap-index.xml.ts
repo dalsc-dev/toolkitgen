@@ -2,13 +2,15 @@ import type { APIRoute } from 'astro';
 
 export const GET: APIRoute = async () => {
   const site = 'https://toolkitgen.com';
-  const lastmod = '2026-11-19';
+  const lastmod = '2026-12-24';
 
   const sitemaps = [
     `${site}/sitemap-core.xml`,
     `${site}/sitemap-hubs.xml`,
     `${site}/sitemap-tools.xml`,
     `${site}/sitemap-guides.xml`,
+    `${site}/sitemap-intl.xml`,
+    `${site}/sitemap-presets.xml`,
   ];
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>

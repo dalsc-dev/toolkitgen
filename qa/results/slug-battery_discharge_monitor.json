@@ -1,0 +1,105 @@
+[
+  {
+    "slug": "battery_discharge_monitor",
+    "tier": "B",
+    "category": "Hardware / Diagnostics",
+    "title": "Battery Discharge & Drain Monitor",
+    "route": "/tool/battery_discharge_monitor",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [
+      "canvas"
+    ],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 14,
+        "smallText": 10,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 100,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 109
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": null,
+        "beforeHash": "9d292c0ceff4",
+        "afterHash": "9d292c0ceff4"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1392
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 31,
+        "smallText": 10,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 76,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 72
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "9d292c0ceff4",
+        "afterHash": "90f617f52bca"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 1087.5
+      }
+    }
+  }
+]

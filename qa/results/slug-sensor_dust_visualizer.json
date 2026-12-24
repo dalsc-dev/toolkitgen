@@ -1,0 +1,106 @@
+[
+  {
+    "slug": "sensor_dust_visualizer",
+    "tier": "B",
+    "category": "Display / Screen",
+    "title": "Camera Sensor Dust & Spot Visualizer",
+    "route": "/tool/sensor_dust_visualizer",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [
+      "canvas",
+      "clipboard"
+    ],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 15,
+        "smallText": 6,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 72,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 66
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "1889ebe22064",
+        "afterHash": "3a56366ca91c"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 519
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 39,
+        "smallText": 6,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 112,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 95
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "1889ebe22064",
+        "afterHash": "3a56366ca91c"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 563
+      }
+    }
+  }
+]

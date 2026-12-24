@@ -5,6 +5,8 @@ import AmslerGridIsland from '@tools/amsler_grid_macular/AmslerGridIsland';
 import DockerLinterIsland from '@tools/docker_compose_linter/DockerLinterIsland';
 import AirDropIsland from '@tools/airdrop_web_universal/AirDropIsland';
 import { processMath } from '@lib/math';
+import { I18N_TOOL_SLUGS, getToolAlternates } from '@lib/i18n-tools';
+import { getPresetLinks } from '@lib/presets';
 
 export async function getStaticPaths() {
   const tools = await getCollection('tools');
@@ -71,8 +73,9 @@ export async function getStaticPaths() {
               category: r.category || match.category,
               description: r.description || match.description,
             }
-          : r;
-      });
+          : null;
+      })
+      .filter(Boolean);
 
     // Topical "Hot right now" links (2 topically related tools in the same silo, avoiding identical site-wide links)
     const hotTools = rankedSiblings.slice(0, 2);
@@ -164,9 +167,14 @@ const {
   noindex = false,
 } = tool.data;
 
-const cleanName = (name || title || id)
+  const cleanName = (name || title || id)
   .replace(/\s*\|\s*Toolkit Gen.*$/i, '')
   .trim();
+
+const alternates = (I18N_TOOL_SLUGS as readonly string[]).includes(id)
+  ? getToolAlternates(id)
+  : [];
+const presetLinks = getPresetLinks(id);
 
 // Preprocess math at build time
 const { html: processedArticleHtml, hasMath: articleHasMath } = processMath(articleHtml || '');
@@ -214,6 +222,8 @@ const contentWordCount = plainContentText ? plainContentText.split(' ').length :
   contentWordCount={contentWordCount}
   hasMath={hasMath}
   noindex={noindex}
+  alternates={alternates}
+  presetLinks={presetLinks}
 >
   <div slot="tool-ui">
     {externalScripts && externalScripts.length > 0 && (

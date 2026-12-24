@@ -1,0 +1,176 @@
+[
+  {
+    "slug": "google_takeout_visualizer",
+    "tier": "C",
+    "category": "Productivity / Utility",
+    "title": "Map Data Visualizer",
+    "route": "/tool/google_takeout_visualizer",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": true,
+    "browserApis": [],
+    "status": "BROKEN",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 1,
+        "critical": 0,
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": 9,
+            "details": [
+              {
+                "target": [
+                  ".hover\\:bg-slate-100.gap-1\\.5[href$=\"black_scholes_heatmap\"]"
+                ],
+                "html": "<a href=\"/tool/black_scholes_heatmap\" class=\"inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-slate-50 hover:bg-slate-100 border border-slate-200 text-slate-700 hover:text-[#EE6C4D] transition-colors\" style=\"",
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.33 (foreground color: #d53914, background color: #f1f5f9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".pb-2.border-slate-800.border-b:nth-child(1) > .text-slate-500"
+                ],
+                "html": "<span class=\"text-slate-500\" style=\"color: rgb(89, 119, 155);\">Vector Points:</span>",
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.85 (foreground color: #59779b, background color: #0f172b, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".pb-2.border-slate-800.border-b:nth-child(2) > .text-slate-500"
+                ],
+                "html": "<span class=\"text-slate-500\" style=\"color: rgb(89, 119, 155);\">Temporal Span:</span>",
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.85 (foreground color: #59779b, background color: #0f172b, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".justify-between.flex:nth-child(3) > .text-slate-500"
+                ],
+                "html": "<span class=\"text-slate-500\" style=\"color: rgb(89, 119, 155);\">Integrity:</span>",
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.85 (foreground color: #59779b, background color: #0f172b, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  "#slider-label"
+                ],
+                "html": "<span id=\"slider-label\" class=\"text-[11px] text-white font-black font-mono\" style=\"color: rgb(117, 117, 117);\">LATEST</span>",
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.17 (foreground color: #757575, background color: #1d293d, font size: 8.3pt (11px), font weight: bold). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".border-b-2"
+                ],
+                "html": "<button onclick=\"resetTool()\" class=\"text-[10px] font-black text-slate-500 hover:text-white uppercase tracking-widest border-b-2 border-slate-800 hover:border-cyan-500 transition-all\" style=\"color: rgb(89, 119, 155);\">Discard\n              ",
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.85 (foreground color: #59779b, background color: #0f172b, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".shadow-sm.p-4.border-slate-100:nth-child(1) > .text-cyan-600.block.mb-1"
+                ],
+                "html": "<b class=\"text-cyan-600 uppercase text-xs block mb-1\">GPS Trilateration</b>",
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.65 (foreground color: #0092b8, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".shadow-sm.p-4.border-slate-100:nth-child(2) > .text-cyan-600.block.mb-1"
+                ],
+                "html": "<b class=\"text-cyan-600 uppercase text-xs block mb-1\">WiFi Fingerprinting</b>",
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.65 (foreground color: #0092b8, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+              },
+              {
+                "target": [
+                  ".shadow-sm.p-4.border-slate-100:nth-child(3) > .text-cyan-600.block.mb-1"
+                ],
+                "html": "<b class=\"text-cyan-600 uppercase text-xs block mb-1\">Cell Tower ID</b>",
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.65 (foreground color: #0092b8, background color: #ffffff, font size: 9.0pt (12px), font weight: bold). Expected contrast ratio of 4.5:1"
+              }
+            ]
+          }
+        ]
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 15,
+        "smallText": 3,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 48,
+        "cls": 0,
+        "tbtProxy": 15,
+        "longTasks": 1,
+        "domContentLoaded": 455
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "c23f9bf1ee23",
+        "afterHash": "436175cbaee2"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 571
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [
+        "L is not defined"
+      ],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 40,
+        "smallText": 4,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 96,
+        "cls": 0,
+        "tbtProxy": 1,
+        "longTasks": 1,
+        "domContentLoaded": 199
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "2085815a7802",
+        "afterHash": "d520e1f4d48f"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 549
+      }
+    }
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "slug": "logic_gate_simulator",
+    "tier": "B",
+    "category": "Hardware / Diagnostics",
+    "title": "Logic Gate Simulator",
+    "route": "/tool/logic_gate_simulator",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [],
+    "status": "DEGRADED",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 1,
+        "critical": 0,
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": 1,
+            "details": [
+              {
+                "target": [
+                  "a[href$=\"ssd_speed_benchmark\"]"
+                ],
+                "html": "<a href=\"/tool/ssd_speed_benchmark\" class=\"inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-slate-50 hover:bg-slate-100 border border-slate-200 text-slate-700 hover:text-[#EE6C4D] transition-colors\" style=\"co",
+                "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.33 (foreground color: #d53914, background color: #f1f5f9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ]
+          }
+        ]
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 14,
+        "smallText": 33,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 120,
+        "cls": 0,
+        "tbtProxy": 7,
+        "longTasks": 2,
+        "domContentLoaded": 111
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": false,
+        "error": "page.fill: Timeout 4000ms exceeded.",
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1411
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 29,
+        "smallText": 33,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 132,
+        "cls": 0,
+        "tbtProxy": 7,
+        "longTasks": 1,
+        "domContentLoaded": 114
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": false,
+        "error": "page.fill: Timeout 4000ms exceeded.",
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 1136
+      }
+    }
+  }
+]

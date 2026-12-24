@@ -2,7 +2,8 @@ import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 
 export const GET: APIRoute = async () => {
-  const tools = await getCollection('tools');
+  const allTools = await getCollection('tools');
+  const tools = allTools.filter((t) => !t.data.noindex);
   const site = 'https://toolkitgen.com';
 
   tools.sort((a, b) => new Date(b.data.dateModified || 0).getTime() - new Date(a.data.dateModified || 0).getTime());

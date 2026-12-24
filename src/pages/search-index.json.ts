@@ -3,7 +3,8 @@ import { getCollection } from 'astro:content';
 import { HUB_TOOLS_CATALOG } from '@lib/hubToolsCatalog';
 
 export const GET: APIRoute = async () => {
-  const tools = await getCollection('tools');
+  const allTools = await getCollection('tools');
+  const tools = allTools.filter((t) => !t.data.noindex);
 
   const standaloneItems = tools.map((tool) => {
     const data = tool.data;

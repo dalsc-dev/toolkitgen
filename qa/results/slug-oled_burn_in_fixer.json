@@ -1,0 +1,105 @@
+[
+  {
+    "slug": "oled_burn_in_fixer",
+    "tier": "B",
+    "category": "Display / Screen",
+    "title": "OLED Image Retention Sweep & Refresher",
+    "route": "/tool/oled_burn_in_fixer",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [
+      "canvas"
+    ],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 16,
+        "smallText": 12,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 128,
+        "cls": 0,
+        "tbtProxy": 30,
+        "longTasks": 2,
+        "domContentLoaded": 120
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "0724e8528b19",
+        "afterHash": "4e600eec7b60"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 864
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 40,
+        "smallText": 12,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 168,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 158
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "0724e8528b19",
+        "afterHash": "4e600eec7b60"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 775
+      }
+    }
+  }
+]

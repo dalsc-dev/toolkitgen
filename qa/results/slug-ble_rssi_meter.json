@@ -1,0 +1,108 @@
+[
+  {
+    "slug": "ble_rssi_meter",
+    "tier": "B",
+    "category": "Hardware / Diagnostics",
+    "title": "Bluetooth RSSI Signal Strength & Beacon Tracker",
+    "route": "/tool/ble_rssi_meter",
+    "recipeStatus": "READY",
+    "hardware": true,
+    "needsNetwork": false,
+    "browserApis": [
+      "audioContext",
+      "bluetooth",
+      "canvas",
+      "clipboard"
+    ],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": true,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 26,
+        "smallText": 14,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 184,
+        "cls": 0,
+        "tbtProxy": 42,
+        "longTasks": 1,
+        "domContentLoaded": 182
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": null,
+        "beforeHash": "b552e5962678",
+        "afterHash": "b552e5962678"
+      },
+      "screenshot": "qa/screens/ble_rssi_meter-mobile.png",
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1398.5
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 47,
+        "smallText": 14,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 228,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 224
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": null,
+        "beforeHash": "b552e5962678",
+        "afterHash": "b552e5962678"
+      },
+      "screenshot": "qa/screens/ble_rssi_meter-desktop.png",
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 1080
+      }
+    }
+  }
+]

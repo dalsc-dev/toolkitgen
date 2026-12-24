@@ -184,7 +184,7 @@ async function runE2E() {
     console.error('Failed tools summary:', failureList.slice(0, 10));
     process.exit(1);
   } else {
-    console.log('ALL 132 TOOLS PASSED PLAYWRIGHT AUDIT (0 console errors, 0 overflow, 100% responsive)');
+    console.log('ALL 128 TOOLS PASSED PLAYWRIGHT AUDIT (0 console errors, 0 overflow, 100% responsive)');
   }
 }
 

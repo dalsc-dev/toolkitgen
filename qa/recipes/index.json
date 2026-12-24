@@ -1,0 +1,3348 @@
+[
+  {
+    "slug": "advanced_search_operator_builder",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#input-keywords",
+        "value": "sample 123"
+      },
+      {
+        "type": "fill",
+        "selector": "#input-site",
+        "value": "sample 123"
+      },
+      {
+        "type": "click",
+        "selector": "#launch-google-btn",
+        "text": "Search Google"
+      }
+    ],
+    "output": "#query-preview",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "aes_gcm_vault_local",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#password",
+        "value": "sample 123"
+      },
+      {
+        "type": "file",
+        "selector": "#file-input",
+        "accept": ""
+      },
+      {
+        "type": "click",
+        "selector": "#action-btn",
+        "text": "Execute Encryption"
+      }
+    ],
+    "output": null,
+    "waitMs": 2500,
+    "note": ""
+  },
+  {
+    "slug": "ai_api_cost_comparator",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#aic-in-tok",
+        "value": "500005"
+      },
+      {
+        "type": "fill",
+        "selector": "#aic-out-tok",
+        "value": "100005"
+      }
+    ],
+    "output": "#aic-total-tok",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "ai_face_age_scanner",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "file",
+        "selector": "#image-input",
+        "accept": "image/*"
+      }
+    ],
+    "output": "#status-text",
+    "waitMs": 2500,
+    "note": ""
+  },
+  {
+    "slug": "airdrop_web_universal",
+    "tier": "A",
+    "status": "UNKNOWN",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [],
+    "output": null,
+    "waitMs": 900,
+    "note": "No inferable primary control in toolHtml/island source."
+  },
+  {
+    "slug": "amsler_grid_macular",
+    "tier": "A",
+    "status": "UNKNOWN",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [],
+    "output": null,
+    "waitMs": 900,
+    "note": "No inferable primary control in toolHtml/island source."
+  },
+  {
+    "slug": "astigmatism_fan_chart",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#fanChart",
+        "text": "Select a fan line"
+      },
+      {
+        "type": "fill",
+        "selector": "#thickness-slider",
+        "value": "5"
+      },
+      {
+        "type": "fill",
+        "selector": "#confidence-slider",
+        "value": "50"
+      },
+      {
+        "type": "click",
+        "selector": "button[onclick=\"revealResults()\"]",
+        "text": "Analyze Vision"
+      }
+    ],
+    "output": "#results-panel",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "audio_latency_loopback",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#distance-cm",
+        "value": "500"
+      },
+      {
+        "type": "fill",
+        "selector": "#threshold",
+        "value": "0"
+      },
+      {
+        "type": "select",
+        "selector": "#ping-freq",
+        "value": "1000"
+      },
+      {
+        "type": "click",
+        "selector": "#start-btn",
+        "text": "Fire Acoustic Pulse"
+      }
+    ],
+    "output": "#status-text",
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "av_sync_flash_tool",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "select",
+        "selector": "#interval",
+        "value": "1000"
+      },
+      {
+        "type": "click",
+        "selector": "#sync-btn",
+        "text": "Initialize Calibration"
+      }
+    ],
+    "output": "#status-light",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "battery_discharge_monitor",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#start-btn",
+        "text": "Initialize Telemetry Log"
+      }
+    ],
+    "output": "#live-level",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "beat_maker_typing",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#hidden-input",
+        "value": "sample 123"
+      },
+      {
+        "type": "click",
+        "selector": "button[onclick=\"initAudio()\"]",
+        "text": "Start Typing"
+      }
+    ],
+    "output": "#visual-output",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "binaural_beat_brainwave_gen",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#baseFreq",
+        "value": "300"
+      },
+      {
+        "type": "fill",
+        "selector": "#beatFreq",
+        "value": "21"
+      },
+      {
+        "type": "click",
+        "selector": "#playBtn",
+        "text": "Start Session"
+      }
+    ],
+    "output": "#status-indicator",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "bionic_reading_engine",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#raw-input",
+        "value": "sample 123"
+      },
+      {
+        "type": "fill",
+        "selector": "#fixation-slider",
+        "value": "3"
+      },
+      {
+        "type": "click",
+        "selector": "button[onclick=\"setFont(\"]",
+        "text": "Sans"
+      }
+    ],
+    "output": "#step-4-output",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "black_scholes_heatmap",
+    "tier": "A",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#in-spot",
+        "value": "10"
+      },
+      {
+        "type": "fill",
+        "selector": "#in-iv-slider",
+        "value": "105"
+      },
+      {
+        "type": "click",
+        "selector": "#btn-call",
+        "text": "Call"
+      }
+    ],
+    "output": null,
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "ble_rssi_meter",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#btn-scan",
+        "text": "Start Search"
+      }
+    ],
+    "output": "#rssi-readout",
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "blue_light_visualizer",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "button[onclick=\"startCamera()\"]",
+        "text": "Activate Sensor"
+      }
+    ],
+    "output": "#analysis-canvas",
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "breathing_coherence_trainer",
+    "tier": "A",
+    "status": "UNKNOWN",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [],
+    "output": "#breath-bpm-badge",
+    "waitMs": 900,
+    "note": "No inferable primary control in toolHtml/island source."
+  },
+  {
+    "slug": "browser_fingerprint_id",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#scan-btn",
+        "text": "Analyze Hardware Signature"
+      }
+    ],
+    "output": "#results-area",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "browser_history_analyzer",
+    "tier": "C",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "file",
+        "selector": "#file-input"
+      }
+    ],
+    "output": "#total-visits",
+    "waitMs": 2500,
+    "note": ""
+  },
+  {
+    "slug": "bulk_certificate_generator",
+    "tier": "A",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#prop-text",
+        "value": "sample 123"
+      },
+      {
+        "type": "fill",
+        "selector": "#prop-color",
+        "value": "#3366cc"
+      },
+      {
+        "type": "fill",
+        "selector": "#prop-color-hex",
+        "value": "sample 123"
+      },
+      {
+        "type": "select",
+        "selector": "#certType",
+        "value": "participant"
+      },
+      {
+        "type": "file",
+        "selector": "#upload-base"
+      },
+      {
+        "type": "click",
+        "selector": "button[onclick=\"openSignatureModal()\"]",
+        "text": "Draw Electronic Signature"
+      }
+    ],
+    "output": "#main-canvas",
+    "waitMs": 2500,
+    "note": ""
+  },
+  {
+    "slug": "c2pa_metadata_viewer",
+    "tier": "C",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "file",
+        "selector": "#c2pa-file-input",
+        "accept": "image/jpeg,image/png,image/webp,image/avif,video/mp4"
+      },
+      {
+        "type": "click",
+        "selector": "#c2pa-browse-btn",
+        "text": "Select Media File"
+      }
+    ],
+    "output": "#c2pa-status-badge",
+    "waitMs": 2500,
+    "note": ""
+  },
+  {
+    "slug": "camera_dead_pixel_test",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [
+      "canvas"
+    ],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#btn-sample-sensor",
+        "text": "Run Sample Sensor Frame"
+      }
+    ],
+    "output": "#sensor-results-list",
+    "waitMs": 500,
+    "note": ""
+  },
+  {
+    "slug": "chat_timeline_visualizer",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "file",
+        "selector": "#file-input",
+        "accept": ".txt"
+      }
+    ],
+    "output": "#total-msgs",
+    "waitMs": 2500,
+    "note": ""
+  },
+  {
+    "slug": "color_blindness_sim",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "file",
+        "selector": "#file-input",
+        "accept": "image/*"
+      }
+    ],
+    "output": null,
+    "waitMs": 2500,
+    "note": ""
+  },
+  {
+    "slug": "color_mixer_challenge",
+    "tier": "C",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#slider-c",
+        "value": "50"
+      },
+      {
+        "type": "fill",
+        "selector": "#slider-m",
+        "value": "50"
+      },
+      {
+        "type": "click",
+        "selector": "#btn-submit",
+        "text": "Reveal Match Score"
+      }
+    ],
+    "output": "#result-overlay",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "compute_pressure_monitor",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#cp-stress-btn",
+        "text": "Run Diagnostic Workload"
+      }
+    ],
+    "output": "#cp-compat-status",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "console_storage_planner",
+    "tier": "C",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#csp-custom-capacity",
+        "value": "8025"
+      },
+      {
+        "type": "fill",
+        "selector": "#csp-new-game-size",
+        "value": "501"
+      },
+      {
+        "type": "select",
+        "selector": "#csp-platform-select",
+        "value": "ps5_slim"
+      },
+      {
+        "type": "click",
+        "selector": "#csp-add-game-btn",
+        "text": "+ Add Title"
+      }
+    ],
+    "output": null,
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "contrast_sensitivity_function",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#csf-start-btn",
+        "text": "Begin Analysis (8 Trials)"
+      }
+    ],
+    "output": "#csf-results-screen",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "cpr_metronome_bpm",
+    "tier": "A",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "check",
+        "selector": "#practice-toggle"
+      },
+      {
+        "type": "click",
+        "selector": "#main-btn",
+        "text": "Play START BEAT"
+      }
+    ],
+    "output": "#comp-count",
+    "waitMs": 800,
+    "note": ""
+  },
+  {
+    "slug": "cron_job_visualizer",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#c-min",
+        "value": "sample 123"
+      },
+      {
+        "type": "fill",
+        "selector": "#c-hour",
+        "value": "sample 123"
+      }
+    ],
+    "output": null,
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "css_oklch_palette_studio",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#ok-name",
+        "value": "sample 123"
+      },
+      {
+        "type": "fill",
+        "selector": "#ok-hue",
+        "value": "180"
+      }
+    ],
+    "output": null,
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "curl_to_fetch_axios",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#curl-input",
+        "value": "sample 123"
+      }
+    ],
+    "output": "#code-output",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "dark_pattern_simulator",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "button[onclick=\"location.reload()\"]",
+        "text": "Play Again"
+      }
+    ],
+    "output": "#level-indicator",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "data_anonymizer_local",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#input-text",
+        "value": "sample 123"
+      },
+      {
+        "type": "click",
+        "selector": "button[onclick=\"scrubData()\"]",
+        "text": "Execute Redaction"
+      }
+    ],
+    "output": "#output-text",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "dead_pixel_check",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#start-btn",
+        "text": "Execute Full Screen"
+      }
+    ],
+    "output": null,
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "dead_pixel_strobe",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#strobe-speed",
+        "value": "55"
+      },
+      {
+        "type": "fill",
+        "selector": "#box-size",
+        "value": "225"
+      },
+      {
+        "type": "click",
+        "selector": "#box-btn",
+        "text": "Deploy Targeted Box"
+      }
+    ],
+    "output": null,
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "device_motion_logger",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "button[onclick=\"loadSample()\"]",
+        "text": "Run Desktop Simulation"
+      }
+    ],
+    "output": "#graph-container",
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "digital_dementia_risk_test",
+    "tier": "C",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#memory-start-btn",
+        "text": "Start Memory Test"
+      }
+    ],
+    "output": "#memory-level",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "display_color_gamut_visualizer",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "select",
+        "selector": "#monitor-type",
+        "value": "standard-ips"
+      }
+    ],
+    "output": "#coverage-results",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "docker_compose_linter",
+    "tier": "A",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "button:has-text(\"Re-Validate\")",
+        "text": "Re-Validate"
+      }
+    ],
+    "output": null,
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "duckdb_wasm_analytics",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#duckdb-sql-input",
+        "value": "sample 123"
+      },
+      {
+        "type": "file",
+        "selector": "#duckdb-file-input",
+        "accept": ".csv,.parquet"
+      },
+      {
+        "type": "click",
+        "selector": "#duckdb-run-btn",
+        "text": "Run Query"
+      }
+    ],
+    "output": null,
+    "waitMs": 2500,
+    "note": ""
+  },
+  {
+    "slug": "duochrome_vision_balance",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "select",
+        "selector": "#distance-select",
+        "value": "4"
+      },
+      {
+        "type": "click",
+        "selector": "#btn-green",
+        "text": "Green Clearer"
+      }
+    ],
+    "output": "#results-panel",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "emotion_sentiment_cam",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "file",
+        "selector": "#image-input"
+      }
+    ],
+    "output": "#status-text",
+    "waitMs": 2500,
+    "note": ""
+  },
+  {
+    "slug": "exif_data_scrubber",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "file",
+        "selector": "#file-input",
+        "accept": "image/jpeg, image/png, image/webp"
+      }
+    ],
+    "output": "#img-preview",
+    "waitMs": 2500,
+    "note": ""
+  },
+  {
+    "slug": "exposure_triangle_sim",
+    "tier": "C",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "check",
+        "selector": "#exp-ev-lock"
+      },
+      {
+        "type": "fill",
+        "selector": "#exp-ambient",
+        "value": "6"
+      },
+      {
+        "type": "select",
+        "selector": "#exp-nd",
+        "value": "1"
+      }
+    ],
+    "output": "#exp-nd-result",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "eye_contact_tracker",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "button[onclick=\"startWebcam()\"]",
+        "text": "Enable Camera"
+      }
+    ],
+    "output": "#status-text",
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "eye_dominance_test",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#ed-size",
+        "value": "94"
+      },
+      {
+        "type": "click",
+        "selector": "#ed-mode-bullseye",
+        "text": "Bullseye"
+      }
+    ],
+    "output": "#ed-results",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "eye_tracking_cognitive_load",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "button[onclick=\"startTracking()\"]",
+        "text": "Start Tracking"
+      }
+    ],
+    "output": "#metrics-dashboard",
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "finance_suite_local",
+    "tier": "C",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#ci-principal",
+        "value": "10"
+      },
+      {
+        "type": "fill",
+        "selector": "#ci-monthly",
+        "value": "10"
+      },
+      {
+        "type": "select",
+        "selector": "#em-target-months",
+        "value": "6"
+      }
+    ],
+    "output": "#ci-rate",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "flicker_fusion_threshold",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#btn-start-cff",
+        "text": "Start Test"
+      },
+      {
+        "type": "click",
+        "selector": "#btn-flicker",
+        "text": "I See Flicker (+3 Hz)"
+      }
+    ],
+    "output": "#results-summary",
+    "waitMs": 500,
+    "note": ""
+  },
+  {
+    "slug": "flow_state_dashboard",
+    "tier": "A",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#volume-slider",
+        "value": "1"
+      },
+      {
+        "type": "fill",
+        "selector": "#task-input",
+        "value": "sample 123"
+      },
+      {
+        "type": "click",
+        "selector": "#start-btn",
+        "text": "Initialize"
+      }
+    ],
+    "output": "#audio-status",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "focal_length_sim",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#dof-focal",
+        "value": "206"
+      },
+      {
+        "type": "fill",
+        "selector": "#dof-aperture",
+        "value": "10"
+      },
+      {
+        "type": "select",
+        "selector": "#dof-sensor",
+        "value": "ff"
+      },
+      {
+        "type": "click",
+        "selector": "#dof-unit-m",
+        "text": "Meters"
+      }
+    ],
+    "output": "#dof-hud-total",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "foldable_display_posture_tester",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#btn-sim-flat",
+        "text": "Flat (180&deg;)"
+      }
+    ],
+    "output": "#val-touch-score",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "frame_time_calculator",
+    "tier": "C",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#ftc-raw-input",
+        "value": "sample 123"
+      },
+      {
+        "type": "fill",
+        "selector": "#ftc-fps-input",
+        "value": "501"
+      },
+      {
+        "type": "fill",
+        "selector": "#ftc-ms-input",
+        "value": "500"
+      },
+      {
+        "type": "click",
+        "selector": "#ftc-calc-btn",
+        "text": "Calculate Pacing"
+      }
+    ],
+    "output": "#ftc-graph-canvas",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "framerate_judder_pacing_test",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "check",
+        "selector": "#calc-vrr-check"
+      },
+      {
+        "type": "select",
+        "selector": "#select-motion-speed",
+        "value": "600"
+      }
+    ],
+    "output": "#metric-fps",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "frametime_csv_analyzer",
+    "tier": "C",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "file",
+        "selector": "#ft-file-input",
+        "accept": ".csv,text/csv"
+      }
+    ],
+    "output": "#ft-results-stage",
+    "waitMs": 2500,
+    "note": ""
+  },
+  {
+    "slug": "game_download_time_calculator",
+    "tier": "C",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#dl-size-input",
+        "value": "500"
+      },
+      {
+        "type": "fill",
+        "selector": "#dl-speed-input",
+        "value": "5001"
+      }
+    ],
+    "output": "#res-transfer-rate",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "game_ping_stability_test",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "select",
+        "selector": "#server-select",
+        "value": "use"
+      },
+      {
+        "type": "click",
+        "selector": "#start-btn",
+        "text": "Start Stability Test"
+      }
+    ],
+    "output": "#main-status-badge",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "gamepad_button_input_tester",
+    "tier": "B",
+    "status": "UNKNOWN",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [],
+    "output": "#pad-status-dot",
+    "waitMs": 1500,
+    "note": "No inferable primary control in toolHtml/island source."
+  },
+  {
+    "slug": "gamepad_drift_visualizer",
+    "tier": "B",
+    "status": "UNKNOWN",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [],
+    "output": "#canvas-left",
+    "waitMs": 1500,
+    "note": "No inferable primary control in toolHtml/island source."
+  },
+  {
+    "slug": "gamepad_snapback_diagnostic",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#btn-left",
+        "text": "Left Stick (L3)"
+      }
+    ],
+    "output": "#stick-canvas",
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "gerber_file_viewer",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "file",
+        "selector": "#file-input",
+        "accept": ".gbr,.pho,.ger,.top,.bot"
+      }
+    ],
+    "output": "#pcb-canvas",
+    "waitMs": 2500,
+    "note": ""
+  },
+  {
+    "slug": "google_takeout_visualizer",
+    "tier": "C",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "file",
+        "selector": "#file-input",
+        "accept": ".json"
+      }
+    ],
+    "output": null,
+    "waitMs": 2500,
+    "note": ""
+  },
+  {
+    "slug": "gpu_thermal_throttling_test",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#intensity-slider",
+        "value": "51"
+      }
+    ],
+    "output": "#status-badge",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "gyro_balance_challenge",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "button[onclick=\"requestPermissionAndStart()\"]",
+        "text": "Fill The Cup"
+      }
+    ],
+    "output": "#sensor-status",
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "hand_tremor_stability",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "button[onclick=\"startTracking()\"]",
+        "text": "Start Test"
+      }
+    ],
+    "output": "#results-screen",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "haptic_rhythm_designer",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#pattern-input",
+        "value": "sample 123"
+      },
+      {
+        "type": "click",
+        "selector": "button[onclick=\"playCustom()\"]",
+        "text": "Run"
+      }
+    ],
+    "output": "#status-text",
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "har_sanitizer_viewer",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "file",
+        "selector": "#har-file-input",
+        "accept": ".har,application/json"
+      }
+    ],
+    "output": "#har-total-reqs",
+    "waitMs": 2500,
+    "note": ""
+  },
+  {
+    "slug": "hdr_display_calibration_patterns",
+    "tier": "C",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "select",
+        "selector": "#hdr-pattern-select",
+        "value": "oled5"
+      }
+    ],
+    "output": "#hdr-canvas-box",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "headphone_driver_rattle_test",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#test-volume",
+        "value": "55"
+      },
+      {
+        "type": "click",
+        "selector": "button[onclick=\"runTest('sweep')\"]",
+        "text": "Frequency Sweep"
+      }
+    ],
+    "output": "#status-badge",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "health_metrics_dashboard",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#sleep-target",
+        "value": "8"
+      },
+      {
+        "type": "fill",
+        "selector": "#sleep-avg",
+        "value": "8"
+      }
+    ],
+    "output": null,
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "hearing_age_test",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#freq-slider",
+        "value": "14000"
+      },
+      {
+        "type": "click",
+        "selector": "#play-btn",
+        "text": "Initialize Audio Sweep"
+      }
+    ],
+    "output": "#status-text",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "hearing_audiogram_test",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#vol-slider",
+        "value": "40"
+      },
+      {
+        "type": "click",
+        "selector": "button[onclick=\"playReference()\"]",
+        "text": "Play Reference Noise"
+      }
+    ],
+    "output": "#1-calibrate-reference-volume",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "hrtf_spatial_audio_profiler",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#btn-start",
+        "text": "Start Face Scan"
+      }
+    ],
+    "output": "#profile-generated",
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "hrv_biofeedback_trainer",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "button[onclick=\"initHRV()\"]",
+        "text": "Start HRV Training"
+      }
+    ],
+    "output": "#current-bpm",
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "ig_follower_insights",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "file",
+        "selector": "#file-zip",
+        "accept": ".zip"
+      }
+    ],
+    "output": "#status-zip",
+    "waitMs": 2500,
+    "note": ""
+  },
+  {
+    "slug": "invisible_watermark_steno",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#payload-input",
+        "value": "sample 123"
+      },
+      {
+        "type": "file",
+        "selector": "#file-input",
+        "accept": "image/png, image/jpeg, image/webp"
+      },
+      {
+        "type": "click",
+        "selector": "#btn-embed",
+        "text": "Embed Watermark"
+      }
+    ],
+    "output": "#extract-status",
+    "waitMs": 2500,
+    "note": ""
+  },
+  {
+    "slug": "iphone_mobile_capability_report",
+    "tier": "B",
+    "status": "UNKNOWN",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [],
+    "output": "#badge-promotion-status",
+    "waitMs": 1500,
+    "note": "No inferable primary control in toolHtml/island source."
+  },
+  {
+    "slug": "iv_drip_rate_tapper",
+    "tier": "A",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#volume",
+        "value": "10"
+      },
+      {
+        "type": "fill",
+        "selector": "#hours",
+        "value": "10"
+      },
+      {
+        "type": "select",
+        "selector": "#drop-factor",
+        "value": "15"
+      }
+    ],
+    "output": null,
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "jwt_debugger_offline",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#jwt-input",
+        "value": "sample 123"
+      },
+      {
+        "type": "fill",
+        "selector": "#secret-key",
+        "value": "sample 123"
+      },
+      {
+        "type": "click",
+        "selector": "button[onclick=\"pasteToken()\"]",
+        "text": "Paste from Clipboard"
+      }
+    ],
+    "output": "#results-area",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "keyboard_chatter_detector",
+    "tier": "A",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "button[onclick=\"setThreshold(10)\"]",
+        "text": "10ms Optical / Hall"
+      }
+    ],
+    "output": "#stat-total",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "keyboard_latency_test",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "button[onclick=\"resetStats()\"]",
+        "text": "Purge Data Buffer"
+      }
+    ],
+    "output": null,
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "latex_equation_editor",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#latex-input",
+        "value": "sample 123"
+      },
+      {
+        "type": "click",
+        "selector": "button[onclick=\"insertCmd(\"]",
+        "text": "$\\frac{a}{b}$"
+      }
+    ],
+    "output": "#math-preview",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "life_stats_dashboard",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#dob-input",
+        "value": "2026-01-15"
+      },
+      {
+        "type": "click",
+        "selector": "button[onclick=\"calculateLifeStats()\"]",
+        "text": "Generate My Dashboard"
+      }
+    ],
+    "output": "#results-screen",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "llm_vram_calculator",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "select",
+        "selector": "#llm-model-select",
+        "value": "custom"
+      },
+      {
+        "type": "fill",
+        "selector": "#llm-custom-b",
+        "value": "70"
+      },
+      {
+        "type": "fill",
+        "selector": "#llm-custom-layers",
+        "value": "80"
+      },
+      {
+        "type": "select",
+        "selector": "#llm-model-select",
+        "value": "llama3_70b"
+      },
+      {
+        "type": "click",
+        "selector": "#llm-kv-fp8-btn",
+        "text": "FP8 (1 Byte - Quantized)"
+      }
+    ],
+    "output": "#llm-total-vram",
+    "waitMs": 600,
+    "note": ""
+  },
+  {
+    "slug": "logic_gate_simulator",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#custom-expression",
+        "value": "sample 123"
+      },
+      {
+        "type": "click",
+        "selector": "#mode-2",
+        "text": "2 Vars"
+      }
+    ],
+    "output": "#output-node",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "long_gaming_session_planner",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#lgp-duration-slider",
+        "value": "5"
+      }
+    ],
+    "output": "#timer-status",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "lufs_loudness_meter",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "file",
+        "selector": "#file-input",
+        "accept": "audio/*"
+      }
+    ],
+    "output": "#results-panel",
+    "waitMs": 2500,
+    "note": ""
+  },
+  {
+    "slug": "lut_previewer_webgl",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "file",
+        "selector": "#img-upload",
+        "accept": "image/*"
+      }
+    ],
+    "output": "#preview-canvas",
+    "waitMs": 2500,
+    "note": ""
+  },
+  {
+    "slug": "magnetometer_metal_find",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#start-btn",
+        "text": "Engage Scanner"
+      }
+    ],
+    "output": null,
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "mandi_chest_lucky_picker",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#btn-mode-bill",
+        "text": "Pay Bill + Split"
+      },
+      {
+        "type": "fill",
+        "selector": "#bill-amount",
+        "value": "100"
+      },
+      {
+        "type": "click",
+        "selector": "button[data-tip=\"15\"]",
+        "text": "15%"
+      },
+      {
+        "type": "click",
+        "selector": "#spin-btn",
+        "text": "Spin Wheel Now"
+      }
+    ],
+    "output": "#tip-calculator",
+    "waitMs": 500,
+    "note": ""
+  },
+  {
+    "slug": "mic_latency_loopback",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#start-btn",
+        "text": "ACTIVATE SENSOR"
+      }
+    ],
+    "output": "#output-latency-val",
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "mic_spectrum_analyzer",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#smoothing",
+        "value": "0"
+      },
+      {
+        "type": "check",
+        "selector": "#log-scale"
+      },
+      {
+        "type": "click",
+        "selector": "#start-btn",
+        "text": "Initialize Hardware Audit"
+      }
+    ],
+    "output": "#spectrum-canvas",
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "monitor_backlight_bleed",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "button[onclick=\"startTest(false)\"]",
+        "text": "Execute Pure Void"
+      }
+    ],
+    "output": null,
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "monitor_gamma_calibrator",
+    "tier": "B",
+    "status": "UNKNOWN",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [],
+    "output": null,
+    "waitMs": 900,
+    "note": "No inferable primary control in toolHtml/island source."
+  },
+  {
+    "slug": "monitor_refresh_tester",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#spd-4",
+        "text": "Standard"
+      }
+    ],
+    "output": "#sync-status",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "mouse_dpi_deviation_analyzer",
+    "tier": "A",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#nominal-dpi-input",
+        "value": "32025"
+      },
+      {
+        "type": "fill",
+        "selector": "#custom-distance-mm",
+        "value": "505"
+      },
+      {
+        "type": "select",
+        "selector": "#reference-distance-select",
+        "value": "50mm"
+      },
+      {
+        "type": "click",
+        "selector": "button[onclick=\"setNominalDpi(400)\"]",
+        "text": "400"
+      }
+    ],
+    "output": "#arena-status-pill",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "mouse_polling_rate_hz",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "select",
+        "selector": "#select-target-hz",
+        "value": "250"
+      },
+      {
+        "type": "click",
+        "selector": "#btn-conn-wired",
+        "text": "Wired USB"
+      }
+    ],
+    "output": null,
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "mouse_touch_tester",
+    "tier": "C",
+    "status": "UNKNOWN",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [],
+    "output": "#cps-click-total",
+    "waitMs": 900,
+    "note": "No inferable primary control in toolHtml/island source."
+  },
+  {
+    "slug": "near_vision_jaeger_chart",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#jg-slider",
+        "value": "360"
+      },
+      {
+        "type": "click",
+        "selector": "#jg-eye-both",
+        "text": "Both Eyes"
+      }
+    ],
+    "output": "#jg-summary",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "nfc_data_ghost_eraser",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#btn-erase-action",
+        "text": "Format &amp; Erase Tag"
+      }
+    ],
+    "output": "#status-heading",
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "nkey_rollover_tester",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "button[onclick=\"resetPeak()\"]",
+        "text": "Flush Peak Memory"
+      }
+    ],
+    "output": null,
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "noise_dosimeter_test",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#start-btn",
+        "text": "INITIALIZE DOSIMETER"
+      }
+    ],
+    "output": "#status-text",
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "offline_qr_airgap",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#data-input",
+        "value": "sample 123"
+      },
+      {
+        "type": "file",
+        "selector": "#file-input",
+        "accept": ""
+      },
+      {
+        "type": "click",
+        "selector": "#play-pause-btn",
+        "text": ""
+      }
+    ],
+    "output": "#file-status",
+    "waitMs": 2500,
+    "note": ""
+  },
+  {
+    "slug": "oled_burn_in_fixer",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#duration",
+        "value": "63"
+      },
+      {
+        "type": "click",
+        "selector": "button[onclick=\"startScrubber()\"]",
+        "text": "Execute Scrubber Protocol"
+      }
+    ],
+    "output": "#noise-canvas",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "oled_burnin_protector",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#ire-slider",
+        "value": "13"
+      },
+      {
+        "type": "click",
+        "selector": "#btn-autorun",
+        "text": "Start Sequence"
+      }
+    ],
+    "output": null,
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "option_strategy_builder",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#spot-price",
+        "value": "10"
+      },
+      {
+        "type": "click",
+        "selector": "button[onclick=\"addLeg()\"]",
+        "text": "Add Leg"
+      }
+    ],
+    "output": "#strategy-archetypes",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "passkey_webauthn_inspector",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#pk-authdata-in",
+        "value": "sample 123"
+      },
+      {
+        "type": "click",
+        "selector": "#pk-test-btn",
+        "text": "Test Local Passkey Ceremony"
+      }
+    ],
+    "output": null,
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "password_strength_visual_analyzer",
+    "tier": "A",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#password-input",
+        "value": "sample 123"
+      },
+      {
+        "type": "fill",
+        "selector": "#gen-length-slider",
+        "value": "36"
+      },
+      {
+        "type": "click",
+        "selector": "#generate-new-btn",
+        "text": "Generate High-Entropy Credential"
+      }
+    ],
+    "output": null,
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "posture_guard_ai",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#cam-btn",
+        "text": "Start Camera"
+      }
+    ],
+    "output": "#status-text",
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "ppi_viewing_distance_calc",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#ppi-w",
+        "value": "7840"
+      },
+      {
+        "type": "fill",
+        "selector": "#ppi-h",
+        "value": "4440"
+      }
+    ],
+    "output": "#ppi-verdict",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "printer_test_sheet",
+    "tier": "C",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "button[onclick=\"window.print()\"]",
+        "text": "Execute Print Sequence"
+      }
+    ],
+    "output": null,
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "prompt_template_builder",
+    "tier": "A",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#goal",
+        "value": "sample 123"
+      },
+      {
+        "type": "fill",
+        "selector": "#role",
+        "value": "sample 123"
+      },
+      {
+        "type": "fill",
+        "selector": "#format",
+        "value": "sample 123"
+      },
+      {
+        "type": "click",
+        "selector": "button[onclick=\"buildPrompt()\"]",
+        "text": "Generate Architected Prompt"
+      }
+    ],
+    "output": "#output",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "pupillary_distance_cam",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#distance-slider",
+        "value": "55"
+      },
+      {
+        "type": "select",
+        "selector": "#lang-selector",
+        "value": "es"
+      },
+      {
+        "type": "click",
+        "selector": "#btn-start",
+        "text": "Start Camera"
+      }
+    ],
+    "output": "#result-display-total",
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "pwm_flicker_eye_health_scanner",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#btn-switch-cam",
+        "text": "Flip Camera"
+      }
+    ],
+    "output": "#analysis-canvas",
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "regex_flowchart_gen",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#regex-input",
+        "value": "sample 123"
+      },
+      {
+        "type": "click",
+        "selector": "button[onclick=\"clearInput()\"]",
+        "text": "Emergency Purge Buffer"
+      }
+    ],
+    "output": "#canvas",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "resistor_camera_id",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "select",
+        "selector": "#sel-band1",
+        "value": "1"
+      },
+      {
+        "type": "click",
+        "selector": "#cam-btn",
+        "text": "Start Camera"
+      }
+    ],
+    "output": "#result-ohm",
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "rhythm_synchronization_test",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#startBtn",
+        "text": "Start Test"
+      }
+    ],
+    "output": "#syncScore",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "ring_size_calibrator",
+    "tier": "C",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#ring-slider",
+        "value": "200"
+      },
+      {
+        "type": "click",
+        "selector": "button[onclick=\"toggleCalibration()\"]",
+        "text": "Calibrate Screen"
+      }
+    ],
+    "output": "#diameter-readout",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "satellite_view_guesser",
+    "tier": "C",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "button[onclick=\"startGame()\"]",
+        "text": "Start Mission"
+      }
+    ],
+    "output": null,
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "screen_gpu_capability_report",
+    "tier": "C",
+    "status": "UNKNOWN",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [],
+    "output": "#cap-status-text",
+    "waitMs": 900,
+    "note": "No inferable primary control in toolHtml/island source."
+  },
+  {
+    "slug": "screen_pixel_ruler",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#btn-sample-box",
+        "text": "Measure Sample 240x120 Box"
+      }
+    ],
+    "output": "#res-w",
+    "waitMs": 400,
+    "note": ""
+  },
+  {
+    "slug": "screen_reader_sim",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#tts-input",
+        "value": "sample 123"
+      },
+      {
+        "type": "fill",
+        "selector": "#rate",
+        "value": "2"
+      },
+      {
+        "type": "fill",
+        "selector": "#pitch",
+        "value": "1"
+      },
+      {
+        "type": "click",
+        "selector": "#play-btn",
+        "text": "Initialize"
+      }
+    ],
+    "output": "#rate-val",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "screenshot_secret_scanner",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [
+      "canvas"
+    ],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#btn-load-demo-env",
+        "text": "Insert Demo Env Leak"
+      },
+      {
+        "type": "click",
+        "selector": "#btn-sample-secret-shot",
+        "text": "Load Demo Screenshot"
+      }
+    ],
+    "output": "#sec-secret-results",
+    "waitMs": 500,
+    "note": ""
+  },
+  {
+    "slug": "seizure_flash_check",
+    "tier": "A",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#scan-btn",
+        "text": "Initialize Simulation"
+      }
+    ],
+    "output": "#risk-status",
+    "waitMs": 500,
+    "note": ""
+  },
+  {
+    "slug": "sensor_dust_visualizer",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "file",
+        "selector": "#img-input",
+        "accept": "image/*"
+      }
+    ],
+    "output": "#output-canvas",
+    "waitMs": 2500,
+    "note": ""
+  },
+  {
+    "slug": "slowmo_latency_meter",
+    "tier": "C",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "select",
+        "selector": "#sm-fps-select",
+        "value": "240"
+      },
+      {
+        "type": "file",
+        "selector": "#sm-file-input",
+        "accept": "video/mp4,video/quicktime,video/webm"
+      },
+      {
+        "type": "click",
+        "selector": "#sm-play-pause-btn",
+        "text": "Play / Pause"
+      }
+    ],
+    "output": "#sm-total-latency-val",
+    "waitMs": 2500,
+    "note": ""
+  },
+  {
+    "slug": "spatial_audio_seal_tester",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#start-seal-btn",
+        "text": "Begin Test Protocol"
+      },
+      {
+        "type": "fill",
+        "selector": "#phase-slider",
+        "value": "15"
+      },
+      {
+        "type": "click",
+        "selector": "#confirm-btn",
+        "text": "Lock Center & Next"
+      },
+      {
+        "type": "click",
+        "selector": "#confirm-btn",
+        "text": "Lock Center & Next"
+      },
+      {
+        "type": "click",
+        "selector": "#confirm-btn",
+        "text": "Lock Center & Next"
+      }
+    ],
+    "output": "#result-screen",
+    "waitMs": 500,
+    "note": ""
+  },
+  {
+    "slug": "speaker_water_eject_test",
+    "tier": "A",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [
+      "webaudio"
+    ],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#btn-eject",
+        "text": "Play 165 Hz Water Eject Pulse"
+      }
+    ],
+    "output": "#eject-status",
+    "waitMs": 600,
+    "note": ""
+  },
+  {
+    "slug": "sqlite_wasm_explorer",
+    "tier": "A",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#query-editor",
+        "value": "sample 123"
+      },
+      {
+        "type": "file",
+        "selector": "#db-file",
+        "accept": ".db,.sqlite,.sqlite3"
+      },
+      {
+        "type": "click",
+        "selector": "button[onclick=\"executeSQL()\"]",
+        "text": "Execute Query"
+      }
+    ],
+    "output": "#query-result-set",
+    "waitMs": 2500,
+    "note": ""
+  },
+  {
+    "slug": "ssd_speed_benchmark",
+    "tier": "A",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#btn-run-benchmark",
+        "text": "Run Benchmark"
+      }
+    ],
+    "output": "#graph-rate-label",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "statistical_dist_plot",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#param-1",
+        "value": "0"
+      },
+      {
+        "type": "fill",
+        "selector": "#param-2",
+        "value": "3"
+      },
+      {
+        "type": "select",
+        "selector": "#dist-type",
+        "value": "binomial"
+      }
+    ],
+    "output": "#plot-svg",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "stereo_left_right_test",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#pan-slider",
+        "value": "0"
+      },
+      {
+        "type": "fill",
+        "selector": "#haas-slider",
+        "value": "15"
+      },
+      {
+        "type": "click",
+        "selector": "#btn-left",
+        "text": "Left Only"
+      }
+    ],
+    "output": null,
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "stereo_phase_test",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#btn-in",
+        "text": "In-Phase Normal Aligned Pulse"
+      }
+    ],
+    "output": "#status-text",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "stroboscope_tachometer",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#freq-input",
+        "value": "10"
+      },
+      {
+        "type": "fill",
+        "selector": "#duty-cycle",
+        "value": "26"
+      },
+      {
+        "type": "select",
+        "selector": "#unit-toggle",
+        "value": "hz"
+      },
+      {
+        "type": "click",
+        "selector": "#start-btn",
+        "text": "Initialize Full Screen Protocol"
+      }
+    ],
+    "output": "#main-readout",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "text_token_reducer",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#tr-input",
+        "value": "sample 123"
+      },
+      {
+        "type": "fill",
+        "selector": "#tr-calls",
+        "value": "4"
+      },
+      {
+        "type": "check",
+        "selector": "#tr-opt-ws"
+      },
+      {
+        "type": "select",
+        "selector": "#tr-model",
+        "value": "gemini-pro"
+      },
+      {
+        "type": "click",
+        "selector": "#tr-sample-prompt",
+        "text": "Verbose Prompt"
+      }
+    ],
+    "output": "#tr-output",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "tinnitus_frequency_matcher",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#freq-slider",
+        "value": "7050"
+      },
+      {
+        "type": "fill",
+        "selector": "#vol-slider",
+        "value": "0"
+      },
+      {
+        "type": "click",
+        "selector": "#play-btn",
+        "text": "Initialize Signal"
+      }
+    ],
+    "output": "#match-result",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "touchpad_gesture_heatmap",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#btn-demo-sweep",
+        "text": "Run Calibration Sweep"
+      }
+    ],
+    "output": "#coordinate-readout",
+    "waitMs": 400,
+    "note": ""
+  },
+  {
+    "slug": "tv_game_mode_input_lag_tester",
+    "tier": "C",
+    "status": "UNKNOWN",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [],
+    "output": null,
+    "waitMs": 900,
+    "note": "No inferable primary control in toolHtml/island source."
+  },
+  {
+    "slug": "tv_gaming_capability_checker",
+    "tier": "C",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "select",
+        "selector": "#tv-res-select",
+        "value": "2560x1440"
+      }
+    ],
+    "output": "#tv-bandwidth-result",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "usb_c_pd_negotiator_sniffer",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#btn-demo",
+        "text": "Run Simulated Handshake"
+      }
+    ],
+    "output": "#status-badge",
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "vibration_motor_test",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#custom-pattern",
+        "value": "sample 123"
+      },
+      {
+        "type": "click",
+        "selector": "#stress-btn",
+        "text": "Initialize Continuous Stress Cycle"
+      }
+    ],
+    "output": null,
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "visual_acuity_snellen",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#cal-slider",
+        "value": "420"
+      },
+      {
+        "type": "select",
+        "selector": "#distance-select",
+        "value": "6"
+      },
+      {
+        "type": "click",
+        "selector": "#exam-btn",
+        "text": "Run Quick Vision Check"
+      }
+    ],
+    "output": "#results-grid",
+    "waitMs": 500,
+    "note": ""
+  },
+  {
+    "slug": "voice_controlled_platformer",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#sensitivity",
+        "value": "55"
+      },
+      {
+        "type": "click",
+        "selector": "button[onclick=\"startGame()\"]",
+        "text": "Allow Access &amp; Play"
+      }
+    ],
+    "output": "#final-score",
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "voice_pitch_monitor",
+    "tier": "A",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#pause-btn",
+        "text": "Pause Analysis Freeze Graph"
+      }
+    ],
+    "output": "#status-text",
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "web_audio_room_eq_analyzer",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#rm-len",
+        "value": "16"
+      },
+      {
+        "type": "fill",
+        "selector": "#rm-wid",
+        "value": "16"
+      },
+      {
+        "type": "click",
+        "selector": "#rm-unit-m",
+        "text": "Meters"
+      }
+    ],
+    "output": "#rm-chart",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "web_bluetooth_scan",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#scan-btn",
+        "text": "Initiate BLE Discovery"
+      }
+    ],
+    "output": "#radar-status",
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "web_serial_terminal",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#cmd-input",
+        "value": "sample 123"
+      },
+      {
+        "type": "select",
+        "selector": "#baudrate",
+        "value": "115200"
+      },
+      {
+        "type": "click",
+        "selector": "#autoscroll-btn",
+        "text": "SCROLL: ON"
+      }
+    ],
+    "output": "#baudrate",
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "webcam_hardware_fps_test",
+    "tier": "A",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#btn-snapshot",
+        "text": "Capture Test Frame"
+      }
+    ],
+    "output": "#metric-fps",
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "webcam_heart_rate_ppg",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "button[onclick=\"startCamera()\"]",
+        "text": "Enable Camera"
+      }
+    ],
+    "output": "#heart-rate-display",
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "webgpu_compute_flops_benchmark",
+    "tier": "A",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "select",
+        "selector": "#workload-profile",
+        "value": "sustained-thermal"
+      },
+      {
+        "type": "click",
+        "selector": "#start-bench-btn",
+        "text": "Start Benchmark"
+      }
+    ],
+    "output": "#webgpu-status-icon",
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "webgpu_vram_thermal_check",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#load-slider",
+        "value": "51"
+      }
+    ],
+    "output": "#gpu-canvas",
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "webhid_gamepad_diagnostics",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#gp-webhid-btn",
+        "text": "Request Direct WebHID Access (Chromium)"
+      }
+    ],
+    "output": "#gp-canvas-left",
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "wifi_dead_zone_logger",
+    "tier": "B",
+    "status": "READY",
+    "hardware": true,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#map-btn",
+        "text": "Initialize Heatmap Trail"
+      }
+    ],
+    "output": null,
+    "waitMs": 1500,
+    "note": ""
+  },
+  {
+    "slug": "wifi_speed_stability",
+    "tier": "B",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#start-btn",
+        "text": "Initialize Analysis"
+      }
+    ],
+    "output": "#chart-status",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "wiki_speed_racer",
+    "tier": "A",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "click",
+        "selector": "#btn-hint",
+        "text": "Hint"
+      }
+    ],
+    "output": "#status-ping",
+    "waitMs": 900,
+    "note": ""
+  },
+  {
+    "slug": "wrist_watch_visualizer",
+    "tier": "C",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#calibration-slider",
+        "value": "420"
+      },
+      {
+        "type": "fill",
+        "selector": "#in-wrist",
+        "value": "18"
+      },
+      {
+        "type": "select",
+        "selector": "#in-unit",
+        "value": "cm"
+      },
+      {
+        "type": "click",
+        "selector": "button[data-watch=\"38\"]",
+        "text": "Apple Watch Sm (38mm)"
+      }
+    ],
+    "output": "#canvas-container",
+    "waitMs": 500,
+    "note": ""
+  },
+  {
+    "slug": "x509_certificate_decoder",
+    "tier": "C",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#x509-pem-input",
+        "value": "sample 123"
+      },
+      {
+        "type": "file",
+        "selector": "#x509-file-input",
+        "accept": ".crt,.pem,.cer"
+      },
+      {
+        "type": "click",
+        "selector": "#x509-decode-btn",
+        "text": "Decode Certificate"
+      }
+    ],
+    "output": "#x509-status-badge",
+    "waitMs": 2500,
+    "note": ""
+  },
+  {
+    "slug": "zfs_raid_calculator",
+    "tier": "C",
+    "status": "READY",
+    "hardware": false,
+    "browserApis": [],
+    "steps": [
+      {
+        "type": "fill",
+        "selector": "#zfs-disk-count",
+        "value": "31"
+      },
+      {
+        "type": "select",
+        "selector": "#zfs-disk-size",
+        "value": "8"
+      }
+    ],
+    "output": "#zfs-copy-summary",
+    "waitMs": 900,
+    "note": ""
+  }
+]

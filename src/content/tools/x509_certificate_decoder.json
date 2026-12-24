@@ -3,7 +3,7 @@
   "name": "X.509 Certificate Decoder & Validator",
   "title": "X.509 Certificate Decoder & SSL/TLS Validator | Toolkit Gen",
   "description": "Decode PEM and DER SSL/TLS X.509 certificates locally. Inspect SANs, validity expiration, ASN.1 structures, and calculate SHA-256 fingerprints.",
-  "category": "Developer / Security",
+  "category": "Crypto / Security",
   "tags": [
     "security",
     "ssl",

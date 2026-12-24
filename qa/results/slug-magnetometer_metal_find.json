@@ -1,0 +1,105 @@
+[
+  {
+    "slug": "magnetometer_metal_find",
+    "tier": "B",
+    "category": "Camera / Sensor",
+    "title": "Magnetic Compass Anomaly & Stud Locator",
+    "route": "/tool/magnetometer_metal_find",
+    "recipeStatus": "READY",
+    "hardware": true,
+    "needsNetwork": false,
+    "browserApis": [
+      "deviceMotion"
+    ],
+    "status": "WORKING_NEEDS_HARDWARE",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 14,
+        "smallText": 7,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 148,
+        "cls": 0,
+        "tbtProxy": 10,
+        "longTasks": 3,
+        "domContentLoaded": 140
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": false,
+        "beforeHash": "f77562e00b6c",
+        "afterHash": "f77562e00b6c"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 948.5
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 31,
+        "smallText": 7,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 164,
+        "cls": 0,
+        "tbtProxy": 1,
+        "longTasks": 1,
+        "domContentLoaded": 153
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": false,
+        "beforeHash": "f77562e00b6c",
+        "afterHash": "f77562e00b6c"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 855.5
+      }
+    }
+  }
+]

@@ -2,8 +2,8 @@
 import { getCollection } from 'astro:content';
 import { CANONICAL_13_CATEGORIES } from '@lib/taxonomy';
 
-const tools = await getCollection('tools');
-const toolCount = tools.length;
+const allTools = await getCollection('tools');
+const toolCount = allTools.filter((t) => !t.data.noindex).length;
 ---
 
 <header
@@ -138,6 +138,14 @@ const toolCount = tools.length;
           Trending
         </a>
 
+        <!-- Guides Link -->
+        <a
+          href="/guide"
+          class="nav-link text-xs xl:text-sm font-bold text-slate-700 hover:text-[#EE6C4D] transition outline-none focus:ring-2 focus:ring-[#EE6C4D] rounded py-2 px-3"
+        >
+          Guides
+        </a>
+
         <!-- More Dropdown (Secondary pages for clean corporate nav) -->
         <div class="relative group flex-shrink-0">
           <button
@@ -241,6 +249,9 @@ const toolCount = tools.length;
     <div class="space-y-1 pb-3 border-b border-slate-100">
       <a href="/tool" class="min-h-[44px] flex items-center px-3 py-2 text-slate-900 hover:text-[#EE6C4D] font-bold text-sm outline-none focus:ring-2 focus:ring-[#EE6C4D] rounded-xl">
         All Tools ({toolCount} Available)
+      </a>
+      <a href="/guide" class="min-h-[44px] flex items-center px-3 py-2 text-slate-700 hover:text-[#EE6C4D] font-semibold text-sm outline-none focus:ring-2 focus:ring-[#EE6C4D] rounded-xl">
+        Diagnostic Guides
       </a>
       <a href="/#trending" class="min-h-[44px] flex items-center px-3 py-2 text-slate-700 hover:text-[#EE6C4D] font-semibold text-sm outline-none focus:ring-2 focus:ring-[#EE6C4D] rounded-xl">
         Trending Utilities

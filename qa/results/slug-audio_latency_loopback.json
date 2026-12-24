@@ -1,0 +1,107 @@
+[
+  {
+    "slug": "audio_latency_loopback",
+    "tier": "B",
+    "category": "Audio / Sound",
+    "title": "Audio Round-Trip Latency Tester",
+    "route": "/tool/audio_latency_loopback",
+    "recipeStatus": "READY",
+    "hardware": true,
+    "needsNetwork": false,
+    "browserApis": [
+      "audioContext",
+      "canvas",
+      "microphone"
+    ],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 17,
+        "smallText": 19,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 120,
+        "cls": 0.005,
+        "tbtProxy": 100,
+        "longTasks": 2,
+        "domContentLoaded": 145
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "b4c0f72f8716",
+        "afterHash": "560b40b89aaa"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1292.5
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 34,
+        "smallText": 19,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 76,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 74
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "b4c0f72f8716",
+        "afterHash": "560b40b89aaa"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 1070
+      }
+    }
+  }
+]

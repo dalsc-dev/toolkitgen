@@ -1,0 +1,116 @@
+[
+  {
+    "slug": "usb_c_pd_negotiator_sniffer",
+    "tier": "B",
+    "category": "Hardware / Diagnostics",
+    "title": "USB-C Power Delivery Sniffer & Protocol Simulator",
+    "route": "/tool/usb_c_pd_negotiator_sniffer",
+    "recipeStatus": "READY",
+    "hardware": true,
+    "needsNetwork": false,
+    "browserApis": [
+      "serial"
+    ],
+    "status": "DEGRADED",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 2,
+        "critical": 0,
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": 28
+          },
+          {
+            "id": "scrollable-region-focusable",
+            "impact": "serious",
+            "nodes": 2
+          }
+        ]
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 14,
+        "smallText": 11,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 300,
+        "cls": 0.199,
+        "tbtProxy": 167,
+        "longTasks": 3,
+        "domContentLoaded": 279
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "8129add670b8",
+        "afterHash": "02236edb67e9"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 842
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 31,
+        "smallText": 11,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 256,
+        "cls": 0.014,
+        "tbtProxy": 40,
+        "longTasks": 1,
+        "domContentLoaded": 210
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "8129add670b8",
+        "afterHash": "02236edb67e9"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 690
+      }
+    }
+  }
+]

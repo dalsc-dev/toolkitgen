@@ -1,0 +1,103 @@
+[
+  {
+    "slug": "ppi_viewing_distance_calc",
+    "tier": "B",
+    "category": "Display / Screen",
+    "title": "Monitor PPI & Retina Distance Calc",
+    "route": "/tool/ppi_viewing_distance_calc",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": true,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 27,
+        "smallText": 20,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 504,
+        "cls": 0,
+        "tbtProxy": 2,
+        "longTasks": 1,
+        "domContentLoaded": 509
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "55880a6a5021",
+        "afterHash": "91695a53c082"
+      },
+      "screenshot": "qa/screens/ppi_viewing_distance_calc-mobile.png",
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1141
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 51,
+        "smallText": 20,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 232,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 226
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "55880a6a5021",
+        "afterHash": "91695a53c082"
+      },
+      "screenshot": "qa/screens/ppi_viewing_distance_calc-desktop.png",
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 605
+      }
+    }
+  }
+]

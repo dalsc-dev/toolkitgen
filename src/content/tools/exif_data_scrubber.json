@@ -1,7 +1,7 @@
 {
   "id": "exif_data_scrubber",
-  "name": "Photo Metadata Cleaner",
-  "title": "Photo Metadata Cleaner | Toolkit Gen",
+  "name": "EXIF Data Viewer & Remover",
+  "title": "EXIF Data Viewer & Remover | Toolkit Gen",
   "description": "Inspect and remove GPS coordinates, camera model, and EXIF metadata from JPEG and PNG photos locally in your browser before sharing images online.",
   "category": "Crypto / Security",
   "tags": [
@@ -16,9 +16,9 @@
   ],
   "featured": false,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-12-11T00:00:00Z",
+  "dateModified": "2026-12-24T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
-  "quickAnswer": "Photo Metadata Cleaner is a free crypto / security web tool. Inspect and remove GPS coordinates, camera model, and EXIF metadata from JPEG and PNG photos locally in your browser before sharing images online.",
+  "quickAnswer": "This EXIF Data Viewer & Remover parses JPEG, PNG, and WebP metadata headers inside your browser to reveal embedded GPS coordinates, camera make, lens model, and capture timestamps, then draws clean pixel buffers onto a new HTML5 Canvas so you can download scrubbed files via Execute Wipe & Export.",
   "features": [
     "No server uploads & Zero Logging",
     "Works Offline in Browser Memory",
@@ -28,20 +28,20 @@
   ],
   "howTo": [
     {
-      "name": "Open Tool",
-      "text": "Launch Photo Metadata Cleaner directly in your browser on ToolkitGen. No account creation or installation needed."
+      "name": "Load a JPEG, PNG, or WebP photo",
+      "text": "Drop a photo onto the workspace or browse from disk to parse binary EXIF tags locally in memory."
     },
     {
-      "name": "Configure Input",
-      "text": "Input your data, adjust slider parameters, or upload files directly into the client-side workspace."
+      "name": "Review the Metadata Registry panel",
+      "text": "Check extracted GPS latitude/longitude coordinates, device serial strings, software tags, and shutter timestamps before sharing."
     },
     {
-      "name": "Instant Calculation",
-      "text": "Review real-time calculations or interactive visualizations generated on-device with instant local execution."
+      "name": "Run Execute Wipe & Export",
+      "text": "Click Execute Wipe & Export to strip embedded APP1/EXIF blocks by re-encoding raw pixel data on a clean Canvas."
     },
     {
-      "name": "Export or Copy",
-      "text": "Copy results to clipboard or download files with direct browser download and no data upload."
+      "name": "Clear memory with Purge Workspace",
+      "text": "Click Purge Workspace after saving your clean image so sensitive photo previews leave browser memory immediately."
     }
   ],
   "faq": [

@@ -3,7 +3,8 @@ import { getCollection } from 'astro:content';
 import { HUB_TOOLS_CATALOG } from '@lib/hubToolsCatalog';
 
 export const GET: APIRoute = async () => {
-  const tools = await getCollection('tools');
+  const allTools = await getCollection('tools');
+  const tools = allTools.filter((t) => !t.data.noindex);
   const hubs = await getCollection('hubs');
   const guides = await getCollection('guides');
 
@@ -82,9 +83,10 @@ ${(data.features || []).map((f: string) => `  - ${f}`).join('\n')}
     text += '\n---\n\n';
   }
 
-  text += `## Embedded Hub Utilities (${HUB_TOOLS_CATALOG.length} Tools)\n\n`;
-  for (const ht of HUB_TOOLS_CATALOG) {
-    text += `### ${ht.name}
+  if (HUB_TOOLS_CATALOG.length > 0) {
+    text += `## Embedded Hub Utilities (${HUB_TOOLS_CATALOG.length} Tools)\n\n`;
+    for (const ht of HUB_TOOLS_CATALOG) {
+      text += `### ${ht.name}
 - **URL:** https://toolkitgen.com${ht.url}
 - **Category:** ${ht.category}
 - **Hub:** ${ht.hub}
@@ -94,6 +96,7 @@ ${(data.features || []).map((f: string) => `  - ${f}`).join('\n')}
 ---
 
 `;
+    }
   }
 
   return new Response(text, {

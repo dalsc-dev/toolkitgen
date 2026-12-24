@@ -1,0 +1,107 @@
+[
+  {
+    "slug": "pupillary_distance_cam",
+    "tier": "B",
+    "category": "Vision / Optometry",
+    "title": "Pupillary Distance (PD) Measurement Tool",
+    "route": "/tool/pupillary_distance_cam",
+    "recipeStatus": "READY",
+    "hardware": true,
+    "needsNetwork": true,
+    "browserApis": [
+      "camera",
+      "canvas",
+      "microphone"
+    ],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 17,
+        "smallText": 9,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 88,
+        "cls": 0.029,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 123
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": null,
+        "beforeHash": "0fc5f6fe927a",
+        "afterHash": "0fc5f6fe927a"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1307
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 37,
+        "smallText": 9,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 76,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 76
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": null,
+        "beforeHash": "0fc5f6fe927a",
+        "afterHash": "0fc5f6fe927a"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 1215
+      }
+    }
+  }
+]

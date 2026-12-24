@@ -372,3 +372,87 @@ article kbd, .prose kbd {
   content-visibility: auto;
   contain-intrinsic-size: 1px 750px;
 }
+
+/* WCAG contrast hardening for shared light and dark surfaces */
+.bg-white .text-slate-400,
+.bg-slate-50 .text-slate-400,
+.bg-slate-100 .text-slate-400,
+.bg-orange-50 .text-slate-400 {
+  color: #475569;
+}
+
+.bg-slate-900 .text-slate-400,
+.bg-slate-950 .text-slate-400,
+.bg-black .text-slate-400,
+.bg-gray-900 .text-slate-400,
+.bg-slate-900 .text-slate-500,
+.bg-slate-950 .text-slate-500,
+.bg-black .text-slate-500,
+.bg-gray-900 .text-slate-500 {
+  color: #cbd5e1;
+}
+
+.bg-orange-50 [class*="text-[#EE6C4D]"],
+.bg-orange-100 [class*="text-[#EE6C4D]"] {
+  color: #C44322;
+}
+
+/* Common dark terminal and HUD text */
+.log-entry,
+.status-chip,
+.terminal-log,
+.data-display,
+.hud-value,
+.hud-label {
+  color: #e2e8f0;
+}
+
+.status-chip.status-online {
+  color: #86efac;
+}
+
+
+.app-header-gradient {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #334155 100%);
+}
+
+/* Tinnitus play control keeps white text across state color changes */
+#play-btn,
+#play-btn * {
+  color: #ffffff !important;
+}
+
+#play-btn {
+  animation: none !important;
+}
+
+/* Dark indigo controls keep white labels */
+.bg-indigo-600,
+.bg-indigo-600 * {
+  color: #ffffff !important;
+}
+
+/* Resistor camera toggle: light idle state, dark active state */
+#cam-btn {
+  color: #0f172a !important;
+}
+
+#cam-btn.bg-red-600 {
+  color: #ffffff !important;
+}
+
+.status-indicator {
+  color: #e2e8f0;
+}
+
+.status-indicator.status-good {
+  color: #86efac;
+}
+
+.status-indicator.status-warning {
+  color: #fde68a;
+}
+
+.status-indicator.status-bad {
+  color: #fca5a5;
+}

@@ -16,9 +16,9 @@
   ],
   "featured": false,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-12-11T00:00:00Z",
+  "dateModified": "2026-12-24T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
-  "quickAnswer": "Detect magnetic field disturbances and locate ferromagnetic wall studs using device compass orientation sensors. Mobile browsers read heading flux anomalies to identify structural nails, screws, and conduits behind drywall without requiring native app installations.",
+  "quickAnswer": "This Magnetic Compass Anomaly & Stud Locator reads smartphone magnetometer and deviceorientation compass deltas to flag ferromagnetic drywall screws, steel studs, and metallic conduits behind thin walls. Calibrate in a figure-eight arc, lock your open-air baseline, and track microtesla deflection spikes smoothly across drywall.",
   "features": [
     "No server uploads & Zero Logging",
     "Works Offline in Browser Memory",

@@ -3,7 +3,7 @@
   "name": "Slow-Motion Video Input Lag Meter",
   "title": "Slow-Motion Video Input Lag Meter (120fps / 240fps) | Toolkit Gen",
   "description": "Measure end-to-end display latency and controller input lag using smartphone slow-motion video recordings with frame-by-frame timestamp analysis.",
-  "category": "Games & Interactive",
+  "category": "Gaming / Input",
   "tags": [
     "gaming",
     "input-lag",

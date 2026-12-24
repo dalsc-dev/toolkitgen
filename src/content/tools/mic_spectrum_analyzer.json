@@ -16,9 +16,9 @@
   ],
   "featured": false,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-12-11T00:00:00Z",
+  "dateModified": "2026-12-24T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
-  "quickAnswer": "Microphone Frequency Analyzer is a free audio / sound web tool. Visualize live microphone frequencies with a real-time FFT audio spectrum analyzer and dB waveform display directly in your browser via Web Audio API.",
+  "quickAnswer": "This Microphone Frequency Analyzer uses the Web Audio API AnalyserNode to plot real-time Fast Fourier Transform (FFT) spectral energy and amplitude waveforms from your microphone input. Tune temporal smoothing, toggle logarithmic frequency distribution, and press Initialize Hardware Audit to inspect acoustic noise floors and peak pitch locally.",
   "features": [
     "No server uploads & Zero Logging",
     "Works Offline in Browser Memory",
@@ -28,20 +28,20 @@
   ],
   "howTo": [
     {
-      "name": "Open Tool",
-      "text": "Launch Microphone Frequency Analyzer directly in your browser on ToolkitGen. No account creation or installation needed."
+      "name": "Click Initialize Hardware Audit and grant mic access",
+      "text": "Approve the browser microphone permission prompt while keeping speakers muted or at low volume to avoid feedback loops."
     },
     {
-      "name": "Configure Input",
-      "text": "Input your data, adjust slider parameters, or upload files directly into the client-side workspace."
+      "name": "Enable Logarithmic scale for musical or speech range",
+      "text": "Keep the logarithmic frequency checkbox enabled to stretch 20 Hz-2 kHz octaves clearly across the FFT canvas."
     },
     {
-      "name": "Instant Calculation",
-      "text": "Review real-time calculations or interactive visualizations generated on-device with instant local execution."
+      "name": "Tune the FFT temporal smoothing slider",
+      "text": "Raise smoothing toward 0.85 for stable room-noise averaging, or lower it toward 0.3 for crisp transient plosive detection."
     },
     {
-      "name": "Export or Copy",
-      "text": "Copy results to clipboard or download files with direct browser download and no data upload."
+      "name": "Inspect live Dominant Frequency and decibel peaks",
+      "text": "Humming notes, tapping keys, or running pink noise reveals room resonances and microphone roll-off characteristics instantaneously."
     }
   ],
   "faq": [

@@ -1,0 +1,102 @@
+[
+  {
+    "slug": "gamepad_drift_visualizer",
+    "tier": "B",
+    "category": "Gaming / Input",
+    "title": "Gamepad & Stick Drift Tester",
+    "route": "/tool/gamepad_drift_visualizer",
+    "recipeStatus": "UNKNOWN",
+    "hardware": true,
+    "needsNetwork": false,
+    "browserApis": [
+      "canvas",
+      "gamepad"
+    ],
+    "status": "WORKING_NEEDS_HARDWARE",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 13,
+        "smallText": 4,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 56,
+        "cls": 0,
+        "tbtProxy": 6,
+        "longTasks": 1,
+        "domContentLoaded": 106
+      },
+      "interaction": {
+        "attempted": false,
+        "ok": null,
+        "error": null,
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 736.5
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 38,
+        "smallText": 4,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 84,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 95
+      },
+      "interaction": {
+        "attempted": false,
+        "ok": null,
+        "error": null,
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 661.5
+      }
+    }
+  }
+]

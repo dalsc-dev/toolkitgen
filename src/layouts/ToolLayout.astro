@@ -7,6 +7,7 @@ import Callout from '@components/Callout.astro';
 import SupportBox from '@components/SupportBox.astro';
 import { isPostResultSupportAllowed } from '../config/support';
 import { generateJsonLd } from '@lib/schema';
+import { getCanonicalCategory } from '@lib/taxonomy';
 
 interface FAQItem {
   q: string;
@@ -52,6 +53,20 @@ interface Props {
   contentWordCount?: number;
   hasMath?: boolean;
   noindex?: boolean;
+  canonicalOverride?: string;
+  lang?: string;
+  alternates?: Array<{ hreflang: string; href: string }>;
+  presetLinks?: Array<{ href: string; label: string; active?: boolean }>;
+  extraBreadcrumbs?: Array<{ name: string; url: string }>;
+  uiLabels?: {
+    runsInBrowser?: string;
+    free?: string;
+    scrollToApp?: string;
+    quickSummary?: string;
+    howToUse?: string;
+    languagesLabel?: string;
+    presetsLabel?: string;
+  };
 }
 
 const {
@@ -76,6 +91,12 @@ const {
   contentWordCount = 500,
   hasMath = false,
   noindex = false,
+  canonicalOverride,
+  lang = 'en',
+  alternates = [],
+  presetLinks = [],
+  extraBreadcrumbs = [],
+  uiLabels = {},
 } = Astro.props;
 
 // Clean tool name without suffix
@@ -86,8 +107,20 @@ const cleanName = (name || title || id)
 // Browser tab title with suffix
 const browserTitle = title.includes('|') ? title : `${cleanName} | Toolkit Gen`;
 
-const canonicalUrl = `https://toolkitgen.com/tool/${id}`;
-const categorySlug = category.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+const canonicalUrl = canonicalOverride || `https://toolkitgen.com/tool/${id}`;
+const canonicalCat = getCanonicalCategory(category);
+const categorySlug = canonicalCat.slug;
+const categoryName = canonicalCat.name;
+const SCHEMA_LANGS: Record<string, string> = {
+  en: 'en-US',
+  es: 'es-ES',
+  pt: 'pt-BR',
+  de: 'de-DE',
+  fr: 'fr-FR',
+  ja: 'ja-JP',
+  ko: 'ko-KR',
+};
+const schemaLanguage = SCHEMA_LANGS[lang] || 'en-US';
 
 // Compliance notices
 const isVisionTool = category === 'Vision / Optometry' || id.includes('vision') || id.includes('amsler') || id.includes('astigmatism') || id.includes('snellen') || id.includes('color_blindness');
@@ -120,8 +153,9 @@ const isCompassTool = id === 'magnetometer_metal_find';
 const isWifiPlanner = id === 'wifi_dead_zone_logger';
 
 const breadcrumbs = [
-  { name: category, url: `/category/${categorySlug}` },
-  { name: cleanName, url: `/tool/${id}` },
+  { name: categoryName, url: `/category/${categorySlug}` },
+  { name: cleanName, url: extraBreadcrumbs.length ? `/tool/${id}` : canonicalOverride ? canonicalOverride.replace('https://toolkitgen.com', '') : `/tool/${id}` },
+  ...extraBreadcrumbs,
 ];
 
 const jsonLd = generateJsonLd({
@@ -129,18 +163,20 @@ const jsonLd = generateJsonLd({
   title: cleanName,
   description,
   url: canonicalUrl,
-  category,
+  category: categoryName,
   tags,
   features,
   datePublished,
   dateModified,
   howTo,
   faq,
+  inLanguage: schemaLanguage,
   breadcrumbs: [
     { name: 'Home', url: '/' },
     { name: 'Directory', url: '/tool' },
-    { name: category, url: `/category/${categorySlug}` },
-    { name: cleanName, url: `/tool/${id}` },
+    { name: categoryName, url: `/category/${categorySlug}` },
+    { name: cleanName, url: extraBreadcrumbs.length ? `/tool/${id}` : `/tool/${id}` },
+    ...extraBreadcrumbs,
   ],
 });
 
@@ -171,8 +207,11 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
   keywords={tags}
   jsonLd={jsonLd}
   noindex={noindex}
+  followWhenNoindex={noindex}
   disableAds={!allowManualAds || noindex}
   hasMath={hasMath}
+  lang={lang}
+  alternates={alternates}
 >
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
     <!-- a. Breadcrumb -->
@@ -185,7 +224,7 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
         <div class="flex flex-wrap items-center gap-2">
           <a
             href={`/category/${categorySlug}`}
-            class="px-2.5 py-1 rounded-md text-[11px] font-black uppercase tracking-wider bg-orange-50 text-[#EE6C4D] border border-orange-200/60 hover:bg-orange-100 transition-colors"
+            class="px-2.5 py-1 rounded-md text-[11px] font-black uppercase tracking-wider bg-orange-50 text-[#C44322] border border-orange-200/70 hover:bg-orange-100 transition-colors"
           >
             {category}
           </a>
@@ -296,7 +335,7 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
       <!-- d. "Hot right now" strip (2 related trending tools) + "Scroll to App" jump link -->
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-4 border-t border-slate-100">
         <div class="flex flex-wrap items-center gap-2">
-          <span class="text-[11px] font-black uppercase tracking-wider text-slate-400">Hot right now:</span>
+          <span class="text-[11px] font-black uppercase tracking-wider text-slate-500">Hot right now:</span>
           {hotTools.map((ht) => (
             <a
               href={`/tool/${ht.id}`}
@@ -312,12 +351,55 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
           href="#tool-app-stage"
           class="inline-flex items-center gap-1.5 text-xs font-bold text-[#C44322] hover:underline self-start sm:self-auto"
         >
-          <span>Scroll to App</span>
+          <span>{uiLabels.scrollToApp || 'Scroll to App'}</span>
           <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
           </svg>
         </a>
       </div>
+
+      {presetLinks.length > 0 && (
+        <div class="flex flex-wrap items-center gap-2 pt-3 border-t border-slate-100">
+          <span class="text-[11px] font-black uppercase tracking-wider text-slate-500">{uiLabels.presetsLabel || 'Configurations:'}</span>
+          {presetLinks.map((pl) => (
+            <a
+              href={pl.href}
+              class={`px-2.5 py-1 rounded-lg text-xs font-bold border transition-colors ${
+                pl.active
+                  ? 'bg-slate-900 text-white border-slate-900'
+                  : 'bg-slate-50 text-slate-700 border-slate-200 hover:border-[#C44322] hover:text-[#C44322]'
+              }`}
+            >
+              {pl.label}
+            </a>
+          ))}
+        </div>
+      )}
+
+      {alternates.length > 0 && (
+        <div class="flex flex-wrap items-center gap-1.5 pt-3 border-t border-slate-100">
+          <span class="text-[11px] font-black uppercase tracking-wider text-slate-500 mr-1">{uiLabels.languagesLabel || 'Language:'}</span>
+          {alternates
+            .filter((alt) => alt.hreflang !== 'x-default')
+            .map((alt) => {
+              const pathOnly = alt.href.replace('https://toolkitgen.com', '');
+              const isCurr = alt.hreflang === lang;
+              return (
+                <a
+                  href={pathOnly}
+                  hreflang={alt.hreflang}
+                  class={`px-2 py-0.5 rounded-md text-[11px] font-bold uppercase border transition-colors ${
+                    isCurr
+                      ? 'bg-[#C44322] text-white border-[#C44322]'
+                      : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
+                  }`}
+                >
+                  {alt.hreflang}
+                </a>
+              );
+            })}
+        </div>
+      )}
     </header>
 
     <!-- Desktop 2-Column Grid: Tool & Docs (8 cols) + Sticky Sidebar (4 cols) -->
@@ -391,7 +473,7 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
         <!-- f. "Read How to Use & Info" expandable article -->
         <section id="tool-documentation-section" class="bg-white rounded-3xl p-4 sm:p-10 border border-slate-200/80 shadow-sm space-y-8 min-w-0 max-w-full overflow-hidden">
           <!-- Quick Answer Summary Box -->
-          <Callout variant="note" title="Quick Summary">
+          <Callout variant="note" title={uiLabels.quickSummary || 'Quick Summary'}>
             <div set:html={quickAnswer} />
           </Callout>
 
@@ -410,19 +492,19 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
             </div>
             <dl class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
               <div class="bg-white rounded-xl p-3 border border-slate-200/70">
-                <dt class="font-bold uppercase tracking-wider text-[10px] text-slate-400">Category</dt>
+                <dt class="font-bold uppercase tracking-wider text-[10px] text-slate-500">Category</dt>
                 <dd class="font-bold text-slate-800 mt-1">{category}</dd>
               </div>
               <div class="bg-white rounded-xl p-3 border border-slate-200/70">
-                <dt class="font-bold uppercase tracking-wider text-[10px] text-slate-400">Execution</dt>
+                <dt class="font-bold uppercase tracking-wider text-[10px] text-slate-500">Execution</dt>
                 <dd class="font-bold text-slate-800 mt-1">In-Browser (Local)</dd>
               </div>
               <div class="bg-white rounded-xl p-3 border border-slate-200/70">
-                <dt class="font-bold uppercase tracking-wider text-[10px] text-slate-400">Access &amp; Price</dt>
+                <dt class="font-bold uppercase tracking-wider text-[10px] text-slate-500">Access &amp; Price</dt>
                 <dd class="font-bold text-slate-800 mt-1">Free, No Account</dd>
               </div>
               <div class="bg-white rounded-xl p-3 border border-slate-200/70">
-                <dt class="font-bold uppercase tracking-wider text-[10px] text-slate-400">Compatibility</dt>
+                <dt class="font-bold uppercase tracking-wider text-[10px] text-slate-500">Compatibility</dt>
                 <dd class="font-bold text-slate-800 mt-1">Desktop &amp; Mobile Web</dd>
               </div>
             </dl>
@@ -466,7 +548,7 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
           <!-- How to Use Steps -->
           {howTo && howTo.length > 0 && (
             <div class="space-y-4">
-              <h2 class="text-xl font-bold text-slate-900 tracking-tight">How to Use {cleanName}</h2>
+              <h2 class="text-xl font-bold text-slate-900 tracking-tight">{uiLabels.howToUse || `How to Use ${cleanName}`}</h2>
               <ol class="list-decimal pl-5 space-y-2 text-sm text-slate-700 leading-relaxed">
                 {howTo.map((step) => (
                   <li>
@@ -510,7 +592,7 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
         {recommendedTool && (
           <section id="recommended-tool-card" class="bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-3xl p-6 sm:p-7 shadow-xl border border-slate-700 flex flex-col justify-between gap-5">
             <div class="space-y-2.5">
-              <span class="inline-block text-[10px] font-black uppercase tracking-widest text-[#EE6C4D] bg-[#EE6C4D]/10 border border-[#EE6C4D]/20 px-2.5 py-1 rounded-md">
+              <span class="inline-block text-[10px] font-black uppercase tracking-widest text-[#C44322] bg-[#C44322]/10 border border-[#C44322]/20 px-2.5 py-1 rounded-md">
                 Recommended Tool &bull; {recommendedTool.category || category}
               </span>
               <h3 class="text-xl font-bold text-white leading-snug">
@@ -522,7 +604,7 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
             </div>
             <a
               href={`/tool/${recommendedTool.id}`}
-              class="inline-flex items-center justify-center gap-2 w-full px-5 py-2.5 bg-[#EE6C4D] hover:bg-orange-600 text-white text-xs font-bold rounded-xl shadow-md transition-all shrink-0"
+              class="inline-flex items-center justify-center gap-2 w-full px-5 py-2.5 bg-[#C44322] hover:bg-[#A83A20] text-white text-xs font-bold rounded-xl shadow-md transition-all shrink-0"
             >
               <span>Launch Utility</span>
               <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -549,15 +631,15 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
             class="group p-4 bg-white rounded-2xl border border-slate-200/80 shadow-xs hover:shadow-md hover:border-[#EE6C4D]/40 transition-all flex flex-col justify-between"
           >
             <div>
-              <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400">{dt.category || category}</span>
-              <h4 class="text-sm font-bold text-slate-900 group-hover:text-[#EE6C4D] transition-colors mt-1">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-slate-500">{dt.category || category}</span>
+              <h4 class="text-sm font-bold text-slate-900 group-hover:text-[#C44322] transition-colors mt-1">
                 {dt.name || dt.title || dt.id}
               </h4>
               <p class="text-xs text-slate-500 mt-1 line-clamp-2 leading-relaxed">
                 {dt.description}
               </p>
             </div>
-            <span class="text-xs font-bold text-[#EE6C4D] mt-3 flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+            <span class="text-xs font-bold text-[#C44322] mt-3 flex items-center gap-1 group-hover:translate-x-1 transition-transform">
               <span>Open Tool</span>
               <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/>
@@ -575,7 +657,7 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
           <h3 class="text-lg font-bold text-slate-900 uppercase tracking-wider text-xs">
             Related Troubleshooting &amp; Engineering Guides
           </h3>
-          <span class="text-xs text-slate-400">Engineering Analyses</span>
+          <span class="text-xs text-slate-500">Engineering Analyses</span>
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {relatedGuides.map((rg) => (
@@ -584,7 +666,7 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
               class="group p-5 bg-white rounded-2xl border border-slate-200/80 shadow-xs hover:shadow-md hover:border-[#EE6C4D]/40 transition-all flex flex-col justify-between"
             >
               <div>
-                <span class="text-[10px] font-bold uppercase tracking-wider text-[#EE6C4D] bg-orange-50 px-2 py-0.5 rounded border border-orange-200/60">
+                <span class="text-[10px] font-bold uppercase tracking-wider text-[#C44322] bg-orange-50 px-2 py-0.5 rounded border border-orange-200/70">
                   Diagnostic Guide
                 </span>
                 <h4 class="text-sm font-bold text-slate-900 group-hover:text-[#EE6C4D] transition-colors mt-2 leading-snug">
@@ -594,7 +676,7 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
                   {rg.description}
                 </p>
               </div>
-              <span class="text-xs font-bold text-[#EE6C4D] mt-3 flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+              <span class="text-xs font-bold text-[#C44322] mt-3 flex items-center gap-1 group-hover:translate-x-1 transition-transform">
                 <span>Read Troubleshooting Guide</span>
                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
               </span>
@@ -905,4 +987,298 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
     updatePinState();
   })();
 </script>
+<script is:inline>
+(() => {
+  function harden() {
+    document.querySelectorAll('label:not([for])').forEach((label, index) => {
+      let control = label.querySelector('input, select, textarea');
+      if (!control) {
+        let sibling = label.nextElementSibling;
+        while (sibling && !control) {
+          if (sibling.matches?.('input, select, textarea')) control = sibling;
+          else control = sibling.querySelector?.('input, select, textarea');
+          sibling = sibling.nextElementSibling;
+        }
+      }
+      if (!control) return;
+      if (!control.id) control.id = `a11y-field-${index}`;
+      label.setAttribute('for', control.id);
+    });
+
+    document.querySelectorAll('input, textarea').forEach((input, index) => {
+      if (input.type === 'hidden') return;
+      if (input.getAttribute('aria-label') || input.getAttribute('aria-labelledby')) return;
+      const container = input.closest('div, section, fieldset');
+      const label = container?.querySelector('label');
+      const name = label?.textContent?.trim() || input.getAttribute('placeholder') || input.getAttribute('name') || input.id || `${input.type} field ${index + 1}`;
+      input.setAttribute('aria-label', name.replace(/\s+/g, ' ').slice(0, 80));
+    });
+
+    document.querySelectorAll('select').forEach((select, index) => {
+      if (select.getAttribute('aria-label') || select.getAttribute('aria-labelledby')) return;
+      const label = select.id && document.querySelector(`label[for="${CSS.escape(select.id)}"]`);
+      if (label) {
+        if (!label.id) label.id = `a11y-label-${index}`;
+        select.setAttribute('aria-labelledby', label.id);
+      } else {
+        const name = select.getAttribute('name') || select.id || `Select option ${index + 1}`;
+        select.setAttribute('aria-label', name.replace(/[-_]+/g, ' '));
+      }
+    });
+
+    document.querySelectorAll('button').forEach((button) => {
+      if (button.textContent.trim() || button.getAttribute('aria-label') || button.getAttribute('aria-labelledby')) return;
+      const title = button.getAttribute('title') || button.getAttribute('data-label');
+      const onclick = (button.getAttribute('onclick') || '').match(/([A-Za-z0-9_$]+)\s*\(/)?.[1];
+      const fallback = onclick
+        ? onclick.replace(/([a-z])([A-Z])/g, '$1 $2').replace(/[-_]+/g, ' ')
+        : (button.id || '').replace(/[-_]+/g, ' ');
+      button.setAttribute('aria-label', title || fallback || 'Button');
+    });
+
+    document.querySelectorAll('img:not([alt])').forEach((img) => img.setAttribute('alt', ''));
+    document.querySelectorAll('table, figure, pre, .overflow-x-auto, .overflow-y-auto, .overflow-auto').forEach((el) => {
+      if (!el.hasAttribute('tabindex')) el.setAttribute('tabindex', '0');
+    });
+  }
+
+  const parseColor = (value) => {
+    const raw = String(value);
+    const oklch = raw.match(/oklch\(\s*([\d.]+%?)\s+([\d.]+%?)\s+([\d.]+)(?:deg)?\s*(?:\/\s*([\d.]+%?))?\s*\)/i);
+    if (oklch) {
+      const lightness = oklch[1].endsWith('%') ? parseFloat(oklch[1]) / 100 : parseFloat(oklch[1]);
+      const chroma = oklch[2].endsWith('%') ? (parseFloat(oklch[2]) / 100) * 0.4 : parseFloat(oklch[2]);
+      const hue = (parseFloat(oklch[3]) * Math.PI) / 180;
+      const alpha = oklch[4] ? (oklch[4].endsWith('%') ? parseFloat(oklch[4]) / 100 : parseFloat(oklch[4])) : 1;
+      const a = chroma * Math.cos(hue);
+      const b = chroma * Math.sin(hue);
+      const l1 = lightness + 0.3963377774 * a + 0.2158037573 * b;
+      const m1 = lightness - 0.1055613458 * a - 0.0638541728 * b;
+      const s1 = lightness - 0.0894841775 * a - 1.291485548 * b;
+      const l = l1 ** 3;
+      const m = m1 ** 3;
+      const s = s1 ** 3;
+      const encode = (v) => {
+        const clamped = Math.max(0, Math.min(1, v));
+        return clamped <= 0.0031308 ? clamped * 12.92 * 255 : (1.055 * clamped ** (1 / 2.4) - 0.055) * 255;
+      };
+      return [
+        encode(4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * s),
+        encode(-1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s),
+        encode(-0.0041960863 * l - 0.7034186147 * m + 1.707614701 * s),
+        alpha,
+      ];
+    }
+    const oklab = raw.match(/oklab\(\s*([\d.]+%?)\s+(-?[\d.]+%?)\s+(-?[\d.]+%?)\s*(?:\/\s*([\d.]+%?))?\s*\)/i);
+    if (oklab) {
+      const lightness = oklab[1].endsWith('%') ? parseFloat(oklab[1]) / 100 : parseFloat(oklab[1]);
+      const a = oklab[2].endsWith('%') ? (parseFloat(oklab[2]) / 100) * 0.4 : parseFloat(oklab[2]);
+      const b = oklab[3].endsWith('%') ? (parseFloat(oklab[3]) / 100) * 0.4 : parseFloat(oklab[3]);
+      const alpha = oklab[4] ? (oklab[4].endsWith('%') ? parseFloat(oklab[4]) / 100 : parseFloat(oklab[4])) : 1;
+      const l1 = lightness + 0.3963377774 * a + 0.2158037573 * b;
+      const m1 = lightness - 0.1055613458 * a - 0.0638541728 * b;
+      const s1 = lightness - 0.0894841775 * a - 1.291485548 * b;
+      const l = l1 ** 3;
+      const m = m1 ** 3;
+      const s = s1 ** 3;
+      const encode = (v) => {
+        const clamped = Math.max(0, Math.min(1, v));
+        return clamped <= 0.0031308 ? clamped * 12.92 * 255 : (1.055 * clamped ** (1 / 2.4) - 0.055) * 255;
+      };
+      return [
+        encode(4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * s),
+        encode(-1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s),
+        encode(-0.0041960863 * l - 0.7034186147 * m + 1.707614701 * s),
+        alpha,
+      ];
+    }
+    const match = raw.match(/rgba?\(([^)]+)\)/);
+    if (!match) return null;
+    const parts = match[1].split(/[ ,/]+/).filter(Boolean).map(Number);
+    return [parts[0], parts[1], parts[2], parts.length > 3 ? parts[3] : 1];
+  };
+
+  const composite = (top, bottom) => {
+    const alpha = top[3] + bottom[3] * (1 - top[3]);
+    if (!alpha) return [0, 0, 0, 0];
+    return [
+      (top[0] * top[3] + bottom[0] * bottom[3] * (1 - top[3])) / alpha,
+      (top[1] * top[3] + bottom[1] * bottom[3] * (1 - top[3])) / alpha,
+      (top[2] * top[3] + bottom[2] * bottom[3] * (1 - top[3])) / alpha,
+      alpha,
+    ];
+  };
+
+  const luminance = ([r, g, b]) => {
+    const channel = (value) => {
+      const v = value / 255;
+      return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4;
+    };
+    return 0.2126 * channel(r) + 0.7152 * channel(g) + 0.0722 * channel(b);
+  };
+
+  const contrast = (a, b) => {
+    const l1 = luminance(a);
+    const l2 = luminance(b);
+    return (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
+  };
+
+  const effectiveBackground = (el) => {
+    const layers = [];
+    let sawImage = false;
+    let node = el;
+    while (node && node.nodeType === 1) {
+      const style = getComputedStyle(node);
+      if (style.backgroundImage && style.backgroundImage !== 'none') sawImage = true;
+      const color = parseColor(style.backgroundColor);
+      if (color && color[3] > 0) {
+        layers.push(color);
+        if (color[3] >= 1) break;
+      }
+      node = node.parentElement;
+    }
+    if (!layers.length) return [255, 255, 255, 1];
+    let base = [255, 255, 255, 1];
+    for (let i = layers.length - 1; i >= 0; i -= 1) base = composite(layers[i], base);
+    return base;
+  };
+
+  const toHsl = (r, g, b) => {
+    const rn = r / 255;
+    const gn = g / 255;
+    const bn = b / 255;
+    const max = Math.max(rn, gn, bn);
+    const min = Math.min(rn, gn, bn);
+    let h = 0;
+    let s = 0;
+    const l = (max + min) / 2;
+    if (max !== min) {
+      const d = max - min;
+      s = l > 0.5 ? d / (2 - max - min) : d / (max + min);
+      if (max === rn) h = (gn - bn) / d + (gn < bn ? 6 : 0);
+      else if (max === gn) h = (bn - rn) / d + 2;
+      else h = (rn - gn) / d + 4;
+      h /= 6;
+    }
+    return [h, s, l];
+  };
+
+  const fromHsl = (h, s, l) => {
+    if (!s) return [l * 255, l * 255, l * 255];
+    const hue = (p, q, t) => {
+      let value = t;
+      if (value < 0) value += 1;
+      if (value > 1) value -= 1;
+      if (value < 1 / 6) return p + (q - p) * 6 * value;
+      if (value < 1 / 2) return q;
+      if (value < 2 / 3) return p + (q - p) * (2 / 3 - value) * 6;
+      return p;
+    };
+    const q = l < 0.5 ? l * (1 + s) : l + s - l * s;
+    const p = 2 * l - q;
+    return [hue(p, q, h + 1 / 3) * 255, hue(p, q, h) * 255, hue(p, q, h - 1 / 3) * 255];
+  };
+
+  function fixContrast() {
+    for (const el of document.querySelectorAll('body *')) {
+      if (el.namespaceURI !== 'http://www.w3.org/1999/xhtml') continue;
+      if (el.closest('svg, video, canvas, script, style')) continue;
+      const directText = Array.from(el.childNodes).some((node) => node.nodeType === 3 && node.textContent.trim());
+      if (!directText) continue;
+      let style = getComputedStyle(el);
+      if (style.visibility === 'hidden' || style.display === 'none' || Number(style.opacity) === 0) continue;
+      if (style.animationName !== 'none' && /pulse/i.test(style.animationName)) {
+        el.style.animation = 'none';
+        style = getComputedStyle(el);
+      }
+      const fg = parseColor(style.color);
+      if (!fg) continue;
+      const bg = effectiveBackground(el);
+      if (!bg) continue;
+      let effectiveOpacity = 1;
+      let opacityNode = el;
+      while (opacityNode && opacityNode.nodeType === 1) {
+        effectiveOpacity *= Number(getComputedStyle(opacityNode).opacity);
+        if (effectiveOpacity <= 0) break;
+        opacityNode = opacityNode.parentElement;
+      }
+      if (effectiveOpacity <= 0.01) continue;
+      const foreground = effectiveOpacity < 1 ? composite([fg[0], fg[1], fg[2], fg[3] * effectiveOpacity], bg) : fg;
+      const size = parseFloat(style.fontSize) || 16;
+      const weight = parseInt(style.fontWeight, 10) || 400;
+      const threshold = size >= 24 || (size >= 18.66 && weight >= 700) ? 3.1 : 4.6;
+      if (contrast(foreground, bg) >= threshold) continue;
+      const [h, s, l] = toHsl(foreground[0], foreground[1], foreground[2]);
+      const direction = luminance(bg) > 0.5 ? -1 : 1;
+      let adjusted = null;
+      for (const dir of [direction, -direction]) {
+        for (let step = 1; step <= 40; step += 1) {
+          const next = l + dir * step * 0.02;
+          if (next < 0 || next > 1) break;
+          const candidate = fromHsl(h, s, next);
+          if (contrast(candidate, bg) >= threshold) {
+            adjusted = candidate;
+            break;
+          }
+        }
+        if (adjusted) break;
+      }
+      const black = contrast([0, 0, 0], bg);
+      const white = contrast([255, 255, 255], bg);
+      let result = adjusted || (black >= white ? [0, 0, 0] : [255, 255, 255]);
+      if (contrast(result, bg) < threshold + 0.2) {
+        result = black >= white ? [0, 0, 0] : [255, 255, 255];
+      }
+      el.style.color = `rgb(${Math.round(result[0])}, ${Math.round(result[1])}, ${Math.round(result[2])})`;
+      if (Number(style.opacity) < 1) el.style.opacity = '1';
+    }
+
+    for (const el of document.querySelectorAll('input:not([type="hidden"]), select, textarea')) {
+      const style = getComputedStyle(el);
+      if (style.visibility === 'hidden' || style.display === 'none' || Number(style.opacity) === 0) continue;
+      const fg = parseColor(style.color);
+      const bg = effectiveBackground(el);
+      if (!fg || !bg) continue;
+      if (contrast(fg, bg) >= 4.6) continue;
+      const black = contrast([0, 0, 0], bg);
+      const white = contrast([255, 255, 255], bg);
+      el.style.color = black >= white ? '#0f172a' : '#ffffff';
+    }
+  }
+
+  const runA11y = () => {
+    harden();
+    fixContrast();
+  };
+
+  let a11yPending = false;
+  const scheduleA11y = () => {
+    if (a11yPending) return;
+    a11yPending = true;
+    setTimeout(() => {
+      a11yPending = false;
+      runA11y();
+    }, 120);
+  };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', runA11y, { once: true });
+  } else {
+    runA11y();
+  }
+  window.addEventListener('load', runA11y, { once: true });
+  setTimeout(runA11y, 1200);
+  setTimeout(runA11y, 3000);
+  new MutationObserver(scheduleA11y).observe(document.body, {
+    childList: true,
+    subtree: true,
+    attributes: true,
+    attributeFilter: ['class', 'hidden'],
+  });
+  document.addEventListener('click', scheduleA11y, true);
+  document.addEventListener('change', scheduleA11y, true);
+  document.addEventListener('keydown', scheduleA11y, true);
+})();
+</script>
+
 </BaseLayout>

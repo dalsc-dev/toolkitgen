@@ -24,7 +24,9 @@ for (const file of files) {
   try {
     const raw = fs.readFileSync(filePath, 'utf8');
     const tool = JSON.parse(raw);
-    tools.push(tool);
+    if (!tool.noindex) {
+      tools.push(tool);
+    }
   } catch (err) {
     console.error(`Error reading ${file}:`, err.message);
   }
@@ -71,11 +73,9 @@ let llmsTxt = `# ToolkitGen
 - [Full Documentation Manifest](https://toolkitgen.com/llms-full.txt): Comprehensive technical descriptions, feature specifications, and FAQs.
 - [XML Sitemap Index](https://toolkitgen.com/sitemap-index.xml): Authoritative index of all static tool, category, hub, and guide endpoints.
 - [All Tools Directory](https://toolkitgen.com/tool): Complete categorized browser utility directory.
+- [Diagnostic Guides Hub](https://toolkitgen.com/guide): Technical guides covering OLED display physics, controller drift, Safari 120Hz ProMotion, and hardware benchmarks.
 
-## Specialized Hubs (${hubs.length} Suites)
-${hubs.map(h => `- [${h.title}](https://toolkitgen.com/hubs/${h.id}): ${h.description}`).join('\n')}
-
-## Category Hubs (${categoryMap.size} Categories)
+${hubs.length > 0 ? `## Specialized Hubs (${hubs.length} Suites)\n${hubs.map(h => `- [${h.title}](https://toolkitgen.com/hubs/${h.id}): ${h.description}`).join('\n')}\n\n` : ''}## Category Hubs (${categoryMap.size} Categories)
 ${Array.from(categoryMap.entries()).map(([cat, list]) => `- [${cat}](https://toolkitgen.com/category/${cat.toLowerCase().replace(/[^a-z0-9]+/g, '-')}): ${list.length} interactive in-browser utilities`).join('\n')}
 
 ## Hardware & Technical Diagnostic Guides (${guides.length} Guides)

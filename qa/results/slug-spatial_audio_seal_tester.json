@@ -1,0 +1,105 @@
+[
+  {
+    "slug": "spatial_audio_seal_tester",
+    "tier": "B",
+    "category": "Audio / Sound",
+    "title": "Earbud Fit & Sub-Bass Acoustic Seal Test",
+    "route": "/tool/spatial_audio_seal_tester",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [
+      "audioContext"
+    ],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": true,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 22,
+        "smallText": 4,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 380,
+        "cls": 0,
+        "tbtProxy": 860,
+        "longTasks": 1,
+        "domContentLoaded": 387
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "ee82bea67e62",
+        "afterHash": "a69a4a4b4ffb"
+      },
+      "screenshot": "qa/screens/spatial_audio_seal_tester-mobile.png",
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 668.75
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 47,
+        "smallText": 4,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 392,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 1,
+        "domContentLoaded": 391
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "ee82bea67e62",
+        "afterHash": "a69a4a4b4ffb"
+      },
+      "screenshot": "qa/screens/spatial_audio_seal_tester-desktop.png",
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 543.25
+      }
+    }
+  }
+]

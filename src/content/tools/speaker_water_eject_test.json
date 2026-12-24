@@ -1,0 +1,92 @@
+{
+  "id": "speaker_water_eject_test",
+  "name": "Phone Speaker Water Eject & Sweep Test",
+  "title": "Phone Speaker Water Eject & Sweep Test | Toolkit Gen",
+  "description": "Eject moisture from phone speakers using a 165 Hz acoustic pulse wave, sweep frequencies from 20 Hz to 20 kHz, and test left or right stereo balance in browser.",
+  "category": "Audio / Sound",
+  "tags": [
+    "speaker water eject",
+    "water eject sound",
+    "165 hz speaker cleaner",
+    "phone speaker test",
+    "frequency sweep generator",
+    "left right speaker test",
+    "muffled speaker fix",
+    "web audio tone generator"
+  ],
+  "featured": true,
+  "datePublished": "2026-12-24T00:00:00Z",
+  "dateModified": "2026-12-24T00:00:00Z",
+  "author": "ToolkitGen Engineering Team",
+  "quickAnswer": "This Phone Speaker Water Eject & Sweep Test uses the Web Audio API to play calibrated 165 Hz acoustic pulse waves alongside an interactive 20 Hz to 20 kHz frequency sweep and stereo left/right channel selector, helping dislodge moisture droplets from grille meshes and diagnose damaged speaker drivers locally.",
+  "features": [
+    "Calibrated 165 Hz Pulsed Water-Displacement Mode",
+    "Continuous 20 Hz to 20,000 Hz Logarithmic Frequency Sweep",
+    "Manual Sine Tone Slider & Quick Pitch Benchmarks",
+    "Stereo Balance Selector (Center, Left Only, Right Only)",
+    "Browser-Native Web Audio Synthesis Without App Install"
+  ],
+  "howTo": [
+    {
+      "name": "Set device volume to 75-90% and tilt speaker downward",
+      "text": "Remove thick waterproof cases or lint covers and angle the primary speaker mesh facing downward over a dry lint-free towel so gravity assists droplet exit."
+    },
+    {
+      "name": "Run the 165 Hz Water Eject Pulse cycle",
+      "text": "Click Play 165 Hz Water Eject Pulse to drive steady diaphragm excursion pulses for 20-30 seconds while wiping visible droplets off the grille."
+    },
+    {
+      "name": "Sweep 20 Hz to 20 kHz for buzz or rattle checks",
+      "text": "Use Start Auto Sweep (20 Hz - 20 kHz) or drag the manual slider to confirm treble clarity and verify that no harsh rattle remains inside the transducer grille."
+    },
+    {
+      "name": "Verify stereo Left / Right balance",
+      "text": "Switch between Left Channel and Right Channel to confirm both top earpiece and bottom loudspeaker drivers play cleanly."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why does 165 Hz work well for phone speaker water ejection?",
+      "a": "Compact smartphone micro-speakers achieve maximum safe diaphragm cone displacement near their lower fundamental resonance around 150-180 Hz without pushing excessive high-frequency heat into the voice coil. Pulsing a 165 Hz tone flexes air pressure inside the acoustic mesh cavity to break water surface tension."
+    },
+    {
+      "q": "Can acoustic tones repair deep internal water damage?",
+      "a": "No. Low-frequency pulses clear liquid trapped inside outer speaker grilles and acoustic mesh openings. If moisture entered behind seals into internal circuitry, power off the device and let it dry completely instead of blasting audio."
+    },
+    {
+      "q": "Why cannot my phone play audible sound at 20 Hz or 20,000 Hz?",
+      "a": "Miniature phone drivers naturally roll off below ~120-160 Hz, and adult human hearing typically tapers above 15-18 kHz. Watching whether rattle appears between 200 Hz and 2 kHz is the clearest post-drying check."
+    },
+    {
+      "q": "Does this run without transmitting microphone or system audio?",
+      "a": "Yes. Output sine waves are synthesized directly by your browser Web Audio API OscillatorNode with zero audio recording or external requests."
+    }
+  ],
+  "related": [
+    {
+      "id": "stereo_left_right_test",
+      "name": "Stereo Left / Right Speaker Test"
+    },
+    {
+      "id": "mic_spectrum_analyzer",
+      "name": "Microphone Frequency Analyzer"
+    },
+    {
+      "id": "spatial_audio_seal_tester",
+      "name": "Earbud Fit & Sub-Bass Acoustic Seal Test"
+    },
+    {
+      "id": "vibration_motor_test",
+      "name": "Phone Vibration Motor Hardware Test"
+    }
+  ],
+  "adSlots": {
+    "top": true,
+    "sidebar": true,
+    "bottom": true
+  },
+  "externalScripts": [],
+  "articleHtml": "<header class=\"mb-8\">\n  <h2 class=\"text-3xl font-black text-slate-900 mb-3\" id=\"acoustic-water-ejection-physics\">Physics of Smartphone Speaker Water Ejection &amp; Acoustic Sweeps</h2>\n  <p class=\"text-base text-slate-600 leading-relaxed\">\n    When water splashes over a modern IP67 or IP68 smartphone, hydrophobic protective mesh stops bulk ingress into the mainboard, yet microscopic droplets remain suspended across narrow grille apertures due to surface tension. Muffled midrange, crackling treble, or weak ringtones usually point to meniscus blockage across those ports.\n  </p>\n</header>\n<section class=\"space-y-6\">\n  <h3 class=\"text-2xl font-bold text-slate-900\" id=\"cone-excursion-vs-frequency\">Diaphragm Excursion Around 165 Hz</h3>\n  <p class=\"text-slate-700 leading-relaxed\">\n    For a given acoustic power target, peak diaphragm displacement $x_{\\text{max}}$ rises sharply as frequency $f$ drops, while transducer inductance and air load drop near enclosure Helmholtz resonance. Around <strong>165 Hz</strong>, miniature sealed micro-speakers deliver strong physical air velocity impulses through the port grille without relying on clipped square-wave distortion.\n  </p>\n  <h3 class=\"text-2xl font-bold text-slate-900\" id=\"frequency-diagnostic-table\">Post-Exposure Acoustic Inspection Benchmarks</h3>\n  <div class=\"overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm\" tabindex=\"0\" role=\"region\" aria-label=\"Speaker frequency sweep and water ejection benchmark table\">\n    <table class=\"min-w-full text-left text-sm whitespace-nowrap\">\n      <thead class=\"bg-slate-900 text-white uppercase text-[10px] font-black tracking-widest\">\n        <tr>\n          <th class=\"px-5 py-3\">Frequency / Mode</th>\n          <th class=\"px-5 py-3\">Acoustic Purpose</th>\n          <th class=\"px-5 py-3\">What Muffling or Buzz Means</th>\n        </tr>\n      </thead>\n      <tbody class=\"divide-y divide-slate-100 bg-white text-slate-700\">\n        <tr>\n          <td class=\"px-5 py-3 font-mono font-bold text-slate-900\">165 Hz Pulsed Eject</td>\n          <td class=\"px-5 py-3\">Peak safe port air displacement</td>\n          <td class=\"px-5 py-3\">Spattering drops at grille edge confirm clearing water</td>\n        </tr>\n        <tr>\n          <td class=\"px-5 py-3 font-mono font-bold text-slate-900\">120 Hz - 300 Hz</td>\n          <td class=\"px-5 py-3\">Lower midrange &amp; rattle detection</td>\n          <td class=\"px-5 py-3\">Harsh buzz suggests remaining fluid or loose frame glue</td>\n        </tr>\n        <tr>\n          <td class=\"px-5 py-3 font-mono font-bold text-slate-900\">500 Hz - 2 kHz</td>\n          <td class=\"px-5 py-3\">Vocal call &amp; speakerphone clarity</td>\n          <td class=\"px-5 py-3\">Hollow timbre means top earpiece mesh is still blocked</td>\n        </tr>\n        <tr>\n          <td class=\"px-5 py-3 font-mono font-bold text-slate-900\">4 kHz - 16 kHz</td>\n          <td class=\"px-5 py-3\">Short-wavelength treble attenuation</td>\n          <td class=\"px-5 py-3\">Sudden drop-off flags thin water film or earwax residue</td>\n        </tr>\n      </tbody>\n    </table>\n  </div>\n</section>",
+  "toolHtml": "<section class=\"tool-card border-t-4 border-sky-500 rounded-2xl overflow-hidden bg-white shadow-2xl\">\n  <div class=\"p-6 md:p-8 bg-slate-900 text-white flex flex-col sm:flex-row justify-between items-center gap-4\">\n    <div>\n      <h1 class=\"text-2xl md:text-3xl font-black tracking-tight uppercase\">Speaker Water Eject &amp; Frequency Sweep</h1>\n      <p class=\"text-sm text-sky-300 mt-1 font-medium\">165 Hz Acoustic Ejection Pulse &bull; 20 Hz - 20 kHz Sweep &bull; Stereo Balance</p>\n    </div>\n    <div class=\"px-4 py-2 rounded-xl bg-slate-800 border border-slate-700 text-center\">\n      <span class=\"block text-[10px] font-bold uppercase text-slate-400\">Active Frequency</span>\n      <strong id=\"active-hz-readout\" class=\"text-2xl font-mono font-black text-sky-300\">165 Hz</strong>\n    </div>\n  </div>\n  <div class=\"p-6 md:p-8 bg-slate-50 space-y-6\">\n    <div class=\"bg-white p-6 rounded-2xl border border-slate-200 shadow-xs space-y-4\">\n      <div class=\"flex flex-wrap items-center justify-between gap-2\">\n        <div>\n          <h2 class=\"text-base font-black text-slate-900 uppercase\">1. 165 Hz Water Ejection Mode</h2>\n          <p id=\"eject-status\" class=\"text-xs font-bold text-slate-600 mt-0.5\">Status: Standby — Point speaker downward before starting.</p>\n        </div>\n        <span id=\"channel-badge\" class=\"px-3 py-1 rounded-full text-xs font-black bg-sky-50 text-sky-800 border border-sky-200 uppercase\">Channel: Stereo</span>\n      </div>\n      <div class=\"w-full h-3 rounded-full bg-slate-200 overflow-hidden\">\n        <div id=\"eject-progress\" class=\"h-full bg-sky-600 transition-all duration-150\" style=\"width: 0%;\"></div>\n      </div>\n      <div class=\"grid grid-cols-1 sm:grid-cols-3 gap-3\">\n        <button type=\"button\" id=\"btn-eject\" class=\"py-3.5 px-5 rounded-xl bg-sky-700 hover:bg-sky-800 text-white text-xs font-black uppercase tracking-wider cursor-pointer transition\">Play 165 Hz Water Eject Pulse</button>\n        <button type=\"button\" id=\"btn-sweep\" class=\"py-3.5 px-5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-black uppercase tracking-wider cursor-pointer transition\">Auto Sweep (20 Hz - 20 kHz)</button>\n        <button type=\"button\" id=\"btn-stop-audio\" class=\"py-3.5 px-5 rounded-xl bg-white hover:bg-rose-50 border border-slate-300 text-slate-900 text-xs font-black uppercase tracking-wider cursor-pointer transition\">Stop Audio</button>\n      </div>\n    </div>\n    <div class=\"bg-white p-6 rounded-2xl border border-slate-200 shadow-xs space-y-4\">\n      <div class=\"flex justify-between items-center\">\n        <label for=\"sweep-freq-slider\" class=\"text-xs font-black uppercase tracking-wider text-slate-700\">2. Manual Sine Frequency Control (20 Hz - 20,000 Hz)</label>\n        <span id=\"manual-hz-label\" class=\"text-sm font-mono font-black text-slate-900\">165 Hz</span>\n      </div>\n      <input type=\"range\" id=\"sweep-freq-slider\" min=\"20\" max=\"20000\" value=\"165\" class=\"w-full accent-sky-600 cursor-pointer\">\n      <div class=\"flex flex-wrap gap-2\">\n        <button type=\"button\" data-hz=\"100\" class=\"hz-preset px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-sky-100 text-xs font-bold text-slate-800 cursor-pointer\">100 Hz Bass</button>\n        <button type=\"button\" data-hz=\"165\" class=\"hz-preset px-3 py-1.5 rounded-lg bg-sky-700 text-white text-xs font-bold cursor-pointer\">165 Hz Eject</button>\n        <button type=\"button\" data-hz=\"440\" class=\"hz-preset px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-sky-100 text-xs font-bold text-slate-800 cursor-pointer\">440 Hz A4</button>\n        <button type=\"button\" data-hz=\"1000\" class=\"hz-preset px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-sky-100 text-xs font-bold text-slate-800 cursor-pointer\">1 kHz Mid</button>\n        <button type=\"button\" data-hz=\"8000\" class=\"hz-preset px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-sky-100 text-xs font-bold text-slate-800 cursor-pointer\">8 kHz Treble</button>\n        <button type=\"button\" data-hz=\"16000\" class=\"hz-preset px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-sky-100 text-xs font-bold text-slate-800 cursor-pointer\">16 kHz Air</button>\n      </div>\n      <div class=\"pt-3 border-t border-slate-100 flex flex-wrap gap-2 items-center\">\n        <span class=\"text-xs font-black uppercase text-slate-600 mr-2\">Stereo Balance:</span>\n        <button type=\"button\" id=\"btn-ch-left\" class=\"ch-btn px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-bold text-slate-800 cursor-pointer\">Left Only</button>\n        <button type=\"button\" id=\"btn-ch-center\" class=\"ch-btn px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs font-bold cursor-pointer\">Stereo Center</button>\n        <button type=\"button\" id=\"btn-ch-right\" class=\"ch-btn px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-bold text-slate-800 cursor-pointer\">Right Only</button>\n      </div>\n    </div>\n  </div>\n</section>",
+  "toolScript": "(function () {\n  let audioCtx = null;\n  let osc = null;\n  let gainNode = null;\n  let panner = null;\n  let activeMode = 'idle';\n  let currentFreq = 165;\n  let panValue = 0;\n  let timer = null;\n  let progressPct = 0;\n\n  const hzReadout = document.getElementById('active-hz-readout');\n  const manualLabel = document.getElementById('manual-hz-label');\n  const statusEl = document.getElementById('eject-status');\n  const channelBadge = document.getElementById('channel-badge');\n  const progressBar = document.getElementById('eject-progress');\n  const slider = document.getElementById('sweep-freq-slider');\n\n  function ensureAudioNodes() {\n    try {\n      if (!audioCtx) {\n        const AC = window.AudioContext || window.webkitAudioContext;\n        if (!AC) return false;\n        audioCtx = new AC();\n        osc = audioCtx.createOscillator();\n        osc.type = 'sine';\n        gainNode = audioCtx.createGain();\n        gainNode.gain.value = 0;\n        if (audioCtx.createStereoPanner) {\n          panner = audioCtx.createStereoPanner();\n          osc.connect(gainNode).connect(panner).connect(audioCtx.destination);\n        } else {\n          osc.connect(gainNode).connect(audioCtx.destination);\n        }\n        osc.start();\n      }\n      if (audioCtx.state === 'suspended') audioCtx.resume().catch(() => {});\n      return true;\n    } catch (_) {\n      return false;\n    }\n  }\n\n  function setFrequencyUi(hz) {\n    currentFreq = Math.max(20, Math.min(20000, Math.round(hz)));\n    slider.value = String(currentFreq);\n    hzReadout.textContent = currentFreq + ' Hz';\n    manualLabel.textContent = currentFreq + ' Hz';\n    try {\n      if (audioCtx && osc) osc.frequency.setTargetAtTime(currentFreq, audioCtx.currentTime, 0.02);\n    } catch (_) {}\n  }\n\n  function setPan(val, label) {\n    panValue = val;\n    channelBadge.textContent = 'Channel: ' + label;\n    try {\n      if (audioCtx && panner) panner.pan.setTargetAtTime(val, audioCtx.currentTime, 0.02);\n    } catch (_) {}\n  }\n\n  function stopAudio() {\n    activeMode = 'idle';\n    if (timer) { clearInterval(timer); timer = null; }\n    progressBar.style.width = '0%';\n    statusEl.textContent = 'Status: Stopped — Ready for next frequency or channel check.';\n    try {\n      if (audioCtx && gainNode) gainNode.gain.setTargetAtTime(0, audioCtx.currentTime, 0.03);\n    } catch (_) {}\n  }\n\n  function startEjectPulse() {\n    stopAudio();\n    ensureAudioNodes();\n    activeMode = 'eject';\n    setFrequencyUi(165);\n    progressPct = 0;\n    let tick = 0;\n    statusEl.textContent = 'Status: Ejecting Water (165 Hz Pulsed Excursion Active)';\n    try {\n      if (audioCtx && gainNode) gainNode.gain.setTargetAtTime(0.6, audioCtx.currentTime, 0.03);\n    } catch (_) {}\n    timer = setInterval(() => {\n      tick++;\n      progressPct = Math.min(100, Math.round((tick / 40) * 100));\n      progressBar.style.width = progressPct + '%';\n      try {\n        if (audioCtx && gainNode) {\n          const g = tick % 2 === 0 ? 0.65 : 0.12;\n          gainNode.gain.setTargetAtTime(g, audioCtx.currentTime, 0.04);\n        }\n      } catch (_) {}\n      if (tick >= 40) stopAudio();\n    }, 500);\n  }\n\n  function startAutoSweep() {\n    stopAudio();\n    ensureAudioNodes();\n    activeMode = 'sweep';\n    setFrequencyUi(20);\n    let step = 0;\n    const steps = 40;\n    statusEl.textContent = 'Status: Sweeping Logarithmic 20 Hz -> 20,000 Hz Wave';\n    try {\n      if (audioCtx && gainNode) gainNode.gain.setTargetAtTime(0.35, audioCtx.currentTime, 0.03);\n    } catch (_) {}\n    timer = setInterval(() => {\n      step++;\n      const frac = step / steps;\n      const f = 20 * Math.pow(1000, frac);\n      setFrequencyUi(f);\n      progressBar.style.width = Math.round(frac * 100) + '%';\n      if (step >= steps) stopAudio();\n    }, 200);\n  }\n\n  document.getElementById('btn-eject').addEventListener('click', startEjectPulse);\n  document.getElementById('btn-sweep').addEventListener('click', startAutoSweep);\n  document.getElementById('btn-stop-audio').addEventListener('click', stopAudio);\n  slider.addEventListener('input', (e) => {\n    ensureAudioNodes();\n    setFrequencyUi(parseFloat(e.target.value));\n    activeMode = 'manual';\n    statusEl.textContent = 'Status: Playing Manual Continuous Sine (' + currentFreq + ' Hz)';\n    try {\n      if (audioCtx && gainNode) gainNode.gain.setTargetAtTime(0.35, audioCtx.currentTime, 0.03);\n    } catch (_) {}\n  });\n  document.querySelectorAll('.hz-preset').forEach((btn) => {\n    btn.addEventListener('click', () => {\n      ensureAudioNodes();\n      const f = parseFloat(btn.getAttribute('data-hz'));\n      setFrequencyUi(f);\n      activeMode = 'manual';\n      statusEl.textContent = 'Status: Playing Benchmark Tone (' + f + ' Hz)';\n      try {\n        if (audioCtx && gainNode) gainNode.gain.setTargetAtTime(0.4, audioCtx.currentTime, 0.03);\n      } catch (_) {}\n    });\n  });\n  document.getElementById('btn-ch-left').addEventListener('click', () => setPan(-1, 'Left Only'));\n  document.getElementById('btn-ch-center').addEventListener('click', () => setPan(0, 'Stereo Center'));\n  document.getElementById('btn-ch-right').addEventListener('click', () => setPan(1, 'Right Only'));\n\n  window.ToolkitAPI = {\n    toolId: 'speaker_water_eject_test',\n    getState: function () { return { mode: activeMode, frequencyHz: currentFreq, pan: panValue, progressPct: progressPct }; },\n    stop: stopAudio\n  };\n})();"
+}

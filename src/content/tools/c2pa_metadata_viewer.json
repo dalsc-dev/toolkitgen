@@ -3,7 +3,7 @@
   "name": "C2PA Content Credentials Viewer",
   "title": "C2PA Content Credentials & AI Provenance Viewer | Toolkit Gen",
   "description": "Inspect C2PA Content Credentials, verify cryptographic provenance manifests, and detect AI-generated image source assertions locally.",
-  "category": "Developer / Security",
+  "category": "Crypto / Security",
   "tags": [
     "security",
     "c2pa",

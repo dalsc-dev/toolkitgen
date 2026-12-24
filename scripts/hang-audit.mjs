@@ -35,7 +35,7 @@ async function runAudit() {
     ...hubFiles.map(s => ({ type: 'hub', slug: s, url: `http://localhost:4328/hubs/${s}` }))
   ];
 
-  console.log(`Starting hang audit across ${allTargets.length} pages (132 tools + ${hubFiles.length} hubs)...`);
+  console.log(`Starting hang audit across ${allTargets.length} pages (128 tools + ${hubFiles.length} hubs)...`);
 
   const browser = await chromium.launch({ headless: true });
   const results = [];

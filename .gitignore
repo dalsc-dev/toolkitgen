@@ -26,3 +26,9 @@ to_delete.json
 analytics.txt
 *.log
 
+
+# QA report artifacts
+qa/screens/
+!qa/results/*.csv
+!qa/report.csv
+!qa/report.md

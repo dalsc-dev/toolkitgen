@@ -1,0 +1,106 @@
+[
+  {
+    "slug": "keyboard_chatter_detector",
+    "tier": "A",
+    "category": "Gaming / Input",
+    "title": "Mechanical Keyboard Chatter Detector",
+    "route": "/tool/keyboard_chatter_detector",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [
+      "audioContext",
+      "clipboard"
+    ],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 15,
+        "smallText": 25,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 188,
+        "cls": 0,
+        "tbtProxy": 14,
+        "longTasks": 2,
+        "domContentLoaded": 183
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": null,
+        "beforeHash": "b6589fc6ab0d",
+        "afterHash": "b6589fc6ab0d"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1363
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 32,
+        "smallText": 24,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 152,
+        "cls": 0,
+        "tbtProxy": 14,
+        "longTasks": 1,
+        "domContentLoaded": 141
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": null,
+        "beforeHash": "b6589fc6ab0d",
+        "afterHash": "b6589fc6ab0d"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 1108
+      }
+    }
+  }
+]

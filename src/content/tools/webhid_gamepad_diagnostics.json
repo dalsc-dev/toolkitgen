@@ -3,7 +3,7 @@
   "name": "Gamepad Drift & Input Diagnostic Suite",
   "title": "Gamepad Drift & WebHID Diagnostic Suite | Toolkit Gen",
   "description": "Diagnose analog stick drift, circularity error, centering jitter, and trigger curves via WebHID and Gamepad API with exportable RMA reports in your browser.",
-  "category": "Games & Interactive",
+  "category": "Gaming / Input",
   "tags": [
     "gaming",
     "gamepad",

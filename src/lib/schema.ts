@@ -12,6 +12,7 @@ export interface SchemaOptions {
   faq?: Array<{ q: string; a: string }>;
   itemList?: Array<{ name: string; url: string; description?: string }>;
   breadcrumbs?: Array<{ name: string; url: string }>;
+  inLanguage?: string;
 }
 
 export function generateJsonLd(options: SchemaOptions) {
@@ -54,7 +55,7 @@ export function generateJsonLd(options: SchemaOptions) {
       url: baseUrl,
       name: 'Toolkit Gen',
       description: options.description,
-      inLanguage: 'en-US',
+      inLanguage: options.inLanguage || 'en-US',
       publisher: { '@id': `${baseUrl}/#organization` },
       potentialAction: {
         '@type': 'SearchAction',
@@ -84,7 +85,7 @@ export function generateJsonLd(options: SchemaOptions) {
       name: options.title,
       description: options.description,
       url: options.url,
-      inLanguage: 'en-US',
+      inLanguage: options.inLanguage || 'en-US',
       isPartOf: { '@id': `${baseUrl}/#website` },
       publisher: { '@id': `${baseUrl}/#organization` },
     };
@@ -135,7 +136,7 @@ export function generateJsonLd(options: SchemaOptions) {
       image: defaultImage,
       datePublished: options.datePublished || '2026-11-20T00:00:00Z',
       dateModified: options.dateModified || '2026-11-20T00:00:00Z',
-      inLanguage: 'en-US',
+      inLanguage: options.inLanguage || 'en-US',
       articleSection: options.category || 'Technical Guide',
       ...(cleanTags.length > 0 ? { keywords: cleanTags.join(', ') } : {}),
       mainEntityOfPage: {
@@ -181,7 +182,7 @@ export function generateJsonLd(options: SchemaOptions) {
       applicationCategory: options.category || 'UtilitiesApplication',
       operatingSystem: 'Any',
       browserRequirements: 'Requires JavaScript. Compatible with Chrome, Safari, Firefox, Edge.',
-      inLanguage: 'en-US',
+      inLanguage: options.inLanguage || 'en-US',
       isAccessibleForFree: true,
       isPartOf: { '@id': `${baseUrl}/#website` },
       creator: { '@id': `${baseUrl}/#organization` },
@@ -243,7 +244,7 @@ export function generateJsonLd(options: SchemaOptions) {
       image: defaultImage,
       datePublished: options.datePublished || '2025-01-15T00:00:00Z',
       dateModified: options.dateModified || '2026-11-20T00:00:00Z',
-      inLanguage: 'en-US',
+      inLanguage: options.inLanguage || 'en-US',
       articleSection: options.category || 'Browser Utility',
       ...(cleanTags.length > 0 ? { keywords: cleanTags.join(', ') } : {}),
       about: {

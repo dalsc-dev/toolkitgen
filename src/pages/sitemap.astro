@@ -3,28 +3,31 @@ import BaseLayout from '@layouts/BaseLayout.astro';
 import Breadcrumbs from '@components/Breadcrumbs.astro';
 import { getCollection } from 'astro:content';
 import { HUB_TOOLS_CATALOG } from '@lib/hubToolsCatalog';
+import { getCanonicalCategory } from '@lib/taxonomy';
 
-const tools = await getCollection('tools');
+const allTools = await getCollection('tools');
+const tools = allTools.filter((t) => !t.data.noindex);
 const hubs = await getCollection('hubs');
+const guides = await getCollection('guides');
 
-// Group tools by category
-const categoriesMap = new Map<string, typeof tools>();
+// Group tools by canonical category
+const categoriesMap = new Map<string, { slug: string; tools: typeof tools }>();
 tools.forEach((tool) => {
-  const cat = tool.data.category;
-  if (!categoriesMap.has(cat)) {
-    categoriesMap.set(cat, []);
+  const cat = getCanonicalCategory(tool.data.category);
+  if (!categoriesMap.has(cat.name)) {
+    categoriesMap.set(cat.name, { slug: cat.slug, tools: [] });
   }
-  categoriesMap.get(cat)!.push(tool);
+  categoriesMap.get(cat.name)!.tools.push(tool);
 });
 
 // Sort categories alphabetically
 const sortedCategories = Array.from(categoriesMap.entries()).sort((a, b) => a[0].localeCompare(b[0]));
 // Sort tools within each category
-sortedCategories.forEach(([_, catTools]) => {
-  catTools.sort((a, b) => a.data.title.localeCompare(b.data.title));
+sortedCategories.forEach(([_, data]) => {
+  data.tools.sort((a, b) => a.data.title.localeCompare(b.data.title));
 });
 
-const canonicalUrl = 'https://toolkitgen.com/sitemap.html';
+const canonicalUrl = 'https://toolkitgen.com/sitemap';
 ---
 
 <BaseLayout
@@ -32,7 +35,7 @@ const canonicalUrl = 'https://toolkitgen.com/sitemap.html';
   description={`Browse the full alphabetical directory of ${tools.length} free client-side tools, specialized hubs, and categories on Toolkit Gen.`}
   canonical={canonicalUrl}
 >
-  <Breadcrumbs items={[{ name: 'HTML Sitemap', url: '/sitemap.html' }]} />
+  <Breadcrumbs items={[{ name: 'HTML Sitemap', url: '/sitemap' }]} />
 
   <div class="max-w-4xl mx-auto space-y-10 py-6">
     <header class="space-y-3">
@@ -52,6 +55,7 @@ const canonicalUrl = 'https://toolkitgen.com/sitemap.html';
       <ul class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-sm">
         <li><a href="/" class="text-blue-600 hover:text-[#EE6C4D] hover:underline font-semibold">Home Directory</a></li>
         <li><a href="/tool" class="text-blue-600 hover:text-[#EE6C4D] hover:underline font-semibold">All Tools Index</a></li>
+        <li><a href="/guide" class="text-blue-600 hover:text-[#EE6C4D] hover:underline font-semibold">Diagnostic Guides ({guides.length})</a></li>
         <li><a href="/about" class="text-blue-600 hover:text-[#EE6C4D] hover:underline font-semibold">About Us</a></li>
         <li><a href="/contact" class="text-blue-600 hover:text-[#EE6C4D] hover:underline font-semibold">Contact</a></li>
         <li><a href="/privacy" class="text-blue-600 hover:text-[#EE6C4D] hover:underline font-semibold">Privacy Policy</a></li>
@@ -114,8 +118,9 @@ const canonicalUrl = 'https://toolkitgen.com/sitemap.html';
       </h2>
 
       <div class="space-y-8">
-        {sortedCategories.map(([category, catTools]) => {
-          const catSlug = category.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+        {sortedCategories.map(([category, data]) => {
+          const catSlug = data.slug;
+          const catTools = data.tools;
           return (
             <div class="space-y-3">
               <div class="flex items-center justify-between border-b border-slate-100 pb-2">

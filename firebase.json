@@ -260,11 +260,6 @@
         "type": 301
       },
       {
-        "source": "/tool/screenshot_secret_scanner",
-        "destination": "/tool/data_anonymizer_local",
-        "type": 301
-      },
-      {
         "source": "/tool/satellite_view_guesser",
         "destination": "/category/everyday-fun",
         "type": 301
@@ -607,6 +602,36 @@
       {
         "source": "/tool/color_mixer_color",
         "destination": "/tool/css_oklch_palette_studio",
+        "type": 301
+      },
+      {
+        "source": "/tool/monitor_dead_zone_ruler",
+        "destination": "/tool/screen_pixel_ruler",
+        "type": 301
+      },
+      {
+        "source": "/category/games-interactive",
+        "destination": "/category/gaming-input",
+        "type": 301
+      },
+      {
+        "source": "/category/display-graphics",
+        "destination": "/category/display-screen",
+        "type": 301
+      },
+      {
+        "source": "/category/developer-security",
+        "destination": "/category/crypto-security",
+        "type": 301
+      },
+      {
+        "source": "/category/input-peripherals",
+        "destination": "/category/gaming-input",
+        "type": 301
+      },
+      {
+        "source": "/category/hardware-storage",
+        "destination": "/category/hardware-diagnostics",
         "type": 301
       },
       {

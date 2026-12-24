@@ -1,0 +1,105 @@
+[
+  {
+    "slug": "web_bluetooth_scan",
+    "tier": "B",
+    "category": "Hardware / Diagnostics",
+    "title": "Bluetooth LE Device Scanner & GATT Explorer",
+    "route": "/tool/web_bluetooth_scan",
+    "recipeStatus": "READY",
+    "hardware": true,
+    "needsNetwork": false,
+    "browserApis": [
+      "bluetooth"
+    ],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 13,
+        "smallText": 11,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 172,
+        "cls": 0,
+        "tbtProxy": 57,
+        "longTasks": 3,
+        "domContentLoaded": 166
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "4646e9f2b71a",
+        "afterHash": "1ad2253a376e"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 809.5
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 38,
+        "smallText": 11,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 176,
+        "cls": 0,
+        "tbtProxy": 32,
+        "longTasks": 1,
+        "domContentLoaded": 162
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "4646e9f2b71a",
+        "afterHash": "1ad2253a376e"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 707.5
+      }
+    }
+  }
+]

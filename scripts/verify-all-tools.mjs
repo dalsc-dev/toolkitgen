@@ -166,6 +166,7 @@ const zeroAdFiles = [
   path.join(distDir, 'sitemap.html'),
   path.join(distDir, 'support.html'),
   path.join(distDir, 'tool', 'index.html'),
+  path.join(distDir, 'guide', 'index.html'),
 ];
 for (const subDir of ['hubs', 'category']) {
   const dirPath = path.join(distDir, subDir);

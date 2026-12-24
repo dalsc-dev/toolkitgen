@@ -1,0 +1,174 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import ToolLayout from '@layouts/ToolLayout.astro';
+import { processMath } from '@lib/math';
+import { TOOL_PRESETS, getPresetLinks, type PresetConfig } from '@lib/presets';
+
+export async function getStaticPaths() {
+  const tools = await getCollection('tools');
+  const guides = await getCollection('guides');
+  const toolMap = new Map(tools.map((t) => [t.data.id, t]));
+  const catalogSummary = tools
+    .filter((t) => !t.data.noindex)
+    .map((t) => {
+      const cleanName = (t.data.name || t.data.title || t.data.id)
+        .replace(/\s*\|\s*Toolkit Gen.*$/i, '')
+        .trim();
+      return {
+        id: t.data.id,
+        name: cleanName,
+        title: `${cleanName} | Toolkit Gen`,
+        category: t.data.category,
+        description: t.data.description,
+      };
+    });
+
+  return TOOL_PRESETS.map((presetConfig) => {
+    const tool = toolMap.get(presetConfig.toolId)!;
+    const id = tool.data.id;
+    const pool = catalogSummary.filter((c) => c.id !== id && c.category === tool.data.category);
+    const fallback = catalogSummary.filter((c) => c.id !== id && c.category !== tool.data.category);
+    const list = [...pool, ...fallback];
+    const relatedGuides = guides
+      .filter((g) => g.data.relatedTools.includes(id))
+      .map((g) => ({
+        title: g.data.title,
+        slug: g.data.slug,
+        description: g.data.description,
+      }));
+
+    return {
+      params: { slug: presetConfig.toolId, preset: presetConfig.preset },
+      props: {
+        tool,
+        presetConfig,
+        hotTools: list.slice(0, 2),
+        recommendedTool: list[2] || list[0],
+        diagnosticTools: list.slice(2, 7),
+        relatedGuides,
+      },
+    };
+  });
+}
+
+interface Props {
+  tool: CollectionEntry<'tools'>;
+  presetConfig: PresetConfig;
+  hotTools: any[];
+  recommendedTool: any;
+  diagnosticTools: any[];
+  relatedGuides: Array<{ title: string; slug: string; description: string }>;
+}
+
+const { tool, presetConfig, hotTools, recommendedTool, diagnosticTools, relatedGuides } = Astro.props;
+const {
+  id,
+  category,
+  tags = [],
+  features = [],
+  faq = [],
+  related,
+  datePublished,
+  author = 'ToolkitGen Engineering Team',
+  externalScripts = [],
+  articleHtml = '',
+  toolHtml = '',
+  toolScript = '',
+} = tool.data;
+
+const canonicalUrl = `https://toolkitgen.com/preset/${id}/${presetConfig.preset}`;
+const presetLinks = getPresetLinks(id, presetConfig.preset);
+
+const combinedArticleHtml = presetConfig.articleHtml + '\n' + (articleHtml || '');
+const { html: processedArticleHtml, hasMath: articleHasMath } = processMath(combinedArticleHtml);
+const { html: processedToolHtml, hasMath: toolHasMath } = processMath(toolHtml || '');
+const { html: processedQuickAnswer, hasMath: qaHasMath } = processMath(presetConfig.quickAnswer);
+const hasMath = articleHasMath || toolHasMath || qaHasMath;
+
+const sanitizedToolHtml = processedToolHtml.replace(/<h1(\s|>)/gi, '<h2$1').replace(/<\/h1>/gi, '</h2>');
+const sanitizedArticleHtml = processedArticleHtml.replace(/<h1(\s|>)/gi, '<h2$1').replace(/<\/h1>/gi, '</h2>');
+const combinedFaq = [...presetConfig.faq, ...(faq || []).slice(0, 3)];
+const plainText = [
+  presetConfig.quickAnswer,
+  sanitizedArticleHtml,
+  ...presetConfig.howTo.map((s) => `${s.name} ${s.text}`),
+  ...combinedFaq.map((f) => `${f.q} ${f.a}`),
+]
+  .join(' ')
+  .replace(/<[^>]+>/g, ' ')
+  .replace(/\s+/g, ' ')
+  .trim();
+const contentWordCount = plainText ? plainText.split(' ').length : 400;
+const serializedPreset = JSON.stringify(presetConfig.queryParams);
+---
+
+<ToolLayout
+  id={id}
+  name={presetConfig.name}
+  title={presetConfig.title}
+  description={presetConfig.description}
+  category={category}
+  tags={tags}
+  features={features}
+  quickAnswer={processedQuickAnswer}
+  faq={combinedFaq}
+  howTo={presetConfig.howTo}
+  related={related}
+  hotTools={hotTools}
+  recommendedTool={recommendedTool}
+  diagnosticTools={diagnosticTools}
+  relatedGuides={relatedGuides}
+  datePublished={datePublished}
+  dateModified="2026-12-24T00:00:00Z"
+  author={author}
+  contentWordCount={contentWordCount}
+  hasMath={hasMath}
+  noindex={false}
+  canonicalOverride={canonicalUrl}
+  presetLinks={presetLinks}
+  extraBreadcrumbs={[{ name: presetConfig.label, url: `/preset/${id}/${presetConfig.preset}` }]}
+>
+  <div slot="tool-ui">
+    {externalScripts && externalScripts.length > 0 && (
+      <script is:inline define:vars={{ scripts: externalScripts }}>
+        (() => {
+          let loaded = false;
+          function loadExternalScripts() {
+            if (loaded) return;
+            loaded = true;
+            scripts.forEach((src) => {
+              if (!document.querySelector(`script[src="${src}"]`)) {
+                const s = document.createElement('script');
+                s.src = src;
+                s.async = true;
+                document.head.appendChild(s);
+              }
+            });
+          }
+          const stage = document.getElementById('tool-app-stage');
+          if (stage) {
+            stage.addEventListener('pointerenter', loadExternalScripts, { once: true, passive: true });
+            stage.addEventListener('focusin', loadExternalScripts, { once: true, passive: true });
+            stage.addEventListener('click', loadExternalScripts, { once: true, passive: true });
+          }
+        })();
+      </script>
+    )}
+    <div>
+      <script is:inline define:vars={{ serializedPreset }}>
+        try {
+          window.__TG_INITIAL_PRESET__ = JSON.parse(serializedPreset);
+        } catch (_) {}
+      </script>
+      <div class="tool-stage-card overflow-hidden" set:html={sanitizedToolHtml} />
+      {toolScript && (
+        <script
+          is:inline
+          type={/^\s*import\b/m.test(toolScript) ? 'module' : undefined}
+          set:html={toolScript}
+        />
+      )}
+    </div>
+  </div>
+  <div slot="article" set:html={sanitizedArticleHtml} />
+</ToolLayout>

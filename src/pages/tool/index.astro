@@ -6,7 +6,8 @@ import { getCollection } from 'astro:content';
 import { generateJsonLd } from '@lib/schema';
 import { CANONICAL_CATEGORIES, getCanonicalCategory } from '@lib/taxonomy';
 
-const tools = await getCollection('tools');
+const allTools = await getCollection('tools');
+const tools = allTools.filter((t) => !t.data.noindex);
 const totalTools = tools.length;
 
 // Group tools by canonical category

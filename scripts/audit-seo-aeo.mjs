@@ -71,6 +71,7 @@ let schemaAppCount = 0;
 let schemaArticleCount = 0;
 let schemaFaqCount = 0;
 let schemaHowToCount = 0;
+const globalSeenCanonicals = new Map();
 
 for (const filePath of htmlFiles) {
   const relPath = path.relative(rootDir, filePath);
@@ -89,8 +90,9 @@ for (const filePath of htmlFiles) {
     .replace(/<style[^>]*>[\s\S]*?<\/style>/gi, '');
 
   // 1. Language Attribute
-  if (!content.includes('<html lang="en"') && !content.includes("<html lang='en'")) {
-    errors.push(`[${relPath}] Missing <html lang="en"> attribute.`);
+  const langMatch = content.match(/<html\s+lang=["'](en|es|pt|de|fr|ja|ko)["']/i);
+  if (!langMatch) {
+    errors.push(`[${relPath}] Missing valid <html lang="..."> attribute.`);
   }
 
   // 2. Title Tag Check
@@ -148,6 +150,11 @@ for (const filePath of htmlFiles) {
     const canonicalHref = canonicalMatch[1].trim();
     if (!canonicalHref.startsWith('https://toolkitgen.com')) {
       errors.push(`[${relPath}] Canonical href is not absolute https://toolkitgen.com: "${canonicalHref}"`);
+    }
+    if (!globalSeenCanonicals.has(canonicalHref)) {
+      globalSeenCanonicals.set(canonicalHref, relPath);
+    } else {
+      errors.push(`[${relPath}] Duplicate canonical URL "${canonicalHref}" already used by ${globalSeenCanonicals.get(canonicalHref)}`);
     }
   }
 

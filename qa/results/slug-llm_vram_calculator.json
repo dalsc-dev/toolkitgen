@@ -1,0 +1,106 @@
+[
+  {
+    "slug": "llm_vram_calculator",
+    "tier": "B",
+    "category": "Developer / Data",
+    "title": "Local LLM VRAM Calculator",
+    "route": "/tool/llm_vram_calculator",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [
+      "canvas",
+      "clipboard"
+    ],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": true,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 22,
+        "smallText": 36,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 208,
+        "cls": 0,
+        "tbtProxy": 3,
+        "longTasks": 1,
+        "domContentLoaded": 288
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "66e6fa839929",
+        "afterHash": "383383d07b1b"
+      },
+      "screenshot": "qa/screens/llm_vram_calculator-mobile.png",
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1747.984375
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 44,
+        "smallText": 36,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 184,
+        "cls": 0,
+        "tbtProxy": 6,
+        "longTasks": 1,
+        "domContentLoaded": 248
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "66e6fa839929",
+        "afterHash": "383383d07b1b"
+      },
+      "screenshot": "qa/screens/llm_vram_calculator-desktop.png",
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 1156
+      }
+    }
+  }
+]

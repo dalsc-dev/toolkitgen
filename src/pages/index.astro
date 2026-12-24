@@ -6,34 +6,44 @@ import { getCollection } from 'astro:content';
 import { generateJsonLd } from '@lib/schema';
 import { HERO_COPY, HOME_INTRO } from '@lib/copy';
 
-const tools = await getCollection('tools');
+const allTools = await getCollection('tools');
+const tools = allTools.filter((t) => !t.data.noindex);
+const guides = await getCollection('guides');
 
-// Build real build-time subsets anchored to top GA4 Tier A revenue & RPM winners
+// Build real build-time subsets anchored to top GA4 revenue & search winners
 const trendingIds = [
-  'pupillary_distance_cam',
-  'visual_acuity_snellen',
-  'astigmatism_fan_chart',
   'ble_rssi_meter',
-  'oled_burnin_protector',
-  'flicker_fusion_threshold',
+  'sensor_dust_visualizer',
+  'resistor_camera_id',
+  'webcam_heart_rate_ppg',
+  'vibration_motor_test',
+  'stroboscope_tachometer',
 ];
 const trendingTools = trendingIds
   .map((tid) => tools.find((t) => t.data.id === tid))
-  .filter(Boolean);
+  .filter((t): t is (typeof tools)[number] => Boolean(t));
 
 // New arrivals (sorted by datePublished descending to showcase fresh additions)
 const newArrivalTools = [...tools]
   .sort((a, b) => new Date(b.data.datePublished || '2025-01-01').getTime() - new Date(a.data.datePublished || '2025-01-01').getTime())
   .slice(0, 4);
 
-// Top highlighted utilities in the sidebar (ranked Tier A winners with category focus)
+// Top highlighted utilities in the sidebar (ranked real-traffic winners with category focus)
 const popularSidebarItems = [
-  { id: 'haptic_rhythm_designer', rank: 1, focus: 'Hardware & Haptics' },
-  { id: 'spatial_audio_seal_tester', rank: 2, focus: 'Acoustic Seal Check' },
-  { id: 'gamepad_snapback_diagnostic', rank: 3, focus: 'Controller Telemetry' },
-  { id: 'focal_length_sim', rank: 4, focus: 'Optics & Depth of Field' },
-  { id: 'webcam_heart_rate_ppg', rank: 5, focus: 'rPPG Pulse Biofeedback' },
+  { id: 'mandi_chest_lucky_picker', rank: 1, focus: 'Fair Giveaway Wheel' },
+  { id: 'visual_acuity_snellen', rank: 2, focus: 'Vision & Eye Chart' },
+  { id: 'oled_burnin_protector', rank: 3, focus: 'OLED Uniformity Check' },
+  { id: 'spatial_audio_seal_tester', rank: 4, focus: 'Acoustic Seal Check' },
+  { id: 'pupillary_distance_cam', rank: 5, focus: 'Glasses PD Scanner' },
 ];
+
+const featuredGuides = [
+  'iphone-promotion-120hz-safari-web-guide',
+  '30fps-vs-40fps-oled-judder-guide',
+  'mouse-polling-rate-stutter-8000hz',
+]
+  .map((slug) => guides.find((g) => g.data.slug === slug))
+  .filter((g): g is (typeof guides)[number] => Boolean(g));
 const popularSidebarTools = popularSidebarItems
   .map((p) => {
     const found = tools.find((t) => t.data.id === p.id);
@@ -227,6 +237,43 @@ const jsonLd = generateJsonLd({
             Open Gaming Suite &rarr;
           </span>
         </a>
+      </div>
+    </section>
+
+    <!-- Diagnostic & Troubleshooting Guides -->
+    <section id="guides" class="space-y-6">
+      <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+        <div>
+          <h2 class="text-2xl font-black text-slate-900 tracking-tight">Hardware &amp; Display Diagnostic Guides</h2>
+          <p class="text-sm text-slate-500 mt-0.5">Technical explainers and threshold tables paired directly with interactive browser tools.</p>
+        </div>
+        <a href="/guide" class="text-xs font-bold text-[#C44322] hover:underline shrink-0">
+          View all {guides.length} guides &rarr;
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        {featuredGuides.map((g) => (
+          <a
+            href={`/guide/${g!.data.slug}`}
+            class="group bg-white rounded-3xl p-6 border border-slate-200/80 shadow-2xs hover:shadow-md hover:border-[#EE6C4D]/40 transition-all flex flex-col justify-between"
+          >
+            <div class="space-y-2">
+              <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-[#C44322] bg-orange-50 px-2.5 py-0.5 rounded border border-orange-200/70">
+                {g!.data.category}
+              </span>
+              <h3 class="text-base font-bold text-slate-900 group-hover:text-[#C44322] transition-colors leading-snug">
+                {g!.data.title}
+              </h3>
+              <p class="text-xs text-slate-600 line-clamp-2 leading-relaxed">
+                {g!.data.description}
+              </p>
+            </div>
+            <span class="text-xs font-bold text-[#C44322] mt-4 inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+              Read Guide &rarr;
+            </span>
+          </a>
+        ))}
       </div>
     </section>
 

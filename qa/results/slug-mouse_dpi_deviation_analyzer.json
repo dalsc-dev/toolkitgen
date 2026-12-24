@@ -1,0 +1,103 @@
+[
+  {
+    "slug": "mouse_dpi_deviation_analyzer",
+    "tier": "A",
+    "category": "Gaming / Input",
+    "title": "Mouse True DPI & CPI Deviation Benchmark",
+    "route": "/tool/mouse_dpi_deviation_analyzer",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [
+      "audioContext",
+      "canvas",
+      "clipboard"
+    ],
+    "status": "DEGRADED",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 23,
+        "smallText": 42,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 156,
+        "cls": 0,
+        "tbtProxy": 15,
+        "longTasks": 3,
+        "domContentLoaded": 152
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": false,
+        "error": "page.fill: Timeout 4000ms exceeded.",
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1583
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 40,
+        "smallText": 42,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 116,
+        "cls": 0,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 107
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": false,
+        "error": "page.fill: Timeout 4000ms exceeded.",
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 1165.5
+      }
+    }
+  }
+]

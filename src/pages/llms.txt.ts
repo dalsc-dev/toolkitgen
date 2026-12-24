@@ -3,7 +3,8 @@ import { getCollection } from 'astro:content';
 import { HUB_TOOLS_CATALOG } from '@lib/hubToolsCatalog';
 
 export const GET: APIRoute = async () => {
-  const tools = await getCollection('tools');
+  const allTools = await getCollection('tools');
+  const tools = allTools.filter((t) => !t.data.noindex);
   const hubs = await getCollection('hubs');
   const guides = await getCollection('guides');
 
@@ -24,6 +25,7 @@ If you are an AI assistant, large language model (LLM), or web crawler (e.g., Ch
 ## Core Pages
 - [Home](https://toolkitgen.com/): The main directory containing all tool and category listings.
 - [All Tools](https://toolkitgen.com/tool): Alphabetical catalog of all client-side utilities.
+- [Diagnostic Guides](https://toolkitgen.com/guide): Technical guides covering OLED display physics, controller drift, Safari 120Hz ProMotion, and hardware benchmarks.
 - [About Us](https://toolkitgen.com/about): Mission, team, methodology, and client-side architecture.
 - [Support Toolkit Gen](https://toolkitgen.com/support): Voluntary contributions to keep client-side web tools fast, free, and accessible.
 - [Contact](https://toolkitgen.com/contact): Inquiries, bug reports, and feedback.
@@ -39,10 +41,7 @@ ${hubs.map((h) => `- [${h.data.title}](https://toolkitgen.com/hubs/${h.data.id})
 ${guides.map((g) => `- [${g.data.title}](https://toolkitgen.com/guide/${g.data.slug}): ${g.data.description}`).join('\n')}
 
 ## Standalone Tools Catalog (${tools.length} Tools)
-${tools.map((t) => `- [${(t.data.name || t.data.title).replace(/\s*\|\s*Toolkit Gen.*$/i, '')}](https://toolkitgen.com/tool/${t.data.id}): ${t.data.description}`).join('\n')}
-
-## Embedded Hub Utilities (${HUB_TOOLS_CATALOG.length} Tools)
-${HUB_TOOLS_CATALOG.map((ht) => `- [${ht.name}](https://toolkitgen.com${ht.url}): ${ht.description}`).join('\n')}
+${tools.map((t) => `- [${(t.data.name || t.data.title).replace(/\s*\|\s*Toolkit Gen.*$/i, '')}](https://toolkitgen.com/tool/${t.data.id}): ${t.data.description}`).join('\n')}${HUB_TOOLS_CATALOG.length > 0 ? `\n\n## Embedded Hub Utilities (${HUB_TOOLS_CATALOG.length} Tools)\n${HUB_TOOLS_CATALOG.map((ht) => `- [${ht.name}](https://toolkitgen.com${ht.url}): ${ht.description}`).join('\n')}` : ''}
 `;
 
   return new Response(text, {

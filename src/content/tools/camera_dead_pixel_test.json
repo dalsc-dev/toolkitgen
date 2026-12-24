@@ -1,0 +1,92 @@
+{
+  "id": "camera_dead_pixel_test",
+  "name": "Camera Dead & Hot Pixel Sensor Tester",
+  "title": "Camera Dead & Hot Pixel Sensor Tester | Toolkit Gen",
+  "description": "Scan camera lens-cap dark frames and white reference photos in your browser to detect hot, stuck RGB, or dead sensor pixels and exact megapixel specs.",
+  "category": "Camera / Sensor",
+  "tags": [
+    "camera dead pixel test",
+    "hot pixel test",
+    "stuck pixel camera sensor",
+    "dslr sensor checker",
+    "megapixel resolution checker",
+    "camera dark frame test",
+    "webcam pixel analyzer",
+    "sensor defect scanner"
+  ],
+  "featured": false,
+  "datePublished": "2026-12-24T00:00:00Z",
+  "dateModified": "2026-12-24T00:00:00Z",
+  "author": "ToolkitGen Engineering Team",
+  "quickAnswer": "This Camera Dead & Hot Pixel Sensor Tester inspects dark-frame (lens cap on) and bright flat-field photos on a local HTML5 Canvas to count hot, stuck RGB, and dead camera sensor pixels, reporting native width by height resolution, exact megapixel total, aspect ratio, and anomalous coordinates locally.",
+  "features": [
+    "Dark-Frame Hot & Stuck Pixel Threshold Detector",
+    "Bright-Frame Dead Pixel Zero-Luminance Scanner",
+    "Exact Resolution, Megapixel & Aspect Ratio Audit",
+    "Interactive Annotated Overlay & Sample Sensor Check",
+    "Optional User-Initiated Webcam Single-Frame Capture"
+  ],
+  "howTo": [
+    {
+      "name": "Capture a dark lens-cap shot or uniform white frame",
+      "text": "Shoot a JPEG/PNG with the body/lens cap seated at ISO 800-1600 (1 second shutter) for hot pixels, or a diffuse white surface for dead pixels."
+    },
+    {
+      "name": "Load the photo locally or run the Sample Sensor Frame",
+      "text": "Upload a camera photo or click Run Sample Sensor Test Frame to exercise the threshold detector immediately inside browser memory."
+    },
+    {
+      "name": "Select Dark-Frame or Bright-Frame mode and threshold",
+      "text": "Set Dark Frame for bright hot/stuck spots on black backgrounds, or Bright Frame for black dead spots on uniform bright backgrounds."
+    },
+    {
+      "name": "Inspect native resolution and flagged pixel coordinates",
+      "text": "Review exact megapixel count, aspect ratio, anomaly count, and red reticle markers across the preview canvas."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between a hot pixel and a stuck pixel on a camera sensor?",
+      "a": "A hot pixel produces high thermally generated brightness that grows noticeably worse during long exposures (>0.5s) and high ISO. A stuck pixel locks a single Red, Green, or Blue photodiode channel near full brightness even in short fast shutter frames."
+    },
+    {
+      "q": "Do a few hot pixels mean my DSLR or mirrorless camera is defective?",
+      "a": "Not necessarily. High-megapixel CMOS sensors (24 MP to 61 MP) normally show a handful of hot pixels during multi-second high-ISO dark frames; most cameras provide a built-in Sensor Clean / Pixel Mapping routine that masks them in firmware."
+    },
+    {
+      "q": "How does the tool measure exact camera megapixels and aspect ratio?",
+      "a": "The scanner reads full naturalWidth x naturalHeight directly from the decoded image header (before display scaling), multiplying dimensions divided by 1,000,000 for true sensor megapixels."
+    },
+    {
+      "q": "Are my test photos uploaded anywhere for analysis?",
+      "a": "No. Pixel array scanning runs inside HTML5 Canvas getImageData memory locally on your device."
+    }
+  ],
+  "related": [
+    {
+      "id": "sensor_dust_visualizer",
+      "name": "Camera Sensor Dust & Spot Visualizer"
+    },
+    {
+      "id": "exif_data_scrubber",
+      "name": "EXIF Data Viewer & Remover"
+    },
+    {
+      "id": "webcam_hardware_fps_test",
+      "name": "Webcam Hardware FPS Test"
+    },
+    {
+      "id": "dead_pixel_check",
+      "name": "Screen Dead Pixel Checker"
+    }
+  ],
+  "adSlots": {
+    "top": true,
+    "sidebar": true,
+    "bottom": true
+  },
+  "externalScripts": [],
+  "articleHtml": "<header class=\"mb-8\">\n  <h2 class=\"text-3xl font-black text-slate-900 mb-3\" id=\"cmos-sensor-defect-classification\">Diagnosing Hot, Stuck &amp; Dead Pixels on Camera Sensors</h2>\n  <p class=\"text-base text-slate-600 leading-relaxed\">\n    Every CMOS and CCD imaging sensor contains tens of millions of microscopic photodiodes behind a Bayer color filter array. Dark-frame leakage currents, cosmic-ray silicon lattice damage, or stuck column amplifiers manifest as single bright points in night shots or dark dropouts across daytime skies.\n  </p>\n</header>\n<section class=\"space-y-6\">\n  <h3 class=\"text-2xl font-bold text-slate-900\" id=\"pixel-defect-comparison-table\">Camera Sensor Pixel Anomaly Reference Table</h3>\n  <div class=\"overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm\" tabindex=\"0\" role=\"region\" aria-label=\"Camera dead, stuck, and hot pixel comparison table\">\n    <table class=\"min-w-full text-left text-sm whitespace-nowrap\">\n      <thead class=\"bg-slate-900 text-white uppercase text-[10px] font-black tracking-widest\">\n        <tr>\n          <th class=\"px-5 py-3\">Anomaly Class</th>\n          <th class=\"px-5 py-3\">Best Test Shot</th>\n          <th class=\"px-5 py-3\">Signature RGB Behavior</th>\n          <th class=\"px-5 py-3\">Typical Mitigation</th>\n        </tr>\n      </thead>\n      <tbody class=\"divide-y divide-slate-100 bg-white text-slate-700\">\n        <tr>\n          <td class=\"px-5 py-3 font-bold text-slate-900\">Hot Pixel (Dark Current)</td>\n          <td class=\"px-5 py-3\">Lens Cap On, 1s-5s @ ISO 1600</td>\n          <td class=\"px-5 py-3 font-mono\">Exceeds thermal threshold &gt; 60/255 vs neighbors</td>\n          <td class=\"px-5 py-3\">In-camera Long Exposure NR or Pixel Remapping</td>\n        </tr>\n        <tr>\n          <td class=\"px-5 py-3 font-bold text-slate-900\">Stuck RGB Subpixel</td>\n          <td class=\"px-5 py-3\">Lens Cap On, 1/125s @ ISO 100</td>\n          <td class=\"px-5 py-3 font-mono\">Single R, G, or B channel pinned near 220-255</td>\n          <td class=\"px-5 py-3\">Camera Sensor Clean manual pixel-map routine</td>\n        </tr>\n        <tr>\n          <td class=\"px-5 py-3 font-bold text-slate-900\">Dead Pixel</td>\n          <td class=\"px-5 py-3\">Diffuse Bright Frame (White / Sky)</td>\n          <td class=\"px-5 py-3 font-mono\">Near-zero output (&lt; 25/255) surrounded by white</td>\n          <td class=\"px-5 py-3\">Firmware remapping or RAW healing brush</td>\n        </tr>\n        <tr>\n          <td class=\"px-5 py-3 font-bold text-slate-900\">Warm Cluster / Band</td>\n          <td class=\"px-5 py-3\">Stacked Multi-Second Dark Frames</td>\n          <td class=\"px-5 py-3 font-mono\">Adjacent 2x2 or line defects in fixed location</td>\n          <td class=\"px-5 py-3\">Sensor RMA if visible below ISO 400 fast shutters</td>\n        </tr>\n      </tbody>\n    </table>\n  </div>\n</section>",
+  "toolHtml": "<section class=\"tool-card border-t-4 border-violet-600 rounded-2xl overflow-hidden bg-white shadow-2xl\">\n  <div class=\"p-6 md:p-8 bg-slate-900 text-white flex flex-col sm:flex-row justify-between items-center gap-4\">\n    <div>\n      <h1 class=\"text-2xl md:text-3xl font-black tracking-tight uppercase\">Camera Hot &amp; Dead Pixel Tester</h1>\n      <p class=\"text-sm text-violet-300 mt-1 font-medium\">Dark-Frame &amp; Flat-Field Pixel Analyzer + Native Megapixel Audit</p>\n    </div>\n    <span id=\"sensor-scan-badge\" class=\"px-3 py-1.5 rounded-xl bg-slate-800 border border-slate-700 font-mono text-xs font-black text-violet-300 uppercase\">Ready</span>\n  </div>\n  <div class=\"p-6 md:p-8 bg-slate-50 space-y-6\">\n    <div class=\"grid grid-cols-1 sm:grid-cols-4 gap-4 bg-white p-4 rounded-2xl border border-slate-200 text-center\">\n      <div><span class=\"block text-[10px] font-black uppercase text-slate-500\">Resolution</span><strong id=\"sensor-resolution\" class=\"font-mono text-sm text-slate-900\">--</strong></div>\n      <div><span class=\"block text-[10px] font-black uppercase text-slate-500\">Megapixels</span><strong id=\"sensor-megapixels\" class=\"font-mono text-sm text-violet-700\">--</strong></div>\n      <div><span class=\"block text-[10px] font-black uppercase text-slate-500\">Aspect Ratio</span><strong id=\"sensor-aspect\" class=\"font-mono text-sm text-slate-900\">--</strong></div>\n      <div><span class=\"block text-[10px] font-black uppercase text-slate-500\">Flagged Pixels</span><strong id=\"anomaly-count\" class=\"font-mono text-sm text-rose-700\">--</strong></div>\n    </div>\n    <div class=\"bg-white p-5 rounded-2xl border border-slate-200 space-y-4\">\n      <div class=\"flex flex-wrap gap-3 items-center\">\n        <label for=\"sensor-file-input\" class=\"px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-violet-700 text-white text-xs font-black uppercase tracking-wider cursor-pointer transition\">Upload Photo / Dark Frame</label>\n        <input type=\"file\" id=\"sensor-file-input\" accept=\"image/*\" class=\"hidden\">\n        <button type=\"button\" id=\"btn-sample-sensor\" class=\"px-4 py-2.5 rounded-xl bg-violet-700 hover:bg-violet-800 text-white text-xs font-black uppercase tracking-wider cursor-pointer transition\">Run Sample Sensor Frame</button>\n        <button type=\"button\" id=\"btn-webcam-capture\" class=\"px-4 py-2.5 rounded-xl bg-white hover:bg-slate-100 border border-slate-300 text-slate-900 text-xs font-black uppercase tracking-wider cursor-pointer transition\">Capture Webcam Snapshot</button>\n      </div>\n      <div class=\"grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 border-t border-slate-100\">\n        <div>\n          <label for=\"frame-mode-select\" class=\"block text-xs font-bold text-slate-700 uppercase mb-1\">Inspection Mode</label>\n          <select id=\"frame-mode-select\" class=\"w-full h-10 px-3 rounded-lg border border-slate-300 bg-white text-sm font-bold text-slate-900\">\n            <option value=\"dark\" selected>Dark Frame (Hot / Stuck Pixels)</option>\n            <option value=\"bright\">Bright White Frame (Dead Pixels)</option>\n          </select>\n        </div>\n        <div>\n          <label for=\"hot-threshold\" class=\"block text-xs font-bold text-slate-700 uppercase mb-1\">Detection Threshold Delta: <span id=\"thresh-val\" class=\"font-mono\">55</span>/255</label>\n          <input type=\"range\" id=\"hot-threshold\" min=\"20\" max=\"180\" value=\"55\" class=\"w-full accent-violet-600 cursor-pointer\">\n        </div>\n      </div>\n    </div>\n    <video id=\"sensor-webcam\" class=\"hidden w-full max-h-60 rounded-xl bg-black\" muted playsinline></video>\n    <canvas id=\"sensor-canvas\" class=\"w-full h-64 sm:h-80 rounded-2xl border-2 border-slate-700 bg-slate-950 block object-contain\"></canvas>\n    <div class=\"bg-white p-5 rounded-2xl border border-slate-200\">\n      <h2 class=\"text-xs font-black uppercase tracking-widest text-slate-700 mb-2\">Detected Coordinate Telemetry</h2>\n      <div id=\"sensor-results-list\" class=\"text-xs font-mono text-slate-700 space-y-1\">Upload a dark-frame JPEG/PNG or click Run Sample Sensor Frame to scan pixels locally.</div>\n    </div>\n  </div>\n</section>",
+  "toolScript": "(function () {\n  const fileInput = document.getElementById('sensor-file-input');\n  const sampleBtn = document.getElementById('btn-sample-sensor');\n  const camBtn = document.getElementById('btn-webcam-capture');\n  const modeSelect = document.getElementById('frame-mode-select');\n  const threshSlider = document.getElementById('hot-threshold');\n  const threshVal = document.getElementById('thresh-val');\n  const canvas = document.getElementById('sensor-canvas');\n  const ctx = canvas.getContext('2d', { willReadFrequently: true });\n  const resEl = document.getElementById('sensor-resolution');\n  const mpEl = document.getElementById('sensor-megapixels');\n  const aspectEl = document.getElementById('sensor-aspect');\n  const countEl = document.getElementById('anomaly-count');\n  const badgeEl = document.getElementById('sensor-scan-badge');\n  const listEl = document.getElementById('sensor-results-list');\n  const videoEl = document.getElementById('sensor-webcam');\n\n  let lastImageData = null;\n  let lastNaturalW = 0;\n  let lastNaturalH = 0;\n\n  function gcd(a, b) {\n    return b === 0 ? a : gcd(b, a % b);\n  }\n\n  function analyzeCurrentBuffer(natW, natH) {\n    const thresh = parseInt(threshSlider.value, 10) || 55;\n    threshVal.textContent = String(thresh);\n    if (!lastImageData) return;\n\n    const w = lastImageData.width;\n    const h = lastImageData.height;\n    const data = lastImageData.data;\n    const isDarkMode = modeSelect.value === 'dark';\n\n    const anomalies = [];\n    for (let y = 0; y < h; y++) {\n      for (let x = 0; x < w; x++) {\n        const idx = (y * w + x) * 4;\n        const r = data[idx];\n        const g = data[idx + 1];\n        const b = data[idx + 2];\n        const peak = Math.max(r, g, b);\n        const minC = Math.min(r, g, b);\n        if (isDarkMode && peak >= thresh) {\n          anomalies.push({ x, y, r, g, b, val: peak });\n        } else if (!isDarkMode && (255 - minC) >= thresh && peak < 255 - thresh) {\n          anomalies.push({ x, y, r, g, b, val: 255 - peak });\n        }\n      }\n    }\n\n    ctx.putImageData(lastImageData, 0, 0);\n    anomalies.slice(0, 60).forEach((pt) => {\n      ctx.strokeStyle = isDarkMode ? '#fb7185' : '#38bdf8';\n      ctx.lineWidth = 2;\n      ctx.strokeRect(Math.max(0, pt.x - 6), Math.max(0, pt.y - 6), 12, 12);\n    });\n\n    const divisor = gcd(natW, natH) || 1;\n    resEl.textContent = natW + ' x ' + natH + ' px';\n    mpEl.textContent = ((natW * natH) / 1e6).toFixed(2) + ' MP';\n    aspectEl.textContent = Math.round(natW / divisor) + ':' + Math.round(natH / divisor);\n    countEl.textContent = String(anomalies.length);\n    badgeEl.textContent = anomalies.length > 0 ? anomalies.length + ' Flagged' : 'Clean Pass';\n\n    if (!anomalies.length) {\n      listEl.textContent = 'PASS: Zero pixels exceeded threshold delta ' + thresh + ' across sampled buffer.';\n    } else {\n      listEl.innerHTML = anomalies\n        .slice(0, 12)\n        .map((a) => '<div>Anomaly at (' + a.x + ', ' + a.y + ') -> RGB(' + a.r + ', ' + a.g + ', ' + a.b + ')</div>')\n        .join('') + (anomalies.length > 12 ? '<div>... plus ' + (anomalies.length - 12) + ' additional pixels</div>' : '');\n    }\n  }\n\n  function loadImageSource(src, natW, natH) {\n    lastNaturalW = natW;\n    lastNaturalH = natH;\n    const maxW = 960;\n    const scale = natW > maxW ? maxW / natW : 1;\n    canvas.width = Math.max(1, Math.round(natW * scale));\n    canvas.height = Math.max(1, Math.round(natH * scale));\n    ctx.drawImage(src, 0, 0, canvas.width, canvas.height);\n    lastImageData = ctx.getImageData(0, 0, canvas.width, canvas.height);\n    analyzeCurrentBuffer(natW, natH);\n  }\n\n  function runSampleDarkFrame() {\n    modeSelect.value = 'dark';\n    canvas.width = 640;\n    canvas.height = 360;\n    ctx.fillStyle = '#05070d';\n    ctx.fillRect(0, 0, 640, 360);\n    ctx.fillStyle = '#ff2222'; ctx.fillRect(142, 98, 2, 2);\n    ctx.fillStyle = '#ffffff'; ctx.fillRect(388, 210, 2, 2);\n    ctx.fillStyle = '#38bdf8'; ctx.fillRect(512, 76, 2, 2);\n    lastImageData = ctx.getImageData(0, 0, 640, 360);\n    lastNaturalW = 1280;\n    lastNaturalH = 720;\n    analyzeCurrentBuffer(1280, 720);\n  }\n\n  fileInput.addEventListener('change', (e) => {\n    const file = e.target.files && e.target.files[0];\n    if (!file) return;\n    const img = new Image();\n    img.onload = () => {\n      loadImageSource(img, img.naturalWidth, img.naturalHeight);\n      URL.revokeObjectURL(img.src);\n    };\n    img.src = URL.createObjectURL(file);\n  });\n\n  camBtn.addEventListener('click', async () => {\n    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {\n      badgeEl.textContent = 'No Camera API';\n      return;\n    }\n    try {\n      const stream = await navigator.mediaDevices.getUserMedia({ video: { width: { ideal: 1920 }, height: { ideal: 1080 } } });\n      videoEl.srcObject = stream;\n      await videoEl.play();\n      setTimeout(() => {\n        loadImageSource(videoEl, videoEl.videoWidth || 1280, videoEl.videoHeight || 720);\n        stream.getTracks().forEach((tr) => tr.stop());\n      }, 350);\n    } catch (_) {\n      badgeEl.textContent = 'Camera Blocked';\n    }\n  });\n\n  sampleBtn.addEventListener('click', runSampleDarkFrame);\n  modeSelect.addEventListener('change', () => analyzeCurrentBuffer(lastNaturalW || 1280, lastNaturalH || 720));\n  threshSlider.addEventListener('input', () => analyzeCurrentBuffer(lastNaturalW || 1280, lastNaturalH || 720));\n\n  window.ToolkitAPI = {\n    toolId: 'camera_dead_pixel_test',\n    runSample: runSampleDarkFrame,\n    getState: function () {\n      return { resolution: resEl.textContent, megapixels: mpEl.textContent, aspectRatio: aspectEl.textContent, flaggedCount: parseInt(countEl.textContent, 10) || 0 };\n    }\n  };\n})();"
+}

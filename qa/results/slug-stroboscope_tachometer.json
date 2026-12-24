@@ -1,0 +1,124 @@
+[
+  {
+    "slug": "stroboscope_tachometer",
+    "tier": "B",
+    "category": "Camera / Sensor",
+    "title": "Online Stroboscope",
+    "route": "/tool/stroboscope_tachometer",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [],
+    "status": "DEGRADED",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 2,
+        "critical": 2,
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": 26
+          },
+          {
+            "id": "label",
+            "impact": "critical",
+            "nodes": 2
+          },
+          {
+            "id": "scrollable-region-focusable",
+            "impact": "serious",
+            "nodes": 3
+          },
+          {
+            "id": "select-name",
+            "impact": "critical",
+            "nodes": 1
+          }
+        ]
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 20,
+        "smallText": 16,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 596,
+        "cls": 0,
+        "tbtProxy": 70,
+        "longTasks": 3,
+        "domContentLoaded": 572
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "2bd4a64dbc03",
+        "afterHash": "52cfbd22927d"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1118
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 37,
+        "smallText": 16,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 248,
+        "cls": 0,
+        "tbtProxy": 41,
+        "longTasks": 1,
+        "domContentLoaded": 216
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "2bd4a64dbc03",
+        "afterHash": "52cfbd22927d"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 914.5
+      }
+    }
+  }
+]

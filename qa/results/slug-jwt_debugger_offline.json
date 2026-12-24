@@ -1,0 +1,116 @@
+[
+  {
+    "slug": "jwt_debugger_offline",
+    "tier": "B",
+    "category": "Crypto / Security",
+    "title": "Token Format Viewer",
+    "route": "/tool/jwt_debugger_offline",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [
+      "clipboard"
+    ],
+    "status": "DEGRADED",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 2,
+        "critical": 0,
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": 26
+          },
+          {
+            "id": "scrollable-region-focusable",
+            "impact": "serious",
+            "nodes": 2
+          }
+        ]
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 15,
+        "smallText": 17,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 188,
+        "cls": 0,
+        "tbtProxy": 12,
+        "longTasks": 3,
+        "domContentLoaded": 173
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "b6520698d297",
+        "afterHash": "54ff0ccbd6fe"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1069.75
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 39,
+        "smallText": 17,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 268,
+        "cls": 0,
+        "tbtProxy": 2,
+        "longTasks": 1,
+        "domContentLoaded": 245
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "b6520698d297",
+        "afterHash": "54ff0ccbd6fe"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 847.5
+      }
+    }
+  }
+]

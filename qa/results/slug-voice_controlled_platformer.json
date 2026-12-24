@@ -1,0 +1,107 @@
+[
+  {
+    "slug": "voice_controlled_platformer",
+    "tier": "B",
+    "category": "Gaming / Input",
+    "title": "Scream to Jump",
+    "route": "/tool/voice_controlled_platformer",
+    "recipeStatus": "READY",
+    "hardware": true,
+    "needsNetwork": false,
+    "browserApis": [
+      "audioContext",
+      "canvas",
+      "microphone"
+    ],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 14,
+        "smallText": 13,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 124,
+        "cls": 0.006,
+        "tbtProxy": 264,
+        "longTasks": 2,
+        "domContentLoaded": 120
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": null,
+        "beforeHash": "b6589fc6ab0d",
+        "afterHash": "b6589fc6ab0d"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 561.25
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 38,
+        "smallText": 14,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 288,
+        "cls": 0.001,
+        "tbtProxy": 0,
+        "longTasks": 0,
+        "domContentLoaded": 283
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": null,
+        "beforeHash": "b6589fc6ab0d",
+        "afterHash": "b6589fc6ab0d"
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 726.859375
+      }
+    }
+  }
+]

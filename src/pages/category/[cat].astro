@@ -4,18 +4,21 @@ import BaseLayout from '@layouts/BaseLayout.astro';
 import ToolCard from '@components/ToolCard.astro';
 import Breadcrumbs from '@components/Breadcrumbs.astro';
 import { generateJsonLd } from '@lib/schema';
+import { CANONICAL_13_CATEGORIES, getCanonicalCategory } from '@lib/taxonomy';
 
 export async function getStaticPaths() {
-  const tools = await getCollection('tools');
+  const allTools = await getCollection('tools');
+  const tools = allTools.filter((t) => !t.data.noindex);
   const guides = await getCollection('guides');
   const catMap = new Map<string, { name: string; tools: typeof tools }>();
 
+  for (const cat of CANONICAL_13_CATEGORIES) {
+    catMap.set(cat.slug, { name: cat.name, tools: [] });
+  }
+
   for (const t of tools) {
-    const slug = t.data.category.toLowerCase().replace(/[^a-z0-9]+/g, '-');
-    if (!catMap.has(slug)) {
-      catMap.set(slug, { name: t.data.category, tools: [] });
-    }
-    catMap.get(slug)!.tools.push(t);
+    const canonical = getCanonicalCategory(t.data.category);
+    catMap.get(canonical.slug)!.tools.push(t);
   }
 
   return Array.from(catMap.entries()).map(([slug, data]) => {

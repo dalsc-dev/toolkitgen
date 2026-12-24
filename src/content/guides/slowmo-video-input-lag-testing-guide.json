@@ -4,7 +4,7 @@
   "title": "Slow-Motion Video Input Lag Testing: 120fps & 240fps DIY Latency Guide",
   "description": "Step-by-step optical input lag measurement guide using smartphone slow-motion cameras (120fps and 240fps): frame-stepping math, rolling shutter offsets, and latency benchmarking.",
   "category": "Gaming / Latency",
-  "hubSlug": "gaming",
+  "hubSlug": "gaming-input",
   "author": "ToolkitGen Engineering Team",
   "datePublished": "2026-11-20T00:00:00Z",
   "dateModified": "2026-11-20T00:00:00Z",

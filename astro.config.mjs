@@ -33,6 +33,7 @@ export default defineConfig({
       allowedHosts: true
     },
     plugins: [
+      // @ts-ignore Vite 6 vs Vite 7 plugin type mismatch across pnpm deps
       tailwindcss(),
       {
         name: 'clean-banned-glyphs',

@@ -4,7 +4,7 @@
   "title": "DualSense Controller Health: Stick Drift, Battery Life & Bluetooth Polling",
   "description": "Comprehensive engineering guide to PlayStation DualSense and DualSense Edge controller maintenance: potentiometer carbon wear, circularity error thresholds, battery life (1560 mAh vs 1050 mAh), and 250Hz vs 1000Hz polling rates.",
   "category": "Gaming / Peripherals",
-  "hubSlug": "gaming",
+  "hubSlug": "gaming-input",
   "author": "ToolkitGen Engineering Team",
   "datePublished": "2026-11-20T00:00:00Z",
   "dateModified": "2026-11-20T00:00:00Z",

@@ -1,7 +1,7 @@
 {
   "id": "browser_fingerprint_id",
-  "name": "Browser Configuration Analyzer",
-  "title": "Browser Configuration Analyzer | Toolkit Gen",
+  "name": "Browser Fingerprint Test",
+  "title": "Browser Fingerprint Test | Toolkit Gen",
   "description": "Inspect your browser fingerprint entropy across Canvas, WebGL, AudioContext, fonts, and hardware signals. Audit tracking exposure locally in your browser.",
   "category": "Crypto / Security",
   "tags": [
@@ -16,9 +16,9 @@
   ],
   "featured": false,
   "datePublished": "2025-01-15T00:00:00Z",
-  "dateModified": "2026-12-11T00:00:00Z",
+  "dateModified": "2026-12-24T00:00:00Z",
   "author": "ToolkitGen Engineering Team",
-  "quickAnswer": "Browser Configuration Analyzer is a free crypto / security web tool. Inspect your browser fingerprint entropy across Canvas, WebGL, AudioContext, fonts, and hardware signals. Audit tracking exposure locally in your browser.",
+  "quickAnswer": "This Browser Fingerprint Test measures how identifiable your browser configuration appears across HTML5 Canvas rendering, WebGL GPU strings, AudioContext output, installed system fonts, screen geometry, and CPU core counts. Click Analyze Hardware Signature to audit extracted entropy vectors and browser uniqueness directly inside your current session.",
   "features": [
     "No server uploads & Zero Logging",
     "Works Offline in Browser Memory",
@@ -28,20 +28,20 @@
   ],
   "howTo": [
     {
-      "name": "Open Tool",
-      "text": "Launch Browser Configuration Analyzer directly in your browser on ToolkitGen. No account creation or installation needed."
+      "name": "Close unrelated background tabs if benchmarking",
+      "text": "Open this page in the target browser profile you want to audit (standard window, private mode, or hardened browser)."
     },
     {
-      "name": "Configure Input",
-      "text": "Input your data, adjust slider parameters, or upload files directly into the client-side workspace."
+      "name": "Start the local entropy scan",
+      "text": "Click Analyze Hardware Signature to probe Canvas 2D drawing hashes, WebGL renderer metadata, AudioContext dynamics, and screen traits."
     },
     {
-      "name": "Instant Calculation",
-      "text": "Review real-time calculations or interactive visualizations generated on-device with instant local execution."
+      "name": "Inspect the Vector Data Extraction breakdown",
+      "text": "Review individual subsystem entropy contributions to see which browser APIs expose rare hardware or graphics driver strings."
     },
     {
-      "name": "Export or Copy",
-      "text": "Copy results to clipboard or download files with direct browser download and no data upload."
+      "name": "Compare mitigations after privacy tweaks",
+      "text": "Re-test after enabling anti-fingerprinting flags or canvas noise defenses to confirm whether exposed entropy dropped."
     }
   ],
   "faq": [

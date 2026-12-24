@@ -1,0 +1,105 @@
+[
+  {
+    "slug": "mandi_chest_lucky_picker",
+    "tier": "B",
+    "category": "Everyday / Fun",
+    "title": "Random Name Picker & Fair Giveaway Wheel",
+    "route": "/tool/mandi_chest_lucky_picker",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [
+      "canvas"
+    ],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": true,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 31,
+        "smallText": 28,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 136,
+        "cls": 0,
+        "tbtProxy": 43,
+        "longTasks": 1,
+        "domContentLoaded": 254
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "0d9b3934097b",
+        "afterHash": "dfd18e14009d"
+      },
+      "screenshot": "qa/screens/mandi_chest_lucky_picker-mobile.png",
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1507
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 55,
+        "smallText": 28,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 508,
+        "cls": 0,
+        "tbtProxy": 7,
+        "longTasks": 1,
+        "domContentLoaded": 576
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "0d9b3934097b",
+        "afterHash": "dfd18e14009d"
+      },
+      "screenshot": "qa/screens/mandi_chest_lucky_picker-desktop.png",
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 1026.5
+      }
+    }
+  }
+]

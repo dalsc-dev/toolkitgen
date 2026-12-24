@@ -1,0 +1,103 @@
+[
+  {
+    "slug": "webgpu_compute_flops_benchmark",
+    "tier": "A",
+    "category": "Hardware / Diagnostics",
+    "title": "WebGPU Compute & TFLOPs Benchmark",
+    "route": "/tool/webgpu_compute_flops_benchmark",
+    "recipeStatus": "READY",
+    "hardware": true,
+    "needsNetwork": false,
+    "browserApis": [
+      "bluetooth",
+      "clipboard",
+      "webgpu"
+    ],
+    "status": "WORKING_NEEDS_HARDWARE",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 15,
+        "smallText": 31,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 296,
+        "cls": 0,
+        "tbtProxy": 80,
+        "longTasks": 3,
+        "domContentLoaded": 295
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": false,
+        "error": "locator.click: Timeout 4000ms exceeded.",
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1531.15625
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 32,
+        "smallText": 31,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 296,
+        "cls": 0,
+        "tbtProxy": 20,
+        "longTasks": 1,
+        "domContentLoaded": 281
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": false,
+        "error": "locator.click: Timeout 4000ms exceeded.",
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 1100
+      }
+    }
+  }
+]

@@ -32,7 +32,7 @@ const capabilityRows = [
   {
     slug: 'nfc_data_ghost_eraser',
     name: 'NFC Data Ghost Eraser',
-    claim: 'Deep military-grade erase of NFC tags',
+    claim: 'Deep local erase of NFC tags',
     api: 'Web NFC API (NDEFReader)',
     support: 'Chrome on Android over HTTPS only. Completely unsupported on iOS, Safari, Firefox, and Desktop.',
     verdict: 'Partly true',

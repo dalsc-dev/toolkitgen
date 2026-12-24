@@ -1,0 +1,103 @@
+[
+  {
+    "slug": "screen_pixel_ruler",
+    "tier": "B",
+    "category": "Display / Screen",
+    "title": "On-Screen Pixel & Physical Screen Ruler",
+    "route": "/tool/screen_pixel_ruler",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": true,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 14,
+        "smallText": 13,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 200,
+        "cls": 0,
+        "tbtProxy": 25,
+        "longTasks": 1,
+        "domContentLoaded": 214
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "ca41f2d648a1",
+        "afterHash": "2fb51c6f2d0f"
+      },
+      "screenshot": "qa/screens/screen_pixel_ruler-mobile.png",
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1239
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 33,
+        "smallText": 13,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 168,
+        "cls": 0,
+        "tbtProxy": 20,
+        "longTasks": 1,
+        "domContentLoaded": 162
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "ca41f2d648a1",
+        "afterHash": "2fb51c6f2d0f"
+      },
+      "screenshot": "qa/screens/screen_pixel_ruler-desktop.png",
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 918
+      }
+    }
+  }
+]

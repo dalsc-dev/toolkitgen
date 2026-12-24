@@ -1,0 +1,102 @@
+[
+  {
+    "slug": "web_serial_terminal",
+    "tier": "B",
+    "category": "Hardware / Diagnostics",
+    "title": "Web Serial Terminal",
+    "route": "/tool/web_serial_terminal",
+    "recipeStatus": "READY",
+    "hardware": true,
+    "needsNetwork": false,
+    "browserApis": [
+      "canvas",
+      "serial"
+    ],
+    "status": "WORKING_NEEDS_HARDWARE",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 19,
+        "smallText": 15,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 184,
+        "cls": 0,
+        "tbtProxy": 65,
+        "longTasks": 3,
+        "domContentLoaded": 169
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": false,
+        "error": "page.fill: Timeout 4000ms exceeded.",
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 909.53125
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 42,
+        "smallText": 15,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 220,
+        "cls": 0,
+        "tbtProxy": 15,
+        "longTasks": 1,
+        "domContentLoaded": 199
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": false,
+        "error": "page.fill: Timeout 4000ms exceeded.",
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 779.375
+      }
+    }
+  }
+]

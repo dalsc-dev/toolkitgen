@@ -1,0 +1,105 @@
+[
+  {
+    "slug": "speaker_water_eject_test",
+    "tier": "B",
+    "category": "Audio / Sound",
+    "title": "Phone Speaker Water Eject & Sweep Test",
+    "route": "/tool/speaker_water_eject_test",
+    "recipeStatus": "READY",
+    "hardware": false,
+    "needsNetwork": false,
+    "browserApis": [
+      "audioContext"
+    ],
+    "status": "WORKING",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": true,
+        "serious": 0,
+        "critical": 0,
+        "violations": []
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 22,
+        "smallText": 19,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 548,
+        "cls": 0,
+        "tbtProxy": 731,
+        "longTasks": 2,
+        "domContentLoaded": 551
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "1506cb95ee30",
+        "afterHash": "7a93504d577f"
+      },
+      "screenshot": "qa/screens/speaker_water_eject_test-mobile.png",
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1232
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 48,
+        "smallText": 19,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 340,
+        "cls": 0,
+        "tbtProxy": 15,
+        "longTasks": 1,
+        "domContentLoaded": 322
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": true,
+        "error": null,
+        "changed": true,
+        "beforeHash": "1506cb95ee30",
+        "afterHash": "7a93504d577f"
+      },
+      "screenshot": "qa/screens/speaker_water_eject_test-desktop.png",
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 787
+      }
+    }
+  }
+]

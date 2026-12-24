@@ -1,0 +1,107 @@
+[
+  {
+    "slug": "nfc_data_ghost_eraser",
+    "tier": "B",
+    "category": "Crypto / Security",
+    "title": "NDEF Tag Content Overwriter & Sanitizer",
+    "route": "/tool/nfc_data_ghost_eraser",
+    "recipeStatus": "READY",
+    "hardware": true,
+    "needsNetwork": false,
+    "browserApis": [
+      "nfc"
+    ],
+    "status": "WORKING_NEEDS_HARDWARE",
+    "mobile": {
+      "viewport": "mobile",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": {
+        "skipped": false,
+        "serious": 1,
+        "critical": 0,
+        "violations": [
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "nodes": 22
+          }
+        ]
+      },
+      "layout": {
+        "overflow": false,
+        "smallTap": 14,
+        "smallText": 7,
+        "overlapsHeader": false,
+        "mobile": true
+      },
+      "perf": {
+        "lcp": 272,
+        "cls": 0,
+        "tbtProxy": 54,
+        "longTasks": 3,
+        "domContentLoaded": 263
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": false,
+        "error": "locator.click: Timeout 4000ms exceeded.",
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 326,
+        "height": 1133
+      }
+    },
+    "desktop": {
+      "viewport": "desktop",
+      "load": true,
+      "h1": true,
+      "stage": true,
+      "blank": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "axe": null,
+      "layout": {
+        "overflow": false,
+        "smallTap": 31,
+        "smallText": 7,
+        "overlapsHeader": false,
+        "mobile": false
+      },
+      "perf": {
+        "lcp": 152,
+        "cls": 0,
+        "tbtProxy": 12,
+        "longTasks": 1,
+        "domContentLoaded": 133
+      },
+      "interaction": {
+        "attempted": true,
+        "ok": false,
+        "error": "locator.click: Timeout 4000ms exceeded.",
+        "changed": null
+      },
+      "screenshot": null,
+      "stageCount": 1,
+      "stageDebug": {
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1",
+        "width": 757.328125,
+        "height": 1312.328125
+      }
+    }
+  }
+]

@@ -4,7 +4,7 @@
   "title": "30 FPS vs 40 FPS on OLED: Retinal Judder, 120Hz Math & VRR Floor Guide",
   "description": "Engineering analysis of why sample-and-hold OLEDs exhibit stutter at 30 FPS, the mathematical perfection of 40 FPS in a 120Hz container, and HDMI 2.1 VRR 48Hz LFC behavior.",
   "category": "Gaming / Display",
-  "hubSlug": "gaming",
+  "hubSlug": "display-screen",
   "author": "ToolkitGen Engineering Team",
   "datePublished": "2026-11-20T00:00:00Z",
   "dateModified": "2026-11-20T00:00:00Z",

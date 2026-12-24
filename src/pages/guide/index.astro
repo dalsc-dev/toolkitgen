@@ -1,0 +1,118 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '@layouts/BaseLayout.astro';
+import Breadcrumbs from '@components/Breadcrumbs.astro';
+import { generateJsonLd } from '@lib/schema';
+import { getCanonicalCategory } from '@lib/taxonomy';
+
+const guides = await getCollection('guides');
+guides.sort((a, b) => new Date(b.data.dateModified || '2025-01-01').getTime() - new Date(a.data.dateModified || '2025-01-01').getTime());
+
+const categoryGroups = new Map<string, { name: string; slug: string; guides: typeof guides }>();
+for (const g of guides) {
+  const canonical = getCanonicalCategory(g.data.hubSlug || g.data.category);
+  if (!categoryGroups.has(canonical.slug)) {
+    categoryGroups.set(canonical.slug, { name: canonical.name, slug: canonical.slug, guides: [] });
+  }
+  categoryGroups.get(canonical.slug)!.guides.push(g);
+}
+
+const groupedGuides = Array.from(categoryGroups.values()).sort((a, b) => b.guides.length - a.guides.length);
+const canonicalUrl = 'https://toolkitgen.com/guide';
+
+const jsonLd = generateJsonLd({
+  type: 'hub',
+  title: 'Hardware, Display & Browser Diagnostic Guides | Toolkit Gen',
+  description: `Explore ${guides.length} engineering and hardware troubleshooting guides for OLED judder, monitor refresh rates, controller drift, audio latency, and browser diagnostics.`,
+  url: canonicalUrl,
+  itemList: guides.map((g) => ({
+    name: g.data.title,
+    url: `/guide/${g.data.slug}`,
+    description: g.data.description,
+  })),
+  breadcrumbs: [
+    { name: 'Home', url: '/' },
+    { name: 'Diagnostic Guides', url: canonicalUrl },
+  ],
+});
+---
+
+<BaseLayout
+  title="Hardware, Display & Browser Diagnostic Guides | Toolkit Gen"
+  description={`Explore ${guides.length} in-depth troubleshooting guides covering OLED display judder, 144Hz monitors, DualSense stick drift, Safari ProMotion, and browser utilities.`}
+  canonical={canonicalUrl}
+  jsonLd={jsonLd}
+  disableAds={true}
+>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12 py-6">
+    <Breadcrumbs items={[{ name: 'Diagnostic Guides', url: canonicalUrl }]} />
+
+    <header class="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200/80 shadow-sm space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+        <div class="flex items-center gap-2">
+          <span class="px-2.5 py-1 rounded-md text-[11px] font-black uppercase tracking-wider bg-orange-50 text-[#C44322] border border-orange-200/70">
+            Engineering &amp; Hardware Guides
+          </span>
+          <span class="px-2.5 py-1 rounded-md text-[11px] font-bold text-slate-600 bg-slate-100 border border-slate-200/60">
+            {guides.length} Troubleshooting Articles
+          </span>
+        </div>
+        <a href="/tool" class="text-xs font-bold text-[#C44322] hover:underline">
+          Browse All Browser Tools &rarr;
+        </a>
+      </div>
+
+      <h1 class="text-3xl sm:text-4xl md:text-5xl font-black text-slate-900 tracking-tight leading-tight">
+        Hardware, Display &amp; Browser Diagnostic Guides
+      </h1>
+      <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-3xl">
+        Step-by-step troubleshooting articles, mathematical benchmarks, and calibration checklists paired directly with Toolkit Gen's local browser test utilities.
+      </p>
+    </header>
+
+    <div class="space-y-12">
+      {groupedGuides.map((group) => (
+        <section class="space-y-5">
+          <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+            <h2 class="text-xl font-black text-slate-900 tracking-tight flex items-center gap-3">
+              <a href={`/category/${group.slug}`} class="hover:text-[#C44322] transition-colors">
+                {group.name}
+              </a>
+              <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 border border-slate-200">
+                {group.guides.length}
+              </span>
+            </h2>
+            <a href={`/category/${group.slug}`} class="text-xs font-bold text-[#C44322] hover:underline">
+              Open {group.name} Hub &rarr;
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {group.guides.map((g) => (
+              <a
+                href={`/guide/${g.data.slug}`}
+                class="group p-6 bg-white rounded-3xl border border-slate-200/80 shadow-2xs hover:shadow-md hover:border-[#EE6C4D]/40 transition-all flex flex-col justify-between"
+              >
+                <div class="space-y-2.5">
+                  <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-[#C44322] bg-orange-50 px-2.5 py-0.5 rounded border border-orange-200/70">
+                    {g.data.category}
+                  </span>
+                  <h3 class="text-base font-bold text-slate-900 group-hover:text-[#C44322] transition-colors leading-snug">
+                    {g.data.title}
+                  </h3>
+                  <p class="text-xs text-slate-600 line-clamp-3 leading-relaxed">
+                    {g.data.description}
+                  </p>
+                </div>
+                <span class="text-xs font-bold text-[#C44322] mt-4 inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+                  <span>Read Diagnostic Guide</span>
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
+                </span>
+              </a>
+            ))}
+          </div>
+        </section>
+      ))}
+    </div>
+  </div>
+</BaseLayout>

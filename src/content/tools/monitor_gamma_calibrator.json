@@ -80,6 +80,10 @@
   ],
   "related": [
     {
+      "id": "blue_light_visualizer",
+      "name": "Blue Light Detector"
+    },
+    {
       "id": "display_color_gamut_visualizer",
       "name": "Display Color Gamut Visualizer"
     },

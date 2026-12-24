@@ -2,19 +2,19 @@ import { describe, it, expect } from 'vitest';
 import { formatTitle, formatDescription } from './seo';
 
 describe('SEO Formatting Utilities', () => {
-  it('formats title with brand suffix within 70 characters', () => {
+  it('formats title with brand suffix within 60 characters', () => {
     const title = 'Frame Rate Judder & Pacing Test';
     const formatted = formatTitle(title);
     expect(formatted).toBe('Frame Rate Judder & Pacing Test | Toolkit Gen');
-    expect(formatted.length).toBeLessThanOrEqual(70);
+    expect(formatted.length).toBeLessThanOrEqual(60);
     expect(formatted).toContain('Toolkit Gen');
   });
 
-  it('truncates overly long titles while strictly preserving the brand suffix', () => {
+  it('truncates overly long titles within 60 chars while preserving the brand suffix', () => {
     const longTitle = '144Hz Monitor Showing 60Hz: Causes, Windows Settings, and Cable Fixes for High Refresh Rate Displays';
     const formatted = formatTitle(longTitle);
     expect(formatted).toContain('| Toolkit Gen');
-    expect(formatted.length).toBeLessThanOrEqual(70);
+    expect(formatted.length).toBeLessThanOrEqual(60);
     expect(formatted.endsWith(' | Toolkit Gen')).toBe(true);
   });
 
@@ -22,7 +22,7 @@ describe('SEO Formatting Utilities', () => {
     const titleWithBrand = 'About Toolkit Gen | Free Browser-Based Tools & Diagnostics';
     const formatted = formatTitle(titleWithBrand);
     expect(formatted).toContain('Toolkit Gen');
-    expect(formatted.length).toBeLessThanOrEqual(70);
+    expect(formatted.length).toBeLessThanOrEqual(60);
   });
 
   it('formats meta description within 110-160 character boundary', () => {

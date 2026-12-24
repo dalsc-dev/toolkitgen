@@ -1,0 +1,33 @@
+{
+  "snapshot_date": "2026-12-12",
+  "window_days": 30,
+  "source": "User-reported AdSense 30-day baseline (shared account with evidebus.com ~93% of revenue)",
+  "adsense": {
+    "monthly_revenue_usd": 4.48,
+    "target_monthly_revenue_usd": 50.0,
+    "target_horizon_days": 90,
+    "adsense_page_views": 2928,
+    "impressions_per_page": 1.06,
+    "impression_rpm_usd": 1.44,
+    "page_rpm_usd": 1.53,
+    "viewability_pct": 69.7,
+    "ctr_pct": 2.2,
+    "cpc_usd": 0.067
+  },
+  "targets": {
+    "min_page_rpm_usd": 2.6,
+    "stretch_page_rpm_usd": 3.5,
+    "min_adsense_page_views": 15000,
+    "stretch_adsense_page_views": 19000,
+    "target_impressions_per_page_min": 2.0,
+    "target_impressions_per_page_max": 2.5,
+    "min_viewability_pct": 75.0,
+    "max_safe_ctr_pct": 3.0,
+    "min_monetizing_rpm_usd": 0.5
+  },
+  "milestones": [
+    { "day": 30, "revenue_usd": 12.0, "page_views": 6000, "page_rpm_usd": 2.0, "impressions_per_page": 1.65, "viewability_pct": 73.0 },
+    { "day": 60, "revenue_usd": 28.0, "page_views": 11000, "page_rpm_usd": 2.55, "impressions_per_page": 2.1, "viewability_pct": 75.0 },
+    { "day": 90, "revenue_usd": 50.0, "page_views": 16500, "page_rpm_usd": 3.03, "impressions_per_page": 2.3, "viewability_pct": 76.0 }
+  ]
+}

@@ -36,5 +36,7 @@
       "q": "Can operating system updates or power plans cause this issue to recur?",
       "a": "Yes. Major OS feature updates frequently reset display refresh rates, power management policies, and USB selective suspend configurations to default factory states. It is recommended to re-verify settings after system updates."
     }
-  ]
+  ],
+  "datePublished": "2026-11-20T00:00:00Z",
+  "dateModified": "2026-12-12T00:00:00Z"
 }

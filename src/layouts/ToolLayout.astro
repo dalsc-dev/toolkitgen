@@ -8,6 +8,7 @@ import SupportBox from '@components/SupportBox.astro';
 import { isPostResultSupportAllowed } from '../config/support';
 import { generateJsonLd } from '@lib/schema';
 import { getCanonicalCategory } from '@lib/taxonomy';
+import { getAdExperimentVariant, getMaxManualAdSlots } from '@lib/ads';
 
 interface FAQItem {
   q: string;
@@ -180,16 +181,13 @@ const jsonLd = generateJsonLd({
   ],
 });
 
-const EXCLUDED_AD_TOOL_IDS = new Set([
-  'seizure_flash_check',
-  'cpr_metronome_bpm',
-  'iv_drip_rate_tapper',
-]);
-// Phase 5B AdSense layout rules:
-// - 0 AdSense script / 0 page views on excluded safety tools or thin pages (< 300 real content words)
-// - 1 slot on 300-499 word pages; 3 slots on >= 500 word pages (below tool+answer, mid-content, before FAQ)
-const allowManualAds = !EXCLUDED_AD_TOOL_IDS.has(id) && contentWordCount >= 300;
-const allowFullAdDensity = allowManualAds && contentWordCount >= 500;
+// Policy-safe manual ad density & deterministic slug-hash A/B layout experiment (Phase C):
+// - 0 ads on excluded safety tools, noindex pages, or thin pages (< 300 real content words)
+// - 1 slot on 300-499 word pages; 3 slots max on >= 500 word pages (strictly outside tool controls)
+const maxManualSlots = getMaxManualAdSlots(`/tool/${id}`, contentWordCount, noindex);
+const allowManualAds = maxManualSlots >= 1;
+const allowFullAdDensity = maxManualSlots >= 3;
+const adVariant = getAdExperimentVariant(id);
 
 const encodedTitle = encodeURIComponent(cleanName);
 const encodedUrl = encodeURIComponent(canonicalUrl);
@@ -477,6 +475,13 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
             <div set:html={quickAnswer} />
           </Callout>
 
+          <!-- Slot 1 (Variant B Treatment): Directly below Quick Summary, strictly inside docs section & buffered from tool controls -->
+          {allowFullAdDensity && adVariant === 'B' && (
+            <div class="pt-4 border-t border-slate-100">
+              <AdSlot slotId="toolMidBanner" variant="B" position="post-summary" />
+            </div>
+          )}
+
           <!-- AEO / RAO At-a-Glance Specifications & Key Capabilities -->
           <div id="tool-quick-specs" class="rounded-2xl bg-slate-50 border border-slate-200/80 p-5 sm:p-6 space-y-5">
             <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200/70 pb-3">
@@ -538,10 +543,10 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
             )}
           </div>
 
-          <!-- Slot 1 (Phase 5B): Strictly below tool stage AND Quick Answer/Specs block (never adjacent to buttons, camera, sliders, or test stage) -->
-          {allowFullAdDensity && (
+          <!-- Slot 1 (Variant A Control): Below Quick Answer + Specs block -->
+          {allowFullAdDensity && adVariant === 'A' && (
             <div class="pt-4 border-t border-slate-100">
-              <AdSlot slotId="toolMidBanner" />
+              <AdSlot slotId="toolMidBanner" variant="A" position="post-specs" />
             </div>
           )}
 
@@ -559,8 +564,8 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
             </div>
           )}
 
-          <!-- Slot 2 (Phase 5B): Mid-content editorial native unit (between How-To steps and full technical reference) -->
-          {allowManualAds && <AdSlot slotId="inArticle1" />}
+          <!-- Slot 2 (Both Variants): Mid-content editorial native unit (between How-To steps and full technical reference) -->
+          {allowManualAds && <AdSlot slotId="inArticle1" variant={adVariant} position="mid-article" />}
 
           <!-- Full Article Markdown Documentation Slot -->
           <article class="prose max-w-none prose-slate pt-4 border-t border-slate-100">
@@ -619,6 +624,11 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
     </div>
 
     <!-- Below Grid: Full-Width Sections -->
+    <!-- Slot 3 (Variant B Treatment): Directly after article/CTA & before Recommended Diagnostics (higher scroll-depth reach) -->
+    {allowFullAdDensity && adVariant === 'B' && (
+      <AdSlot slotId="toolBottomBanner" variant="B" position="post-article" />
+    )}
+
     <!-- h. "Recommended Diagnostics" (5 related tools) -->
     <section id="recommended-diagnostics" class="space-y-4">
       <h3 class="text-lg font-bold text-slate-900 uppercase tracking-wider text-xs border-b border-slate-200/80 pb-3">
@@ -686,8 +696,10 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
       </section>
     )}
 
-    <!-- Slot 3 (Phase 5B): High-viewability unit directly before the FAQ section -->
-    {allowFullAdDensity && <AdSlot slotId="toolBottomBanner" />}
+    <!-- Slot 3 (Variant A Control): High-viewability unit directly before the FAQ section -->
+    {allowFullAdDensity && adVariant === 'A' && (
+      <AdSlot slotId="toolBottomBanner" variant="A" position="pre-faq" />
+    )}
 
     <!-- i. FAQ: 4 to 6 tool-specific questions written from tool behavior -->
     {faq && faq.length > 0 && (

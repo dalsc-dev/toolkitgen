@@ -1,85 +1,153 @@
-/tool/compound_interest_sim /category/productivity-utility 301
-/tool/emergency_fund_calc /category/productivity-utility 301
-/tool/cagr_inflation_adjusted /category/productivity-utility 301
-/tool/dcf_valuation_model /category/productivity-utility 301
-/tool/net_worth_tracker_local /category/productivity-utility 301
-/tool/emi_true_cost_analyzer /category/productivity-utility 301
+# ToolkitGen Cloudflare Workers Static Assets Redirects
+# NOTE:
+# - HTTP -> HTTPS and www -> apex redirects are handled at the Cloudflare zone level
+#   (SSL/TLS "Always Use HTTPS" + Redirect Rules), because Cloudflare Workers Static Assets
+#   _redirects only allows relative source paths starting with "/".
+# - All static exact-path rules MUST stay above dynamic rules (* or :placeholder),
+#   because Cloudflare counts every rule after the first dynamic rule against the 100-rule dynamic limit.
+
+# Canonical sitemap & HTML sitemap redirects
+/sitemap.xml /sitemap-index.xml 301
+/sitemap.html /sitemap 301
+
+# Legacy non-canonical category URLs (fixes Ahrefs 5x 4XX in sitemap & links)
+/category/games-interactive /category/gaming-input 301
+/category/developer-security /category/crypto-security 301
+/category/display-graphics /category/display-screen 301
+/category/input-peripherals /category/gaming-input 301
+/category/hardware-storage /category/hardware-diagnostics 301
+
+# Retired hubs -> canonical destinations (fixes broken redirect targets)
+/hubs/freelancer /tool 301
+/hubs/startup /tool 301
+/hubs/wellness /category/wellness-biofeedback 301
+
+# Retired exact arcade & blog index paths
+/arcade / 301
+/blog / 301
+
+# Retired Tier D & legacy typo slugs -> closest live canonical tools/categories
+/tool/burn_in_protector /tool/oled_burnin_protector 301
+/tool/strobescope_tachometer /tool/stroboscope_tachometer 301
+/tool/color_mixer_color /tool/css_oklch_palette_studio 301
+/tool/glitch_art_generator /category/display-screen 301
+/tool/payload_encoder_hacker /category/crypto-security 301
+
+# Retired finance & productivity tools (single-hop to canonical 200 targets)
+/tool/compound_interest_sim /tool 301
+/tool/emergency_fund_calc /tool 301
+/tool/cagr_inflation_adjusted /tool 301
+/tool/dcf_valuation_model /tool 301
+/tool/net_worth_tracker_local /tool 301
+/tool/emi_true_cost_analyzer /tool/black_scholes_heatmap 301
+/tool/finance_suite_local /tool/black_scholes_heatmap 301
+/tool/option_strategy_builder /tool/black_scholes_heatmap 301
+/tool/crypto_tax_lot_viewer /tool/black_scholes_heatmap 301
+/tool/indoor_air_quality_estimator /tool 301
+/tool/cable_management_planner /tool 301
+/tool/inflation_purchasing_power_calc /tool 301
+/tool/meeting_fatigue_calculator /tool 301
+/tool/pdf_local_signer /tool 301
+/tool/pdf_redactor_canvas /tool 301
+/tool/bulk_certificate_generator /category/productivity-utility 301
+/tool/reynolds_number_calc /category/productivity-utility 301
+
+# Retired wellness & biofeedback tools (single-hop to /category/wellness-biofeedback)
 /tool/sleep_debt_calculator /category/wellness-biofeedback 301
 /tool/blood_pressure_tracker /category/wellness-biofeedback 301
 /tool/body_fat_navy_method /category/wellness-biofeedback 301
-/tool/edpi_sensitivity_calc /tool/mouse_dpi_deviation_analyzer 301
-/tool/master_health_audit / 301
-/tool/master_hardware_diagnostic / 301
+/tool/health_metrics_dashboard /category/wellness-biofeedback 301
+/tool/flow_state_dashboard /category/wellness-biofeedback 301
 /tool/circadian_rhythm_optimizer /category/wellness-biofeedback 301
 /tool/box_breathing_haptic /category/wellness-biofeedback 301
 /tool/capillary_refill_test /category/wellness-biofeedback 301
-/tool/cognitive_load_manager /category/brain-cognition 301
-/tool/color_harmony_cvd_designer /tool/color_blindness_sim 301
-/tool/deep_work_session_planner /category/brain-cognition 301
-/tool/dopamine_detox_scheduler /category/brain-cognition 301
-/tool/focus_score_benchmark /category/brain-cognition 301
+/tool/cognitive_load_manager /category/wellness-biofeedback 301
+/tool/deep_work_session_planner /category/wellness-biofeedback 301
+/tool/dopamine_detox_scheduler /category/wellness-biofeedback 301
+/tool/focus_score_benchmark /category/wellness-biofeedback 301
 /tool/gratitude_practice_tracker /category/wellness-biofeedback 301
 /tool/hydration_calculator_plus /category/wellness-biofeedback 301
-/tool/indoor_air_quality_estimator /category/productivity-utility 301
-/tool/cable_management_planner /category/productivity-utility 301
-/tool/inflation_purchasing_power_calc /category/productivity-utility 301
-/tool/meeting_fatigue_calculator /category/productivity-utility 301
 /tool/neural_fatigue_tracker /category/wellness-biofeedback 301
-/tool/ninja_cam_freeze /category/camera-sensor 301
-/tool/optical_lens_law_depth_meter /tool/focal_length_sim 301
 /tool/oxygen_tank_duration /category/wellness-biofeedback 301
-/tool/pcb_trace_width_calc /tool/resistor_camera_id 301
-/tool/pdf_local_signer /category/productivity-utility 301
-/tool/pdf_redactor_canvas /category/productivity-utility 301
 /tool/postural_sway_analyzer /category/wellness-biofeedback 301
-/tool/pupillary_light_reflex /tool/pupillary_distance_cam 301
-/tool/pursuit_tracking_test /category/vision-optometry 301
-/tool/reynolds_number_calc /category/productivity-utility 301
 /tool/saliva_hydration_index /category/wellness-biofeedback 301
-/tool/screen_to_eye_lux_calibrator /tool/screen_pixel_ruler 301
 /tool/sleep_apnea_breathing_analyzer /category/wellness-biofeedback 301
 /tool/sleep_quality_analyzer /category/wellness-biofeedback 301
 /tool/stress_level_predictor /category/wellness-biofeedback 301
 /tool/tongue_coating_scanner /category/wellness-biofeedback 301
-/blog / 301
-/blog/* / 301
-/sitemap.html /sitemap 301
+/tool/digital_dementia_risk_test /category/wellness-biofeedback 301
+/tool/bionic_reading_engine /category/wellness-biofeedback 301
+/tool/posture_guard_ai /category/wellness-biofeedback 301
+/tool/breathing_coherence_trainer /tool/hrv_biofeedback_trainer 301
+
+# Retired camera, sensor, optics, gaming & hardware tools
+/tool/edpi_sensitivity_calc /tool/mouse_dpi_deviation_analyzer 301
+/tool/master_health_audit / 301
+/tool/master_hardware_diagnostic / 301
+/tool/color_harmony_cvd_designer /tool/color_blindness_sim 301
+/tool/ninja_cam_freeze /category/camera-sensor 301
+/tool/optical_lens_law_depth_meter /tool/focal_length_sim 301
+/tool/pcb_trace_width_calc /tool/resistor_camera_id 301
+/tool/pupillary_light_reflex /tool/pupillary_distance_cam 301
+/tool/pursuit_tracking_test /category/camera-sensor 301
+/tool/emotion_sentiment_cam /category/camera-sensor 301
+/tool/eye_contact_tracker /category/camera-sensor 301
+/tool/eye_tracking_cognitive_load /category/camera-sensor 301
+/tool/screen_to_eye_lux_calibrator /tool/screen_pixel_ruler 301
+/tool/ring_size_calibrator /tool/screen_pixel_ruler 301
+/tool/long_gaming_session_planner /hubs/gaming 301
+/tool/satellite_view_guesser /category/everyday-fun 301
+/tool/wiki_speed_racer /category/everyday-fun 301
+/tool/color_mixer_challenge /tool/css_oklch_palette_studio 301
+/tool/neumorphism_shadow_gen /tool/css_oklch_palette_studio 301
+/tool/gyro_balance_challenge /tool/device_motion_logger 301
+/tool/beat_maker_typing /category/audio-sound 301
+/tool/screen_reader_sim /category/audio-sound 301
+/tool/rhythm_synchronization_test /tool/audio_latency_loopback 301
+/tool/dns_propagation_check /tool/wifi_speed_stability 301
+/tool/browser_history_analyzer /category/system-network 301
+/tool/uuid_v4_bulk_gen /tool/password_strength_visual_analyzer 301
+/tool/hemingway_linter_local /tool/text_token_reducer 301
+/tool/prompt_template_builder /tool/text_token_reducer 301
+
+# Retired developer tools
+/tool/css_cubic_bezier_maker /category/developer-data 301
+/tool/bibtex_citation_gen /category/developer-data 301
+/tool/json_to_typescript_pro /category/developer-data 301
+/tool/zscore_pvalue_calc /category/developer-data 301
+/tool/svg_optimizer_pro /category/developer-data 301
+/tool/advanced_search_operator_builder /category/developer-data 301
+/tool/curl_to_fetch_axios /category/developer-data 301
+/tool/statistical_dist_plot /category/developer-data 301
+/tool/latex_equation_editor /category/developer-data 301
+/tool/cron_job_visualizer /category/developer-data 301
+/tool/regex_flowchart_gen /category/developer-data 301
+
+# Legacy exact slug aliases, hyphens, typos, and root paths
 /tool/zfs_capacity_calc /tool/zfs_raid_calculator 301
 /tool/console_storage_calculator /tool/console_storage_planner 301
-/hubs/freelancer /category/productivity-utility 301
-/hubs/startup /category/productivity-utility 301
-/hubs/wellness /category/wellness-biofeedback 301
-/tool/beat_maker_typing /category/audio-sound 301
-/tool/bionic_reading_engine /category/vision-optometry 301
-/tool/browser_history_analyzer /category/developer-data 301
-/tool/bulk_certificate_generator /category/crypto-security 301
-/tool/color_mixer_challenge /category/display-screen 301
-/tool/cron_job_visualizer /category/developer-data 301
-/tool/digital_dementia_risk_test /category/wellness-biofeedback 301
-/tool/emotion_sentiment_cam /category/camera-sensor 301
-/tool/eye_contact_tracker /category/vision-optometry 301
-/tool/eye_tracking_cognitive_load /category/vision-optometry 301
-/tool/finance_suite_local /category/productivity-utility 301
-/tool/flow_state_dashboard /category/brain-cognition 301
-/tool/gyro_balance_challenge /category/gaming-input 301
-/tool/health_metrics_dashboard /category/wellness-biofeedback 301
-/tool/latex_equation_editor /category/productivity-utility 301
-/tool/option_strategy_builder /category/productivity-utility 301
-/tool/posture_guard_ai /category/wellness-biofeedback 301
-/tool/prompt_template_builder /category/productivity-utility 301
-/tool/regex_flowchart_gen /category/developer-data 301
-/tool/rhythm_synchronization_test /category/audio-sound 301
-/tool/ring_size_calibrator /category/everyday-fun 301
-/tool/satellite_view_guesser /category/everyday-fun 301
-/tool/screen_reader_sim /category/display-screen 301
-/tool/statistical_dist_plot /category/developer-data 301
-/tool/wiki_speed_racer /category/gaming-input 301
-/tool/advanced_search_operator_builder /category/productivity-utility 301
-/tool/breathing_coherence_trainer /category/wellness-biofeedback 301
-/tool/curl_to_fetch_axios /category/developer-data 301
+/tool/pupillary-distance-cam /tool/pupillary_distance_cam 301
+/tool/keyboard_latency-test /tool/keyboard_latency_test 301
+/tool/heart-rate /tool/webcam_heart_rate_ppg 301
+/tool/heartrate /tool/webcam_heart_rate_ppg 301
+/tool/pupillary_distance_cam) /tool/pupillary_distance_cam 301
+/tool/flicker_fusion_threshold: /tool/flicker_fusion_threshold 301
+/tool/pwm_flicker_eye_health_scanner) /tool/pwm_flicker_eye_health_scanner 301
+/tool/flicker%20_fusion%20_threshold /tool/flicker_fusion_threshold 301
+/tool/Z2FtZXBhZF /tool/gamepad_snapback_diagnostic 301
+/tool/sensordustvisualizer /tool/sensor_dust_visualizer 301
+/tool/hicker_fusion_threshold: /tool/flicker_fusion_threshold 301
+/tool/hicker_fusion_threshold /tool/flicker_fusion_threshold 301
+/tool/magnetometer /tool/magnetometer_metal_find 301
+/tool/touchpad /tool/touchpad_gesture_heatmap 301
+/tool/audio_frequency_gen /tool/hearing_audiogram_test 301
+/stroboscope_tachometer /tool/stroboscope_tachometer 301
+/focal_length_sim /tool/focal_length_sim 301
+
 /tool/monitor_dead_zone_ruler /tool/screen_pixel_ruler 301
-/category/games-interactive /category/gaming-input 301
-/category/display-graphics /category/display-screen 301
-/category/developer-security /category/crypto-security 301
-/category/input-peripherals /category/gaming-input 301
-/category/hardware-storage /category/hardware-diagnostics 301
+
+# Dynamic rules (MUST remain at bottom of file; Cloudflare limit is 100 dynamic rules)
+/arcade/* / 301
+/blog/* / 301
+/tool/audio_latency_loopback:GPro /tool/audio_latency_loopback 301
+/tool/monitor_backlight_bleed:DBacklight /tool/monitor_backlight_bleed 301

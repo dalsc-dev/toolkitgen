@@ -22,11 +22,18 @@ const categorizedTools = CANONICAL_CATEGORIES.map((cat) => {
   };
 });
 
+const latestToolModified = tools
+  .map((t) => t.data.dateModified)
+  .filter((d): d is string => Boolean(d))
+  .sort()
+  .pop() || '2026-12-12T00:00:00Z';
+
 const jsonLd = generateJsonLd({
   type: 'hub',
   title: 'All Tools & Utilities Directory | Toolkit Gen',
   description: `Browse our complete directory of ${totalTools} free online tools, calculators, and converters categorized across 13 core disciplines. Calculations run in your browser.`,
   url: 'https://toolkitgen.com/tool',
+  dateModified: latestToolModified,
   itemList: tools.map((t) => ({
     name: (t.data.name || t.data.title).replace(/\s*\|\s*Toolkit Gen.*$/i, '').trim(),
     url: `/tool/${t.data.id}`,
@@ -43,6 +50,7 @@ const jsonLd = generateJsonLd({
   title="All Tools & Utilities Directory | Toolkit Gen"
   description={`Browse our complete directory of ${totalTools} free online tools, calculators, and converters categorized across 13 core disciplines. Calculations run in your browser.`}
   canonical="https://toolkitgen.com/tool"
+  dateModified={latestToolModified}
   jsonLd={jsonLd}
   disableAds={true}
 >

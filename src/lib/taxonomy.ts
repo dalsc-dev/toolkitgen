@@ -96,8 +96,21 @@ export function getCanonicalCategoryByName(name: string): CategoryDefinition | u
   return CANONICAL_13_CATEGORIES.find(c => c.name.toLowerCase() === name.toLowerCase());
 }
 
+const LEGACY_CATEGORY_ALIASES: Record<string, string> = {
+  'games & interactive': 'gaming-input',
+  'input / peripherals': 'gaming-input',
+  'display / graphics': 'display-screen',
+  'developer / security': 'crypto-security',
+  'hardware / storage': 'hardware-diagnostics',
+};
+
 export function getCanonicalCategory(rawCategory: string): CategoryDefinition {
   const normalized = (rawCategory || '').trim().toLowerCase();
+  const aliasSlug = LEGACY_CATEGORY_ALIASES[normalized];
+  if (aliasSlug) {
+    const aliased = CANONICAL_13_CATEGORIES.find(c => c.slug === aliasSlug);
+    if (aliased) return aliased;
+  }
   const found = CANONICAL_13_CATEGORIES.find(c => c.name.toLowerCase() === normalized || c.slug === normalized || c.id === normalized);
   if (found) return found;
   return CANONICAL_13_CATEGORIES[8]; // Productivity / Utility

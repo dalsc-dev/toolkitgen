@@ -4,11 +4,17 @@ import { ADSENSE_CONFIG, resolveSlot } from '../lib/ads';
 interface Props {
   slotId?: string;
   className?: string;
+  variant?: 'A' | 'B';
+  position?: string;
+  rootMargin?: string;
 }
 
 const {
   slotId = 'toolBottomBanner',
   className = '',
+  variant = 'A',
+  position = slotId,
+  rootMargin = '120px 0px',
 } = Astro.props;
 
 const resolved = resolveSlot(slotId);
@@ -26,6 +32,9 @@ const kebabSlotId = slotId.replace(/([a-z0-9])([A-Z])/g, '$1-$2').toLowerCase();
     id={`ad-slot-${kebabSlotId}`}
     class={`ad-container manual-ad-wrapper my-8 ${className}`}
     data-slot-key={slotId}
+    data-ad-variant={variant}
+    data-ad-position={position}
+    data-ad-root-margin={rootMargin}
     style={`min-height:${reservedMinHeight}px; contain:layout style;`}
   >
     <p
@@ -52,6 +61,11 @@ const kebabSlotId = slotId.replace(/([a-z0-9])([A-Z])/g, '$1-$2').toLowerCase();
         var ins = parent.querySelector('ins.adsbygoogle');
         var label = parent.querySelector('.ad-label');
         if (!ins) return;
+
+        var slotKey = parent.getAttribute('data-slot-key') || '';
+        var adVariant = parent.getAttribute('data-ad-variant') || 'A';
+        var adPosition = parent.getAttribute('data-ad-position') || slotKey;
+        var ioMargin = parent.getAttribute('data-ad-root-margin') || '120px 0px';
 
         function collapseSlot(force) {
           if (label) label.style.display = 'none';
@@ -85,12 +99,52 @@ const kebabSlotId = slotId.replace(/([a-z0-9])([A-Z])/g, '$1-$2').toLowerCase();
         }
         window.addEventListener('tg:ads-blocked', function() { collapseSlot(false); }, { once: true });
 
+        // Lightweight IAB Active View proxy (>=50% visible for >=1000ms) for GA4 A/B measurement only
+        var viewableLogged = false;
+        var viewableTimer = null;
+        var activeViewObserver = null;
+        function startActiveViewTracking() {
+          if (viewableLogged || activeViewObserver || typeof IntersectionObserver === 'undefined') return;
+          activeViewObserver = new IntersectionObserver(function(entries) {
+            for (var i = 0; i < entries.length; i++) {
+              if (entries[i].intersectionRatio >= 0.5) {
+                if (!viewableTimer) {
+                  viewableTimer = setTimeout(function() {
+                    viewableLogged = true;
+                    if (activeViewObserver) {
+                      activeViewObserver.disconnect();
+                      activeViewObserver = null;
+                    }
+                    try {
+                      var rawConsent = localStorage.getItem('tg_cookie_consent_v2');
+                      var parsed = rawConsent ? JSON.parse(rawConsent) : null;
+                      if (parsed && parsed.analytics === true && typeof window.gtag === 'function') {
+                        window.gtag('event', 'ad_slot_viewable', {
+                          slot_key: slotKey,
+                          ad_variant: adVariant,
+                          ad_position: adPosition,
+                          non_interaction: true
+                        });
+                      }
+                    } catch (e) {}
+                  }, 1000);
+                }
+              } else if (viewableTimer) {
+                clearTimeout(viewableTimer);
+                viewableTimer = null;
+              }
+            }
+          }, { threshold: [0.5] });
+          activeViewObserver.observe(ins);
+        }
+
         function checkStatus() {
           var status = ins.getAttribute('data-ad-status');
           if (status === 'filled') {
             parent.style.display = '';
             parent.style.visibility = '';
             if (label) label.style.display = 'block';
+            startActiveViewTracking();
           } else if (status === 'unfilled') {
             collapseSlot(false);
           } else {
@@ -119,7 +173,7 @@ const kebabSlotId = slotId.replace(/([a-z0-9])([A-Z])/g, '$1-$2').toLowerCase();
           } catch (e) {}
         }
 
-        // 250px rootMargin balances >=75% Active View viewability with reliable slot fill before scroll entry
+        // Tightened 120px rootMargin lifts Active View viewability toward >=75% while still filling before scroll entry
         if (typeof IntersectionObserver !== 'undefined') {
           var io = new IntersectionObserver(function(entries) {
             for (var i = 0; i < entries.length; i++) {
@@ -130,7 +184,7 @@ const kebabSlotId = slotId.replace(/([a-z0-9])([A-Z])/g, '$1-$2').toLowerCase();
                 break;
               }
             }
-          }, { rootMargin: '250px 0px' });
+          }, { rootMargin: ioMargin });
           io.observe(ins);
         } else {
           hasEnteredRange = true;

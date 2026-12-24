@@ -3,37 +3,66 @@ import BaseLayout from '@layouts/BaseLayout.astro';
 import Breadcrumbs from '@components/Breadcrumbs.astro';
 import { getCollection } from 'astro:content';
 import { HUB_TOOLS_CATALOG } from '@lib/hubToolsCatalog';
-import { getCanonicalCategory } from '@lib/taxonomy';
+import { CANONICAL_13_CATEGORIES, getCanonicalCategory } from '@lib/taxonomy';
 
-const allTools = await getCollection('tools');
-const tools = allTools.filter((t) => !t.data.noindex);
+const tools = (await getCollection('tools')).filter((t) => !t.data.noindex);
 const hubs = await getCollection('hubs');
 const guides = await getCollection('guides');
 
-// Group tools by canonical category
-const categoriesMap = new Map<string, { slug: string; tools: typeof tools }>();
+// Group tools by canonical 13 categories so every link resolves to a 200 canonical page
+const categoriesMap = new Map<string, { name: string; slug: string; tools: typeof tools }>();
+for (const cat of CANONICAL_13_CATEGORIES) {
+  categoriesMap.set(cat.slug, { name: cat.name, slug: cat.slug, tools: [] });
+}
 tools.forEach((tool) => {
-  const cat = getCanonicalCategory(tool.data.category);
-  if (!categoriesMap.has(cat.name)) {
-    categoriesMap.set(cat.name, { slug: cat.slug, tools: [] });
+  const canonical = getCanonicalCategory(tool.data.category);
+  if (!categoriesMap.has(canonical.slug)) {
+    categoriesMap.set(canonical.slug, { name: canonical.name, slug: canonical.slug, tools: [] });
   }
-  categoriesMap.get(cat.name)!.tools.push(tool);
+  categoriesMap.get(canonical.slug)!.tools.push(tool);
 });
 
-// Sort categories alphabetically
-const sortedCategories = Array.from(categoriesMap.entries()).sort((a, b) => a[0].localeCompare(b[0]));
-// Sort tools within each category
-sortedCategories.forEach(([_, data]) => {
-  data.tools.sort((a, b) => a.data.title.localeCompare(b.data.title));
+const sortedCategories = Array.from(categoriesMap.values())
+  .filter((c) => c.tools.length > 0)
+  .sort((a, b) => a.name.localeCompare(b.name));
+
+sortedCategories.forEach((catGroup) => {
+  catGroup.tools.sort((a, b) => a.data.title.localeCompare(b.data.title));
 });
 
 const canonicalUrl = 'https://toolkitgen.com/sitemap';
+const lastModified = '2026-12-24T00:00:00Z';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebPage',
+      '@id': `${canonicalUrl}#webpage`,
+      url: canonicalUrl,
+      name: 'Complete Site Directory & HTML Sitemap | Toolkit Gen',
+      description: `Browse the full alphabetical directory of ${tools.length} free client-side tools, ${guides.length} diagnostic guides, specialized hubs, and canonical categories on Toolkit Gen.`,
+      isPartOf: { '@id': 'https://toolkitgen.com/#website' },
+      inLanguage: 'en-US',
+      dateModified: lastModified,
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://toolkitgen.com' },
+        { '@type': 'ListItem', position: 2, name: 'HTML Sitemap', item: canonicalUrl },
+      ],
+    },
+  ],
+};
 ---
 
 <BaseLayout
-  title="Complete Site Directory & HTML Sitemap | Toolkit Gen"
+  title="Site Directory & HTML Sitemap | Toolkit Gen"
   description={`Browse the full alphabetical directory of ${tools.length} free client-side tools, specialized hubs, and categories on Toolkit Gen.`}
   canonical={canonicalUrl}
+  dateModified={lastModified}
+  jsonLd={jsonLd}
 >
   <Breadcrumbs items={[{ name: 'HTML Sitemap', url: '/sitemap' }]} />
 
@@ -43,7 +72,7 @@ const canonicalUrl = 'https://toolkitgen.com/sitemap';
         Toolkit Gen HTML Directory &amp; Sitemap
       </h1>
       <p class="text-base text-slate-600 leading-relaxed">
-        A complete, structured human-readable index of all {tools.length} free client-side utilities, themed hubs, categories, and institutional pages.
+        A complete, structured human-readable index of all {tools.length} free client-side utilities, {guides.length} troubleshooting guides, themed hubs, categories, and institutional pages.
       </p>
     </header>
 
@@ -55,13 +84,12 @@ const canonicalUrl = 'https://toolkitgen.com/sitemap';
       <ul class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-sm">
         <li><a href="/" class="text-blue-600 hover:text-[#EE6C4D] hover:underline font-semibold">Home Directory</a></li>
         <li><a href="/tool" class="text-blue-600 hover:text-[#EE6C4D] hover:underline font-semibold">All Tools Index</a></li>
-        <li><a href="/guide" class="text-blue-600 hover:text-[#EE6C4D] hover:underline font-semibold">Diagnostic Guides ({guides.length})</a></li>
         <li><a href="/about" class="text-blue-600 hover:text-[#EE6C4D] hover:underline font-semibold">About Us</a></li>
         <li><a href="/contact" class="text-blue-600 hover:text-[#EE6C4D] hover:underline font-semibold">Contact</a></li>
         <li><a href="/privacy" class="text-blue-600 hover:text-[#EE6C4D] hover:underline font-semibold">Privacy Policy</a></li>
         <li><a href="/terms" class="text-blue-600 hover:text-[#EE6C4D] hover:underline font-semibold">Terms of Service</a></li>
         <li><a href="/disclaimer" class="text-blue-600 hover:text-[#EE6C4D] hover:underline font-semibold">Disclaimer</a></li>
-        <li><a href="/sitemap.xml" class="text-blue-600 hover:text-[#EE6C4D] hover:underline font-semibold">XML Sitemap (Engine)</a></li>
+        <li><a href="/sitemap-index.xml" class="text-blue-600 hover:text-[#EE6C4D] hover:underline font-semibold">XML Sitemap Index</a></li>
         <li><a href="/llms.txt" class="text-blue-600 hover:text-[#EE6C4D] hover:underline font-semibold">LLMs.txt (AI Index)</a></li>
       </ul>
     </section>
@@ -118,38 +146,54 @@ const canonicalUrl = 'https://toolkitgen.com/sitemap';
       </h2>
 
       <div class="space-y-8">
-        {sortedCategories.map(([category, data]) => {
-          const catSlug = data.slug;
-          const catTools = data.tools;
-          return (
-            <div class="space-y-3">
-              <div class="flex items-center justify-between border-b border-slate-100 pb-2">
-                <h3 class="text-base font-bold text-slate-900">
-                  <a href={`/category/${catSlug}`} class="hover:text-[#EE6C4D] transition-colors">
-                    {category}
-                  </a>
-                </h3>
-                <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600">
-                  {catTools.length} tools
-                </span>
-              </div>
-              <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
-                {catTools.map((t) => (
-                  <li>
-                    <a
-                      href={`/tool/${t.data.id}`}
-                      class="text-slate-700 hover:text-[#EE6C4D] hover:underline flex items-center gap-1.5"
-                    >
-                      <span class="w-1.5 h-1.5 rounded-full bg-slate-300"></span>
-                      <span class="truncate">{(t.data.name || t.data.title || t.data.id).replace(/\s*\|\s*Toolkit Gen.*$/i, '')}</span>
-                    </a>
-                  </li>
-                ))}
-              </ul>
+        {sortedCategories.map((catGroup) => (
+          <div class="space-y-3">
+            <div class="flex items-center justify-between border-b border-slate-100 pb-2">
+              <h3 class="text-base font-bold text-slate-900">
+                <a href={`/category/${catGroup.slug}`} class="hover:text-[#EE6C4D] transition-colors">
+                  {catGroup.name}
+                </a>
+              </h3>
+              <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600">
+                {catGroup.tools.length} tools
+              </span>
             </div>
-          );
-        })}
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+              {catGroup.tools.map((t) => (
+                <li>
+                  <a
+                    href={`/tool/${t.data.id}`}
+                    class="text-slate-700 hover:text-[#EE6C4D] hover:underline flex items-center gap-1.5"
+                  >
+                    <span class="w-1.5 h-1.5 rounded-full bg-slate-300"></span>
+                    <span class="truncate">{(t.data.name || t.data.title || t.data.id).replace(/\s*\|\s*Toolkit Gen.*$/i, '')}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
       </div>
+    </section>
+
+    <!-- Diagnostic Guides Section -->
+    <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/80 shadow-sm space-y-4">
+      <h2 class="text-xl font-bold text-slate-900 border-b border-slate-100 pb-3">
+        Troubleshooting &amp; Diagnostic Guides ({guides.length})
+      </h2>
+      <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+        {guides.map((g) => (
+          <li>
+            <a
+              href={`/guide/${g.data.slug}`}
+              class="text-slate-700 hover:text-[#EE6C4D] hover:underline flex items-center gap-1.5"
+            >
+              <span class="w-1.5 h-1.5 rounded-full bg-[#EE6C4D]"></span>
+              <span class="truncate">{g.data.title}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
     </section>
   </div>
 </BaseLayout>

@@ -226,33 +226,9 @@ const contentWordCount = plainContentText ? plainContentText.split(' ').length :
   presetLinks={presetLinks}
 >
   <div slot="tool-ui">
-    {externalScripts && externalScripts.length > 0 && (
-      <script is:inline define:vars={{ scripts: externalScripts }}>
-        (() => {
-          let loaded = false;
-          function loadExternalScripts() {
-            if (loaded) return;
-            loaded = true;
-            scripts.forEach((src) => {
-              if (!document.querySelector(`script[src="${src}"]`)) {
-                const s = document.createElement('script');
-                s.src = src;
-                s.async = true;
-                document.head.appendChild(s);
-              }
-            });
-          }
-          // Warm on first pointerenter, focus, or click of tool stage
-          const stage = document.getElementById('tool-app-stage');
-          if (stage) {
-            stage.addEventListener('pointerenter', loadExternalScripts, { once: true, passive: true });
-            stage.addEventListener('focusin', loadExternalScripts, { once: true, passive: true });
-            stage.addEventListener('click', loadExternalScripts, { once: true, passive: true });
-            stage.addEventListener('touchstart', loadExternalScripts, { once: true, passive: true });
-          }
-        })();
-      </script>
-    )}
+    {externalScripts && externalScripts.length > 0 && externalScripts.map((src) => (
+      <script is:inline src={src} />
+    ))}
 
     <!-- Crash Guard Error Boundary Fallback -->
     <div
@@ -272,9 +248,9 @@ const contentWordCount = plainContentText ? plainContentText.split(' ').length :
       </div>
     </div>
 
-    {id === 'amsler_grid_macular' && <AmslerGridIsland client:visible />}
-    {id === 'docker_compose_linter' && <DockerLinterIsland client:visible />}
-    {id === 'airdrop_web_universal' && <AirDropIsland client:visible />}
+    {id === 'amsler_grid_macular' && <AmslerGridIsland client:load />}
+    {id === 'docker_compose_linter' && <DockerLinterIsland client:load />}
+    {id === 'airdrop_web_universal' && <AirDropIsland client:load />}
 
     {!['amsler_grid_macular', 'docker_compose_linter', 'airdrop_web_universal'].includes(id) && (
       <div>

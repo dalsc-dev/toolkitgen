@@ -5,7 +5,7 @@
   "description": "Structured index of client-side web utilities, calculators, programmatic presets, multilingual routes, and window.ToolkitAPI contracts for autonomous LLM agents.",
   "homepage": "https://toolkitgen.com",
   "totalTools": 122,
-  "generatedAt": "2026-12-24T07:44:01.460Z",
+  "generatedAt": "2026-12-24T08:04:12.531Z",
   "tools": [
     {
       "id": "aes_gcm_vault_local",

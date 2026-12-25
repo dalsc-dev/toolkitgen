@@ -8,6 +8,7 @@ import EnvScrubberIsland from '@tools/env_secret_scrubber/EnvScrubberIsland';
 import McpConverterIsland from '@tools/mcp_config_converter/McpConverterIsland';
 import SmdDecoderIsland from '@tools/smd_resistor_capacitor_decoder/SmdDecoderIsland';
 import TouchscreenTestIsland from '@tools/touchscreen_deadzone_ghost_test/TouchscreenTestIsland';
+import BluetoothLatencyIsland from '@tools/bluetooth_audio_latency_test/BluetoothLatencyIsland';
 import { processMath } from '@lib/math';
 import { I18N_TOOL_SLUGS, getToolAlternates } from '@lib/i18n-tools';
 import { getPresetLinks } from '@lib/presets';
@@ -260,8 +261,9 @@ const contentWordCount = plainContentText ? plainContentText.split(' ').length :
     {id === 'mcp_config_converter' && <McpConverterIsland client:visible />}
     {id === 'smd_resistor_capacitor_decoder' && <SmdDecoderIsland client:visible />}
     {id === 'touchscreen_deadzone_ghost_test' && <TouchscreenTestIsland client:visible />}
+    {id === 'bluetooth_audio_latency_test' && <BluetoothLatencyIsland client:visible />}
 
-    {!['amsler_grid_macular', 'docker_compose_linter', 'airdrop_web_universal', 'env_secret_scrubber', 'mcp_config_converter', 'smd_resistor_capacitor_decoder', 'touchscreen_deadzone_ghost_test'].includes(id) && (
+    {!['amsler_grid_macular', 'docker_compose_linter', 'airdrop_web_universal', 'env_secret_scrubber', 'mcp_config_converter', 'smd_resistor_capacitor_decoder', 'touchscreen_deadzone_ghost_test', 'bluetooth_audio_latency_test'].includes(id) && (
       <div>
         <div class="tool-stage-card overflow-hidden" set:html={sanitizedToolHtml} />
         <script is:inline>

@@ -3,7 +3,7 @@
 > Free, high-performance browser-based tools, calculators, and hardware diagnostics. Calculations run in your browser, and inputs are not uploaded to our servers.
 
 ## Documentation & AI Manifests
-- [Machine-Readable Tools Registry](https://toolkitgen.com/tools.json): JSON catalog of all 126 tools, capabilities, tags, and procedures.
+- [Machine-Readable Tools Registry](https://toolkitgen.com/tools.json): JSON catalog of all 127 tools, capabilities, tags, and procedures.
 - [Full Documentation Manifest](https://toolkitgen.com/llms-full.txt): Comprehensive technical descriptions, feature specifications, and FAQs.
 - [XML Sitemap Index](https://toolkitgen.com/sitemap-index.xml): Authoritative index of all static tool, category, hub, and guide endpoints.
 - [All Tools Directory](https://toolkitgen.com/tool): Complete categorized browser utility directory.
@@ -18,7 +18,7 @@
 - [Camera / Sensor](https://toolkitgen.com/category/camera-sensor): 9 interactive in-browser utilities
 - [System / Network](https://toolkitgen.com/category/system-network): 4 interactive in-browser utilities
 - [Vision / Optometry](https://toolkitgen.com/category/vision-optometry): 11 interactive in-browser utilities
-- [Audio / Sound](https://toolkitgen.com/category/audio-sound): 19 interactive in-browser utilities
+- [Audio / Sound](https://toolkitgen.com/category/audio-sound): 20 interactive in-browser utilities
 - [Hardware / Diagnostics](https://toolkitgen.com/category/hardware-diagnostics): 15 interactive in-browser utilities
 - [Productivity / Utility](https://toolkitgen.com/category/productivity-utility): 3 interactive in-browser utilities
 - [Everyday / Fun](https://toolkitgen.com/category/everyday-fun): 3 interactive in-browser utilities
@@ -114,6 +114,7 @@
 - [Audio Round-Trip Latency Tester](https://toolkitgen.com/tool/audio_latency_loopback): Measure microphone-to-speaker and Bluetooth audio round-trip latency in milliseconds directly in your browser via Web Audio API.
 - [Audio Video Sync Test](https://toolkitgen.com/tool/av_sync_flash_tool): Check audio-video lip-sync delay with a synchronized flash and beep test. Calibrate Bluetooth headphones, TVs, and capture cards online in your browser.
 - [Binaural Beat Brainwave Generator](https://toolkitgen.com/tool/binaural_beat_brainwave_gen): Generate custom binaural beats and pure sine frequencies for focus, relaxation, or sleep. Adjust carrier and beat Hz in real time inside your browser.
+- [Bluetooth Audio Latency Test (ms)](https://toolkitgen.com/tool/bluetooth_audio_latency_test): Measure Bluetooth earbuds, headphone, and soundbar A/V lip-sync delay in milliseconds locally using a WebAudio visual-sync slider and 10-tap estimator.
 - [CPR Metronome (100-120 BPM) & Compression Timer](https://toolkitgen.com/tool/cpr_metronome_bpm): Practice high-quality CPR chest compression pacing at 100-120 BPM with Web Audio pulses, visual beats, and 30:2 rescue cycle cues for training.
 - [Earbud Fit & Sub-Bass Acoustic Seal Test](https://toolkitgen.com/tool/spatial_audio_seal_tester): Test in-ear headphone and earbud silicone or foam tip seal using calibrated 50 Hz vs 500 Hz Web Audio tones to spot bass leakage and L/R mismatch.
 - [Headphone Driver Rattle Test](https://toolkitgen.com/tool/headphone_driver_rattle_test): Sweep low-frequency bass tones from 10Hz to 500Hz to detect headphone driver rattle, buzzing, or voice-coil distortion directly in your web browser.

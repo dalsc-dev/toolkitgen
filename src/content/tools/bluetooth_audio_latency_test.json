@@ -1,0 +1,84 @@
+{
+  "id": "bluetooth_audio_latency_test",
+  "name": "Bluetooth Audio Latency Test (ms)",
+  "title": "Bluetooth Audio Latency Test (ms) | Toolkit Gen",
+  "description": "Measure Bluetooth earbuds, headphone, and soundbar A/V lip-sync delay in milliseconds locally using a WebAudio visual-sync slider and 10-tap estimator.",
+  "category": "Audio / Sound",
+  "tags": [
+    "bluetooth audio latency test online",
+    "earbuds delay test ms",
+    "audio video sync test",
+    "wireless headphone lag test",
+    "airpods latency test",
+    "aptx ll vs sbc delay",
+    "lc3 le audio latency",
+    "soundbar lipsync test"
+  ],
+  "featured": true,
+  "datePublished": "2026-12-25T00:00:00Z",
+  "dateModified": "2026-12-25T00:00:00Z",
+  "author": "ToolkitGen Engineering Team",
+  "quickAnswer": "Measure Bluetooth earbuds, wireless headphones, and soundbar audio latency in milliseconds using a WebAudio 1 Hz click synced to a visual flash and pendulum. Slide the positive offset (+ms) until flash and beep align, or average 10 taps in Tap-to-Beat mode (manual sync carries a ±15-25 ms human margin).",
+  "features": [
+    "Precision WebAudio AudioContext.currentTime 1 Hz Click + Visual Flash & Pendulum",
+    "Manual A/V Sync Offset Slider (-50 ms to +500 ms) With 5 ms Fine Controls",
+    "10-Tap Beat Latency Estimator With Mean, Median, and Jitter (Std-Dev) Readout",
+    "Plain-English Gaming & Video Verdicts + Full Bluetooth Codec Comparison Table",
+    "Export Result Card (PNG) & Shareable Preset Link With Zero Network Processing"
+  ],
+  "howTo": [
+    {
+      "name": "Connect your Bluetooth earbuds, headphones, or soundbar",
+      "text": "Pair your wireless audio device and set a comfortable listening volume."
+    },
+    {
+      "name": "Tap Start Audio Sync Pulse",
+      "text": "WebAudio starts only on your tap and generates a crisp 1000 Hz click every second synced to the visual flash and pendulum."
+    },
+    {
+      "name": "Align flash and beep with the positive offset slider",
+      "text": "Increase the positive (+ms) offset so audio fires ahead of the visual flash until your lagging wireless audio arrives exactly on the flash."
+    },
+    {
+      "name": "Cross-check with Tap-to-Beat and export PNG",
+      "text": "Switch to Tap-to-Beat for a 10-tap mean and jitter estimate, then click Export Result Card (PNG) to save or share your measurement."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why does positive offset (+ms) fire the audio click ahead of the visual flash?",
+      "a": "Wireless headphones delay audio playback by their codec and buffer latency. Firing the audio click ahead of the visual flash by +L ms lets the delayed Bluetooth beep arrive at your ears at the exact moment you see the flash, so the slider reads your true positive latency."
+    },
+    {
+      "q": "How accurate is a browser-based manual A/V sync latency test?",
+      "a": "WebAudio scheduling itself is sub-millisecond, but human A/V perceptual alignment and tap reaction introduce an approximate ±15 to 25 ms margin, plus OS audio buffer overhead. It is ideal for comparing Game Mode vs Normal Mode or SBC vs LC3."
+    },
+    {
+      "q": "What Bluetooth latency is good enough for FPS or rhythm games?",
+      "a": "Under ~45 ms (wired, 2.4 GHz dongle, aptX Low Latency, or LE Audio LC3) feels responsive for competitive FPS and rhythm games. Above 120 ms (standard AAC/SBC), interactive audio cues feel noticeably delayed."
+    },
+    {
+      "q": "Does this tool record my microphone or upload audio data?",
+      "a": "No. It uses only local WebAudio synthesis and requestAnimationFrame visual rendering with zero microphone access and zero network requests during processing."
+    }
+  ],
+  "related": [
+    {
+      "id": "ble_rssi_meter",
+      "name": "Bluetooth RSSI Signal Strength & Beacon Tracker"
+    },
+    {
+      "id": "spatial_audio_seal_tester",
+      "name": "Spatial Audio & Earbud Seal Tester"
+    },
+    {
+      "id": "mic_latency_loopback",
+      "name": "Microphone Latency Loopback Tester"
+    },
+    {
+      "id": "speaker_water_eject_test",
+      "name": "Phone Speaker Water Eject & Frequency Sweep"
+    }
+  ],
+  "articleHtml": "<section class=\"space-y-6\"><h2>Bluetooth Codec Latency &amp; Lip-Sync Reference Table</h2><p>Wireless audio latency is the sum of host OS audio buffering, Bluetooth codec frame encoding, RF transmission retries, and earbud DSP decoding. Video players often delay video frames to hide 120–200 ms of Bluetooth lag, whereas interactive games cannot predict future button presses—making low-latency codecs essential for gaming.</p><div class=\"overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm\" tabindex=\"0\" role=\"region\" aria-label=\"Bluetooth audio codec latency comparison table\"><table class=\"min-w-full text-left text-sm whitespace-nowrap\"><thead class=\"bg-slate-900 text-white uppercase text-[10px] font-black tracking-widest\"><tr><th class=\"px-5 py-3\">Codec / Connection</th><th class=\"px-5 py-3\">Typical Latency (ms)</th><th class=\"px-5 py-3\">FPS / Rhythm Gaming</th><th class=\"px-5 py-3\">Video Streaming</th></tr></thead><tbody class=\"divide-y divide-slate-100 bg-white text-slate-700\"><tr><td class=\"px-5 py-3 font-mono font-bold text-slate-900\">Wired / 2.4 GHz Dongle</td><td class=\"px-5 py-3 font-mono text-emerald-800 font-bold\">10–30 ms</td><td class=\"px-5 py-3\">Excellent</td><td class=\"px-5 py-3\">Imperceptible</td></tr><tr><td class=\"px-5 py-3 font-mono font-bold text-slate-900\">LE Audio (LC3)</td><td class=\"px-5 py-3 font-mono text-emerald-800 font-bold\">20–45 ms</td><td class=\"px-5 py-3\">Very Good</td><td class=\"px-5 py-3\">Imperceptible</td></tr><tr><td class=\"px-5 py-3 font-mono font-bold text-slate-900\">aptX Low Latency (LL)</td><td class=\"px-5 py-3 font-mono text-emerald-800 font-bold\">32–45 ms</td><td class=\"px-5 py-3\">Very Good</td><td class=\"px-5 py-3\">Imperceptible</td></tr><tr><td class=\"px-5 py-3 font-mono font-bold text-slate-900\">aptX / aptX Adaptive</td><td class=\"px-5 py-3 font-mono text-slate-800 font-bold\">60–130 ms</td><td class=\"px-5 py-3\">Casual / Game Mode</td><td class=\"px-5 py-3\">Auto-compensated</td></tr><tr><td class=\"px-5 py-3 font-mono font-bold text-slate-900\">AAC (AirPods / iOS)</td><td class=\"px-5 py-3 font-mono text-amber-800 font-bold\">120–180 ms</td><td class=\"px-5 py-3\">Noticeable lag</td><td class=\"px-5 py-3\">Auto-compensated</td></tr><tr><td class=\"px-5 py-3 font-mono font-bold text-slate-900\">SBC / LDAC (High Bitrate)</td><td class=\"px-5 py-3 font-mono text-rose-800 font-bold\">170–260 ms</td><td class=\"px-5 py-3\">High lag</td><td class=\"px-5 py-3\">May drift without TV delay</td></tr></tbody></table></div><p>Want to test Bluetooth signal strength, earbud bass seal, or wired mic loopback? Open <a href=\"/tool/ble_rssi_meter\">Bluetooth RSSI Signal Strength Tracker</a>, <a href=\"/tool/spatial_audio_seal_tester\">Spatial Audio Seal Tester</a>, or <a href=\"/tool/mic_latency_loopback\">Mic Latency Loopback</a>.</p></section>"
+}

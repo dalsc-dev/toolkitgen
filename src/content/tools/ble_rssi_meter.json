@@ -80,6 +80,10 @@
   ],
   "related": [
     {
+      "id": "bluetooth_audio_latency_test",
+      "name": "Bluetooth Audio Latency Test (ms)"
+    },
+    {
       "id": "web_bluetooth_scan",
       "name": "Web Bluetooth GATT Service Inspector"
     },

@@ -5,6 +5,7 @@ import EnvScrubberIsland from '@tools/env_secret_scrubber/EnvScrubberIsland';
 import McpConverterIsland from '@tools/mcp_config_converter/McpConverterIsland';
 import SmdDecoderIsland from '@tools/smd_resistor_capacitor_decoder/SmdDecoderIsland';
 import TouchscreenTestIsland from '@tools/touchscreen_deadzone_ghost_test/TouchscreenTestIsland';
+import BluetoothLatencyIsland from '@tools/bluetooth_audio_latency_test/BluetoothLatencyIsland';
 import { processMath } from '@lib/math';
 import { TOOL_PRESETS, getPresetLinks, type PresetConfig } from '@lib/presets';
 
@@ -179,6 +180,12 @@ const serializedPreset = JSON.stringify(presetConfig.queryParams);
         client:visible
         initialPreset={presetConfig.preset}
         initialMode={presetConfig.queryParams.mode as any}
+      />
+    ) : id === 'bluetooth_audio_latency_test' ? (
+      <BluetoothLatencyIsland
+        client:visible
+        initialPreset={presetConfig.preset}
+        initialOffsetMs={Number(presetConfig.queryParams.offset ?? 140)}
       />
     ) : (
       <div>

@@ -4,8 +4,8 @@
   "version": "2.1.0",
   "description": "Structured index of client-side web utilities, calculators, programmatic presets, multilingual routes, and window.ToolkitAPI contracts for autonomous LLM agents.",
   "homepage": "https://toolkitgen.com",
-  "totalTools": 126,
-  "generatedAt": "2026-12-25T06:21:27.804Z",
+  "totalTools": 127,
+  "generatedAt": "2026-12-25T06:25:25.853Z",
   "tools": [
     {
       "id": "aes_gcm_vault_local",
@@ -997,6 +997,72 @@
         {
           "q": "Does this tool work on mobile devices and tablets?",
           "a": "Yes. The interface is responsive and works across all modern mobile, tablet, and desktop web browsers."
+        }
+      ],
+      "clientSideOnly": true,
+      "noServerUploads": true
+    },
+    {
+      "id": "bluetooth_audio_latency_test",
+      "name": "Bluetooth Audio Latency Test (ms)",
+      "title": "Bluetooth Audio Latency Test (ms) | Toolkit Gen",
+      "description": "Measure Bluetooth earbuds, headphone, and soundbar A/V lip-sync delay in milliseconds locally using a WebAudio visual-sync slider and 10-tap estimator.",
+      "category": "Audio / Sound",
+      "url": "https://toolkitgen.com/tool/bluetooth_audio_latency_test",
+      "supportedLanguages": [
+        "en"
+      ],
+      "tags": [
+        "bluetooth audio latency test online",
+        "earbuds delay test ms",
+        "audio video sync test",
+        "wireless headphone lag test",
+        "airpods latency test",
+        "aptx ll vs sbc delay",
+        "lc3 le audio latency",
+        "soundbar lipsync test"
+      ],
+      "features": [
+        "Precision WebAudio AudioContext.currentTime 1 Hz Click + Visual Flash & Pendulum",
+        "Manual A/V Sync Offset Slider (-50 ms to +500 ms) With 5 ms Fine Controls",
+        "10-Tap Beat Latency Estimator With Mean, Median, and Jitter (Std-Dev) Readout",
+        "Plain-English Gaming & Video Verdicts + Full Bluetooth Codec Comparison Table",
+        "Export Result Card (PNG) & Shareable Preset Link With Zero Network Processing"
+      ],
+      "howTo": [
+        {
+          "name": "Connect your Bluetooth earbuds, headphones, or soundbar",
+          "text": "Pair your wireless audio device and set a comfortable listening volume."
+        },
+        {
+          "name": "Tap Start Audio Sync Pulse",
+          "text": "WebAudio starts only on your tap and generates a crisp 1000 Hz click every second synced to the visual flash and pendulum."
+        },
+        {
+          "name": "Align flash and beep with the positive offset slider",
+          "text": "Increase the positive (+ms) offset so audio fires ahead of the visual flash until your lagging wireless audio arrives exactly on the flash."
+        },
+        {
+          "name": "Cross-check with Tap-to-Beat and export PNG",
+          "text": "Switch to Tap-to-Beat for a 10-tap mean and jitter estimate, then click Export Result Card (PNG) to save or share your measurement."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Why does positive offset (+ms) fire the audio click ahead of the visual flash?",
+          "a": "Wireless headphones delay audio playback by their codec and buffer latency. Firing the audio click ahead of the visual flash by +L ms lets the delayed Bluetooth beep arrive at your ears at the exact moment you see the flash, so the slider reads your true positive latency."
+        },
+        {
+          "q": "How accurate is a browser-based manual A/V sync latency test?",
+          "a": "WebAudio scheduling itself is sub-millisecond, but human A/V perceptual alignment and tap reaction introduce an approximate ±15 to 25 ms margin, plus OS audio buffer overhead. It is ideal for comparing Game Mode vs Normal Mode or SBC vs LC3."
+        },
+        {
+          "q": "What Bluetooth latency is good enough for FPS or rhythm games?",
+          "a": "Under ~45 ms (wired, 2.4 GHz dongle, aptX Low Latency, or LE Audio LC3) feels responsive for competitive FPS and rhythm games. Above 120 ms (standard AAC/SBC), interactive audio cues feel noticeably delayed."
+        },
+        {
+          "q": "Does this tool record my microphone or upload audio data?",
+          "a": "No. It uses only local WebAudio synthesis and requestAnimationFrame visual rendering with zero microphone access and zero network requests during processing."
         }
       ],
       "clientSideOnly": true,

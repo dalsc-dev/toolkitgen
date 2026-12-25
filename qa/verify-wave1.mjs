@@ -238,6 +238,23 @@ async function main() {
             },
           })
         );
+      } else if (slug === 'bluetooth_audio_latency_test') {
+        results.push(
+          await runToolCheck(browser, baseUrl, slug, {
+            readySelector: '[data-testid="bt-latency-root"]',
+            interact: async (page) => {
+              await page.locator('#bt-offset-slider').fill('185');
+              const readout = await page.textContent('[data-testid="bt-offset-readout"]');
+              if (!readout || !readout.includes('185')) {
+                throw new Error('Offline Bluetooth latency slider update failed');
+              }
+              const verdict = await page.textContent('[data-testid="bt-latency-verdict"]');
+              if (!verdict || !verdict.includes('185 ms')) {
+                throw new Error('Offline Bluetooth latency verdict update failed');
+              }
+            },
+          })
+        );
       }
     }
   } finally {

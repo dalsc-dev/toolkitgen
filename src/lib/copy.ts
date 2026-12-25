@@ -7,12 +7,14 @@
  * - Approved privacy, trust, and legal claim patterns
  */
 
+export const CONTACT_EMAIL = 'contact@toolkitgen.com';
+
 export const BRAND = {
   name: 'Toolkit Gen',
   tagline: 'Free, browser-based tools for developers and professionals.',
   url: 'https://toolkitgen.com',
   author: 'Toolkit Gen Team',
-  supportEmail: 'toolkitgen@gmail.com',
+  supportEmail: CONTACT_EMAIL,
 } as const;
 
 export const HERO_COPY = {

@@ -9,6 +9,7 @@ import { isPostResultSupportAllowed, isGatedPostResultTool } from '../config/sup
 import { generateJsonLd } from '@lib/schema';
 import { getCanonicalCategory } from '@lib/taxonomy';
 import { getAdExperimentVariant, getMaxManualAdSlots } from '@lib/ads';
+import { CONTACT_EMAIL } from '@lib/copy';
 
 interface FAQItem {
   q: string;
@@ -487,6 +488,18 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
           <div class="tg-stage-body min-w-0">
             <slot name="tool-ui" />
           </div>
+          <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-end">
+            <a
+              href={`mailto:${CONTACT_EMAIL}?subject=Bug%20Report:%20${encodedTitle}`}
+              class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-[11px] font-semibold text-slate-500 hover:text-[#C44322] hover:bg-slate-50 transition-colors"
+              title={`Report an issue with ${cleanName}`}
+            >
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 21v-4m0 0V5a2 2 0 012-2h6.5l1 1H21l-3 6 3 6h-8.5l-1-1H5a2 2 0 00-2 2zm9-13.5V9" />
+              </svg>
+              <span>Report Issue</span>
+            </a>
+          </div>
         </section>
 
         <!-- Post-Result Voluntary Support Card (Tier A/B only; separated from Slot 1 ad by Quick Summary + Specs block) -->
@@ -866,7 +879,7 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
         </div>
         <div class="flex items-center gap-2 self-start sm:self-auto flex-wrap">
           <a
-            href={`mailto:toolkitgen@gmail.com?subject=Toolkit%20Gen%20Feedback:%20${encodedTitle}`}
+            href={`mailto:${CONTACT_EMAIL}?subject=Toolkit%20Gen%20Feedback:%20${encodedTitle}`}
             class="inline-flex items-center gap-1.5 font-bold text-slate-700 hover:text-[#EE6C4D] bg-white border border-slate-200 hover:border-[#EE6C4D] px-3.5 py-1.5 rounded-lg transition-colors shadow-2xs"
           >
             <svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>

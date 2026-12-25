@@ -43,7 +43,7 @@ const jsonLd = {
 
 <BaseLayout
   title="Contact Us | Toolkit Gen Support & Feedback"
-  description="Get in touch with the Toolkit Gen engineering team. Report bugs, suggest new client-side utilities, or ask questions at toolkitgen@gmail.com."
+  description="Get in touch with the Toolkit Gen engineering team. Report bugs, suggest new client-side utilities, or ask questions at contact@toolkitgen.com."
   canonical={canonicalUrl}
   jsonLd={jsonLd}
 >
@@ -66,8 +66,8 @@ const jsonLd = {
         </div>
         <h3 class="font-bold text-slate-900 text-sm">Direct Email</h3>
         <p class="text-xs text-slate-500">Fastest channel for technical inquiries</p>
-        <a href="mailto:toolkitgen@gmail.com" class="inline-block text-xs font-bold text-blue-600 hover:underline pt-1">
-          toolkitgen@gmail.com
+        <a href="mailto:contact@toolkitgen.com" class="inline-block text-xs font-bold text-blue-600 hover:underline pt-1">
+          contact@toolkitgen.com
         </a>
       </div>
 
@@ -99,7 +99,7 @@ const jsonLd = {
       <h2 class="text-xl font-bold text-slate-900">Send a Message</h2>
       <form
         id="contact-form"
-        action="mailto:toolkitgen@gmail.com"
+        action="mailto:contact@toolkitgen.com"
         method="GET"
         class="space-y-4"
       >
@@ -177,7 +177,7 @@ const jsonLd = {
         const msgEl = document.getElementById('c-msg');
         const subject = encodeURIComponent(subjEl?.value || 'Toolkit Gen Feedback');
         const body = encodeURIComponent(msgEl?.value || '');
-        window.location.href = `mailto:toolkitgen@gmail.com?subject=${subject}&body=${body}`;
+        window.location.href = `mailto:contact@toolkitgen.com?subject=${subject}&body=${body}`;
       });
     }
   </script>

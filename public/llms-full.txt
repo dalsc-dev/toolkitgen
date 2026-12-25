@@ -6,7 +6,7 @@
 - Homepage: https://toolkitgen.com
 - Framework: Static Astro Architecture
 - Execution Boundary: Client-side JavaScript / WebAssembly / Web APIs (WebHID, WebCodecs, WebGPU, WebCrypto)
-- Total Active Tools: 128
+- Total Active Tools: 129
 - Total Technical Guides: 27
 - Total Specialized Hubs: 1
 
@@ -1204,6 +1204,29 @@
     A: ANC headphones rely on passive seal first to block mid and high frequencies, plus predictable sealed acoustics for feedback microphones to cancel low-frequency rumble accurately. A leaky tip causes ANC hiss, booming artifacts, and poor low-end noise reduction.
   * Q: Is it normal to need two different ear tip sizes for my left and right ears?
     A: Yes—human ear canals are frequently asymmetric in diameter and bend angle. Using a Small tip in one ear and a Medium in the other is very common and often fixes phantom stereo image drift immediately.
+
+### Earphone & IEM Diagnostic Suite
+- URL: https://toolkitgen.com/tool/earphone_iem_diagnostic_suite
+- Summary: Test earphones, IEMs, and headphones for L/R channel ID, balance, polarity phase, sub-bass rattle (30-80 Hz), and 20Hz-20kHz sweeps with a hard -6 dB limiter.
+- Overview: Run 5 WebAudio diagnostic checks on earphones, IEMs, and headphones locally with a hard -6 dB safety limiter, -18 dB safe default level, and 18 ms click-free gain ramps: L/C/R Channel ID, L/R Balance pink noise, In-Phase vs Inverted polarity, 30-80 Hz bass rattle pulses, and a 20 Hz-20 kHz logarithmic sweep with Mark Issue logging.
+- Key Capabilities:
+  * Hard -6 dB DynamicsCompressor Limiter + -18 dB Safe Default + 18 ms Click-Free Ramps
+  * Left / Center / Right Channel ID & L/R Balance Pink Noise / 500 Hz Slider
+  * In-Phase vs Inverted Polarity Check to Catch Reversed 2-Pin IEM Cables
+  * 80 / 60 / 40 / 30 Hz Sub-Bass Rattle & Driver Flex Burst Generator
+  * 20 Hz - 20 kHz Log Sweep With Mark Issue Frequency Logger & PNG Report Export
+- Procedure Steps:
+  * Start at the safe -18 dB default level: Put on your IEMs or headphones at modest system volume; all signals pass through a hard -6 dB limiter with 18 ms click-free gain ramps.
+  * Check L/R Channel ID, Balance, and Polarity: Confirm isolated Left and Right channels, center the pink-noise image to spot clogged nozzles, and verify In-Phase locks tighter than Inverted.
+  * Test Sub-Bass Rattle and 20 Hz - 20 kHz Sweep: Trigger 80/60/40/30 Hz bursts for buzzing, then run the 14-second log sweep and tap Mark Issue at any resonance or dropout frequency.
+  * Stop audio anytime and export your PNG report: Use Stop All Audio to silence playback smoothly, and export a PNG summary card for warranty or QC records.
+- Frequent Questions:
+  * Q: How does this suite protect sensitive IEMs from loud pops?
+    A: All playback starts strictly on user tap at -18 dB default gain, routes through a WebAudio DynamicsCompressorNode hard-capped at -6 dB, and applies an 18 ms click-free gain ramp on start and stop.
+  * Q: How can I tell if my 2-pin IEM cable is plugged in out of phase?
+    A: In the Phase/Polarity tab, In-Phase should sound tightly centered with full bass while Inverted sounds hollow and wide. If those sound backwards, unplug one 2-pin connector and rotate it 180 degrees.
+  * Q: Why is one side of my IEM or earbud quieter than the other?
+    A: The most common causes are a wax-clogged nozzle mesh, uneven ear-tip seal, or a loose cable pin. Swap tips and swap L/R cable ends to isolate whether the issue follows the earpiece or cable.
 
 ### Headphone Driver Rattle Test
 - URL: https://toolkitgen.com/tool/headphone_driver_rattle_test

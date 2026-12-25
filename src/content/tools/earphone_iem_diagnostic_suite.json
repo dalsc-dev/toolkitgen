@@ -1,0 +1,84 @@
+{
+  "id": "earphone_iem_diagnostic_suite",
+  "name": "Earphone & IEM Diagnostic Suite",
+  "title": "Earphone & IEM Diagnostic Suite | Toolkit Gen",
+  "description": "Test earphones, IEMs, and headphones for L/R channel ID, balance, polarity phase, sub-bass rattle (30-80 Hz), and 20Hz-20kHz sweeps with a hard -6 dB limiter.",
+  "category": "Audio / Sound",
+  "tags": [
+    "left right earphone test online",
+    "iem phase polarity test",
+    "earbud bass rattle test",
+    "headphone channel balance test",
+    "20hz 20khz headphone sweep",
+    "iem driver flex test",
+    "headphone stereo check",
+    "webaudio iem diagnostic"
+  ],
+  "featured": true,
+  "datePublished": "2026-12-25T00:00:00Z",
+  "dateModified": "2026-12-25T00:00:00Z",
+  "author": "ToolkitGen Engineering Team",
+  "quickAnswer": "Run 5 WebAudio diagnostic checks on earphones, IEMs, and headphones locally with a hard -6 dB safety limiter, -18 dB safe default level, and 18 ms click-free gain ramps: L/C/R Channel ID, L/R Balance pink noise, In-Phase vs Inverted polarity, 30-80 Hz bass rattle pulses, and a 20 Hz-20 kHz logarithmic sweep with Mark Issue logging.",
+  "features": [
+    "Hard -6 dB DynamicsCompressor Limiter + -18 dB Safe Default + 18 ms Click-Free Ramps",
+    "Left / Center / Right Channel ID & L/R Balance Pink Noise / 500 Hz Slider",
+    "In-Phase vs Inverted Polarity Check to Catch Reversed 2-Pin IEM Cables",
+    "80 / 60 / 40 / 30 Hz Sub-Bass Rattle & Driver Flex Burst Generator",
+    "20 Hz - 20 kHz Log Sweep With Mark Issue Frequency Logger & PNG Report Export"
+  ],
+  "howTo": [
+    {
+      "name": "Start at the safe -18 dB default level",
+      "text": "Put on your IEMs or headphones at modest system volume; all signals pass through a hard -6 dB limiter with 18 ms click-free gain ramps."
+    },
+    {
+      "name": "Check L/R Channel ID, Balance, and Polarity",
+      "text": "Confirm isolated Left and Right channels, center the pink-noise image to spot clogged nozzles, and verify In-Phase locks tighter than Inverted."
+    },
+    {
+      "name": "Test Sub-Bass Rattle and 20 Hz - 20 kHz Sweep",
+      "text": "Trigger 80/60/40/30 Hz bursts for buzzing, then run the 14-second log sweep and tap Mark Issue at any resonance or dropout frequency."
+    },
+    {
+      "name": "Stop audio anytime and export your PNG report",
+      "text": "Use Stop All Audio to silence playback smoothly, and export a PNG summary card for warranty or QC records."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How does this suite protect sensitive IEMs from loud pops?",
+      "a": "All playback starts strictly on user tap at -18 dB default gain, routes through a WebAudio DynamicsCompressorNode hard-capped at -6 dB, and applies an 18 ms click-free gain ramp on start and stop."
+    },
+    {
+      "q": "How can I tell if my 2-pin IEM cable is plugged in out of phase?",
+      "a": "In the Phase/Polarity tab, In-Phase should sound tightly centered with full bass while Inverted sounds hollow and wide. If those sound backwards, unplug one 2-pin connector and rotate it 180 degrees."
+    },
+    {
+      "q": "Why is one side of my IEM or earbud quieter than the other?",
+      "a": "The most common causes are a wax-clogged nozzle mesh, uneven ear-tip seal, or a loose cable pin. Swap tips and swap L/R cable ends to isolate whether the issue follows the earpiece or cable."
+    },
+    {
+      "q": "Does this tool upload audio or use my microphone?",
+      "a": "No. All tones, pink noise, and sweeps are synthesized locally via WebAudio API with zero microphone access and zero network requests during processing."
+    }
+  ],
+  "related": [
+    {
+      "id": "bluetooth_audio_latency_test",
+      "name": "Bluetooth Audio Latency Test (ms)"
+    },
+    {
+      "id": "speaker_water_eject_test",
+      "name": "Phone Speaker Water Eject & Frequency Sweep"
+    },
+    {
+      "id": "spatial_audio_seal_tester",
+      "name": "Spatial Audio & Earbud Seal Tester"
+    },
+    {
+      "id": "stereo_phase_test",
+      "name": "Stereo Phase Polarity Check"
+    }
+  ],
+  "articleHtml": "<section class=\"space-y-6\"><h2>Complete Earphone &amp; IEM Acoustic Diagnostic Reference</h2><p>In-ear monitors (IEMs), wireless earbuds, and studio headphones commonly develop five inspectable issues: swapped stereo channels, clogged nozzle channel imbalance, reversed 2-pin polarity, trapped-hair sub-bass rattle, and localized driver resonance. Running these five click-free WebAudio checks helps isolate cable or ear-tip faults before filing a warranty claim.</p><div class=\"overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm\" tabindex=\"0\" role=\"region\" aria-label=\"Earphone and IEM diagnostic reference table\"><table class=\"min-w-full text-left text-sm whitespace-nowrap\"><thead class=\"bg-slate-900 text-white uppercase text-[10px] font-black tracking-widest\"><tr><th class=\"px-5 py-3\">Test Module</th><th class=\"px-5 py-3\">Signal Type</th><th class=\"px-5 py-3\">Healthy Behavior</th><th class=\"px-5 py-3\">Common Hardware / Setup Fault</th></tr></thead><tbody class=\"divide-y divide-slate-100 bg-white text-slate-700\"><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">1. L / C / R Channel ID</td><td class=\"px-5 py-3 font-mono\">440 Hz ramped sine</td><td class=\"px-5 py-3\">Clean isolated L, C, R</td><td class=\"px-5 py-3\">Swapped L/R plug or OS Mono Audio on</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">2. L/R Balance</td><td class=\"px-5 py-3 font-mono\">Pink noise / 500 Hz</td><td class=\"px-5 py-3\">Centered within ±0.08 pan</td><td class=\"px-5 py-3\">Clogged wax filter or mismatched ear-tip seal</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">3. Phase / Polarity</td><td class=\"px-5 py-3 font-mono\">220 Hz In vs Out</td><td class=\"px-5 py-3\">In-Phase tight; Out hollow</td><td class=\"px-5 py-3\">One 2-pin IEM connector plugged 180 deg backwards</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">4. Sub-Bass Rattle</td><td class=\"px-5 py-3 font-mono\">80 / 60 / 40 / 30 Hz</td><td class=\"px-5 py-3\">Smooth low rumble</td><td class=\"px-5 py-3\">Hair on diaphragm, driver flex, or loose mesh</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">5. Log Sweep</td><td class=\"px-5 py-3 font-mono\">20 Hz – 20 kHz (14s)</td><td class=\"px-5 py-3\">Smooth pitch rise</td><td class=\"px-5 py-3\">Localized buzz, BA crossover dip, or dropout</td></tr></tbody></table></div><p>Testing wireless Bluetooth latency or speaker water ejection as well? Open <a href=\"/tool/bluetooth_audio_latency_test\">Bluetooth Audio Latency Test</a>, <a href=\"/tool/speaker_water_eject_test\">Phone Speaker Water Eject Test</a>, or <a href=\"/tool/spatial_audio_seal_tester\">Spatial Audio Seal Tester</a>.</p></section>"
+}

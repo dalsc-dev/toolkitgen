@@ -268,6 +268,21 @@ async function main() {
             },
           })
         );
+      } else if (slug === 'earphone_iem_diagnostic_suite') {
+        results.push(
+          await runToolCheck(browser, baseUrl, slug, {
+            readySelector: '[data-testid="iem-suite-root"]',
+            interact: async (page) => {
+              await page.click('button[role="tab"]:nth-of-type(5)');
+              await page.click('#btn-iem-mark-issue');
+              const marked = await page.textContent('[data-testid="iem-marked-list"]');
+              if (!marked || !marked.includes('Hz')) {
+                throw new Error('Offline IEM sweep issue marker failed');
+              }
+              await page.click('#btn-iem-stop-all');
+            },
+          })
+        );
       }
     }
   } finally {

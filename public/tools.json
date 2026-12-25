@@ -4,8 +4,8 @@
   "version": "2.1.0",
   "description": "Structured index of client-side web utilities, calculators, programmatic presets, multilingual routes, and window.ToolkitAPI contracts for autonomous LLM agents.",
   "homepage": "https://toolkitgen.com",
-  "totalTools": 128,
-  "generatedAt": "2026-12-25T18:22:23.982Z",
+  "totalTools": 129,
+  "generatedAt": "2026-12-25T18:25:53.177Z",
   "tools": [
     {
       "id": "aes_gcm_vault_local",
@@ -2279,6 +2279,72 @@
         {
           "q": "Can I use this browser duochrome tool to order or adjust my eyeglass prescription?",
           "a": "No. Never alter or self-order a glasses or contact lens prescription based on an online screen check. Clinical refraction requires calibrated 6-meter optical lanes, astigmatism cylinder/axis refinement, binocular balance, and an ocular health exam by a licensed optometrist or ophthalmologist."
+        }
+      ],
+      "clientSideOnly": true,
+      "noServerUploads": true
+    },
+    {
+      "id": "earphone_iem_diagnostic_suite",
+      "name": "Earphone & IEM Diagnostic Suite",
+      "title": "Earphone & IEM Diagnostic Suite | Toolkit Gen",
+      "description": "Test earphones, IEMs, and headphones for L/R channel ID, balance, polarity phase, sub-bass rattle (30-80 Hz), and 20Hz-20kHz sweeps with a hard -6 dB limiter.",
+      "category": "Audio / Sound",
+      "url": "https://toolkitgen.com/tool/earphone_iem_diagnostic_suite",
+      "supportedLanguages": [
+        "en"
+      ],
+      "tags": [
+        "left right earphone test online",
+        "iem phase polarity test",
+        "earbud bass rattle test",
+        "headphone channel balance test",
+        "20hz 20khz headphone sweep",
+        "iem driver flex test",
+        "headphone stereo check",
+        "webaudio iem diagnostic"
+      ],
+      "features": [
+        "Hard -6 dB DynamicsCompressor Limiter + -18 dB Safe Default + 18 ms Click-Free Ramps",
+        "Left / Center / Right Channel ID & L/R Balance Pink Noise / 500 Hz Slider",
+        "In-Phase vs Inverted Polarity Check to Catch Reversed 2-Pin IEM Cables",
+        "80 / 60 / 40 / 30 Hz Sub-Bass Rattle & Driver Flex Burst Generator",
+        "20 Hz - 20 kHz Log Sweep With Mark Issue Frequency Logger & PNG Report Export"
+      ],
+      "howTo": [
+        {
+          "name": "Start at the safe -18 dB default level",
+          "text": "Put on your IEMs or headphones at modest system volume; all signals pass through a hard -6 dB limiter with 18 ms click-free gain ramps."
+        },
+        {
+          "name": "Check L/R Channel ID, Balance, and Polarity",
+          "text": "Confirm isolated Left and Right channels, center the pink-noise image to spot clogged nozzles, and verify In-Phase locks tighter than Inverted."
+        },
+        {
+          "name": "Test Sub-Bass Rattle and 20 Hz - 20 kHz Sweep",
+          "text": "Trigger 80/60/40/30 Hz bursts for buzzing, then run the 14-second log sweep and tap Mark Issue at any resonance or dropout frequency."
+        },
+        {
+          "name": "Stop audio anytime and export your PNG report",
+          "text": "Use Stop All Audio to silence playback smoothly, and export a PNG summary card for warranty or QC records."
+        }
+      ],
+      "faq": [
+        {
+          "q": "How does this suite protect sensitive IEMs from loud pops?",
+          "a": "All playback starts strictly on user tap at -18 dB default gain, routes through a WebAudio DynamicsCompressorNode hard-capped at -6 dB, and applies an 18 ms click-free gain ramp on start and stop."
+        },
+        {
+          "q": "How can I tell if my 2-pin IEM cable is plugged in out of phase?",
+          "a": "In the Phase/Polarity tab, In-Phase should sound tightly centered with full bass while Inverted sounds hollow and wide. If those sound backwards, unplug one 2-pin connector and rotate it 180 degrees."
+        },
+        {
+          "q": "Why is one side of my IEM or earbud quieter than the other?",
+          "a": "The most common causes are a wax-clogged nozzle mesh, uneven ear-tip seal, or a loose cable pin. Swap tips and swap L/R cable ends to isolate whether the issue follows the earpiece or cable."
+        },
+        {
+          "q": "Does this tool upload audio or use my microphone?",
+          "a": "No. All tones, pink noise, and sweeps are synthesized locally via WebAudio API with zero microphone access and zero network requests during processing."
         }
       ],
       "clientSideOnly": true,

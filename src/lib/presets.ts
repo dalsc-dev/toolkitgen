@@ -4,6 +4,7 @@ import { SMD_DECODER_PRESETS } from '@tools/smd_resistor_capacitor_decoder/prese
 import { TOUCHSCREEN_PRESETS } from '@tools/touchscreen_deadzone_ghost_test/presets';
 import { BT_LATENCY_PRESETS } from '@tools/bluetooth_audio_latency_test/presets';
 import { GAMEPAD_CIRCULARITY_PRESETS } from '@tools/gamepad_drift_circularity_tester/presets';
+import { IEM_DIAGNOSTIC_PRESETS } from '@tools/earphone_iem_diagnostic_suite/presets';
 
 export interface PresetConfig {
   toolId:
@@ -657,6 +658,7 @@ export const TOOL_PRESETS: PresetConfig[] = [
   ...TOUCHSCREEN_PRESETS,
   ...BT_LATENCY_PRESETS,
   ...GAMEPAD_CIRCULARITY_PRESETS,
+  ...IEM_DIAGNOSTIC_PRESETS,
 ];
 
 export function getPresetConfig(toolId: string, presetSlug: string): PresetConfig | undefined {

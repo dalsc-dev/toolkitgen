@@ -4,6 +4,8 @@ import ToolLayout from '@layouts/ToolLayout.astro';
 import AmslerGridIsland from '@tools/amsler_grid_macular/AmslerGridIsland';
 import DockerLinterIsland from '@tools/docker_compose_linter/DockerLinterIsland';
 import AirDropIsland from '@tools/airdrop_web_universal/AirDropIsland';
+import EnvScrubberIsland from '@tools/env_secret_scrubber/EnvScrubberIsland';
+import McpConverterIsland from '@tools/mcp_config_converter/McpConverterIsland';
 import { processMath } from '@lib/math';
 import { I18N_TOOL_SLUGS, getToolAlternates } from '@lib/i18n-tools';
 import { getPresetLinks } from '@lib/presets';
@@ -224,6 +226,7 @@ const contentWordCount = plainContentText ? plainContentText.split(' ').length :
   noindex={noindex}
   alternates={alternates}
   presetLinks={presetLinks}
+  schemaMode={id === 'env_secret_scrubber' || id === 'mcp_config_converter' ? 'breadcrumb-only' : 'full'}
 >
   <div slot="tool-ui">
     {externalScripts && externalScripts.length > 0 && externalScripts.map((src) => (
@@ -251,8 +254,10 @@ const contentWordCount = plainContentText ? plainContentText.split(' ').length :
     {id === 'amsler_grid_macular' && <AmslerGridIsland client:load />}
     {id === 'docker_compose_linter' && <DockerLinterIsland client:load />}
     {id === 'airdrop_web_universal' && <AirDropIsland client:load />}
+    {id === 'env_secret_scrubber' && <EnvScrubberIsland client:visible />}
+    {id === 'mcp_config_converter' && <McpConverterIsland client:visible />}
 
-    {!['amsler_grid_macular', 'docker_compose_linter', 'airdrop_web_universal'].includes(id) && (
+    {!['amsler_grid_macular', 'docker_compose_linter', 'airdrop_web_universal', 'env_secret_scrubber', 'mcp_config_converter'].includes(id) && (
       <div>
         <div class="tool-stage-card overflow-hidden" set:html={sanitizedToolHtml} />
         <script is:inline>

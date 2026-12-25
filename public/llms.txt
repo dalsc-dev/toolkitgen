@@ -3,7 +3,7 @@
 > Free, high-performance browser-based tools, calculators, and hardware diagnostics. Calculations run in your browser, and inputs are not uploaded to our servers.
 
 ## Documentation & AI Manifests
-- [Machine-Readable Tools Registry](https://toolkitgen.com/tools.json): JSON catalog of all 122 tools, capabilities, tags, and procedures.
+- [Machine-Readable Tools Registry](https://toolkitgen.com/tools.json): JSON catalog of all 124 tools, capabilities, tags, and procedures.
 - [Full Documentation Manifest](https://toolkitgen.com/llms-full.txt): Comprehensive technical descriptions, feature specifications, and FAQs.
 - [XML Sitemap Index](https://toolkitgen.com/sitemap-index.xml): Authoritative index of all static tool, category, hub, and guide endpoints.
 - [All Tools Directory](https://toolkitgen.com/tool): Complete categorized browser utility directory.
@@ -13,8 +13,8 @@
 - [Gaming Lab Hardware & Performance Suite](https://toolkitgen.com/hubs/gaming): Specialized client-side diagnostic suite combining input latency benchmarks, frame time pacing analyzers, gamepad diagnostics, and console storage planners.
 
 ## Category Hubs (12 Categories)
-- [Crypto / Security](https://toolkitgen.com/category/crypto-security): 12 interactive in-browser utilities
-- [Developer / Data](https://toolkitgen.com/category/developer-data): 7 interactive in-browser utilities
+- [Crypto / Security](https://toolkitgen.com/category/crypto-security): 13 interactive in-browser utilities
+- [Developer / Data](https://toolkitgen.com/category/developer-data): 8 interactive in-browser utilities
 - [Camera / Sensor](https://toolkitgen.com/category/camera-sensor): 9 interactive in-browser utilities
 - [System / Network](https://toolkitgen.com/category/system-network): 4 interactive in-browser utilities
 - [Vision / Optometry](https://toolkitgen.com/category/vision-optometry): 11 interactive in-browser utilities
@@ -56,6 +56,7 @@
 - [Why Earbuds Lack Bass: Testing Acoustic Seal, Ear Tip Fit, and Phase Cancellation](https://toolkitgen.com/guide/earbud-sub-bass-seal-loss): Diagnose why your in-ear monitors or earbuds sound thin and tinny. Understand acoustic chamber sealing, sub-bass pressure loss, and ear tip sizing.
 
 ## Crypto / Security
+- [.env & Stack-Trace Secret Scrubber](https://toolkitgen.com/tool/env_secret_scrubber): Scrub API keys, JWTs, database URLs, emails, and IPs from .env files and stack traces into deterministic placeholders in your browser, with local AI-reply unmasking.
 - [AES-256 File Encryptor](https://toolkitgen.com/tool/aes_gcm_vault_local): Encrypt and decrypt files locally using Web Crypto AES-256-GCM. Protect sensitive documents directly in your browser with no account or server uploads.
 - [Air-Gapped Animated QR Transfer](https://toolkitgen.com/tool/offline_qr_airgap): Transfer text, keys, or small files between air-gapped offline devices using animated fountain-style QR codes in your browser locally.
 - [Browser Fingerprint Test](https://toolkitgen.com/tool/browser_fingerprint_id): Inspect your browser fingerprint entropy across Canvas, WebGL, AudioContext, fonts, and hardware signals. Audit tracking exposure locally in your browser.
@@ -75,6 +76,7 @@
 - [DuckDB-WASM Parquet & CSV SQL Explorer](https://toolkitgen.com/tool/duckdb_wasm_analytics): Query local Parquet and CSV files using client-side SQL in browser memory. Fast columnar analytics, zero data uploads, and exportable result sets.
 - [HAR File Sanitizer and Filter](https://toolkitgen.com/tool/har_sanitizer_viewer): Sanitize HTTP Archive HAR files by removing cookies, authorization tokens, and API keys locally in your browser before sharing support bundles.
 - [Local LLM VRAM Calculator](https://toolkitgen.com/tool/llm_vram_calculator): Calculate exact VRAM memory requirements for running local LLMs: analyze model weights, quantization formats (Q4_K_M, Q8, FP16), and KV cache context length.
+- [MCP Config Converter (JSON & TOML)](https://toolkitgen.com/tool/mcp_config_converter): Convert MCP server configs between Claude Code, Cursor, VS Code, Gemini CLI, OpenAI Codex TOML, and OpenCode locally in your browser.
 - [OKLCH Perceptual Color Palette & APCA Contrast Studio](https://toolkitgen.com/tool/css_oklch_palette_studio): Generate perceptually uniform 50-950 OKLCH color scales with live sRGB gamut mapping, WCAG 2.1 and APCA Lc contrast audits, and Tailwind v4 @theme export.
 - [SQLite WASM Explorer & In-Browser SQL Sandbox](https://toolkitgen.com/tool/sqlite_wasm_explorer): Inspect SQLite .db databases, run custom queries, and export results to CSV/JSON in your browser. Powered by WebAssembly with local file processing.
 

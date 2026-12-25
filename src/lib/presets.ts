@@ -1,5 +1,14 @@
+import { ENV_SCRUBBER_PRESETS } from '@tools/env_secret_scrubber/presets';
+import { MCP_CONVERTER_PRESETS } from '@tools/mcp_config_converter/pairs';
+
 export interface PresetConfig {
-  toolId: 'ble_rssi_meter' | 'resistor_camera_id' | 'llm_vram_calculator' | 'ppi_viewing_distance_calc';
+  toolId:
+    | 'ble_rssi_meter'
+    | 'resistor_camera_id'
+    | 'llm_vram_calculator'
+    | 'ppi_viewing_distance_calc'
+    | 'env_secret_scrubber'
+    | 'mcp_config_converter';
   preset: string;
   label: string;
   name: string;
@@ -10,6 +19,8 @@ export interface PresetConfig {
   howTo: Array<{ name: string; text: string }>;
   faq: Array<{ q: string; a: string }>;
   articleHtml: string;
+  noindex?: boolean;
+  schemaMode?: 'full' | 'breadcrumb-only';
 }
 
 function makeRssiTable(deviceName: string, txPowerDbm: number, note: string): string {
@@ -629,7 +640,9 @@ export const TOOL_PRESETS: PresetConfig[] = [
       { q: 'Why does a 34-inch 3440x1440 monitor match a 27-inch 1440p vertical height?', a: 'Because 3440x1440 expands 2560x1440 horizontally to 21:9, keeping identical 1440 vertical pixels and ~109 PPI across the same physical height (~33.5 cm).' }
     ],
     articleHtml: makePpiTable('34-Inch 21:9 UWQHD Ultrawide Monitor', 3440, 1440, 34)
-  }
+  },
+  ...ENV_SCRUBBER_PRESETS,
+  ...MCP_CONVERTER_PRESETS,
 ];
 
 export function getPresetConfig(toolId: string, presetSlug: string): PresetConfig | undefined {
@@ -637,7 +650,7 @@ export function getPresetConfig(toolId: string, presetSlug: string): PresetConfi
 }
 
 export function getPresetLinks(toolId: string, activePreset?: string) {
-  const list = TOOL_PRESETS.filter((p) => p.toolId === toolId);
+  const list = TOOL_PRESETS.filter((p) => p.toolId === toolId && !p.noindex);
   if (!list.length) return [];
   return [
     { href: `/tool/${toolId}`, label: 'Default', active: !activePreset },

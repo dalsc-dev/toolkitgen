@@ -1,0 +1,84 @@
+{
+  "id": "mcp_config_converter",
+  "name": "MCP Config Converter (JSON & TOML)",
+  "title": "MCP Config Converter (JSON & TOML) | Toolkit Gen",
+  "description": "Convert MCP server configs between Claude Code, Cursor, VS Code, Gemini CLI, OpenAI Codex TOML, and OpenCode locally in your browser.",
+  "category": "Developer / Data",
+  "tags": [
+    "mcp config converter",
+    "claude code mcp json",
+    "cursor mcp json",
+    "vscode mcp servers",
+    "codex config toml mcp",
+    "gemini cli settings json mcp",
+    "opencode mcp json",
+    "model context protocol"
+  ],
+  "featured": true,
+  "datePublished": "2026-12-25T00:00:00Z",
+  "dateModified": "2026-12-25T00:00:00Z",
+  "author": "ToolkitGen Engineering Team",
+  "quickAnswer": "Convert Model Context Protocol (MCP) server configurations between Claude Code (.mcp.json), Cursor (.cursor/mcp.json), VS Code (.vscode/mcp.json), Gemini CLI (settings.json), OpenAI Codex (.codex/config.toml), and OpenCode (opencode.json) locally in your browser. Translates env syntax, transports, and flags hardcoded tokens or unsupported fields.",
+  "features": [
+    "Supports All 6 Major MCP Clients Including JSON and OpenAI Codex TOML",
+    "Automatic Variable Syntax Translation (${VAR}, ${env:NAME}, ${input:id}, {env:NAME})",
+    "Transport Mapping Across stdio, Streamable HTTP (httpUrl), and Legacy SSE",
+    "Hardcoded Secret Detection & Unsupported Field Compatibility Warnings",
+    "Runs Strictly In Browser Memory With Zero Network Requests During Conversion"
+  ],
+  "howTo": [
+    {
+      "name": "Choose Source and Target MCP clients",
+      "text": "Select the client format you are migrating from and the target client you want to generate."
+    },
+    {
+      "name": "Paste your JSON or TOML configuration",
+      "text": "Paste your existing .mcp.json, .cursor/mcp.json, .vscode/mcp.json, settings.json, config.toml, or opencode.json into the Source panel."
+    },
+    {
+      "name": "Check the Conversion Warnings panel",
+      "text": "Review warnings for hardcoded Bearer tokens, variable syntax rewrites, or editor-only fields such as envFile or ${workspaceFolder}."
+    },
+    {
+      "name": "Copy or download the converted file",
+      "text": "Copy the generated JSON or TOML and place it in the target client's workspace or global config path."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why does OpenAI Codex use bearer_token_env_var instead of an Authorization header?",
+      "a": "OpenAI Codex config.toml uses a dedicated bearer_token_env_var field that reads the named environment variable at runtime, rather than interpolating ${VAR} inside raw header strings."
+    },
+    {
+      "q": "Why does Gemini CLI have both httpUrl and url?",
+      "a": "According to the Gemini CLI documentation, httpUrl selects Streamable HTTP transport (highest precedence) while url selects legacy SSE transport (second precedence)."
+    },
+    {
+      "q": "What happens to VS Code ${input:id} prompts when converting to CLI clients?",
+      "a": "CLI harnesses such as Claude Code, Codex, and Gemini CLI do not support interactive VS Code promptString inputs. The converter rewrites ${input:id} into an environment variable reference and emits a warning."
+    },
+    {
+      "q": "Are my MCP configs or tokens uploaded when converting?",
+      "a": "No. Parsing, JSON/TOML serialization, and secret-warning checks execute locally in your browser with zero network requests during processing."
+    }
+  ],
+  "related": [
+    {
+      "id": "env_secret_scrubber",
+      "name": ".env & Stack-Trace Secret Scrubber"
+    },
+    {
+      "id": "screenshot_secret_scanner",
+      "name": "Screenshot API-Key & Secret Redactor"
+    },
+    {
+      "id": "docker_compose_linter",
+      "name": "Docker Compose Linter"
+    },
+    {
+      "id": "jwt_debugger_offline",
+      "name": "JWT Decoder & Debugger"
+    }
+  ],
+  "articleHtml": "<section class=\"space-y-6\"><h2>MCP Client Format Differences &amp; Official Documentation Matrix</h2><p>Although all six coding agents speak the Model Context Protocol, each client stores server definitions under different file paths, root keys, transport fields, and environment variable interpolation syntaxes. The table below summarizes each format verified against official documentation on <strong>2026-12-25</strong>.</p><div class=\"overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm\" tabindex=\"0\" role=\"region\" aria-label=\"MCP client format comparison table\"><table class=\"min-w-full text-left text-sm whitespace-nowrap\"><thead class=\"bg-slate-900 text-white uppercase text-[10px] font-black tracking-widest\"><tr><th class=\"px-5 py-3\">Client</th><th class=\"px-5 py-3\">Config File &amp; Root Key</th><th class=\"px-5 py-3\">Env / Input Syntax</th><th class=\"px-5 py-3\">Transport Fields</th><th class=\"px-5 py-3\">Official Docs (Verified 2026-12-25)</th></tr></thead><tbody class=\"divide-y divide-slate-100 bg-white text-slate-700\"><tr><td class=\"px-5 py-3 font-bold text-slate-900\">Claude Code</td><td class=\"px-5 py-3 font-mono\">.mcp.json (mcpServers)</td><td class=\"px-5 py-3 font-mono\">${VAR}, ${VAR:-default}</td><td class=\"px-5 py-3\">type: stdio / http / sse</td><td class=\"px-5 py-3\"><a href=\"https://code.claude.com/docs/en/mcp\" target=\"_blank\" rel=\"noopener noreferrer\">code.claude.com/docs/en/mcp</a></td></tr><tr><td class=\"px-5 py-3 font-bold text-slate-900\">Cursor</td><td class=\"px-5 py-3 font-mono\">.cursor/mcp.json (mcpServers)</td><td class=\"px-5 py-3 font-mono\">${env:NAME}, ${workspaceFolder}</td><td class=\"px-5 py-3\">command/args or url/headers</td><td class=\"px-5 py-3\"><a href=\"https://docs.cursor.com/context/model-context-protocol\" target=\"_blank\" rel=\"noopener noreferrer\">docs.cursor.com/.../mcp</a></td></tr><tr><td class=\"px-5 py-3 font-bold text-slate-900\">VS Code</td><td class=\"px-5 py-3 font-mono\">.vscode/mcp.json (servers)</td><td class=\"px-5 py-3 font-mono\">${env:NAME}, ${input:id}</td><td class=\"px-5 py-3\">type: stdio / http / sse, envFile</td><td class=\"px-5 py-3\"><a href=\"https://code.visualstudio.com/docs/copilot/customization/mcp-servers\" target=\"_blank\" rel=\"noopener noreferrer\">code.visualstudio.com/.../mcp-servers</a></td></tr><tr><td class=\"px-5 py-3 font-bold text-slate-900\">Gemini CLI</td><td class=\"px-5 py-3 font-mono\">.gemini/settings.json (mcpServers)</td><td class=\"px-5 py-3 font-mono\">${VAR}, $VAR</td><td class=\"px-5 py-3\">httpUrl (HTTP), url (SSE), command</td><td class=\"px-5 py-3\"><a href=\"https://geminicli.com/docs/tools/mcp-server/\" target=\"_blank\" rel=\"noopener noreferrer\">geminicli.com/docs/tools/mcp-server</a></td></tr><tr><td class=\"px-5 py-3 font-bold text-slate-900\">OpenAI Codex</td><td class=\"px-5 py-3 font-mono\">.codex/config.toml ([mcp_servers.*])</td><td class=\"px-5 py-3 font-mono\">bearer_token_env_var</td><td class=\"px-5 py-3\">url (Streamable HTTP), command/args</td><td class=\"px-5 py-3\"><a href=\"https://developers.openai.com/codex/mcp/\" target=\"_blank\" rel=\"noopener noreferrer\">developers.openai.com/codex/mcp</a></td></tr><tr><td class=\"px-5 py-3 font-bold text-slate-900\">OpenCode</td><td class=\"px-5 py-3 font-mono\">opencode.json (mcp.servers)</td><td class=\"px-5 py-3 font-mono\">{env:NAME} (no $)</td><td class=\"px-5 py-3\">type: local (command[]) / remote</td><td class=\"px-5 py-3\"><a href=\"https://opencode.ai/docs/mcp-servers/\" target=\"_blank\" rel=\"noopener noreferrer\">opencode.ai/docs/mcp-servers</a></td></tr></tbody></table></div><h3>Security Hygiene Before Sharing MCP Files</h3><p>Never commit raw API tokens inside project-scoped MCP files. If you need to share a configuration or stack trace in an issue or chat, scrub credentials first using <a href=\"/tool/env_secret_scrubber\">.env &amp; Stack-Trace Secret Scrubber</a> or redact terminal screenshots with <a href=\"/tool/screenshot_secret_scanner\">Screenshot API-Key &amp; Secret Redactor</a>.</p></section>"
+}

@@ -4,8 +4,8 @@
   "version": "2.1.0",
   "description": "Structured index of client-side web utilities, calculators, programmatic presets, multilingual routes, and window.ToolkitAPI contracts for autonomous LLM agents.",
   "homepage": "https://toolkitgen.com",
-  "totalTools": 122,
-  "generatedAt": "2026-12-24T08:04:12.531Z",
+  "totalTools": 124,
+  "generatedAt": "2026-12-25T05:58:50.148Z",
   "tools": [
     {
       "id": "aes_gcm_vault_local",
@@ -2213,6 +2213,72 @@
         {
           "q": "Can I use this browser duochrome tool to order or adjust my eyeglass prescription?",
           "a": "No. Never alter or self-order a glasses or contact lens prescription based on an online screen check. Clinical refraction requires calibrated 6-meter optical lanes, astigmatism cylinder/axis refinement, binocular balance, and an ocular health exam by a licensed optometrist or ophthalmologist."
+        }
+      ],
+      "clientSideOnly": true,
+      "noServerUploads": true
+    },
+    {
+      "id": "env_secret_scrubber",
+      "name": ".env & Stack-Trace Secret Scrubber",
+      "title": ".env & Stack-Trace Secret Scrubber | Toolkit Gen",
+      "description": "Scrub API keys, JWTs, database URLs, emails, and IPs from .env files and stack traces into deterministic placeholders in your browser, with local AI-reply unmasking.",
+      "category": "Crypto / Security",
+      "url": "https://toolkitgen.com/tool/env_secret_scrubber",
+      "supportedLanguages": [
+        "en"
+      ],
+      "tags": [
+        "env secret scrubber",
+        "redact api keys",
+        "stack trace sanitizer",
+        "strip secrets before chatgpt",
+        "dotenv redactor",
+        "log secret masker",
+        "unmask ai reply",
+        "credential sanitizer"
+      ],
+      "features": [
+        "Deterministic Placeholders (<AWS_KEY_1>, <DB_URL_1>, <JWT_1>) Preserving References",
+        "Side-by-Side Line Diff Showing Every Replaced Value",
+        "In-Memory AI Reply Unmasking With Opt-In Only Session Persistence",
+        "False-Positive Filtering For Placeholder Docs, Semver, And Loopback IPs",
+        "Runs In Browser Memory With Zero Network Requests During Processing"
+      ],
+      "howTo": [
+        {
+          "name": "Select a format preset or paste raw text",
+          "text": "Choose a sample format (.env, stack trace, Kubernetes YAML, Docker Compose, Nginx, or JSON logs) or paste your own text into the Raw Input box."
+        },
+        {
+          "name": "Inspect the Replacement Diff tab",
+          "text": "Open the Replacement Diff view to verify each redacted line and confirm that no custom internal tokens or hostnames were missed."
+        },
+        {
+          "name": "Copy the scrubbed output for AI or issue trackers",
+          "text": "Click Copy Scrubbed or Download .txt. Repeated occurrences of the same secret share one placeholder so debugging context stays intact."
+        },
+        {
+          "name": "Restore placeholders locally in an AI reply",
+          "text": "Paste the assistant's response into the Unmask AI Reply tab to re-insert your original values from the in-memory map."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Does this scrubber guarantee that every secret is removed?",
+          "a": "No. Pattern matching is heuristic and can miss custom tokens, opaque internal hostnames, or non-standard secret formats. Always review the scrubbed output and diff before pasting into external tools."
+        },
+        {
+          "q": "Where is the placeholder-to-secret map stored?",
+          "a": "By default it stays strictly in JavaScript memory for the current page view and disappears when you close or refresh the tab. It is written to sessionStorage only if you explicitly enable the opt-in checkbox."
+        },
+        {
+          "q": "Why does it use deterministic placeholders instead of [REDACTED]?",
+          "a": "Using numbered placeholders like <DB_URL_1> and <IP_1> lets an LLM or teammate trace whether two log lines refer to the same credential or host, and makes local unmasking of an AI reply unambiguous."
+        },
+        {
+          "q": "When should I use the Screenshot Secret Redactor instead?",
+          "a": "Use this text scrubber for .env files, terminal stack traces, YAML, and JSON logs. If you are sharing a terminal or dashboard screenshot image, use our Screenshot API-Key & Secret Redactor to flatten blackout boxes into a clean PNG."
         }
       ],
       "clientSideOnly": true,
@@ -4833,6 +4899,72 @@
         {
           "q": "Can I use this picker for classroom cold-calling, team splits, or live streams?",
           "a": "Yes. The clean visual reveal works well on classroom projectors, Discord/OBS stream captures, office standup rotations, and community raffles."
+        }
+      ],
+      "clientSideOnly": true,
+      "noServerUploads": true
+    },
+    {
+      "id": "mcp_config_converter",
+      "name": "MCP Config Converter (JSON & TOML)",
+      "title": "MCP Config Converter (JSON & TOML) | Toolkit Gen",
+      "description": "Convert MCP server configs between Claude Code, Cursor, VS Code, Gemini CLI, OpenAI Codex TOML, and OpenCode locally in your browser.",
+      "category": "Developer / Data",
+      "url": "https://toolkitgen.com/tool/mcp_config_converter",
+      "supportedLanguages": [
+        "en"
+      ],
+      "tags": [
+        "mcp config converter",
+        "claude code mcp json",
+        "cursor mcp json",
+        "vscode mcp servers",
+        "codex config toml mcp",
+        "gemini cli settings json mcp",
+        "opencode mcp json",
+        "model context protocol"
+      ],
+      "features": [
+        "Supports All 6 Major MCP Clients Including JSON and OpenAI Codex TOML",
+        "Automatic Variable Syntax Translation (${VAR}, ${env:NAME}, ${input:id}, {env:NAME})",
+        "Transport Mapping Across stdio, Streamable HTTP (httpUrl), and Legacy SSE",
+        "Hardcoded Secret Detection & Unsupported Field Compatibility Warnings",
+        "Runs Strictly In Browser Memory With Zero Network Requests During Conversion"
+      ],
+      "howTo": [
+        {
+          "name": "Choose Source and Target MCP clients",
+          "text": "Select the client format you are migrating from and the target client you want to generate."
+        },
+        {
+          "name": "Paste your JSON or TOML configuration",
+          "text": "Paste your existing .mcp.json, .cursor/mcp.json, .vscode/mcp.json, settings.json, config.toml, or opencode.json into the Source panel."
+        },
+        {
+          "name": "Check the Conversion Warnings panel",
+          "text": "Review warnings for hardcoded Bearer tokens, variable syntax rewrites, or editor-only fields such as envFile or ${workspaceFolder}."
+        },
+        {
+          "name": "Copy or download the converted file",
+          "text": "Copy the generated JSON or TOML and place it in the target client's workspace or global config path."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Why does OpenAI Codex use bearer_token_env_var instead of an Authorization header?",
+          "a": "OpenAI Codex config.toml uses a dedicated bearer_token_env_var field that reads the named environment variable at runtime, rather than interpolating ${VAR} inside raw header strings."
+        },
+        {
+          "q": "Why does Gemini CLI have both httpUrl and url?",
+          "a": "According to the Gemini CLI documentation, httpUrl selects Streamable HTTP transport (highest precedence) while url selects legacy SSE transport (second precedence)."
+        },
+        {
+          "q": "What happens to VS Code ${input:id} prompts when converting to CLI clients?",
+          "a": "CLI harnesses such as Claude Code, Codex, and Gemini CLI do not support interactive VS Code promptString inputs. The converter rewrites ${input:id} into an environment variable reference and emits a warning."
+        },
+        {
+          "q": "Are my MCP configs or tokens uploaded when converting?",
+          "a": "No. Parsing, JSON/TOML serialization, and secret-warning checks execute locally in your browser with zero network requests during processing."
         }
       ],
       "clientSideOnly": true,

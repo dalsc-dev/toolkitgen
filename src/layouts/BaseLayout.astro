@@ -251,6 +251,33 @@ const isAdExcluded = Boolean(noindex || disableAds || isAdExcludedPath(Astro.url
     })();
   </script>
 
+  <!-- Google AdSense Ad Blocking Recovery (Production toolkitgen.com hostname only, primary tag) -->
+  {!isAdExcluded && (
+    <script is:inline>
+      (function() {
+        var host = window.location.hostname;
+        if (host !== 'toolkitgen.com' && host !== 'www.toolkitgen.com') return;
+        var fc = document.createElement('script');
+        fc.async = true;
+        fc.src = 'https://fundingchoicesmessages.google.com/i/pub-4675079345370949?ers=1';
+        document.head.appendChild(fc);
+        function signalGooglefcPresent() {
+          if (!window.frames['googlefcPresent']) {
+            if (document.body) {
+              var iframe = document.createElement('iframe');
+              iframe.style.cssText = 'width: 0; height: 0; border: none; z-index: -1000; left: -1000px; top: -1000px; display: none;';
+              iframe.name = 'googlefcPresent';
+              document.body.appendChild(iframe);
+            } else {
+              setTimeout(signalGooglefcPresent, 0);
+            }
+          }
+        }
+        signalGooglefcPresent();
+      })();
+    </script>
+  )}
+
   <!-- KaTeX CSS for Pre-rendered Formulas -->
   {hasMath && (
     <link rel="stylesheet" href="/assets/katex/katex.min.css" />

@@ -1,0 +1,84 @@
+{
+  "id": "gamepad_drift_circularity_tester",
+  "name": "Gamepad Circularity, Trigger & Polling Rate Test",
+  "title": "Gamepad Circularity, Trigger & Hz Test | Toolkit Gen",
+  "description": "Measure controller outer-rim circularity %, resting stick drift, snapback, analog trigger linearity (0.00-1.00), dual-motor rumble, and 1000Hz WebHID polling.",
+  "category": "Gaming / Input",
+  "tags": [
+    "gamepad circularity test",
+    "controller stick drift test online",
+    "hall effect joystick test",
+    "controller polling rate test hz",
+    "ps5 dualsense circularity test",
+    "xbox trigger linearity test",
+    "gamepad rumble test online",
+    "webhid controller hz"
+  ],
+  "featured": true,
+  "datePublished": "2026-12-25T00:00:00Z",
+  "dateModified": "2026-12-25T00:00:00Z",
+  "author": "ToolkitGen Engineering Team",
+  "quickAnswer": "Measure controller outer-rim circularity error % across 36 sectors, resting stick drift, snapback overshoot, analog L2/R2 trigger linearity (0.00-1.00), dual-motor rumble, and polling rate (standard Gamepad API ~250 Hz cap or optional WebHID 500-8000 Hz in Chrome/Edge) locally in your browser.",
+  "features": [
+    "36-Sector Outer-Rim Circularity Error % Canvas Trace for Left & Right Sticks",
+    "Resting Center Drift Thresholds (Pass <= 3%, Warn 3-7%, Fail > 7%)",
+    "Analog L2/R2 Trigger Linearity (0.00-1.00), Snapback Detector & Dual-Motor Rumble",
+    "Standard Gamepad API Polling + Optional WebHID 500-8000 Hz Raw Packet Mode",
+    "Export PNG Diagnostic Card & Shareable Preset Link With Zero Network Processing"
+  ],
+  "howTo": [
+    {
+      "name": "Connect your controller and press any button",
+      "text": "Plug in via USB or pair over Bluetooth, then tap a face button so the W3C Gamepad API detects it (or click Load Sample Trace)."
+    },
+    {
+      "name": "Measure resting drift and trace the outer rim",
+      "text": "Keep hands off the sticks to inspect resting drift %, then rotate both sticks smoothly around the outer rim to fill all 36 sectors."
+    },
+    {
+      "name": "Test analog triggers, snapback, and rumble",
+      "text": "Squeeze L2/R2 smoothly from 0.00 to 1.00, flick-release to check snapback overshoot, and click Test Dual-Motor Rumble."
+    },
+    {
+      "name": "Measure raw 1000Hz+ polling via WebHID (optional)",
+      "text": "In Chrome or Edge, click Connect WebHID to read raw HID packets beyond the ~250 Hz standard Gamepad API cap, then export a PNG report."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can a browser test detect whether my controller uses Hall-Effect or TMR sticks?",
+      "a": "No. Browser Gamepad and WebHID APIs only report normalized axis coordinates and packet timing — they cannot inspect internal magnetic or potentiometer hardware. They measure physical drift, circularity error %, and snapback behavior."
+    },
+    {
+      "q": "Why does standard Gamepad API polling cap around 125-250 Hz?",
+      "a": "Chromium polls the W3C Gamepad API at frame cadence or ~250 Hz max. Connecting via the optional WebHID Raw Polling button in Chrome or Edge reads raw USB HID input reports up to 1000-8000 Hz."
+    },
+    {
+      "q": "What is a good outer-rim circularity error percentage?",
+      "a": "Under 5% average radial error indicates a tight circular gate (common on calibrated TMR/Hall-Effect controllers); 5-10% is typical for stock console controllers; 10-12%+ usually indicates Raw/Square mode."
+    },
+    {
+      "q": "How is this different from Gamepad Drift Visualizer?",
+      "a": "This suite adds 36-sector outer-rim circularity % math, analog trigger linearity bars, dual-motor rumble testing, and WebHID 1000 Hz+ polling alongside resting drift checks."
+    }
+  ],
+  "related": [
+    {
+      "id": "gamepad_drift_visualizer",
+      "name": "Gamepad Drift Visualizer"
+    },
+    {
+      "id": "mouse_polling_rate_hz",
+      "name": "Mouse Polling Rate Tester (Hz)"
+    },
+    {
+      "id": "touchscreen_deadzone_ghost_test",
+      "name": "Touchscreen Dead-Zone & Ghost Touch Test"
+    },
+    {
+      "id": "gamepad_snapback_diagnostic",
+      "name": "Gamepad Snapback Diagnostic"
+    }
+  ],
+  "articleHtml": "<section class=\"space-y-6\"><h2>Controller Circularity, Drift, Trigger &amp; Polling Rate Benchmarks</h2><p>Outer-rim circularity error measures how closely a joystick's full-tilt path matches an ideal unit circle (radius 1.00) across 36 ten-degree sectors. Combined with resting deadzone offset, snapback overshoot, smooth 0.00–1.00 analog trigger travel, and WebHID packet rate, these metrics reveal worn potentiometers, miscalibrated TMR/Hall-Effect modules, or USB polling bottlenecks.</p><div class=\"overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm\" tabindex=\"0\" role=\"region\" aria-label=\"Gamepad circularity and polling benchmark table\"><table class=\"min-w-full text-left text-sm whitespace-nowrap\"><thead class=\"bg-slate-900 text-white uppercase text-[10px] font-black tracking-widest\"><tr><th class=\"px-5 py-3\">Test Stage</th><th class=\"px-5 py-3\">Pass / Healthy</th><th class=\"px-5 py-3\">Borderline / Warn</th><th class=\"px-5 py-3\">Fail / Calibrate</th></tr></thead><tbody class=\"divide-y divide-slate-100 bg-white text-slate-700\"><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Resting Center Drift</td><td class=\"px-5 py-3 font-mono text-emerald-800 font-bold\">&lt;= 3.0%</td><td class=\"px-5 py-3 font-mono text-amber-800\">3.1% – 7.0%</td><td class=\"px-5 py-3 font-mono text-rose-800\">&gt; 7.0%</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Outer-Rim Circularity Error</td><td class=\"px-5 py-3 font-mono text-emerald-800 font-bold\">&lt; 5.0% avg</td><td class=\"px-5 py-3 font-mono text-amber-800\">5.0% – 10.0%</td><td class=\"px-5 py-3 font-mono text-rose-800\">&gt; 10.0% (square/raw)</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Return-to-Center Snapback</td><td class=\"px-5 py-3 font-mono text-emerald-800 font-bold\">&lt;= 12%</td><td class=\"px-5 py-3 font-mono text-amber-800\">12% – 20%</td><td class=\"px-5 py-3 font-mono text-rose-800\">&gt; 20% false flick</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Polling Rate (WebHID USB)</td><td class=\"px-5 py-3 font-mono text-emerald-800 font-bold\">500 – 1000+ Hz</td><td class=\"px-5 py-3 font-mono text-amber-800\">125 – 250 Hz</td><td class=\"px-5 py-3 font-mono text-rose-800\">&lt; 100 Hz / high jitter</td></tr></tbody></table></div><p>Want a dedicated stick-drift trace view or mouse/touch testing? Pair with <a href=\"/tool/gamepad_drift_visualizer\">Gamepad Drift Visualizer</a>, <a href=\"/tool/mouse_polling_rate_hz\">Mouse Polling Rate Tester</a>, and <a href=\"/tool/touchscreen_deadzone_ghost_test\">Touchscreen Dead-Zone &amp; Ghost Touch Test</a>.</p></section>"
+}

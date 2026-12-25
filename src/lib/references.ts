@@ -331,6 +331,66 @@ export const TOOL_REFERENCES: Record<string, ExternalReference[]> = {
       note: 'Documents Q4_K_M, Q8_0, and FP16 bits-per-weight memory footprints.',
     },
   ],
+  gamepad_drift_circularity_tester: [
+    {
+      title: 'W3C Gamepad API Specification',
+      url: 'https://w3c.github.io/gamepad/',
+      publisher: 'W3C',
+      note: 'Defines navigator.getGamepads(), normalized axis ranges, triggers, and vibrationActuator.',
+    },
+    {
+      title: 'WICG WebHID API Specification',
+      url: 'https://wicg.github.io/webhid/',
+      publisher: 'WICG',
+      note: 'Raw USB HID input report interface enabling 500–8000 Hz controller polling in Chrome/Edge.',
+    },
+    {
+      title: 'MDN Gamepad API Reference',
+      url: 'https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API',
+      publisher: 'MDN Web Docs',
+      note: 'Browser compatibility notes for standard controller axes, buttons, and haptics.',
+    },
+  ],
+  earphone_iem_diagnostic_suite: [
+    {
+      title: 'W3C Web Audio API Specification',
+      url: 'https://www.w3.org/TR/webaudio/',
+      publisher: 'W3C',
+      note: 'Synthesizes click-free ramped oscillators, pink noise, and hard -6 dB safety limiting.',
+    },
+    {
+      title: 'MDN StereoPannerNode Reference',
+      url: 'https://developer.mozilla.org/en-US/docs/Web/API/StereoPannerNode',
+      publisher: 'MDN Web Docs',
+      note: 'Precision left/right stereo panning and channel balance attenuation in browser memory.',
+    },
+    {
+      title: 'ISO 226: Normal Equal-Loudness-Level Contours',
+      url: 'https://www.iso.org/standard/83117.html',
+      publisher: 'ISO',
+      note: 'Reference for human loudness sensitivity across 20 Hz–20 kHz driver sweeps.',
+    },
+  ],
+  hall_effect_socd_tester: [
+    {
+      title: 'W3C UI Events — KeyboardEvent Specification',
+      url: 'https://www.w3.org/TR/uievents/',
+      publisher: 'W3C',
+      note: 'Defines keydown/keyup ordering and key repeat semantics used for SOCD detection.',
+    },
+    {
+      title: 'MDN KeyboardEvent API Reference',
+      url: 'https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent',
+      publisher: 'MDN Web Docs',
+      note: 'Documents KeyboardEvent.code, e.repeat filtering, and browser event dispatch.',
+    },
+    {
+      title: 'W3C High Resolution Time Level 3',
+      url: 'https://www.w3.org/TR/hr-time-3/',
+      publisher: 'W3C',
+      note: 'Monotonic performance.now() clock used to time counter-strafe overlap and rapid-trigger cycles.',
+    },
+  ],
 };
 
 const CATEGORY_FALLBACK_REFERENCES: Record<string, ExternalReference[]> = {

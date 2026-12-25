@@ -4,8 +4,8 @@
   "version": "2.1.0",
   "description": "Structured index of client-side web utilities, calculators, programmatic presets, multilingual routes, and window.ToolkitAPI contracts for autonomous LLM agents.",
   "homepage": "https://toolkitgen.com",
-  "totalTools": 127,
-  "generatedAt": "2026-12-25T09:08:38.285Z",
+  "totalTools": 128,
+  "generatedAt": "2026-12-25T18:22:23.982Z",
   "tools": [
     {
       "id": "aes_gcm_vault_local",
@@ -3173,6 +3173,72 @@
         {
           "q": "How can I check if my thumbsticks have stick drift?",
           "a": "Observe the Left and Right Stick radars when your fingers are completely off the thumbsticks. If the crosshair sits outside the center deadzone circle or coordinates display non-zero values, the potentiometer or Hall Effect sensor is exhibiting resting drift. Use our dedicated Gamepad Drift Visualizer for detailed circularity error profiling."
+        }
+      ],
+      "clientSideOnly": true,
+      "noServerUploads": true
+    },
+    {
+      "id": "gamepad_drift_circularity_tester",
+      "name": "Gamepad Circularity, Trigger & Polling Rate Test",
+      "title": "Gamepad Circularity, Trigger & Hz Test | Toolkit Gen",
+      "description": "Measure controller outer-rim circularity %, resting stick drift, snapback, analog trigger linearity (0.00-1.00), dual-motor rumble, and 1000Hz WebHID polling.",
+      "category": "Gaming / Input",
+      "url": "https://toolkitgen.com/tool/gamepad_drift_circularity_tester",
+      "supportedLanguages": [
+        "en"
+      ],
+      "tags": [
+        "gamepad circularity test",
+        "controller stick drift test online",
+        "hall effect joystick test",
+        "controller polling rate test hz",
+        "ps5 dualsense circularity test",
+        "xbox trigger linearity test",
+        "gamepad rumble test online",
+        "webhid controller hz"
+      ],
+      "features": [
+        "36-Sector Outer-Rim Circularity Error % Canvas Trace for Left & Right Sticks",
+        "Resting Center Drift Thresholds (Pass <= 3%, Warn 3-7%, Fail > 7%)",
+        "Analog L2/R2 Trigger Linearity (0.00-1.00), Snapback Detector & Dual-Motor Rumble",
+        "Standard Gamepad API Polling + Optional WebHID 500-8000 Hz Raw Packet Mode",
+        "Export PNG Diagnostic Card & Shareable Preset Link With Zero Network Processing"
+      ],
+      "howTo": [
+        {
+          "name": "Connect your controller and press any button",
+          "text": "Plug in via USB or pair over Bluetooth, then tap a face button so the W3C Gamepad API detects it (or click Load Sample Trace)."
+        },
+        {
+          "name": "Measure resting drift and trace the outer rim",
+          "text": "Keep hands off the sticks to inspect resting drift %, then rotate both sticks smoothly around the outer rim to fill all 36 sectors."
+        },
+        {
+          "name": "Test analog triggers, snapback, and rumble",
+          "text": "Squeeze L2/R2 smoothly from 0.00 to 1.00, flick-release to check snapback overshoot, and click Test Dual-Motor Rumble."
+        },
+        {
+          "name": "Measure raw 1000Hz+ polling via WebHID (optional)",
+          "text": "In Chrome or Edge, click Connect WebHID to read raw HID packets beyond the ~250 Hz standard Gamepad API cap, then export a PNG report."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can a browser test detect whether my controller uses Hall-Effect or TMR sticks?",
+          "a": "No. Browser Gamepad and WebHID APIs only report normalized axis coordinates and packet timing — they cannot inspect internal magnetic or potentiometer hardware. They measure physical drift, circularity error %, and snapback behavior."
+        },
+        {
+          "q": "Why does standard Gamepad API polling cap around 125-250 Hz?",
+          "a": "Chromium polls the W3C Gamepad API at frame cadence or ~250 Hz max. Connecting via the optional WebHID Raw Polling button in Chrome or Edge reads raw USB HID input reports up to 1000-8000 Hz."
+        },
+        {
+          "q": "What is a good outer-rim circularity error percentage?",
+          "a": "Under 5% average radial error indicates a tight circular gate (common on calibrated TMR/Hall-Effect controllers); 5-10% is typical for stock console controllers; 10-12%+ usually indicates Raw/Square mode."
+        },
+        {
+          "q": "How is this different from Gamepad Drift Visualizer?",
+          "a": "This suite adds 36-sector outer-rim circularity % math, analog trigger linearity bars, dual-motor rumble testing, and WebHID 1000 Hz+ polling alongside resting drift checks."
         }
       ],
       "clientSideOnly": true,

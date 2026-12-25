@@ -255,6 +255,19 @@ async function main() {
             },
           })
         );
+      } else if (slug === 'gamepad_drift_circularity_tester') {
+        results.push(
+          await runToolCheck(browser, baseUrl, slug, {
+            readySelector: '[data-testid="gamepad-circularity-root"]',
+            interact: async (page) => {
+              await page.click('#btn-gp-demo');
+              const metrics = await page.textContent('[data-testid="gamepad-metrics"]');
+              if (!metrics || !metrics.includes('Sectors: 36/36')) {
+                throw new Error('Offline Gamepad demo trace failed');
+              }
+            },
+          })
+        );
       }
     }
   } finally {

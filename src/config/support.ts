@@ -126,6 +126,9 @@ export const INTERACTIVE_SENSOR_EXCLUDED_TOOL_IDS = new Set([
   'smd_resistor_capacitor_decoder',
   'touchscreen_deadzone_ghost_test',
   'bluetooth_audio_latency_test',
+  'gamepad_drift_circularity_tester',
+  'earphone_iem_diagnostic_suite',
+  'hall_effect_socd_tester',
 ]);
 
 /** Wave-1 tools that use the strict gated post-result inline support prompt. */

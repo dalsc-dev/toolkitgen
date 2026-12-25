@@ -6,6 +6,7 @@ import McpConverterIsland from '@tools/mcp_config_converter/McpConverterIsland';
 import SmdDecoderIsland from '@tools/smd_resistor_capacitor_decoder/SmdDecoderIsland';
 import TouchscreenTestIsland from '@tools/touchscreen_deadzone_ghost_test/TouchscreenTestIsland';
 import BluetoothLatencyIsland from '@tools/bluetooth_audio_latency_test/BluetoothLatencyIsland';
+import GamepadCircularityIsland from '@tools/gamepad_drift_circularity_tester/GamepadCircularityIsland';
 import { processMath } from '@lib/math';
 import { TOOL_PRESETS, getPresetLinks, type PresetConfig } from '@lib/presets';
 
@@ -186,6 +187,11 @@ const serializedPreset = JSON.stringify(presetConfig.queryParams);
         client:visible
         initialPreset={presetConfig.preset}
         initialOffsetMs={Number(presetConfig.queryParams.offset ?? 140)}
+      />
+    ) : id === 'gamepad_drift_circularity_tester' ? (
+      <GamepadCircularityIsland
+        client:visible
+        initialPreset={presetConfig.preset}
       />
     ) : (
       <div>

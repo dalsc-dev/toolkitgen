@@ -3,7 +3,7 @@
 > Free, high-performance browser-based tools, calculators, and hardware diagnostics. Calculations run in your browser, and inputs are not uploaded to our servers.
 
 ## Documentation & AI Manifests
-- [Machine-Readable Tools Registry](https://toolkitgen.com/tools.json): JSON catalog of all 127 tools, capabilities, tags, and procedures.
+- [Machine-Readable Tools Registry](https://toolkitgen.com/tools.json): JSON catalog of all 128 tools, capabilities, tags, and procedures.
 - [Full Documentation Manifest](https://toolkitgen.com/llms-full.txt): Comprehensive technical descriptions, feature specifications, and FAQs.
 - [XML Sitemap Index](https://toolkitgen.com/sitemap-index.xml): Authoritative index of all static tool, category, hub, and guide endpoints.
 - [All Tools Directory](https://toolkitgen.com/tool): Complete categorized browser utility directory.
@@ -22,7 +22,7 @@
 - [Hardware / Diagnostics](https://toolkitgen.com/category/hardware-diagnostics): 15 interactive in-browser utilities
 - [Productivity / Utility](https://toolkitgen.com/category/productivity-utility): 3 interactive in-browser utilities
 - [Everyday / Fun](https://toolkitgen.com/category/everyday-fun): 3 interactive in-browser utilities
-- [Gaming / Input](https://toolkitgen.com/category/gaming-input): 21 interactive in-browser utilities
+- [Gaming / Input](https://toolkitgen.com/category/gaming-input): 22 interactive in-browser utilities
 - [Display / Screen](https://toolkitgen.com/category/display-screen): 18 interactive in-browser utilities
 - [Wellness / Biofeedback](https://toolkitgen.com/category/wellness-biofeedback): 2 interactive in-browser utilities
 
@@ -168,6 +168,7 @@
 - [Game Ping Test & Jitter](https://toolkitgen.com/tool/game_ping_stability_test): Measure live network ping latency, jitter variance, and packet stability for online gaming. Diagnose lag spikes directly in your browser with no install.
 - [Gamepad & Stick Drift Tester](https://toolkitgen.com/tool/gamepad_drift_visualizer): Test Xbox, PlayStation, and Switch controllers for analog stick drift, deadzone size, and circularity error online using the browser Gamepad API.
 - [Gamepad Button & Input Tester](https://toolkitgen.com/tool/gamepad_button_input_tester): Test gamepad buttons, analog stick deadzones, trigger travel, and polling rate in your browser with the Gamepad API.
+- [Gamepad Circularity, Trigger & Polling Rate Test](https://toolkitgen.com/tool/gamepad_drift_circularity_tester): Measure controller outer-rim circularity %, resting stick drift, snapback, analog trigger linearity (0.00-1.00), dual-motor rumble, and 1000Hz WebHID polling.
 - [Gamepad Drift & Input Diagnostic Suite](https://toolkitgen.com/tool/webhid_gamepad_diagnostics): Diagnose analog stick drift, circularity error, centering jitter, and trigger curves via WebHID and Gamepad API with exportable RMA reports in your browser.
 - [Gamepad Snapback & Stick Jitter Test](https://toolkitgen.com/tool/gamepad_snapback_diagnostic): Diagnose controller stick snapback, rebound overshoot, deadzone drift, and polling jitter in real time using the browser Gamepad API.
 - [Keyboard Ghosting Test](https://toolkitgen.com/tool/nkey_rollover_tester): Test keyboard ghosting and N-Key Rollover (NKRO) online by pressing multiple keys simultaneously. Verify gaming keyboard matrix limits in your browser.

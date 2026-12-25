@@ -6,7 +6,7 @@
 - Homepage: https://toolkitgen.com
 - Framework: Static Astro Architecture
 - Execution Boundary: Client-side JavaScript / WebAssembly / Web APIs (WebHID, WebCodecs, WebGPU, WebCrypto)
-- Total Active Tools: 127
+- Total Active Tools: 128
 - Total Technical Guides: 27
 - Total Specialized Hubs: 1
 
@@ -2203,6 +2203,29 @@
     A: Any controller recognized by your operating system as an XInput, DirectInput, or HID gamepad is supported, including PlayStation DualSense, DualShock 4, Xbox Wireless Controllers, Nintendo Switch Pro Controllers, and third-party fightsticks.
   * Q: What is controller polling rate?
     A: Polling rate is the frequency (measured in Hertz, or Hz) at which the controller transmits updated button and stick states to the host system. Standard Bluetooth connections typically poll between 125 Hz (8ms) and 250 Hz (4ms), while high-performance wired USB controllers can poll at 500 Hz to 1,000 Hz (1ms).
+
+### Gamepad Circularity, Trigger & Polling Rate Test
+- URL: https://toolkitgen.com/tool/gamepad_drift_circularity_tester
+- Summary: Measure controller outer-rim circularity %, resting stick drift, snapback, analog trigger linearity (0.00-1.00), dual-motor rumble, and 1000Hz WebHID polling.
+- Overview: Measure controller outer-rim circularity error % across 36 sectors, resting stick drift, snapback overshoot, analog L2/R2 trigger linearity (0.00-1.00), dual-motor rumble, and polling rate (standard Gamepad API ~250 Hz cap or optional WebHID 500-8000 Hz in Chrome/Edge) locally in your browser.
+- Key Capabilities:
+  * 36-Sector Outer-Rim Circularity Error % Canvas Trace for Left & Right Sticks
+  * Resting Center Drift Thresholds (Pass <= 3%, Warn 3-7%, Fail > 7%)
+  * Analog L2/R2 Trigger Linearity (0.00-1.00), Snapback Detector & Dual-Motor Rumble
+  * Standard Gamepad API Polling + Optional WebHID 500-8000 Hz Raw Packet Mode
+  * Export PNG Diagnostic Card & Shareable Preset Link With Zero Network Processing
+- Procedure Steps:
+  * Connect your controller and press any button: Plug in via USB or pair over Bluetooth, then tap a face button so the W3C Gamepad API detects it (or click Load Sample Trace).
+  * Measure resting drift and trace the outer rim: Keep hands off the sticks to inspect resting drift %, then rotate both sticks smoothly around the outer rim to fill all 36 sectors.
+  * Test analog triggers, snapback, and rumble: Squeeze L2/R2 smoothly from 0.00 to 1.00, flick-release to check snapback overshoot, and click Test Dual-Motor Rumble.
+  * Measure raw 1000Hz+ polling via WebHID (optional): In Chrome or Edge, click Connect WebHID to read raw HID packets beyond the ~250 Hz standard Gamepad API cap, then export a PNG report.
+- Frequent Questions:
+  * Q: Can a browser test detect whether my controller uses Hall-Effect or TMR sticks?
+    A: No. Browser Gamepad and WebHID APIs only report normalized axis coordinates and packet timing — they cannot inspect internal magnetic or potentiometer hardware. They measure physical drift, circularity error %, and snapback behavior.
+  * Q: Why does standard Gamepad API polling cap around 125-250 Hz?
+    A: Chromium polls the W3C Gamepad API at frame cadence or ~250 Hz max. Connecting via the optional WebHID Raw Polling button in Chrome or Edge reads raw USB HID input reports up to 1000-8000 Hz.
+  * Q: What is a good outer-rim circularity error percentage?
+    A: Under 5% average radial error indicates a tight circular gate (common on calibrated TMR/Hall-Effect controllers); 5-10% is typical for stock console controllers; 10-12%+ usually indicates Raw/Square mode.
 
 ### Gamepad Drift & Input Diagnostic Suite
 - URL: https://toolkitgen.com/tool/webhid_gamepad_diagnostics

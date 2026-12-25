@@ -3,6 +3,7 @@ import { MCP_CONVERTER_PRESETS } from '@tools/mcp_config_converter/pairs';
 import { SMD_DECODER_PRESETS } from '@tools/smd_resistor_capacitor_decoder/presets';
 import { TOUCHSCREEN_PRESETS } from '@tools/touchscreen_deadzone_ghost_test/presets';
 import { BT_LATENCY_PRESETS } from '@tools/bluetooth_audio_latency_test/presets';
+import { GAMEPAD_CIRCULARITY_PRESETS } from '@tools/gamepad_drift_circularity_tester/presets';
 
 export interface PresetConfig {
   toolId:
@@ -14,7 +15,10 @@ export interface PresetConfig {
     | 'mcp_config_converter'
     | 'smd_resistor_capacitor_decoder'
     | 'touchscreen_deadzone_ghost_test'
-    | 'bluetooth_audio_latency_test';
+    | 'bluetooth_audio_latency_test'
+    | 'gamepad_drift_circularity_tester'
+    | 'earphone_iem_diagnostic_suite'
+    | 'hall_effect_socd_tester';
   preset: string;
   label: string;
   name: string;
@@ -652,6 +656,7 @@ export const TOOL_PRESETS: PresetConfig[] = [
   ...SMD_DECODER_PRESETS,
   ...TOUCHSCREEN_PRESETS,
   ...BT_LATENCY_PRESETS,
+  ...GAMEPAD_CIRCULARITY_PRESETS,
 ];
 
 export function getPresetConfig(toolId: string, presetSlug: string): PresetConfig | undefined {

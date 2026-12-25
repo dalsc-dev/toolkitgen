@@ -4,8 +4,8 @@
   "version": "2.1.0",
   "description": "Structured index of client-side web utilities, calculators, programmatic presets, multilingual routes, and window.ToolkitAPI contracts for autonomous LLM agents.",
   "homepage": "https://toolkitgen.com",
-  "totalTools": 125,
-  "generatedAt": "2026-12-25T06:18:12.617Z",
+  "totalTools": 126,
+  "generatedAt": "2026-12-25T06:21:27.804Z",
   "tools": [
     {
       "id": "aes_gcm_vault_local",
@@ -7839,6 +7839,72 @@
         {
           "q": "How should I document a touchpad dead zone for a laptop warranty claim?",
           "a": "Sweep the entire pad slowly on battery power until every working area is shaded, leaving the dead strip or unresponsive corner visibly blank. Capture a full-window screenshot alongside a short phone video showing your finger crossing the blank zone on the physical pad; technicians accept that visual evidence quickly because it isolates hardware failure from cursor settings."
+        }
+      ],
+      "clientSideOnly": true,
+      "noServerUploads": true
+    },
+    {
+      "id": "touchscreen_deadzone_ghost_test",
+      "name": "Touchscreen Dead-Zone & Ghost Touch Test",
+      "title": "Touchscreen Dead-Zone & Ghost Touch Test | Toolkit Gen",
+      "description": "Test phone and tablet touchscreens for dead zones, multi-touch finger count, and phantom ghost touches with a fullscreen grid and 30-second idle coordinate logger.",
+      "category": "Gaming / Input",
+      "url": "https://toolkitgen.com/tool/touchscreen_deadzone_ghost_test",
+      "supportedLanguages": [
+        "en"
+      ],
+      "tags": [
+        "touch screen test online",
+        "ghost touch test",
+        "phone screen dead zone test",
+        "multi touch tester mobile",
+        "iphone screen replacement test",
+        "android digitizer test",
+        "phantom touch logger",
+        "tablet touch grid"
+      ],
+      "features": [
+        "Fullscreen 10x16 Swipeable Dead-Zone Grid With Pull-to-Refresh Blocked",
+        "Live & Peak Simultaneous Multi-Touch Finger Counter",
+        "30-Second Idle Ghost-Touch Logger With Exact (x, y) Coordinates & Hotspot Zone",
+        "Post-Test Summary & Exportable PNG Report Outside Fullscreen",
+        "Runs Strictly Locally In Browser Memory With Zero Uploads"
+      ],
+      "howTo": [
+        {
+          "name": "Run the Fullscreen Dead-Zone Grid",
+          "text": "Tap Launch Fullscreen Dead-Zone Grid and slowly swipe across every edge, corner, and center cell. Tap Exit & View Summary or press Esc when done."
+        },
+        {
+          "name": "Check simultaneous multi-touch limits",
+          "text": "Inside the fullscreen grid, rest 2 to 10 fingers on the screen together to verify your digitizer's peak simultaneous touch count."
+        },
+        {
+          "name": "Run the 30-Second Idle Ghost-Touch Logger",
+          "text": "Switch to tab 2, set the phone flat on a desk, tap Start, lift your hands during the 3-second settle countdown, and watch for phantom coordinate hits."
+        },
+        {
+          "name": "Export a PNG report for repair or warranty claims",
+          "text": "Click Export Report (PNG) outside fullscreen to save coverage %, edge coverage %, peak finger count, and idle ghost-touch telemetry."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Why do ghost touches sometimes happen only when my phone is charging?",
+          "a": "Unshielded or noisy third-party USB chargers can couple AC ripple into the capacitive touch controller, producing random phantom taps. Always compare one 30-second pass on battery against one while charging."
+        },
+        {
+          "q": "Why did the outermost 1-2mm edge fail to register on Android or iOS?",
+          "a": "Modern mobile operating systems reserve the outermost 1-2mm bezel strip for system Back or Home swipe gestures. Start your swipe slightly inward and move toward the bezel to check edge sensitivity."
+        },
+        {
+          "q": "Does the fullscreen touch grid show ads or upload touch coordinates?",
+          "a": "No. Zero ads are rendered in the fullscreen grid, and all pointer coordinates stay in local browser memory."
+        },
+        {
+          "q": "Can a browser test definitively diagnose hardware failure?",
+          "a": "This tool provides heuristic evidence. Always remove cracked/thick screen protectors, clean moisture from the glass, and test unplugged before concluding a digitizer needs replacement."
         }
       ],
       "clientSideOnly": true,

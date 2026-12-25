@@ -220,6 +220,24 @@ async function main() {
             },
           })
         );
+      } else if (slug === 'touchscreen_deadzone_ghost_test') {
+        results.push(
+          await runToolCheck(browser, baseUrl, slug, {
+            readySelector: '[data-testid="touchscreen-test-root"]',
+            interact: async (page) => {
+              await page.click('#btn-launch-touch-grid');
+              await page.waitForSelector('[data-testid="fullscreen-touch-grid"]');
+              // Verify zero ads inside fullscreen overlay
+              const adsInFs = await page.evaluate(() => {
+                const fs = document.querySelector('[data-testid="fullscreen-touch-grid"]');
+                return fs ? fs.querySelectorAll('.ad-slot, ins.adsbygoogle').length : 0;
+              });
+              if (adsInFs > 0) throw new Error('Ad found inside fullscreen touch grid');
+              await page.click('#btn-exit-touch-grid');
+              await page.waitForSelector('[data-testid="touchscreen-summary"]');
+            },
+          })
+        );
       }
     }
   } finally {

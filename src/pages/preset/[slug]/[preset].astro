@@ -4,6 +4,7 @@ import ToolLayout from '@layouts/ToolLayout.astro';
 import EnvScrubberIsland from '@tools/env_secret_scrubber/EnvScrubberIsland';
 import McpConverterIsland from '@tools/mcp_config_converter/McpConverterIsland';
 import SmdDecoderIsland from '@tools/smd_resistor_capacitor_decoder/SmdDecoderIsland';
+import TouchscreenTestIsland from '@tools/touchscreen_deadzone_ghost_test/TouchscreenTestIsland';
 import { processMath } from '@lib/math';
 import { TOOL_PRESETS, getPresetLinks, type PresetConfig } from '@lib/presets';
 
@@ -172,6 +173,12 @@ const serializedPreset = JSON.stringify(presetConfig.queryParams);
         initialPreset={presetConfig.preset}
         initialMode={presetConfig.queryParams.mode as any}
         initialCode={String(presetConfig.queryParams.code || '')}
+      />
+    ) : id === 'touchscreen_deadzone_ghost_test' ? (
+      <TouchscreenTestIsland
+        client:visible
+        initialPreset={presetConfig.preset}
+        initialMode={presetConfig.queryParams.mode as any}
       />
     ) : (
       <div>

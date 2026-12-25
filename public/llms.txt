@@ -3,7 +3,7 @@
 > Free, high-performance browser-based tools, calculators, and hardware diagnostics. Calculations run in your browser, and inputs are not uploaded to our servers.
 
 ## Documentation & AI Manifests
-- [Machine-Readable Tools Registry](https://toolkitgen.com/tools.json): JSON catalog of all 125 tools, capabilities, tags, and procedures.
+- [Machine-Readable Tools Registry](https://toolkitgen.com/tools.json): JSON catalog of all 126 tools, capabilities, tags, and procedures.
 - [Full Documentation Manifest](https://toolkitgen.com/llms-full.txt): Comprehensive technical descriptions, feature specifications, and FAQs.
 - [XML Sitemap Index](https://toolkitgen.com/sitemap-index.xml): Authoritative index of all static tool, category, hub, and guide endpoints.
 - [All Tools Directory](https://toolkitgen.com/tool): Complete categorized browser utility directory.
@@ -22,7 +22,7 @@
 - [Hardware / Diagnostics](https://toolkitgen.com/category/hardware-diagnostics): 15 interactive in-browser utilities
 - [Productivity / Utility](https://toolkitgen.com/category/productivity-utility): 3 interactive in-browser utilities
 - [Everyday / Fun](https://toolkitgen.com/category/everyday-fun): 3 interactive in-browser utilities
-- [Gaming / Input](https://toolkitgen.com/category/gaming-input): 20 interactive in-browser utilities
+- [Gaming / Input](https://toolkitgen.com/category/gaming-input): 21 interactive in-browser utilities
 - [Display / Screen](https://toolkitgen.com/category/display-screen): 18 interactive in-browser utilities
 - [Wellness / Biofeedback](https://toolkitgen.com/category/wellness-biofeedback): 2 interactive in-browser utilities
 
@@ -178,6 +178,7 @@
 - [Phone Vibration Motor Hardware Test](https://toolkitgen.com/tool/vibration_motor_test): Test smartphone and tablet vibration motors for weak haptics, mechanical rattle, loose actuator screws, and pulse response directly in your mobile browser.
 - [Slow-Motion Video Input Lag Meter](https://toolkitgen.com/tool/slowmo_latency_meter): Measure end-to-end display latency and controller input lag using smartphone slow-motion video recordings with frame-by-frame timestamp analysis.
 - [Touchpad Dead Zone & Gesture Heatmap](https://toolkitgen.com/tool/touchpad_gesture_heatmap): Test laptop trackpads and touchscreens for dead zones, palm-rejection dropouts, cursor skips, and multi-touch pinch or scroll failures.
+- [Touchscreen Dead-Zone & Ghost Touch Test](https://toolkitgen.com/tool/touchscreen_deadzone_ghost_test): Test phone and tablet touchscreens for dead zones, multi-touch finger count, and phantom ghost touches with a fullscreen grid and 30-second idle coordinate logger.
 - [TV Game Mode & Input Lag Tester](https://toolkitgen.com/tool/tv_game_mode_input_lag_tester): Benchmark perceived display latency, verify 60Hz and 120Hz frame pacing, and calibrate television Game Mode and ALLM settings.
 
 ## Display / Screen

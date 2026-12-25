@@ -1,6 +1,7 @@
 import { ENV_SCRUBBER_PRESETS } from '@tools/env_secret_scrubber/presets';
 import { MCP_CONVERTER_PRESETS } from '@tools/mcp_config_converter/pairs';
 import { SMD_DECODER_PRESETS } from '@tools/smd_resistor_capacitor_decoder/presets';
+import { TOUCHSCREEN_PRESETS } from '@tools/touchscreen_deadzone_ghost_test/presets';
 
 export interface PresetConfig {
   toolId:
@@ -648,6 +649,7 @@ export const TOOL_PRESETS: PresetConfig[] = [
   ...ENV_SCRUBBER_PRESETS,
   ...MCP_CONVERTER_PRESETS,
   ...SMD_DECODER_PRESETS,
+  ...TOUCHSCREEN_PRESETS,
 ];
 
 export function getPresetConfig(toolId: string, presetSlug: string): PresetConfig | undefined {

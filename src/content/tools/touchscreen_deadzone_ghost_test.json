@@ -1,0 +1,84 @@
+{
+  "id": "touchscreen_deadzone_ghost_test",
+  "name": "Touchscreen Dead-Zone & Ghost Touch Test",
+  "title": "Touchscreen Dead-Zone & Ghost Touch Test | Toolkit Gen",
+  "description": "Test phone and tablet touchscreens for dead zones, multi-touch finger count, and phantom ghost touches with a fullscreen grid and 30-second idle coordinate logger.",
+  "category": "Gaming / Input",
+  "tags": [
+    "touch screen test online",
+    "ghost touch test",
+    "phone screen dead zone test",
+    "multi touch tester mobile",
+    "iphone screen replacement test",
+    "android digitizer test",
+    "phantom touch logger",
+    "tablet touch grid"
+  ],
+  "featured": true,
+  "datePublished": "2026-12-25T00:00:00Z",
+  "dateModified": "2026-12-25T00:00:00Z",
+  "author": "ToolkitGen Engineering Team",
+  "quickAnswer": "Check mobile and tablet touchscreens for unresponsive dead zones, simultaneous multi-touch limits, and phantom ghost touches locally in your browser. Launch the fullscreen 10x16 swipeable grid (pull-to-refresh blocked) or run the 30-second idle ghost-touch logger to record phantom (x, y) coordinates and export a PNG summary.",
+  "features": [
+    "Fullscreen 10x16 Swipeable Dead-Zone Grid With Pull-to-Refresh Blocked",
+    "Live & Peak Simultaneous Multi-Touch Finger Counter",
+    "30-Second Idle Ghost-Touch Logger With Exact (x, y) Coordinates & Hotspot Zone",
+    "Post-Test Summary & Exportable PNG Report Outside Fullscreen",
+    "Runs Strictly Locally In Browser Memory With Zero Uploads"
+  ],
+  "howTo": [
+    {
+      "name": "Run the Fullscreen Dead-Zone Grid",
+      "text": "Tap Launch Fullscreen Dead-Zone Grid and slowly swipe across every edge, corner, and center cell. Tap Exit & View Summary or press Esc when done."
+    },
+    {
+      "name": "Check simultaneous multi-touch limits",
+      "text": "Inside the fullscreen grid, rest 2 to 10 fingers on the screen together to verify your digitizer's peak simultaneous touch count."
+    },
+    {
+      "name": "Run the 30-Second Idle Ghost-Touch Logger",
+      "text": "Switch to tab 2, set the phone flat on a desk, tap Start, lift your hands during the 3-second settle countdown, and watch for phantom coordinate hits."
+    },
+    {
+      "name": "Export a PNG report for repair or warranty claims",
+      "text": "Click Export Report (PNG) outside fullscreen to save coverage %, edge coverage %, peak finger count, and idle ghost-touch telemetry."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why do ghost touches sometimes happen only when my phone is charging?",
+      "a": "Unshielded or noisy third-party USB chargers can couple AC ripple into the capacitive touch controller, producing random phantom taps. Always compare one 30-second pass on battery against one while charging."
+    },
+    {
+      "q": "Why did the outermost 1-2mm edge fail to register on Android or iOS?",
+      "a": "Modern mobile operating systems reserve the outermost 1-2mm bezel strip for system Back or Home swipe gestures. Start your swipe slightly inward and move toward the bezel to check edge sensitivity."
+    },
+    {
+      "q": "Does the fullscreen touch grid show ads or upload touch coordinates?",
+      "a": "No. Zero ads are rendered in the fullscreen grid, and all pointer coordinates stay in local browser memory."
+    },
+    {
+      "q": "Can a browser test definitively diagnose hardware failure?",
+      "a": "This tool provides heuristic evidence. Always remove cracked/thick screen protectors, clean moisture from the glass, and test unplugged before concluding a digitizer needs replacement."
+    }
+  ],
+  "related": [
+    {
+      "id": "touchpad_gesture_heatmap",
+      "name": "Touchpad Gesture & Dead-Zone Heatmap"
+    },
+    {
+      "id": "dead_pixel_check",
+      "name": "Dead & Stuck Pixel Screen Test"
+    },
+    {
+      "id": "mouse_touch_tester",
+      "name": "Mouse & Touch Input Tester"
+    },
+    {
+      "id": "oled_burnin_protector",
+      "name": "OLED Screen Uniformity & Burn-In Test"
+    }
+  ],
+  "articleHtml": "<section class=\"space-y-6\"><h2>Touchscreen Failure Patterns &amp; Heuristic Troubleshooting Table</h2><p>Capacitive touchscreens sense tiny changes in electrostatic charge across a grid of transparent ITO electrodes. Dead rows, unresponsive corners, dropped multi-touch points, and idle phantom taps each point to distinct mechanical or electrical causes. Use this reference table to interpret your grid coverage and 30-second idle log.</p><div class=\"overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm\" tabindex=\"0\" role=\"region\" aria-label=\"Touchscreen failure symptom reference table\"><table class=\"min-w-full text-left text-sm whitespace-nowrap\"><thead class=\"bg-slate-900 text-white uppercase text-[10px] font-black tracking-widest\"><tr><th class=\"px-5 py-3\">Test Pattern</th><th class=\"px-5 py-3\">Likely Cause (Heuristic)</th><th class=\"px-5 py-3\">Quick Isolation Step</th><th class=\"px-5 py-3\">Typical Fix</th></tr></thead><tbody class=\"divide-y divide-slate-100 bg-white text-slate-700\"><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Full unlit row or column</td><td class=\"px-5 py-3\">Broken ITO trace or loose display flex</td><td class=\"px-5 py-3\">Swipe perpendicular across band</td><td class=\"px-5 py-3\">Reseat flex or replace display assembly</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Ghost taps while charging only</td><td class=\"px-5 py-3\">Noisy USB power adapter EMI</td><td class=\"px-5 py-3\">Re-run 30s logger on battery</td><td class=\"px-5 py-3\">Switch to certified OEM charger/cable</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Spotty corner or edge misses</td><td class=\"px-5 py-3\">Thick/lifted tempered glass or tight case</td><td class=\"px-5 py-3\">Test without case/protector</td><td class=\"px-5 py-3\">Replace protector or enable Touch Sensitivity</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Max 2 fingers instead of 5-10</td><td class=\"px-5 py-3\">Low-tier aftermarket digitizer IC</td><td class=\"px-5 py-3\">Disable 3-finger OS screenshot gesture</td><td class=\"px-5 py-3\">Verify with repair shop warranty</td></tr></tbody></table></div><p>Inspecting display subpixels or laptop trackpads as well? Open <a href=\"/tool/dead_pixel_check\">Dead &amp; Stuck Pixel Screen Test</a> or <a href=\"/tool/touchpad_gesture_heatmap\">Touchpad Gesture &amp; Dead-Zone Heatmap</a>.</p></section>"
+}

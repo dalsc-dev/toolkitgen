@@ -129,7 +129,7 @@ const isAdExcluded = Boolean(noindex || disableAds || isAdExcludedPath(Astro.url
   <link rel="alternate" type="application/rss+xml" title="Toolkit Gen RSS Feed" href="/rss.xml" />
   <link rel="alternate" type="text/plain" title="Toolkit Gen LLMs Directory" href="/llms.txt" />
 
-  <!-- Google Consent Mode v2 Default + Analytics 4 (Production toolkitgen.com hostname only) -->
+  <!-- Google Consent Mode v2 (Region-Scoped EEA/UK/CH Default) + Analytics 4 (Production toolkitgen.com hostname only) -->
   {!noindex && (
     <script is:inline>
       (function() {
@@ -138,23 +138,42 @@ const isAdExcluded = Boolean(noindex || disableAds || isAdExcludedPath(Astro.url
         window.dataLayer = window.dataLayer || [];
         function gtag(){window.dataLayer.push(arguments);}
         window.gtag = gtag;
-        var adsGranted = false;
-        var analyticsGranted = false;
+
+        // 1. EEA + UK + Switzerland (32 ISO 3166-2 regions): strict opt-in default ('denied')
+        gtag('consent', 'default', {
+          'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','CH','GB'],
+          'ad_storage': 'denied',
+          'analytics_storage': 'denied',
+          'ad_user_data': 'denied',
+          'ad_personalization': 'denied',
+          'wait_for_update': 500
+        });
+
+        // 2. Rest of World: default 'granted' for immediate GA4 measurement (gcs=G111)
+        gtag('consent', 'default', {
+          'ad_storage': 'granted',
+          'analytics_storage': 'granted',
+          'ad_user_data': 'granted',
+          'ad_personalization': 'granted',
+          'wait_for_update': 500
+        });
+
+        // 3. Stored user preference in tg_cookie_consent_v2 always overrides defaults globally
         try {
           var saved = localStorage.getItem('tg_cookie_consent_v2');
           if (saved) {
             var parsed = JSON.parse(saved);
-            adsGranted = Boolean(parsed && parsed.ads);
-            analyticsGranted = Boolean(parsed && parsed.analytics);
+            var adsGranted = Boolean(parsed && parsed.ads);
+            var analyticsGranted = Boolean(parsed && parsed.analytics);
+            gtag('consent', 'update', {
+              'ad_storage': adsGranted ? 'granted' : 'denied',
+              'ad_user_data': adsGranted ? 'granted' : 'denied',
+              'ad_personalization': adsGranted ? 'granted' : 'denied',
+              'analytics_storage': analyticsGranted ? 'granted' : 'denied'
+            });
           }
         } catch (e) {}
-        gtag('consent', 'default', {
-          'ad_storage': adsGranted ? 'granted' : 'denied',
-          'ad_user_data': adsGranted ? 'granted' : 'denied',
-          'ad_personalization': adsGranted ? 'granted' : 'denied',
-          'analytics_storage': analyticsGranted ? 'granted' : 'denied',
-          'wait_for_update': 500
-        });
+
         gtag('js', new Date());
         var cleanPath = (window.location.pathname || '/').replace(/\.html$/i, '').replace(/[:)].*$/, '').replace(/\/$/, '') || '/';
         gtag('config', 'G-NKR6PVM0M9', { 'page_path': cleanPath });

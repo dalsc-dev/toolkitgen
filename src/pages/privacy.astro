@@ -112,10 +112,10 @@ const jsonLd = {
         In compliance with the General Data Protection Regulation (GDPR), the ePrivacy Directive, and the UK Data Protection Act, we implement Google Consent Mode v2:
       </p>
       <ul class="list-disc pl-6 space-y-2 text-slate-700">
-        <li>By default, advertising storage (<code>ad_storage</code>), user data collection (<code>ad_user_data</code>), and ad personalization (<code>ad_personalization</code>) are set to <code>denied</code> for visitors until affirmative consent is provided.</li>
-        <li>No tracking cookies or marketing pixels are placed on your machine prior to explicit consent via our consent banner.</li>
-        <li><strong>Consent Controls:</strong> You can choose <strong>Accept All</strong>, select <strong>Essential Only</strong>, or click <strong>Manage choices</strong> to customize analytics and advertising independently. You can reopen and update these preferences at any time by clicking the <em>Cookie Preferences</em> button in the footer.</li>
-        <li>You can modify or revoke your consent preferences at any time by clicking the Cookie Preferences link in the footer.</li>
+        <li><strong>EEA, UK &amp; Switzerland (Opt-In Default):</strong> For visitors in the 32 EEA, UK, and Swiss regions, advertising and analytics signals (<code>ad_storage</code>, <code>analytics_storage</code>, <code>ad_user_data</code>, and <code>ad_personalization</code>) default to <code>denied</code> until affirmative consent is provided.</li>
+        <li><strong>Outside EEA / UK / Switzerland (Opt-Out Controls):</strong> For visitors outside those regions, analytics and advertising signals default to <code>granted</code>, and you can opt out at any time by selecting <strong>Essential Only</strong> or toggling preferences off in <em>Cookie Preferences</em>.</li>
+        <li><strong>Global Override Honored Everywhere:</strong> If you decline or customize cookies in any region, your saved preference (<code>tg_cookie_consent_v2</code>) immediately updates Consent Mode v2 to <code>denied</code> on every page load.</li>
+        <li><strong>Consent Controls:</strong> You can choose <strong>Accept All</strong>, select <strong>Essential Only</strong>, or click <strong>Manage choices</strong> to customize analytics and advertising independently, or reopen preferences anytime via the <em>Cookie Preferences</em> link in the footer.</li>
       </ul>
 
       <h2 class="text-2xl font-bold text-slate-900">5. Cloudflare Privacy-Preserving Web Analytics</h2>

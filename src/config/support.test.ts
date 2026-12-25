@@ -23,10 +23,13 @@ describe('Support Configuration & Rules', () => {
     expect(SUPPORT_CONFIG.secondaryLabel).toBe('or support via PayPal');
   });
 
-  it('allows post-result SupportBox on Tier A/B tools and excludes acute emergency tools', () => {
-    expect(isPostResultSupportAllowed('pupillary_distance_cam')).toBe(true);
-    expect(isPostResultSupportAllowed('oled_burnin_protector')).toBe(true);
-    expect(isPostResultSupportAllowed('mouse_polling_rate_hz')).toBe(true);
+  it('allows post-result SupportBox on eligible non-sensor tools and excludes acute and sensor/fullscreen tools', () => {
+    expect(isPostResultSupportAllowed('env_secret_scrubber')).toBe(true);
+    expect(isPostResultSupportAllowed('mcp_config_converter')).toBe(true);
+    expect(isPostResultSupportAllowed('docker_compose_linter')).toBe(true);
+    expect(isPostResultSupportAllowed('pupillary_distance_cam')).toBe(false);
+    expect(isPostResultSupportAllowed('oled_burnin_protector')).toBe(false);
+    expect(isPostResultSupportAllowed('mouse_polling_rate_hz')).toBe(false);
     expect(isPostResultSupportAllowed('cpr_metronome_bpm')).toBe(false);
     expect(isPostResultSupportAllowed('seizure_flash_check')).toBe(false);
     expect(isPostResultSupportAllowed('iv_drip_rate_tapper')).toBe(false);

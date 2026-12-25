@@ -13,6 +13,7 @@ export interface SchemaOptions {
   itemList?: Array<{ name: string; url: string; description?: string }>;
   breadcrumbs?: Array<{ name: string; url: string }>;
   inLanguage?: string;
+  schemaMode?: 'full' | 'breadcrumb-only';
 }
 
 export function generateJsonLd(options: SchemaOptions) {
@@ -174,6 +175,25 @@ export function generateJsonLd(options: SchemaOptions) {
   }
 
   if (options.type === 'tool') {
+    if (options.schemaMode === 'breadcrumb-only') {
+      graph.push({
+        '@type': 'WebPage',
+        '@id': `${options.url}#webpage`,
+        name: options.title,
+        description: options.description,
+        url: options.url,
+        inLanguage: options.inLanguage || 'en-US',
+        datePublished: options.datePublished || '2026-12-25T00:00:00Z',
+        dateModified: options.dateModified || '2026-12-25T00:00:00Z',
+        isPartOf: { '@id': `${baseUrl}/#website` },
+        publisher: { '@id': `${baseUrl}/#organization` },
+      });
+      return {
+        '@context': 'https://schema.org',
+        '@graph': graph,
+      };
+    }
+
     graph.push({
       '@type': ['SoftwareApplication', 'WebApplication'],
       '@id': `${options.url}#webapp`,

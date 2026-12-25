@@ -7,7 +7,7 @@ export const GET: APIRoute = async () => {
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${TOOL_PRESETS.map(
+${TOOL_PRESETS.filter((p) => !p.noindex).map(
   (p) => `  <url>
     <loc>${site}/preset/${p.toolId}/${p.preset}</loc>
     <lastmod>${lastmod}</lastmod>

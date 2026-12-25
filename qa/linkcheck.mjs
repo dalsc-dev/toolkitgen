@@ -130,7 +130,7 @@ function main() {
     const isNoindex = /<meta\s+name=["']robots["'][^>]*noindex/i.test(html);
 
     if (isNoindex) {
-      if (!ALLOWED_NOINDEX_ROUTES.has(route)) {
+      if (!ALLOWED_NOINDEX_ROUTES.has(route) && !route.startsWith('/preset/mcp_config_converter/')) {
         errors.push(`Unexpected noindex on route: ${route}`);
       }
     } else {

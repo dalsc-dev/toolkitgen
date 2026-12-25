@@ -5,6 +5,7 @@
  */
 
 export const BUYMEACOFFEE_URL = 'https://buymeacoffee.com/dalsc';
+export const SUPPORT_URL = BUYMEACOFFEE_URL;
 export const PAYPAL_BASE_HANDLE = 'dalscx';
 export const PAYPAL_SUPPORT_URL = 'https://paypal.me/dalscx';
 
@@ -82,6 +83,52 @@ export const TIER_AB_TOOL_IDS = new Set([
   'airdrop_web_universal',
   'aes_gcm_vault_local',
   'exif_scrubber_local',
+  'env_secret_scrubber',
+  'mcp_config_converter',
+]);
+
+/**
+ * Interactive hardware/fullscreen/sensor tools excluded from post-result
+ * support prompts (fullscreen, touch, mouse, mic, or camera workflows).
+ */
+export const INTERACTIVE_SENSOR_EXCLUDED_TOOL_IDS = new Set([
+  'pupillary_distance_cam',
+  'visual_acuity_snellen',
+  'astigmatism_fan_chart',
+  'oled_burnin_protector',
+  'flicker_fusion_threshold',
+  'spatial_audio_seal_tester',
+  'hrtf_spatial_audio_profiler',
+  'touchpad_gesture_heatmap',
+  'oled_burn_in_fixer',
+  'sensor_dust_visualizer',
+  'mic_latency_loopback',
+  'webcam_heart_rate_ppg',
+  'monitor_refresh_tester',
+  'lufs_loudness_meter',
+  'audio_latency_loopback',
+  'pwm_flicker_eye_health_scanner',
+  'display_color_gamut_visualizer',
+  'monitor_backlight_bleed',
+  'keyboard_latency_test',
+  'monitor_gamma_calibrator',
+  'hearing_age_test',
+  'mouse_polling_rate_hz',
+  'amsler_grid_macular',
+  'hearing_audiogram_test',
+  'tinnitus_frequency_matcher',
+  'stroboscope_tachometer',
+  'dead_pixel_check',
+  'dead_pixel_strobe',
+  'camera_dead_pixel_test',
+  'speaker_water_eject_test',
+  'mic_spectrum_analyzer',
+]);
+
+/** Wave-1 tools that use the strict gated post-result inline support prompt. */
+export const GATED_POST_RESULT_TOOL_IDS = new Set([
+  'env_secret_scrubber',
+  'mcp_config_converter',
 ]);
 
 /** Acute emergency or seizure tools excluded from post-result support prompts. */
@@ -92,6 +139,7 @@ export const EXCLUDED_POST_RESULT_TOOL_IDS = new Set([
 ]);
 
 export const SUPPORT_CONFIG = {
+  supportUrl: SUPPORT_URL,
   buyMeACoffeeUrl: BUYMEACOFFEE_URL,
   paypalUrl: PAYPAL_SUPPORT_URL,
   showPayPalFallback: SHOW_PAYPAL_FALLBACK,
@@ -104,7 +152,12 @@ export const SUPPORT_CONFIG = {
 export function isPostResultSupportAllowed(toolId: string): boolean {
   if (!toolId) return false;
   if (EXCLUDED_POST_RESULT_TOOL_IDS.has(toolId)) return false;
+  if (INTERACTIVE_SENSOR_EXCLUDED_TOOL_IDS.has(toolId)) return false;
   return TIER_AB_TOOL_IDS.has(toolId);
+}
+
+export function isGatedPostResultTool(toolId: string): boolean {
+  return GATED_POST_RESULT_TOOL_IDS.has(toolId);
 }
 
 export function isSupportCalloutAllowed(toolId: string): boolean {

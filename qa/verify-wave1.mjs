@@ -1,0 +1,220 @@
+import http from 'node:http';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { chromium } from 'playwright';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const distDir = path.resolve(__dirname, '..', 'dist');
+
+const MIME = {
+  '.html': 'text/html; charset=utf-8',
+  '.js': 'application/javascript; charset=utf-8',
+  '.mjs': 'application/javascript; charset=utf-8',
+  '.css': 'text/css; charset=utf-8',
+  '.json': 'application/json; charset=utf-8',
+  '.svg': 'image/svg+xml',
+  '.png': 'image/png',
+  '.jpg': 'image/jpeg',
+  '.webp': 'image/webp',
+  '.xml': 'application/xml; charset=utf-8',
+  '.txt': 'text/plain; charset=utf-8',
+  '.woff2': 'font/woff2',
+};
+
+function startStaticServer() {
+  return new Promise((resolve) => {
+    const server = http.createServer((req, res) => {
+      const urlPath = (req.url || '/').split('?')[0];
+      let target = path.join(distDir, urlPath === '/' ? 'index.html' : urlPath);
+      if (!fs.existsSync(target) || fs.statSync(target).isDirectory()) {
+        if (fs.existsSync(target + '.html')) target += '.html';
+        else if (fs.existsSync(path.join(target, 'index.html'))) target = path.join(target, 'index.html');
+      }
+      if (!fs.existsSync(target) || fs.statSync(target).isDirectory()) {
+        res.writeHead(404);
+        res.end('Not found');
+        return;
+      }
+      const ext = path.extname(target).toLowerCase();
+      res.writeHead(200, { 'Content-Type': MIME[ext] || 'application/octet-stream' });
+      fs.createReadStream(target).pipe(res);
+    });
+    server.listen(0, '127.0.0.1', () => {
+      const addr = server.address();
+      resolve({ server, port: addr.port });
+    });
+  });
+}
+
+async function runToolCheck(browser, baseUrl, slug, opts) {
+  const context = await browser.newContext({ viewport: { width: 390, height: 844 } });
+  const page = await context.newPage();
+
+  const consoleErrors = [];
+  const pageErrors = [];
+  const processingRequests = [];
+  let recording = false;
+
+  page.on('console', (msg) => {
+    if (msg.type() === 'error') consoleErrors.push(msg.text());
+  });
+  page.on('pageerror', (err) => pageErrors.push(String(err)));
+  page.on('request', (req) => {
+    if (recording) processingRequests.push(`${req.method()} ${req.url()}`);
+  });
+
+  // Block external third-party scripts (GA4/AdSense) so test stays deterministic & local
+  await page.route('**/*', (route) => {
+    const url = route.request().url();
+    if (url.startsWith(baseUrl) || url.startsWith('data:') || url.startsWith('blob:')) {
+      route.continue();
+    } else {
+      route.abort();
+    }
+  });
+
+  await page.addInitScript(() => {
+    window.__clsValue = 0;
+    try {
+      new PerformanceObserver((list) => {
+        for (const entry of list.getEntries()) {
+          if (!entry.hadRecentInput) window.__clsValue += entry.value;
+        }
+      }).observe({ type: 'layout-shift', buffered: true });
+    } catch {}
+  });
+
+  await page.goto(`${baseUrl}/tool/${slug}`, { waitUntil: 'networkidle' });
+  await page.waitForSelector(opts.readySelector, { timeout: 10000 });
+  // Scroll tool stage into view so client:visible hydrates before going offline
+  await page.locator('#tool-app-stage').scrollIntoViewIfNeeded();
+  await page.waitForFunction(() => {
+    const island = document.querySelector('#tool-app-stage astro-island');
+    return !island || !island.hasAttribute('ssr');
+  }, { timeout: 10000 });
+  await page.waitForTimeout(150);
+
+  // Schema check: no FAQPage, has BreadcrumbList
+  const schemaCheck = await page.evaluate(() => {
+    const scripts = Array.from(document.querySelectorAll('script[type="application/ld+json"]'));
+    const raw = scripts.map((s) => s.textContent || '').join('\n');
+    return {
+      hasFaqSchema: raw.includes('"FAQPage"'),
+      hasBreadcrumb: raw.includes('"BreadcrumbList"'),
+    };
+  });
+
+  // Ad distance check: no ad inside #tool-app-stage
+  const adCheck = await page.evaluate(() => {
+    const stage = document.getElementById('tool-app-stage');
+    const adsInsideStage = stage ? stage.querySelectorAll('.ad-slot, ins.adsbygoogle').length : 0;
+    const stageRect = stage ? stage.getBoundingClientRect() : null;
+    let minAdDistance = Infinity;
+    document.querySelectorAll('.ad-slot').forEach((el) => {
+      const r = el.getBoundingClientRect();
+      if (stageRect && r.height > 0) {
+        const dist = Math.max(0, r.top - stageRect.bottom, stageRect.top - r.bottom);
+        if (dist < minAdDistance) minAdDistance = dist;
+      }
+    });
+    return { adsInsideStage, minAdDistance };
+  });
+
+  // Support card must be hidden on first page view
+  const supportHiddenPv1 = await page.evaluate(() => {
+    const box = document.querySelector('.tg-support-post-result');
+    return !box || box.classList.contains('hidden');
+  });
+
+  // Start request interception + go offline to verify offline processing
+  recording = true;
+  await context.setOffline(true);
+  await opts.interact(page);
+  await page.waitForTimeout(250);
+  recording = false;
+
+  const cls = await page.evaluate(() => Number((window.__clsValue || 0).toFixed(4)));
+  await context.close();
+
+  const failures = [];
+  if (processingRequests.length > 0) failures.push(`Network requests during processing: ${processingRequests.join(', ')}`);
+  if (consoleErrors.length > 0) failures.push(`Console errors: ${consoleErrors.join('; ')}`);
+  if (pageErrors.length > 0) failures.push(`Page errors: ${pageErrors.join('; ')}`);
+  if (schemaCheck.hasFaqSchema) failures.push('Unexpected FAQPage schema present');
+  if (!schemaCheck.hasBreadcrumb) failures.push('Missing BreadcrumbList schema');
+  if (adCheck.adsInsideStage > 0) failures.push(`Found ${adCheck.adsInsideStage} ad slots inside #tool-app-stage`);
+  if (!supportHiddenPv1) failures.push('Support prompt visible on first page view');
+  if (cls > 0.05) failures.push(`High CLS: ${cls}`);
+
+  return {
+    slug,
+    pass: failures.length === 0,
+    processingRequests: processingRequests.length,
+    cls,
+    adDistancePx: Number.isFinite(adCheck.minAdDistance) ? Math.round(adCheck.minAdDistance) : 'none',
+    schemaOk: !schemaCheck.hasFaqSchema && schemaCheck.hasBreadcrumb,
+    failures,
+  };
+}
+
+async function main() {
+  const targets = process.argv.slice(2);
+  const slugs = targets.length ? targets : ['env_secret_scrubber'];
+
+  const { server, port } = await startStaticServer();
+  const baseUrl = `http://127.0.0.1:${port}`;
+  const browser = await chromium.launch({ headless: true });
+
+  const results = [];
+  try {
+    for (const slug of slugs) {
+      if (slug === 'env_secret_scrubber') {
+        results.push(
+          await runToolCheck(browser, baseUrl, slug, {
+            readySelector: '[data-testid="env-scrubber-root"]',
+            interact: async (page) => {
+              await page.fill(
+                '#env-scrubber-input',
+                'OPENAI_API_KEY=sk-proj-OfflineTestKey1234567890abcdef\nDB=postgres://u:Pass99@10.0.0.5:5432/app'
+              );
+              const out = await page.inputValue('#env-scrubber-output');
+              if (!out.includes('<OPENAI_KEY_1>') || !out.includes('<DB_URL_1>')) {
+                throw new Error('Offline scrub output did not contain expected placeholders');
+              }
+              await page.click('button[role="tab"]:nth-of-type(2)');
+              await page.waitForSelector('[data-testid="scrub-diff-list"]');
+            },
+          })
+        );
+      } else if (slug === 'mcp_config_converter') {
+        results.push(
+          await runToolCheck(browser, baseUrl, slug, {
+            readySelector: '[data-testid="mcp-converter-root"]',
+            interact: async (page) => {
+              await page.selectOption('#mcp-target-select', 'codex');
+              const out = await page.inputValue('#mcp-output-area');
+              if (!out.includes('[mcp_servers.')) {
+                throw new Error('Offline MCP conversion to Codex TOML failed');
+              }
+            },
+          })
+        );
+      }
+    }
+  } finally {
+    await browser.close();
+    server.close();
+  }
+
+  console.log(JSON.stringify(results, null, 2));
+  if (results.some((r) => !r.pass)) {
+    process.exit(1);
+  }
+}
+
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});

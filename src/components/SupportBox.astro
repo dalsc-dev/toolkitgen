@@ -1,25 +1,29 @@
 ---
 import {
-  BUYMEACOFFEE_URL,
+  SUPPORT_URL,
   PAYPAL_SUPPORT_URL,
   SHOW_PAYPAL_FALLBACK,
   SUPPORT_COPY,
 } from '../config/support';
 
 interface Props {
-  variant?: 'card' | 'footer';
+  variant?: 'card' | 'footer' | 'post-result';
   placement?: string;
+  toolId?: string;
   className?: string;
 }
 
 const {
   variant = 'card',
   placement = 'page',
+  toolId = '',
   className = '',
 } = Astro.props;
+
+const hasSupportUrl = Boolean(SUPPORT_URL && SUPPORT_URL.trim());
 ---
 
-{variant === 'footer' ? (
+{hasSupportUrl && (variant === 'footer' ? (
   <div
     class={`tg-support-box flex flex-wrap items-center gap-x-3 gap-y-1.5 text-xs text-slate-600 ${className}`}
     data-support-placement={placement}
@@ -27,7 +31,7 @@ const {
     <span class="text-slate-500">{SUPPORT_COPY}</span>
     <span class="inline-flex items-center gap-2.5">
       <a
-        href={BUYMEACOFFEE_URL}
+        href={SUPPORT_URL}
         target="_blank"
         rel="noopener noreferrer"
         data-support-method="buymeacoffee"
@@ -48,6 +52,37 @@ const {
       )}
     </span>
   </div>
+) : variant === 'post-result' ? (
+  <aside
+    class={`tg-support-box tg-support-post-result hidden rounded-2xl bg-slate-50 border border-slate-200/90 px-5 py-4 flex-col sm:flex-row sm:items-center justify-between gap-3.5 ${className}`}
+    data-support-placement={placement}
+    data-support-tool-id={toolId}
+    aria-label="Voluntary project support"
+  >
+    <p class="text-xs sm:text-sm text-slate-700 leading-relaxed m-0">
+      {SUPPORT_COPY}
+    </p>
+    <div class="flex flex-wrap items-center gap-3 shrink-0">
+      <a
+        href={SUPPORT_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        data-support-method="buymeacoffee"
+        data-support-prompt="1"
+        data-support-tool-id={toolId}
+        class="tg-support-link inline-flex items-center justify-center px-4 py-2 rounded-xl bg-[#C44322] hover:bg-[#A83A20] text-white text-xs font-bold shadow-2xs transition-colors whitespace-nowrap"
+      >
+        Buy me a coffee
+      </a>
+      <button
+        type="button"
+        data-support-dismiss="1"
+        class="text-xs font-semibold text-slate-500 hover:text-slate-800 px-2 py-1.5 rounded-lg transition-colors"
+      >
+        Dismiss
+      </button>
+    </div>
+  </aside>
 ) : (
   <aside
     class={`tg-support-box rounded-2xl bg-slate-50 border border-slate-200/90 px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3.5 ${className}`}
@@ -59,7 +94,7 @@ const {
     </p>
     <div class="flex flex-wrap items-center gap-3 shrink-0">
       <a
-        href={BUYMEACOFFEE_URL}
+        href={SUPPORT_URL}
         target="_blank"
         rel="noopener noreferrer"
         data-support-method="buymeacoffee"
@@ -80,23 +115,89 @@ const {
       )}
     </div>
   </aside>
-)}
+))}
 
 <script is:inline>
   (function() {
     if (window.__tgSupportTrackerBound) return;
     window.__tgSupportTrackerBound = true;
+
+    // Track session page views (never show post-result prompt on first page view)
+    var pvCount = 1;
+    try {
+      pvCount = parseInt(sessionStorage.getItem('tg_pv_count') || '0', 10) + 1;
+      sessionStorage.setItem('tg_pv_count', String(pvCount));
+    } catch (e) {}
+
+    function isDismissed() {
+      try {
+        var until = parseInt(localStorage.getItem('tg_support_dismissed_until') || '0', 10);
+        return until > Date.now();
+      } catch (e) {
+        return false;
+      }
+    }
+
+    function shownThisSession() {
+      try {
+        return sessionStorage.getItem('tg_support_shown_session') === '1';
+      } catch (e) {
+        return false;
+      }
+    }
+
+    window.addEventListener('tg:tool-result', function(evt) {
+      var detail = (evt && evt.detail) || {};
+      if (detail.ok !== true) return;
+      if (pvCount < 2) return;
+      if (isDismissed() || shownThisSession()) return;
+      var box = document.querySelector('.tg-support-post-result');
+      if (!box) return;
+      var toolId = box.getAttribute('data-support-tool-id') || detail.toolId || '';
+      box.classList.remove('hidden');
+      box.classList.add('flex');
+      try {
+        sessionStorage.setItem('tg_support_shown_session', '1');
+      } catch (e) {}
+      if (typeof window.gtag === 'function') {
+        try {
+          window.gtag('event', 'support_prompt_shown', { tool_id: toolId });
+        } catch (e) {}
+      }
+    });
+
     document.addEventListener('click', function(evt) {
+      var dismissBtn = evt.target && evt.target.closest ? evt.target.closest('[data-support-dismiss="1"]') : null;
+      if (dismissBtn) {
+        var parentBox = dismissBtn.closest('.tg-support-post-result');
+        if (parentBox) {
+          parentBox.classList.add('hidden');
+          parentBox.classList.remove('flex');
+        }
+        try {
+          var thirtyDaysMs = 30 * 24 * 60 * 60 * 1000;
+          localStorage.setItem('tg_support_dismissed_until', String(Date.now() + thirtyDaysMs));
+        } catch (e) {}
+        return;
+      }
+
       var target = evt.target && evt.target.closest ? evt.target.closest('a.tg-support-link') : null;
       if (!target) return;
       var method = target.getAttribute('data-support-method') || 'buymeacoffee';
       var page = (window.location.pathname || '/').replace(/\.html$/i, '').replace(/\/$/, '') || '/';
       if (typeof window.gtag === 'function') {
         try {
-          window.gtag('event', 'support_click', {
-            method: method,
-            page: page
-          });
+          if (target.getAttribute('data-support-prompt') === '1') {
+            window.gtag('event', 'support_prompt_click', {
+              tool_id: target.getAttribute('data-support-tool-id') || '',
+              method: method
+            });
+          } else {
+            window.gtag('event', 'support_click', {
+              method: method,
+              page: page
+            });
+          }
         } catch (e) {}
       }
     }, { passive: true });

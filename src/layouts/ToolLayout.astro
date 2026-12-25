@@ -5,7 +5,7 @@ import AdSlot from '@components/AdSlot.astro';
 import ToolCTA from '@components/ToolCTA.astro';
 import Callout from '@components/Callout.astro';
 import SupportBox from '@components/SupportBox.astro';
-import { isPostResultSupportAllowed } from '../config/support';
+import { isPostResultSupportAllowed, isGatedPostResultTool } from '../config/support';
 import { generateJsonLd } from '@lib/schema';
 import { getCanonicalCategory } from '@lib/taxonomy';
 import { getAdExperimentVariant, getMaxManualAdSlots } from '@lib/ads';
@@ -59,6 +59,7 @@ interface Props {
   alternates?: Array<{ hreflang: string; href: string }>;
   presetLinks?: Array<{ href: string; label: string; active?: boolean }>;
   extraBreadcrumbs?: Array<{ name: string; url: string }>;
+  schemaMode?: 'full' | 'breadcrumb-only';
   uiLabels?: {
     runsInBrowser?: string;
     free?: string;
@@ -97,6 +98,7 @@ const {
   alternates = [],
   presetLinks = [],
   extraBreadcrumbs = [],
+  schemaMode = 'full',
   uiLabels = {},
 } = Astro.props;
 
@@ -172,6 +174,7 @@ const jsonLd = generateJsonLd({
   howTo,
   faq,
   inLanguage: schemaLanguage,
+  schemaMode,
   breadcrumbs: [
     { name: 'Home', url: '/' },
     { name: 'Directory', url: '/tool' },
@@ -465,7 +468,11 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
 
         <!-- Post-Result Voluntary Support Card (Tier A/B only; separated from Slot 1 ad by Quick Summary + Specs block) -->
         {isPostResultSupportAllowed(id) && (
-          <SupportBox variant="card" placement="post-result" />
+          <SupportBox
+            variant={isGatedPostResultTool(id) ? 'post-result' : 'card'}
+            placement="post-result"
+            toolId={id}
+          />
         )}
 
         <!-- f. "Read How to Use & Info" expandable article -->
@@ -723,8 +730,8 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
       </section>
     )}
 
-    <!-- Post-FAQ Voluntary Support Card (300+ word pages; separated from Slot 3 ad by the FAQ block) -->
-    {contentWordCount >= 300 && (
+    <!-- Post-FAQ Voluntary Support Card (300+ word pages; separated from Slot 3 ad by the FAQ block; skipped on gated post-result tools) -->
+    {contentWordCount >= 300 && !isGatedPostResultTool(id) && (
       <SupportBox variant="card" placement="post-faq" />
     )}
 

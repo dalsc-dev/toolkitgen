@@ -7,6 +7,8 @@ export interface Env {
 }
 
 const REDIRECTS: Record<string, string> = {
+  '/sitemap.xml': '/sitemap-index.xml',
+  '/sitemap.html': '/sitemap',
   '/tool/compound_interest_sim': '/category/productivity-utility',
   '/tool/emergency_fund_calc': '/category/productivity-utility',
   '/tool/cagr_inflation_adjusted': '/category/productivity-utility',
@@ -51,30 +53,29 @@ const REDIRECTS: Record<string, string> = {
   '/tool/stress_level_predictor': '/category/wellness-biofeedback',
   '/tool/tongue_coating_scanner': '/category/wellness-biofeedback',
   '/blog': '/',
-  '/sitemap.html': '/sitemap',
   '/tool/zfs_capacity_calc': '/tool/zfs_raid_calculator',
   '/tool/console_storage_calculator': '/tool/console_storage_planner',
   '/hubs/freelancer': '/category/productivity-utility',
   '/hubs/startup': '/category/productivity-utility',
   '/hubs/wellness': '/category/wellness-biofeedback',
   '/tool/beat_maker_typing': '/category/audio-sound',
-  '/tool/bionic_reading_engine': '/category/vision-optometry',
+  '/tool/bionic_reading_engine': '/category/wellness-biofeedback',
   '/tool/browser_history_analyzer': '/category/developer-data',
   '/tool/bulk_certificate_generator': '/category/crypto-security',
-  '/tool/color_mixer_challenge': '/category/display-screen',
+  '/tool/color_mixer_challenge': '/tool/css_oklch_palette_studio',
   '/tool/cron_job_visualizer': '/category/developer-data',
   '/tool/digital_dementia_risk_test': '/category/wellness-biofeedback',
   '/tool/emotion_sentiment_cam': '/category/camera-sensor',
-  '/tool/eye_contact_tracker': '/category/vision-optometry',
+  '/tool/eye_contact_tracker': '/category/camera-sensor',
   '/tool/eye_tracking_cognitive_load': '/category/vision-optometry',
   '/tool/finance_suite_local': '/category/productivity-utility',
   '/tool/flow_state_dashboard': '/category/brain-cognition',
   '/tool/gyro_balance_challenge': '/category/gaming-input',
   '/tool/health_metrics_dashboard': '/category/wellness-biofeedback',
   '/tool/latex_equation_editor': '/category/productivity-utility',
-  '/tool/option_strategy_builder': '/category/productivity-utility',
+  '/tool/option_strategy_builder': '/tool/black_scholes_heatmap',
   '/tool/posture_guard_ai': '/category/wellness-biofeedback',
-  '/tool/prompt_template_builder': '/category/productivity-utility',
+  '/tool/prompt_template_builder': '/tool/text_token_reducer',
   '/tool/regex_flowchart_gen': '/category/developer-data',
   '/tool/rhythm_synchronization_test': '/category/audio-sound',
   '/tool/ring_size_calibrator': '/category/everyday-fun',
@@ -113,19 +114,47 @@ const SECURITY_HEADERS: Record<string, string> = {
   'Content-Security-Policy-Report-Only': "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://static.cloudflareinsights.com https://cdn.webpushr.com https://*.google.com https://*.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.googleadservices.com https://*.doubleclick.net https://ep2.adtrafficquality.google https://*.adtrafficquality.google blob: data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https:; media-src 'self' blob: data:; connect-src 'self' https: wss: blob: data: https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://ep2.adtrafficquality.google https://*.adtrafficquality.google; worker-src 'self' blob:; frame-src 'self' https://googleads.g.doubleclick.net https://*.googlesyndication.com https://*.google.com https://*.doubleclick.net https://ep2.adtrafficquality.google https://*.adtrafficquality.google https://*.googleadservices.com; object-src 'none'; base-uri 'self';",
 };
 
+const NOINDEX_NON_HTML_PATHS = new Set([
+  '/search-index.json',
+  '/rss.xml',
+  '/tools.json',
+]);
+
+function isVerificationOrStaticHtml(pathname: string): boolean {
+  return (
+    pathname === '/404.html' ||
+    pathname.startsWith('/mywot') ||
+    pathname.startsWith('/google')
+  );
+}
+
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
-    const pathname = url.pathname;
+    const rawPathname = url.pathname;
 
-    // Trailing slash normalization (enforce no trailing slash except root)
-    if (pathname.length > 1 && pathname.endsWith('/')) {
-      const cleanPath = pathname.slice(0, -1);
-      return Response.redirect(`${url.origin}${cleanPath}${url.search}`, 301);
+    // 1. Determine canonical origin (strictly scoped to production host; never redirects localhost or preview domains)
+    const needsHostRedirect =
+      url.hostname === 'www.toolkitgen.com' ||
+      (url.hostname === 'toolkitgen.com' && url.protocol === 'http:');
+    const targetOrigin = needsHostRedirect ? 'https://toolkitgen.com' : url.origin;
+
+    // 2. Normalize trailing slash and legacy .html suffix BEFORE checking REDIRECTS/GONE_ROUTES
+    //    so retired .html slugs and www/http requests resolve in ONE single 301 hop.
+    let normalizedPath = rawPathname;
+    if (normalizedPath.length > 1 && normalizedPath.endsWith('/')) {
+      normalizedPath = normalizedPath.slice(0, -1);
     }
 
-    // 410 Gone for permanently removed commodity tools
-    if (GONE_ROUTES.has(pathname)) {
+    const hadHtmlExt =
+      normalizedPath.endsWith('.html') &&
+      normalizedPath !== '/sitemap.html' &&
+      !isVerificationOrStaticHtml(normalizedPath);
+
+    const lookupPath = hadHtmlExt ? normalizedPath.slice(0, -'.html'.length) || '/' : normalizedPath;
+
+    // 3. 410 Gone for permanently removed commodity tools (both extensionless and .html)
+    if (GONE_ROUTES.has(lookupPath)) {
       return new Response('410 Gone - This utility has been permanently removed.', {
         status: 410,
         statusText: 'Gone',
@@ -136,15 +165,23 @@ export default {
       });
     }
 
-    // Direct 301 redirects
-    if (REDIRECTS[pathname]) {
-      return Response.redirect(`${url.origin}${REDIRECTS[pathname]}`, 301);
+    // 4. Direct single-hop 301 redirects (retired tools, /sitemap.xml, /sitemap.html, legacy categories)
+    const mappedTarget = REDIRECTS[normalizedPath] || REDIRECTS[lookupPath];
+    if (mappedTarget) {
+      return Response.redirect(`${targetOrigin}${mappedTarget}${url.search}`, 301);
     }
 
-    // Blog wildcard redirect: /blog/** -> /
-    if (pathname.startsWith('/blog/')) {
-      return Response.redirect(`${url.origin}/`, 301);
+    // 5. Blog wildcard redirect: /blog/** -> /
+    if (lookupPath.startsWith('/blog/')) {
+      return Response.redirect(`${targetOrigin}/`, 301);
     }
+
+    // 6. Single-hop canonical redirect for www/http, trailing slash, or legacy .html on live pages
+    if (needsHostRedirect || normalizedPath !== rawPathname || hadHtmlExt) {
+      return Response.redirect(`${targetOrigin}${lookupPath}${url.search}`, 301);
+    }
+
+    const pathname = lookupPath;
 
     // Serve the HTML sitemap at its extensionless canonical URL
     let assetRequest = request;
@@ -162,6 +199,11 @@ export default {
       const newHeaders = new Headers(response.headers);
       for (const [key, val] of Object.entries(SECURITY_HEADERS)) {
         newHeaders.set(key, val);
+      }
+
+      // Prevent Googlebot from indexing raw JSON/RSS feeds as web pages
+      if (NOINDEX_NON_HTML_PATHS.has(pathname)) {
+        newHeaders.set('X-Robots-Tag', 'noindex, follow');
       }
 
       // Immutable caching for hashed assets

@@ -1,5 +1,6 @@
 import { ENV_SCRUBBER_PRESETS } from '@tools/env_secret_scrubber/presets';
 import { MCP_CONVERTER_PRESETS } from '@tools/mcp_config_converter/pairs';
+import { SMD_DECODER_PRESETS } from '@tools/smd_resistor_capacitor_decoder/presets';
 
 export interface PresetConfig {
   toolId:
@@ -8,7 +9,10 @@ export interface PresetConfig {
     | 'llm_vram_calculator'
     | 'ppi_viewing_distance_calc'
     | 'env_secret_scrubber'
-    | 'mcp_config_converter';
+    | 'mcp_config_converter'
+    | 'smd_resistor_capacitor_decoder'
+    | 'touchscreen_deadzone_ghost_test'
+    | 'bluetooth_audio_latency_test';
   preset: string;
   label: string;
   name: string;
@@ -643,6 +647,7 @@ export const TOOL_PRESETS: PresetConfig[] = [
   },
   ...ENV_SCRUBBER_PRESETS,
   ...MCP_CONVERTER_PRESETS,
+  ...SMD_DECODER_PRESETS,
 ];
 
 export function getPresetConfig(toolId: string, presetSlug: string): PresetConfig | undefined {

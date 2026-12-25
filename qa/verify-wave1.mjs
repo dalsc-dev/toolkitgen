@@ -201,6 +201,25 @@ async function main() {
             },
           })
         );
+      } else if (slug === 'smd_resistor_capacitor_decoder') {
+        results.push(
+          await runToolCheck(browser, baseUrl, slug, {
+            readySelector: '[data-testid="smd-decoder-root"]',
+            interact: async (page) => {
+              await page.fill('#smd-resistor-input', '01C');
+              const txt = await page.textContent('[data-testid="smd-resistor-output"]');
+              if (!txt || !txt.includes('10 kΩ')) {
+                throw new Error('Offline SMD decode 01C failed');
+              }
+              await page.click('button[role="tab"]:nth-of-type(2)');
+              await page.fill('#smd-cap-input', '104');
+              const capTxt = await page.textContent('[data-testid="smd-cap-output"]');
+              if (!capTxt || !capTxt.includes('100 nF')) {
+                throw new Error('Offline capacitor decode 104 failed');
+              }
+            },
+          })
+        );
       }
     }
   } finally {

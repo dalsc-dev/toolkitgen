@@ -64,6 +64,10 @@
   ],
   "related": [
     {
+      "id": "smd_resistor_capacitor_decoder",
+      "name": "SMD Resistor & Capacitor Code Decoder"
+    },
+    {
       "id": "focal_length_sim",
       "name": "Camera Focal Length & Depth of Field Simulator"
     },

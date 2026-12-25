@@ -3,7 +3,7 @@
 > Free, high-performance browser-based tools, calculators, and hardware diagnostics. Calculations run in your browser, and inputs are not uploaded to our servers.
 
 ## Documentation & AI Manifests
-- [Machine-Readable Tools Registry](https://toolkitgen.com/tools.json): JSON catalog of all 124 tools, capabilities, tags, and procedures.
+- [Machine-Readable Tools Registry](https://toolkitgen.com/tools.json): JSON catalog of all 125 tools, capabilities, tags, and procedures.
 - [Full Documentation Manifest](https://toolkitgen.com/llms-full.txt): Comprehensive technical descriptions, feature specifications, and FAQs.
 - [XML Sitemap Index](https://toolkitgen.com/sitemap-index.xml): Authoritative index of all static tool, category, hub, and guide endpoints.
 - [All Tools Directory](https://toolkitgen.com/tool): Complete categorized browser utility directory.
@@ -19,7 +19,7 @@
 - [System / Network](https://toolkitgen.com/category/system-network): 4 interactive in-browser utilities
 - [Vision / Optometry](https://toolkitgen.com/category/vision-optometry): 11 interactive in-browser utilities
 - [Audio / Sound](https://toolkitgen.com/category/audio-sound): 19 interactive in-browser utilities
-- [Hardware / Diagnostics](https://toolkitgen.com/category/hardware-diagnostics): 14 interactive in-browser utilities
+- [Hardware / Diagnostics](https://toolkitgen.com/category/hardware-diagnostics): 15 interactive in-browser utilities
 - [Productivity / Utility](https://toolkitgen.com/category/productivity-utility): 3 interactive in-browser utilities
 - [Everyday / Fun](https://toolkitgen.com/category/everyday-fun): 3 interactive in-browser utilities
 - [Gaming / Input](https://toolkitgen.com/category/gaming-input): 20 interactive in-browser utilities
@@ -140,6 +140,7 @@
 - [Haptic Vibration Pattern Designer](https://toolkitgen.com/tool/haptic_rhythm_designer): Design, test, and export millisecond navigator.vibrate() haptic pulse arrays in your browser for Android phones and gamepads.
 - [Online Gerber Viewer](https://toolkitgen.com/tool/gerber_file_viewer): Inspect PCB Gerber RS-274X layers, copper traces, drill holes, and board dimensions online. View manufacturing files locally in your browser without uploads.
 - [Screen and GPU Capability Report](https://toolkitgen.com/tool/screen_gpu_capability_report): Inspect display resolution, refresh rate, HDR color gamut, WebGL, WebGPU, and hardware video codecs directly in your browser with instant export.
+- [SMD Resistor & Capacitor Code Decoder](https://toolkitgen.com/tool/smd_resistor_capacitor_decoder): Decode 3-digit, 4-digit, R-notation, and EIA-96 SMD resistor codes plus ceramic capacitor markings (104, 103, 474) with an optional rear-camera macro magnifier.
 - [SSD & Storage Speed Benchmark](https://toolkitgen.com/tool/ssd_speed_benchmark): Benchmark browser OPFS and local storage read/write throughput in MB/s and latency. Compare SSD and NVMe responsiveness locally inside your web browser.
 - [USB-C Power Delivery Sniffer & Protocol Simulator](https://toolkitgen.com/tool/usb_c_pd_negotiator_sniffer): Inspect USB-C Power Delivery contracts, VBUS voltages, and packet logs in your browser using Web Serial analyzer hardware or an interactive protocol simulator.
 - [Web Serial Terminal](https://toolkitgen.com/tool/web_serial_terminal): Connect to Arduino, ESP32, and embedded microcontrollers over USB using the Web Serial API. Send and log serial monitor data right in your browser.

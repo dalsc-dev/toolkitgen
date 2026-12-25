@@ -3,6 +3,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import ToolLayout from '@layouts/ToolLayout.astro';
 import EnvScrubberIsland from '@tools/env_secret_scrubber/EnvScrubberIsland';
 import McpConverterIsland from '@tools/mcp_config_converter/McpConverterIsland';
+import SmdDecoderIsland from '@tools/smd_resistor_capacitor_decoder/SmdDecoderIsland';
 import { processMath } from '@lib/math';
 import { TOOL_PRESETS, getPresetLinks, type PresetConfig } from '@lib/presets';
 
@@ -164,6 +165,13 @@ const serializedPreset = JSON.stringify(presetConfig.queryParams);
         client:visible
         initialSource={presetConfig.queryParams.source as any}
         initialTarget={presetConfig.queryParams.target as any}
+      />
+    ) : id === 'smd_resistor_capacitor_decoder' ? (
+      <SmdDecoderIsland
+        client:visible
+        initialPreset={presetConfig.preset}
+        initialMode={presetConfig.queryParams.mode as any}
+        initialCode={String(presetConfig.queryParams.code || '')}
       />
     ) : (
       <div>

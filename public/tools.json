@@ -4,8 +4,8 @@
   "version": "2.1.0",
   "description": "Structured index of client-side web utilities, calculators, programmatic presets, multilingual routes, and window.ToolkitAPI contracts for autonomous LLM agents.",
   "homepage": "https://toolkitgen.com",
-  "totalTools": 124,
-  "generatedAt": "2026-12-25T05:58:50.148Z",
+  "totalTools": 125,
+  "generatedAt": "2026-12-25T06:18:12.617Z",
   "tools": [
     {
       "id": "aes_gcm_vault_local",
@@ -7065,6 +7065,72 @@
         {
           "q": "How does smartphone rolling shutter affect latency measurement?",
           "a": "CMOS smartphone cameras read sensor rows sequentially from top to bottom (rolling shutter). To minimize optical rolling shutter distortion, position your finger and the reacting portion of the screen along the same horizontal scanline in the camera frame."
+        }
+      ],
+      "clientSideOnly": true,
+      "noServerUploads": true
+    },
+    {
+      "id": "smd_resistor_capacitor_decoder",
+      "name": "SMD Resistor & Capacitor Code Decoder",
+      "title": "SMD Resistor & Capacitor Code Decoder | Toolkit Gen",
+      "description": "Decode 3-digit, 4-digit, R-notation, and EIA-96 SMD resistor codes plus ceramic capacitor markings (104, 103, 474) with an optional rear-camera macro magnifier.",
+      "category": "Hardware / Diagnostics",
+      "url": "https://toolkitgen.com/tool/smd_resistor_capacitor_decoder",
+      "supportedLanguages": [
+        "en"
+      ],
+      "tags": [
+        "smd resistor code calculator",
+        "eia-96 resistor decoder",
+        "ceramic capacitor code calculator",
+        "smd code reader online",
+        "103 smd resistor",
+        "104 ceramic capacitor",
+        "01c eia-96",
+        "pcb macro magnifier"
+      ],
+      "features": [
+        "Complete 01-96 EIA-96 1% Lookup Table & All Multiplier Letters (Z through F)",
+        "3-Digit, 4-Digit, R/K/M Decimal Notation, and 000 Jumper SMD Decoding",
+        "Ceramic Capacitor Code Decoder (pF / nF / µF) With Tolerance & Voltage Codes",
+        "Tap-to-Start Rear Camera Macro Magnifier With Freeze-Frame & Contrast Filter",
+        "Export Result Card (PNG) & Shareable Preset Link With Zero Network Processing"
+      ],
+      "howTo": [
+        {
+          "name": "Select SMD Resistor or Ceramic Capacitor mode",
+          "text": "Choose the component type or open the Macro Camera Magnifier tab to zoom in on tiny 0402/0603 silkscreen markings."
+        },
+        {
+          "name": "Type the printed marking code",
+          "text": "Enter codes such as 103, 472, 4R7, 01C, 1002, 000, or capacitor markings like 104, 103K, or 1H104K for instant decoding."
+        },
+        {
+          "name": "Use Freeze Frame & High-Contrast Filter if needed",
+          "text": "Tap Start Rear Camera Magnifier, adjust digital zoom, freeze the frame, and toggle the contrast filter to inspect faded ink."
+        },
+        {
+          "name": "Export or share the decoded value",
+          "text": "Click Export Result Card (PNG) or Copy Shareable Link to document PCB repair notes. Verify critical rails with a multimeter."
+        }
+      ],
+      "faq": [
+        {
+          "q": "How does EIA-96 SMD resistor coding work?",
+          "a": "EIA-96 uses a 2-digit index (01 to 96) mapping to a 3-digit E96 ±1% base value, followed by a multiplier letter from Z (x0.001) to F (x100,000). For example, 01C = 100 x 100 = 10 kΩ."
+        },
+        {
+          "q": "What is the difference between 103 on an SMD resistor vs a ceramic capacitor?",
+          "a": "On an SMD resistor, 103 means 10 x 10^3 Ohms = 10 kΩ. On a ceramic capacitor, 103 means 10 x 10^3 picofarads = 10,000 pF = 10 nF (0.01 µF)."
+        },
+        {
+          "q": "Does the Macro Camera Magnifier upload video frames?",
+          "a": "No. Camera access starts only when you tap Start Rear Camera Magnifier, renders strictly on a local HTML5 Canvas in browser memory, and stops immediately when you close or stop it."
+        },
+        {
+          "q": "Can unmarked SMD MLCC capacitors be decoded optically?",
+          "a": "No. Most surface-mount multilayer ceramic capacitors (0201 to 1206) have no printed code; measuring them requires an out-of-circuit LCR meter or schematic BOM."
         }
       ],
       "clientSideOnly": true,

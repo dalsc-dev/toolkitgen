@@ -123,6 +123,9 @@ export const INTERACTIVE_SENSOR_EXCLUDED_TOOL_IDS = new Set([
   'camera_dead_pixel_test',
   'speaker_water_eject_test',
   'mic_spectrum_analyzer',
+  'smd_resistor_capacitor_decoder',
+  'touchscreen_deadzone_ghost_test',
+  'bluetooth_audio_latency_test',
 ]);
 
 /** Wave-1 tools that use the strict gated post-result inline support prompt. */

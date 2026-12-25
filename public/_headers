@@ -12,6 +12,15 @@
 /mywot73343469a463c45df71b.html
   X-Robots-Tag: noindex, nofollow
 
+/search-index.json
+  X-Robots-Tag: noindex, follow
+
+/rss.xml
+  X-Robots-Tag: noindex, follow
+
+/tools.json
+  X-Robots-Tag: noindex, follow
+
 /sw.js
   Cache-Control: public, max-age=0, no-cache, must-revalidate
 

@@ -463,7 +463,30 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
 
         <!-- e. Tool interactive stage (the tool itself) -->
         <section id="tool-app-stage" class="tool-card bg-white rounded-3xl p-4 sm:p-10 border border-slate-200/80 shadow-xl overflow-hidden scroll-mt-28 min-w-0 max-w-full">
-          <slot name="tool-ui" />
+          <div id="tg-theater-bar" class="flex items-center justify-between gap-3 mb-4">
+            <span id="tg-theater-title" class="hidden text-sm font-black text-slate-900 tracking-tight truncate">
+              {cleanName}
+            </span>
+            <button
+              type="button"
+              id="tg-theater-toggle"
+              aria-pressed="false"
+              aria-label="Toggle Theater Focus Mode"
+              title="Theater Focus Mode (Esc to exit)"
+              class="ml-auto inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 border border-slate-200/90 transition-colors cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#C44322]"
+            >
+              <svg id="tg-theater-icon-enter" class="w-3.5 h-3.5 text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4h4M20 8V4h-4M4 16v4h4M20 16v4h-4" />
+              </svg>
+              <svg id="tg-theater-icon-exit" class="w-3.5 h-3.5 text-slate-600 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5" />
+              </svg>
+              <span id="tg-theater-label">Focus Mode</span>
+            </button>
+          </div>
+          <div class="tg-stage-body min-w-0">
+            <slot name="tool-ui" />
+          </div>
         </section>
 
         <!-- Post-Result Voluntary Support Card (Tier A/B only; separated from Slot 1 ad by Quick Summary + Specs block) -->
@@ -874,6 +897,36 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
     }
 
     // Bookmark button logic (localStorage tk_bookmarks)
+    const theaterBtn = document.getElementById('tg-theater-toggle');
+    const theaterLabel = document.getElementById('tg-theater-label');
+    const theaterTitle = document.getElementById('tg-theater-title');
+    const iconEnter = document.getElementById('tg-theater-icon-enter');
+    const iconExit = document.getElementById('tg-theater-icon-exit');
+
+    function setTheaterMode(active) {
+      document.body.classList.toggle('tg-theater-mode', active);
+      if (theaterBtn) theaterBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      if (theaterLabel) theaterLabel.textContent = active ? 'Exit Focus (Esc)' : 'Focus Mode';
+      if (theaterTitle) theaterTitle.classList.toggle('hidden', !active);
+      if (iconEnter) iconEnter.classList.toggle('hidden', active);
+      if (iconExit) iconExit.classList.toggle('hidden', !active);
+      try {
+        window.dispatchEvent(new Event('resize'));
+      } catch (e) {}
+    }
+
+    theaterBtn?.addEventListener('click', () => {
+      const next = !document.body.classList.contains('tg-theater-mode');
+      setTheaterMode(next);
+    });
+
+    document.addEventListener('keydown', (evt) => {
+      if (evt.key === 'Escape' && document.body.classList.contains('tg-theater-mode')) {
+        setTheaterMode(false);
+        theaterBtn?.focus();
+      }
+    });
+
     const bookmarkBtn = document.getElementById('tool-bookmark-btn');
     const bookmarkText = document.getElementById('bookmark-text');
     const bookmarkIcon = document.getElementById('bookmark-icon');

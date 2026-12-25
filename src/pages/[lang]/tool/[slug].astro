@@ -1,6 +1,11 @@
 ---
 import { getCollection, type CollectionEntry } from 'astro:content';
 import ToolLayout from '@layouts/ToolLayout.astro';
+import EnvScrubberIsland from '@tools/env_secret_scrubber/EnvScrubberIsland';
+import McpConverterIsland from '@tools/mcp_config_converter/McpConverterIsland';
+import SmdDecoderIsland from '@tools/smd_resistor_capacitor_decoder/SmdDecoderIsland';
+import TouchscreenTestIsland from '@tools/touchscreen_deadzone_ghost_test/TouchscreenTestIsland';
+import BluetoothLatencyIsland from '@tools/bluetooth_audio_latency_test/BluetoothLatencyIsland';
 import { processMath } from '@lib/math';
 import {
   SUPPORTED_LANGS,
@@ -156,6 +161,7 @@ const contentWordCount = plainContentText ? plainContentText.split(' ').length :
   lang={lang}
   alternates={alternates}
   presetLinks={presetLinks}
+  schemaMode={['env_secret_scrubber', 'mcp_config_converter', 'smd_resistor_capacitor_decoder', 'touchscreen_deadzone_ghost_test', 'bluetooth_audio_latency_test', 'speaker_water_eject_test', 'camera_dead_pixel_test', 'screenshot_secret_scanner', 'dead_pixel_check', 'mouse_polling_rate_hz'].includes(id) ? 'breadcrumb-only' : 'full'}
   uiLabels={uiLabels}
 >
   <div slot="tool-ui">
@@ -184,16 +190,28 @@ const contentWordCount = plainContentText ? plainContentText.split(' ').length :
         })();
       </script>
     )}
-    <div>
-      <div class="tool-stage-card overflow-hidden" set:html={sanitizedToolHtml} />
-      {toolScript && (
-        <script
-          is:inline
-          type={/^\s*import\b/m.test(toolScript) ? 'module' : undefined}
-          set:html={toolScript}
-        />
-      )}
-    </div>
+    {id === 'env_secret_scrubber' ? (
+      <EnvScrubberIsland client:visible />
+    ) : id === 'mcp_config_converter' ? (
+      <McpConverterIsland client:visible />
+    ) : id === 'smd_resistor_capacitor_decoder' ? (
+      <SmdDecoderIsland client:visible />
+    ) : id === 'touchscreen_deadzone_ghost_test' ? (
+      <TouchscreenTestIsland client:visible />
+    ) : id === 'bluetooth_audio_latency_test' ? (
+      <BluetoothLatencyIsland client:visible />
+    ) : (
+      <div>
+        <div class="tool-stage-card overflow-hidden" set:html={sanitizedToolHtml} />
+        {toolScript && (
+          <script
+            is:inline
+            type={/^\s*import\b/m.test(toolScript) ? 'module' : undefined}
+            set:html={toolScript}
+          />
+        )}
+      </div>
+    )}
   </div>
   <div slot="article" set:html={sanitizedArticleHtml} />
 </ToolLayout>

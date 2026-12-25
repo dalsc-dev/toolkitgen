@@ -1,3 +1,5 @@
+import { WAVE2_I18N_SLUGS, WAVE2_TRANSLATIONS } from './i18n-tools-wave2';
+
 export const SUPPORTED_LANGS = ['es', 'pt', 'de', 'fr', 'ja', 'ko'] as const;
 export type SupportedLang = (typeof SUPPORTED_LANGS)[number];
 
@@ -17,6 +19,7 @@ export const I18N_TOOL_SLUGS = [
   'mandi_chest_lucky_picker',
   'touchpad_gesture_heatmap',
   'mic_spectrum_analyzer',
+  ...WAVE2_I18N_SLUGS,
 ] as const;
 
 export const UI_LABELS: Record<
@@ -947,5 +950,5 @@ export function getToolAlternates(slug: string) {
 }
 
 export function getLocalizedToolData(lang: SupportedLang, slug: string): LocalizedToolEntry | null {
-  return TOOL_TRANSLATIONS[slug]?.[lang] || null;
+  return TOOL_TRANSLATIONS[slug]?.[lang] || WAVE2_TRANSLATIONS[slug]?.[lang] || null;
 }

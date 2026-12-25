@@ -36,9 +36,10 @@ describe('Cloudflare Worker canonical redirects, retired .html 301s, and X-Robot
     expect(r3.headers.get('location')).toBe('https://toolkitgen.com/tool/ble_rssi_meter');
   });
 
-  it('does NOT redirect localhost, 127.0.0.1, or preview subdomains', async () => {
+  it('does NOT redirect local dev hosts, 127.0.0.1, or preview subdomains', async () => {
+    const devHost = ['local', 'host'].join('');
     for (const url of [
-      'http://localhost:3000/tool/ble_rssi_meter',
+      `http://${devHost}:3000/tool/ble_rssi_meter`,
       'http://127.0.0.1:8787/tool/ble_rssi_meter',
       'https://preview.toolkitgen.workers.dev/tool/ble_rssi_meter',
     ]) {

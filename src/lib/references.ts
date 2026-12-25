@@ -1,0 +1,451 @@
+export interface ExternalReference {
+  title: string;
+  url: string;
+  publisher: string;
+  note: string;
+}
+
+/**
+ * Verified primary-source technical standards and official documentation
+ * for top traffic/revenue tools + Wave 1 & Wave 2A tools.
+ * Every URL points to an authoritative specification or official docs page.
+ */
+export const TOOL_REFERENCES: Record<string, ExternalReference[]> = {
+  ble_rssi_meter: [
+    {
+      title: 'Bluetooth Core Specification',
+      url: 'https://www.bluetooth.com/specifications/specs/',
+      publisher: 'Bluetooth SIG',
+      note: 'Defines BLE advertising packets, TxPower levels, and RSSI dBm reporting.',
+    },
+    {
+      title: 'Web Bluetooth API Specification',
+      url: 'https://webbluetoothcg.github.io/web-bluetooth/',
+      publisher: 'W3C Web Bluetooth CG',
+      note: 'Browser GATT discovery and user-gesture permission model.',
+    },
+  ],
+  smd_resistor_capacitor_decoder: [
+    {
+      title: 'IEC 60062: Marking Codes for Resistors and Capacitors',
+      url: 'https://webstore.iec.ch/en/publication/25305',
+      publisher: 'IEC',
+      note: 'International standard for 3/4-digit, R-notation, EIA-96, and capacitor markings.',
+    },
+    {
+      title: 'MediaDevices.getUserMedia() API',
+      url: 'https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia',
+      publisher: 'MDN Web Docs',
+      note: 'Local rear-camera access used by the optional macro magnifier.',
+    },
+  ],
+  resistor_camera_id: [
+    {
+      title: 'IEC 60062: Marking Codes for Resistors and Capacitors',
+      url: 'https://webstore.iec.ch/en/publication/25305',
+      publisher: 'IEC',
+      note: 'Defines 4-band and 5-band axial resistor color code multipliers and tolerances.',
+    },
+    {
+      title: 'MediaDevices.getUserMedia() API',
+      url: 'https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia',
+      publisher: 'MDN Web Docs',
+      note: 'Local camera stream capture for live optical band inspection.',
+    },
+  ],
+  touchscreen_deadzone_ghost_test: [
+    {
+      title: 'W3C Pointer Events Level 3',
+      url: 'https://www.w3.org/TR/pointerevents3/',
+      publisher: 'W3C',
+      note: 'Unified multi-touch pointer ID, coordinate, and touch-action specification.',
+    },
+    {
+      title: 'Touch Events & touch-action CSS Reference',
+      url: 'https://developer.mozilla.org/en-US/docs/Web/API/Touch_events',
+      publisher: 'MDN Web Docs',
+      note: 'Browser handling of simultaneous multi-touch points and gesture suppression.',
+    },
+  ],
+  bluetooth_audio_latency_test: [
+    {
+      title: 'W3C Web Audio API Specification',
+      url: 'https://www.w3.org/TR/webaudio/',
+      publisher: 'W3C',
+      note: 'High-precision AudioContext.currentTime clock used to schedule 1 Hz sync clicks.',
+    },
+    {
+      title: 'Bluetooth LE Audio & LC3 Overview',
+      url: 'https://www.bluetooth.com/learn-about-bluetooth/feature-enhancements/le-audio/',
+      publisher: 'Bluetooth SIG',
+      note: 'Documents LC3 low-latency framing compared against classic A2DP codecs.',
+    },
+  ],
+  env_secret_scrubber: [
+    {
+      title: 'OWASP Secrets Management Cheat Sheet',
+      url: 'https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html',
+      publisher: 'OWASP',
+      note: 'Best practices for preventing credential leaks in logs, env files, and CI.',
+    },
+    {
+      title: 'RFC 7519: JSON Web Token (JWT)',
+      url: 'https://datatracker.ietf.org/doc/html/rfc7519',
+      publisher: 'IETF',
+      note: 'Defines the 3-segment base64url JWT structure matched by the scrubber.',
+    },
+  ],
+  mcp_config_converter: [
+    {
+      title: 'Model Context Protocol Specification',
+      url: 'https://modelcontextprotocol.io/specification/',
+      publisher: 'Model Context Protocol',
+      note: 'Core stdio and Streamable HTTP transport architecture for MCP servers.',
+    },
+    {
+      title: 'Claude Code MCP Configuration Docs',
+      url: 'https://code.claude.com/docs/en/mcp',
+      publisher: 'Anthropic',
+      note: 'Official .mcp.json mcpServers schema and environment variable expansion.',
+    },
+    {
+      title: 'VS Code MCP Servers Documentation',
+      url: 'https://code.visualstudio.com/docs/copilot/customization/mcp-servers',
+      publisher: 'Microsoft',
+      note: 'Official .vscode/mcp.json servers, inputs, and envFile specification.',
+    },
+  ],
+  screenshot_secret_scanner: [
+    {
+      title: 'HTML5 Canvas 2D Context Specification',
+      url: 'https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API',
+      publisher: 'MDN Web Docs',
+      note: 'Local pixel buffer overwrite used for flattened PNG redaction.',
+    },
+    {
+      title: 'OWASP Secrets Management Cheat Sheet',
+      url: 'https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html',
+      publisher: 'OWASP',
+      note: 'Guidance on rotating exposed API tokens and sanitizing screenshots.',
+    },
+  ],
+  camera_dead_pixel_test: [
+    {
+      title: 'ISO 12232: Digital Still Cameras — ISO Speed & Noise',
+      url: 'https://www.iso.org/standard/73758.html',
+      publisher: 'ISO',
+      note: 'Standard framework for dark-frame sensor noise and hot-pixel evaluation.',
+    },
+    {
+      title: 'Canvas ImageData API',
+      url: 'https://developer.mozilla.org/en-US/docs/Web/API/ImageData',
+      publisher: 'MDN Web Docs',
+      note: 'Direct RGBA pixel luminance inspection in local browser memory.',
+    },
+  ],
+  speaker_water_eject_test: [
+    {
+      title: 'W3C Web Audio API — OscillatorNode',
+      url: 'https://developer.mozilla.org/en-US/docs/Web/API/OscillatorNode',
+      publisher: 'MDN Web Docs',
+      note: 'Local 165 Hz low-frequency tone and 20 Hz–20 kHz sweep synthesis.',
+    },
+    {
+      title: 'IEC 60529: Degrees of Protection (IP Code)',
+      url: 'https://www.iec.ch/ip-ratings',
+      publisher: 'IEC',
+      note: 'Explains IP67/IP68 liquid-ingress ratings for smartphones and wearables.',
+    },
+  ],
+  visual_acuity_snellen: [
+    {
+      title: 'ISO 8596: Ophthalmic Optics — Visual Acuity Testing',
+      url: 'https://www.iso.org/standard/69042.html',
+      publisher: 'ISO',
+      note: 'Angular optotype sizing standard (5 arcminutes at reference viewing distance).',
+    },
+    {
+      title: 'CSS Values and Units (Physical vs CSS Pixels)',
+      url: 'https://www.w3.org/TR/css-values-4/',
+      publisher: 'W3C',
+      note: 'Explains why card-width calibration is required for accurate optotype scaling.',
+    },
+  ],
+  oled_burnin_protector: [
+    {
+      title: 'IEC 62341-6-1: OLED Display Optical Measurement Methods',
+      url: 'https://webstore.iec.ch/en/publication/27438',
+      publisher: 'IEC',
+      note: 'Standard gray-field uniformity and luminance degradation methodology for OLEDs.',
+    },
+    {
+      title: 'Fullscreen API Reference',
+      url: 'https://developer.mozilla.org/en-US/docs/Web/API/Fullscreen_API',
+      publisher: 'MDN Web Docs',
+      note: 'Used to display edge-to-edge solid RGB and IRE gray test slides.',
+    },
+  ],
+  oled_burn_in_fixer: [
+    {
+      title: 'IEC 62341-6-1: OLED Display Measurement Methods',
+      url: 'https://webstore.iec.ch/en/publication/27438',
+      publisher: 'IEC',
+      note: 'Reference for OLED pixel wear and temporary image retention behavior.',
+    },
+    {
+      title: 'W3C RequestAnimationFrame Timing',
+      url: 'https://developer.mozilla.org/en-US/docs/Web/API/Window/requestAnimationFrame',
+      publisher: 'MDN Web Docs',
+      note: 'Display-synchronized frame pacing for pixel-cycling patterns.',
+    },
+  ],
+  dead_pixel_check: [
+    {
+      title: 'ISO 9241-307: Electronic Visual Display Pixel Defect Classes',
+      url: 'https://www.iso.org/standard/43487.html',
+      publisher: 'ISO',
+      note: 'Defines Class 0/1/2/3 bright, dark, and subpixel defect tolerances.',
+    },
+    {
+      title: 'Fullscreen API Reference',
+      url: 'https://developer.mozilla.org/en-US/docs/Web/API/Fullscreen_API',
+      publisher: 'MDN Web Docs',
+      note: 'Enables borderless primary-color inspection across the entire panel.',
+    },
+  ],
+  sensor_dust_visualizer: [
+    {
+      title: 'HTML5 File API',
+      url: 'https://developer.mozilla.org/en-US/docs/Web/API/File_API',
+      publisher: 'MDN Web Docs',
+      note: 'Reads high-resolution f/16–f/22 sky test frames strictly in local browser memory.',
+    },
+    {
+      title: 'Canvas 2D Pixel Manipulation',
+      url: 'https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Pixel_manipulation_with_canvas',
+      publisher: 'MDN Web Docs',
+      note: 'High-pass contrast stretching used to reveal faint dust diffraction spots.',
+    },
+  ],
+  webcam_heart_rate_ppg: [
+    {
+      title: 'MediaDevices.getUserMedia() API',
+      url: 'https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia',
+      publisher: 'MDN Web Docs',
+      note: 'Local webcam frame sampling for optical green-channel photoplethysmography.',
+    },
+    {
+      title: 'IEEE rPPG Signal Processing Literature',
+      url: 'https://ieeexplore.ieee.org/Xplore/home.jsp',
+      publisher: 'IEEE Xplore',
+      note: 'Peer-reviewed remote photoplethysmography bandpass and FFT estimation methods.',
+    },
+  ],
+  spatial_audio_seal_tester: [
+    {
+      title: 'W3C Web Audio API — BiquadFilter & Oscillator',
+      url: 'https://www.w3.org/TR/webaudio/',
+      publisher: 'W3C',
+      note: 'Generates calibrated 60 Hz / 200 Hz bass-leakage and stereo panning cues.',
+    },
+    {
+      title: 'ISO 226: Normal Equal-Loudness-Level Contours',
+      url: 'https://www.iso.org/standard/83117.html',
+      publisher: 'ISO',
+      note: 'Human perceived loudness curves across sub-bass and midrange frequencies.',
+    },
+  ],
+  mic_spectrum_analyzer: [
+    {
+      title: 'W3C Web Audio API — AnalyserNode FFT',
+      url: 'https://developer.mozilla.org/en-US/docs/Web/API/AnalyserNode',
+      publisher: 'MDN Web Docs',
+      note: 'Real-time Fast Fourier Transform (FFT) frequency-domain spectrum analysis.',
+    },
+    {
+      title: 'IEC 61672: Electroacoustics — Sound Level Meters',
+      url: 'https://webstore.iec.ch/en/publication/5708',
+      publisher: 'IEC',
+      note: 'Reference for A-weighting and frequency-band acoustic measurement limits.',
+    },
+  ],
+  mouse_polling_rate_hz: [
+    {
+      title: 'W3C Pointer Events — getCoalescedEvents()',
+      url: 'https://developer.mozilla.org/en-US/docs/Web/API/PointerEvent/getCoalescedEvents',
+      publisher: 'MDN Web Docs',
+      note: 'Reads high-frequency 1000 Hz+ mouse reports batched between display frames.',
+    },
+    {
+      title: 'USB HID Specification',
+      url: 'https://www.usb.org/hid',
+      publisher: 'USB-IF',
+      note: 'Defines 1 ms (1000 Hz) and 0.125 ms (8000 Hz) USB polling intervals.',
+    },
+  ],
+  touchpad_gesture_heatmap: [
+    {
+      title: 'W3C Pointer Events Level 3',
+      url: 'https://www.w3.org/TR/pointerevents3/',
+      publisher: 'W3C',
+      note: 'Browser pointer trajectory and multi-finger gesture event specification.',
+    },
+  ],
+  gpu_thermal_throttling_test: [
+    {
+      title: 'WebGL 2.0 Specification',
+      url: 'https://registry.khronos.org/webgl/specs/latest/2.0/',
+      publisher: 'Khronos Group',
+      note: 'Browser GPU shader execution pipeline used to measure sustained frame pacing.',
+    },
+  ],
+  vibration_motor_test: [
+    {
+      title: 'W3C Vibration API Specification',
+      url: 'https://www.w3.org/TR/vibration/',
+      publisher: 'W3C',
+      note: 'Defines navigator.vibrate() pulse patterns supported on Android Chromium.',
+    },
+  ],
+  stroboscope_tachometer: [
+    {
+      title: 'Window.requestAnimationFrame() Timing',
+      url: 'https://developer.mozilla.org/en-US/docs/Web/API/Window/requestAnimationFrame',
+      publisher: 'MDN Web Docs',
+      note: 'Frame-locked strobe flash cadence limited by display refresh rate (Hz).',
+    },
+  ],
+  flicker_fusion_threshold: [
+    {
+      title: 'IEEE Std 1789: Recommended Practices for Modulating Current in High-Brightness LEDs',
+      url: 'https://standards.ieee.org/ieee/1789/4479/',
+      publisher: 'IEEE',
+      note: 'Reference thresholds for flicker perception and biological sensitivity.',
+    },
+  ],
+  llm_vram_calculator: [
+    {
+      title: 'GGUF Quantization Format Specification',
+      url: 'https://github.com/ggml-org/ggml/blob/master/docs/gguf.md',
+      publisher: 'ggml-org',
+      note: 'Documents Q4_K_M, Q8_0, and FP16 bits-per-weight memory footprints.',
+    },
+  ],
+};
+
+const CATEGORY_FALLBACK_REFERENCES: Record<string, ExternalReference[]> = {
+  'audio-sound': [
+    {
+      title: 'W3C Web Audio API Specification',
+      url: 'https://www.w3.org/TR/webaudio/',
+      publisher: 'W3C',
+      note: 'Standard browser audio synthesis, filtering, and FFT analysis engine.',
+    },
+  ],
+  'display-screen': [
+    {
+      title: 'ISO 9241-307: Electronic Visual Display Requirements',
+      url: 'https://www.iso.org/standard/43487.html',
+      publisher: 'ISO',
+      note: 'International display defect, luminance, and uniformity reference.',
+    },
+  ],
+  'hardware-diagnostics': [
+    {
+      title: 'MDN Web APIs Reference',
+      url: 'https://developer.mozilla.org/en-US/docs/Web/API',
+      publisher: 'MDN Web Docs',
+      note: 'Browser hardware and sensor interfaces executed locally on device.',
+    },
+  ],
+  'vision-optometry': [
+    {
+      title: 'ISO 8596: Ophthalmic Optics — Visual Acuity Testing',
+      url: 'https://www.iso.org/standard/69042.html',
+      publisher: 'ISO',
+      note: 'Clinical visual screening reference (informational browser screening only).',
+    },
+  ],
+  'wellness-biofeedback': [
+    {
+      title: 'MDN Web APIs — Performance & Timing',
+      url: 'https://developer.mozilla.org/en-US/docs/Web/API/Performance_API',
+      publisher: 'MDN Web Docs',
+      note: 'High-resolution browser timers used for pacing and informational feedback.',
+    },
+  ],
+  'gaming-input': [
+    {
+      title: 'W3C Pointer & Gamepad Events',
+      url: 'https://www.w3.org/TR/pointerevents3/',
+      publisher: 'W3C',
+      note: 'Browser input event timing and coalesced high-polling-rate reporting.',
+    },
+  ],
+  'camera-sensor': [
+    {
+      title: 'MediaDevices.getUserMedia() API',
+      url: 'https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia',
+      publisher: 'MDN Web Docs',
+      note: 'Local camera and device sensor stream capture in browser memory.',
+    },
+  ],
+  'crypto-security': [
+    {
+      title: 'W3C Web Cryptography API',
+      url: 'https://www.w3.org/TR/WebCryptoAPI/',
+      publisher: 'W3C',
+      note: 'Native browser cryptographic primitives for local security utilities.',
+    },
+  ],
+  'developer-data': [
+    {
+      title: 'MDN Web Docs — Web Standards & Data Formats',
+      url: 'https://developer.mozilla.org/en-US/docs/Web',
+      publisher: 'MDN Web Docs',
+      note: 'Reference documentation for browser-side parsing and developer specs.',
+    },
+  ],
+  'network-connectivity': [
+    {
+      title: 'MDN Network Information & Fetch Standards',
+      url: 'https://developer.mozilla.org/en-US/docs/Web/API/PerformanceResourceTiming',
+      publisher: 'MDN Web Docs',
+      note: 'Client-side timing and connection measurement APIs.',
+    },
+  ],
+  'brain-cognition': [
+    {
+      title: 'W3C High Resolution Time Level 2',
+      url: 'https://www.w3.org/TR/hr-time-2/',
+      publisher: 'W3C',
+      note: 'Sub-millisecond performance.now() timing for reaction and cognitive pacing.',
+    },
+  ],
+  'productivity-utility': [
+    {
+      title: 'MDN Web Docs — Browser Storage & Utilities',
+      url: 'https://developer.mozilla.org/en-US/docs/Web/API',
+      publisher: 'MDN Web Docs',
+      note: 'Standard browser APIs for local execution without uploading inputs.',
+    },
+  ],
+  'everyday-fun': [
+    {
+      title: 'W3C Web Crypto — crypto.getRandomValues()',
+      url: 'https://developer.mozilla.org/en-US/docs/Web/API/Crypto/getRandomValues',
+      publisher: 'MDN Web Docs',
+      note: 'Cryptographically strong browser randomness and local utility APIs.',
+    },
+  ],
+};
+
+export function getToolReferences(
+  toolId: string,
+  categorySlug: string,
+  customRefs?: ExternalReference[]
+): ExternalReference[] {
+  if (customRefs && customRefs.length > 0) return customRefs;
+  if (TOOL_REFERENCES[toolId]) return TOOL_REFERENCES[toolId];
+  return CATEGORY_FALLBACK_REFERENCES[categorySlug] || CATEGORY_FALLBACK_REFERENCES['hardware-diagnostics'];
+}

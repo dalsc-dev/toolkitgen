@@ -162,6 +162,7 @@ const {
   faq,
   howTo,
   related,
+  references = [],
   datePublished,
   dateModified,
   author = 'ToolkitGen Engineering Team',
@@ -229,6 +230,7 @@ const contentWordCount = plainContentText ? plainContentText.split(' ').length :
   noindex={noindex}
   alternates={alternates}
   presetLinks={presetLinks}
+  references={references}
   schemaMode={['env_secret_scrubber', 'mcp_config_converter', 'smd_resistor_capacitor_decoder', 'touchscreen_deadzone_ghost_test', 'bluetooth_audio_latency_test'].includes(id) ? 'breadcrumb-only' : 'full'}
 >
   <div slot="tool-ui">

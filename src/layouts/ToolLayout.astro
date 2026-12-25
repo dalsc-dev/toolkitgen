@@ -10,6 +10,7 @@ import { generateJsonLd } from '@lib/schema';
 import { getCanonicalCategory } from '@lib/taxonomy';
 import { getAdExperimentVariant, getMaxManualAdSlots } from '@lib/ads';
 import { CONTACT_EMAIL } from '@lib/copy';
+import { getToolReferences, type ExternalReference } from '@lib/references';
 
 interface FAQItem {
   q: string;
@@ -60,6 +61,7 @@ interface Props {
   alternates?: Array<{ hreflang: string; href: string }>;
   presetLinks?: Array<{ href: string; label: string; active?: boolean }>;
   extraBreadcrumbs?: Array<{ name: string; url: string }>;
+  references?: ExternalReference[];
   schemaMode?: 'full' | 'breadcrumb-only';
   uiLabels?: {
     runsInBrowser?: string;
@@ -99,6 +101,7 @@ const {
   alternates = [],
   presetLinks = [],
   extraBreadcrumbs = [],
+  references = [],
   schemaMode = 'full',
   uiLabels = {},
 } = Astro.props;
@@ -115,6 +118,7 @@ const canonicalUrl = canonicalOverride || `https://toolkitgen.com/tool/${id}`;
 const canonicalCat = getCanonicalCategory(category);
 const categorySlug = canonicalCat.slug;
 const categoryName = canonicalCat.name;
+const toolReferences = getToolReferences(id, categorySlug, references);
 const SCHEMA_LANGS: Record<string, string> = {
   en: 'en-US',
   es: 'es-ES',
@@ -626,6 +630,30 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
             }
             targetId="tool-app-stage"
           />
+
+          {toolReferences.length > 0 && (
+            <section id="tool-technical-references" class="pt-6 border-t border-slate-100 space-y-3" aria-label="Standards and technical references">
+              <h3 class="text-xs font-black uppercase tracking-wider text-slate-600 m-0">
+                Standards &amp; Technical References
+              </h3>
+              <ul class="space-y-2 list-none p-0 m-0 text-xs text-slate-600">
+                {toolReferences.map((ref) => (
+                  <li class="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-2">
+                    <a
+                      href={ref.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="font-bold text-slate-800 hover:text-[#C44322] underline underline-offset-2 shrink-0"
+                    >
+                      {ref.title}
+                    </a>
+                    <span class="text-[11px] font-mono text-slate-500 shrink-0">({ref.publisher})</span>
+                    <span class="text-slate-600">- {ref.note}</span>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
 
           <div class="pt-4 border-t border-slate-100 text-xs text-slate-500 flex flex-wrap items-center justify-between gap-2">
             <span>Last updated: {new Date(dateModified).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })} &middot; Reviewed by {author}</span>

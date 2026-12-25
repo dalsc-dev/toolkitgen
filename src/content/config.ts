@@ -31,6 +31,12 @@ const toolsCollection = defineCollection({
       id: z.string(),
       name: z.string(),
     })).default([]),
+    references: z.array(z.object({
+      title: z.string(),
+      url: z.string().url(),
+      publisher: z.string(),
+      note: z.string(),
+    })).default([]),
     adSlots: z.object({
       top: z.boolean().default(true),
       sidebar: z.boolean().default(true),

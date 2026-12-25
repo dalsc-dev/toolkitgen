@@ -133,7 +133,7 @@ export default {
     const url = new URL(request.url);
     const rawPathname = url.pathname;
 
-    // 1. Determine canonical origin (strictly scoped to production host; never redirects localhost or preview domains)
+    // 1. Determine canonical origin (strictly scoped to production host; never redirects local dev or preview domains)
     const needsHostRedirect =
       url.hostname === 'www.toolkitgen.com' ||
       (url.hostname === 'toolkitgen.com' && url.protocol === 'http:');

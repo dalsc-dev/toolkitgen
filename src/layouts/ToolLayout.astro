@@ -910,6 +910,10 @@ const htmlCitation = `<a href="${canonicalUrl}">${cleanName} on Toolkit Gen</a>`
       if (theaterTitle) theaterTitle.classList.toggle('hidden', !active);
       if (iconEnter) iconEnter.classList.toggle('hidden', active);
       if (iconExit) iconExit.classList.toggle('hidden', !active);
+      if (active) {
+        const stage = document.getElementById('tool-app-stage');
+        stage?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
       try {
         window.dispatchEvent(new Event('resize'));
       } catch (e) {}

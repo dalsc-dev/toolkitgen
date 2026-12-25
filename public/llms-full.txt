@@ -6,7 +6,7 @@
 - Homepage: https://toolkitgen.com
 - Framework: Static Astro Architecture
 - Execution Boundary: Client-side JavaScript / WebAssembly / Web APIs (WebHID, WebCodecs, WebGPU, WebCrypto)
-- Total Active Tools: 129
+- Total Active Tools: 130
 - Total Technical Guides: 27
 - Total Specialized Hubs: 1
 
@@ -2297,6 +2297,28 @@
     A: Small rebounds under 0.15 typically sit harmlessly inside default game deadzones (0.15–0.20). Rebounds above 0.25 to 0.45 frequently register as accidental opposite inputs in precision games like Super Smash Bros., Rocket League, or low-deadzone FPS titles.
   * Q: Do Hall-effect or TMR thumbsticks still experience snapback?
     A: Yes—while magnetic Hall-effect and Tunnel Magnetoresistance (TMR) sensors eliminate potentiometer carbon wear (stopping most resting drift), snapback comes from the physical centering spring and thumbstick mass, so stiff new magnetic modules can still rebound past center unless damped or filtered in firmware.
+
+### Hall-Effect Keyboard Rapid-Trigger & SOCD Tester
+- URL: https://toolkitgen.com/tool/hall_effect_socd_tester
+- Summary: Test keyboard SOCD (Snap Tap), A/D counter-strafe overlap in milliseconds, and Rapid-Trigger repeat speed locally in your browser.
+- Overview: This browser tester uses high-resolution KeyboardEvent timestamps to classify SOCD firmware behavior (Last-Input Priority / Snap Tap, Neutral Cancellation, or Standard Both-Held), measure A/D counter-strafe overlap or dead-gap in milliseconds, and benchmark Rapid-Trigger repeat cycles locally.
+- Key Capabilities:
+  * Live SOCD Resolution Classifier (Last-Input Priority / Neutral / Standard Both-Held)
+  * 10-Strafe Counter-Strafe Overlap (+ms) & Dead-Gap (-ms) Timer With Consistency Score
+  * Rapid-Trigger Press-Release-Press Reset Cycle Speed Benchmark
+  * Strict e.repeat Filtering & Active-Only Arrow Key Scroll Lock
+  * Exportable PNG Result Card, Shareable Preset Links & window.ToolkitAPI
+- Procedure Steps:
+  * Start keyboard capture: Click Start Keyboard Test to begin capturing non-repeat A/D or ArrowLeft/ArrowRight keydown and keyup timestamps locally.
+  * Test SOCD / Snap Tap resolution: Hold A (or Left Arrow) and press D (or Right Arrow) without lifting A to classify Last-Input Priority, Neutral Cancellation, or Standard Both-Held.
+  * Measure 10 counter-strafes and Rapid Trigger: Alternate A and D 10 times for overlap/gap stats, then tap rapidly to benchmark press-release-press reset cycles and export a PNG card.
+- Frequent Questions:
+  * Q: How does the tester detect Snap Tap or SOCD firmware?
+    A: When you hold A and press D simultaneously, Last-Input Priority firmware emits an automatic keyup for A within 12 ms of D pressing. Standard keyboards keep both keys reported as held simultaneously.
+  * Q: Can a web browser measure exact millimeter Hall-Effect actuation depth?
+    A: No. Browser KeyboardEvent timestamps reflect OS and browser event-loop polling granularity and cannot read raw analog millimeter switch travel directly.
+  * Q: Why does the page stay still when I test ArrowLeft and ArrowRight?
+    A: While keyboard capture is active, the tester calls preventDefault() on ArrowLeft and ArrowRight so arrow-key strafing never scrolls the viewport, while keeping normal scrolling intact when paused.
 
 ### Keyboard Ghosting Test
 - URL: https://toolkitgen.com/tool/nkey_rollover_tester

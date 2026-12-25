@@ -1,0 +1,80 @@
+{
+  "id": "hall_effect_socd_tester",
+  "name": "Hall-Effect Keyboard Rapid-Trigger & SOCD Tester",
+  "title": "Hall-Effect SOCD & Snap Tap Test | Toolkit Gen",
+  "description": "Test keyboard SOCD (Snap Tap), A/D counter-strafe overlap in milliseconds, and Rapid-Trigger repeat speed locally in your browser.",
+  "category": "Gaming / Input",
+  "tags": [
+    "socd keyboard test online",
+    "snap tap tester",
+    "rapid trigger test online",
+    "counter strafe overlap test",
+    "wooting hall effect test",
+    "cs2 socd check",
+    "keyboard overlap timer",
+    "magnetic switch tester"
+  ],
+  "featured": true,
+  "datePublished": "2026-12-25T00:00:00Z",
+  "dateModified": "2026-12-25T00:00:00Z",
+  "author": "ToolkitGen Engineering Team",
+  "quickAnswer": "This browser tester uses high-resolution KeyboardEvent timestamps to classify SOCD firmware behavior (Last-Input Priority / Snap Tap, Neutral Cancellation, or Standard Both-Held), measure A/D counter-strafe overlap or dead-gap in milliseconds, and benchmark Rapid-Trigger repeat cycles locally.",
+  "features": [
+    "Live SOCD Resolution Classifier (Last-Input Priority / Neutral / Standard Both-Held)",
+    "10-Strafe Counter-Strafe Overlap (+ms) & Dead-Gap (-ms) Timer With Consistency Score",
+    "Rapid-Trigger Press-Release-Press Reset Cycle Speed Benchmark",
+    "Strict e.repeat Filtering & Active-Only Arrow Key Scroll Lock",
+    "Exportable PNG Result Card, Shareable Preset Links & window.ToolkitAPI"
+  ],
+  "howTo": [
+    {
+      "name": "Start keyboard capture",
+      "text": "Click Start Keyboard Test to begin capturing non-repeat A/D or ArrowLeft/ArrowRight keydown and keyup timestamps locally."
+    },
+    {
+      "name": "Test SOCD / Snap Tap resolution",
+      "text": "Hold A (or Left Arrow) and press D (or Right Arrow) without lifting A to classify Last-Input Priority, Neutral Cancellation, or Standard Both-Held."
+    },
+    {
+      "name": "Measure 10 counter-strafes and Rapid Trigger",
+      "text": "Alternate A and D 10 times for overlap/gap stats, then tap rapidly to benchmark press-release-press reset cycles and export a PNG card."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How does the tester detect Snap Tap or SOCD firmware?",
+      "a": "When you hold A and press D simultaneously, Last-Input Priority firmware emits an automatic keyup for A within 12 ms of D pressing. Standard keyboards keep both keys reported as held simultaneously."
+    },
+    {
+      "q": "Can a web browser measure exact millimeter Hall-Effect actuation depth?",
+      "a": "No. Browser KeyboardEvent timestamps reflect OS and browser event-loop polling granularity and cannot read raw analog millimeter switch travel directly."
+    },
+    {
+      "q": "Why does the page stay still when I test ArrowLeft and ArrowRight?",
+      "a": "While keyboard capture is active, the tester calls preventDefault() on ArrowLeft and ArrowRight so arrow-key strafing never scrolls the viewport, while keeping normal scrolling intact when paused."
+    },
+    {
+      "q": "Does this keyboard tester log or transmit my keystrokes?",
+      "a": "No. Key events are processed strictly in memory inside your browser tab with zero network requests and zero analytics logging of keystrokes."
+    }
+  ],
+  "related": [
+    {
+      "id": "mouse_polling_rate_hz",
+      "name": "Mouse Polling Rate Test (Hz)"
+    },
+    {
+      "id": "mouse_dpi_deviation_analyzer",
+      "name": "Mouse DPI Deviation Analyzer"
+    },
+    {
+      "id": "gamepad_drift_circularity_tester",
+      "name": "Gamepad Circularity, Trigger & Polling Test"
+    },
+    {
+      "id": "keyboard_ghosting_test",
+      "name": "Keyboard Ghosting & NKRO Test"
+    }
+  ],
+  "articleHtml": "<section class=\"space-y-6\"><h2>SOCD, Snap Tap &amp; Counter-Strafe Timing Reference</h2><p>Simultaneous Opposing Cardinal Directions (SOCD) firmware governs what your keyboard reports when you hold left (A) and press right (D) simultaneously. Last-Input Priority (marketed as Snap Tap or Snappy Tappy) automatically releases the held direction within milliseconds, while standard keyboards keep both keys held. Use the thresholds below to evaluate your firmware and manual counter-strafe consistency.</p><div class=\"overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm\" tabindex=\"0\" role=\"region\" aria-label=\"SOCD and counter-strafe timing reference table\"><table class=\"min-w-full text-left text-sm whitespace-nowrap\"><thead class=\"bg-slate-900 text-white uppercase text-[10px] font-black tracking-widest\"><tr><th class=\"px-5 py-3\">Metric</th><th class=\"px-5 py-3\">Typical Range</th><th class=\"px-5 py-3\">Interpretation</th></tr></thead><tbody class=\"divide-y divide-slate-100 bg-white text-slate-700\"><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">SOCD Auto-Release Latency</td><td class=\"px-5 py-3 font-mono\">0 - 12 ms</td><td class=\"px-5 py-3\">Indicates hardware Last-Input Priority (Snap Tap / SOCD)</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Counter-Strafe Handoff</td><td class=\"px-5 py-3 font-mono\">-10 ms to +10 ms</td><td class=\"px-5 py-3\">Tight competitive A &lt;-&gt; D transition window</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Rapid-Trigger Reset Cycle</td><td class=\"px-5 py-3 font-mono\">&lt;= 55 ms</td><td class=\"px-5 py-3\">Ultra-fast Hall-Effect press-release-press cadence</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Standard Mechanical Repeat</td><td class=\"px-5 py-3 font-mono\">95 - 140 ms</td><td class=\"px-5 py-3\">Fixed mechanical hysteresis reset point</td></tr></tbody></table></div><p>Checking your mouse or controller polling rate too? Open <a href=\"/tool/mouse_polling_rate_hz\">Mouse Polling Rate Test</a>, <a href=\"/tool/mouse_dpi_deviation_analyzer\">Mouse DPI Deviation Analyzer</a>, or <a href=\"/tool/gamepad_drift_circularity_tester\">Gamepad Circularity &amp; Polling Test</a>.</p></section>"
+}

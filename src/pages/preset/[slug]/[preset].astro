@@ -8,6 +8,7 @@ import TouchscreenTestIsland from '@tools/touchscreen_deadzone_ghost_test/Touchs
 import BluetoothLatencyIsland from '@tools/bluetooth_audio_latency_test/BluetoothLatencyIsland';
 import GamepadCircularityIsland from '@tools/gamepad_drift_circularity_tester/GamepadCircularityIsland';
 import IemDiagnosticIsland from '@tools/earphone_iem_diagnostic_suite/IemDiagnosticIsland';
+import HallEffectSocdIsland from '@tools/hall_effect_socd_tester/HallEffectSocdIsland';
 import { processMath } from '@lib/math';
 import { TOOL_PRESETS, getPresetLinks, type PresetConfig } from '@lib/presets';
 
@@ -199,6 +200,11 @@ const serializedPreset = JSON.stringify(presetConfig.queryParams);
         client:visible
         initialPreset={presetConfig.preset}
         initialTab={presetConfig.queryParams.tab as any}
+      />
+    ) : id === 'hall_effect_socd_tester' ? (
+      <HallEffectSocdIsland
+        client:visible
+        initialPreset={presetConfig.preset}
       />
     ) : (
       <div>

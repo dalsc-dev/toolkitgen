@@ -3,7 +3,7 @@
 > Free, high-performance browser-based tools, calculators, and hardware diagnostics. Calculations run in your browser, and inputs are not uploaded to our servers.
 
 ## Documentation & AI Manifests
-- [Machine-Readable Tools Registry](https://toolkitgen.com/tools.json): JSON catalog of all 129 tools, capabilities, tags, and procedures.
+- [Machine-Readable Tools Registry](https://toolkitgen.com/tools.json): JSON catalog of all 130 tools, capabilities, tags, and procedures.
 - [Full Documentation Manifest](https://toolkitgen.com/llms-full.txt): Comprehensive technical descriptions, feature specifications, and FAQs.
 - [XML Sitemap Index](https://toolkitgen.com/sitemap-index.xml): Authoritative index of all static tool, category, hub, and guide endpoints.
 - [All Tools Directory](https://toolkitgen.com/tool): Complete categorized browser utility directory.
@@ -22,7 +22,7 @@
 - [Hardware / Diagnostics](https://toolkitgen.com/category/hardware-diagnostics): 15 interactive in-browser utilities
 - [Productivity / Utility](https://toolkitgen.com/category/productivity-utility): 3 interactive in-browser utilities
 - [Everyday / Fun](https://toolkitgen.com/category/everyday-fun): 3 interactive in-browser utilities
-- [Gaming / Input](https://toolkitgen.com/category/gaming-input): 22 interactive in-browser utilities
+- [Gaming / Input](https://toolkitgen.com/category/gaming-input): 23 interactive in-browser utilities
 - [Display / Screen](https://toolkitgen.com/category/display-screen): 18 interactive in-browser utilities
 - [Wellness / Biofeedback](https://toolkitgen.com/category/wellness-biofeedback): 2 interactive in-browser utilities
 
@@ -172,6 +172,7 @@
 - [Gamepad Circularity, Trigger & Polling Rate Test](https://toolkitgen.com/tool/gamepad_drift_circularity_tester): Measure controller outer-rim circularity %, resting stick drift, snapback, analog trigger linearity (0.00-1.00), dual-motor rumble, and 1000Hz WebHID polling.
 - [Gamepad Drift & Input Diagnostic Suite](https://toolkitgen.com/tool/webhid_gamepad_diagnostics): Diagnose analog stick drift, circularity error, centering jitter, and trigger curves via WebHID and Gamepad API with exportable RMA reports in your browser.
 - [Gamepad Snapback & Stick Jitter Test](https://toolkitgen.com/tool/gamepad_snapback_diagnostic): Diagnose controller stick snapback, rebound overshoot, deadzone drift, and polling jitter in real time using the browser Gamepad API.
+- [Hall-Effect Keyboard Rapid-Trigger & SOCD Tester](https://toolkitgen.com/tool/hall_effect_socd_tester): Test keyboard SOCD (Snap Tap), A/D counter-strafe overlap in milliseconds, and Rapid-Trigger repeat speed locally in your browser.
 - [Keyboard Ghosting Test](https://toolkitgen.com/tool/nkey_rollover_tester): Test keyboard ghosting and N-Key Rollover (NKRO) online by pressing multiple keys simultaneously. Verify gaming keyboard matrix limits in your browser.
 - [Keyboard Latency & Scan Rate Test](https://toolkitgen.com/tool/keyboard_latency_test): Measure keyboard key-press duration, shortest tap interval, estimated scan rate (Hz), and debounce jitter directly in your browser.
 - [Mechanical Keyboard Chatter Detector](https://toolkitgen.com/tool/keyboard_chatter_detector): Detect mechanical keyboard key chatter and double-typing switch bounce in milliseconds. Diagnose faulty switches live in your web browser.

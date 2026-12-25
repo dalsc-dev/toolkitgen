@@ -4,8 +4,8 @@
   "version": "2.1.0",
   "description": "Structured index of client-side web utilities, calculators, programmatic presets, multilingual routes, and window.ToolkitAPI contracts for autonomous LLM agents.",
   "homepage": "https://toolkitgen.com",
-  "totalTools": 129,
-  "generatedAt": "2026-12-25T18:25:53.177Z",
+  "totalTools": 130,
+  "generatedAt": "2026-12-25T18:29:58.283Z",
   "tools": [
     {
       "id": "aes_gcm_vault_local",
@@ -3672,6 +3672,68 @@
         {
           "q": "How does sustained browser GPU load differ on smartphones and tablets vs. desktops?",
           "a": "Smartphones and thin tablets rely on passive chassis conduction rather than active fans, so they reach thermal soak much faster—often within 2 to 4 minutes—and trim GPU clocks by 20% to 40% to keep skin temperatures comfortable under 42–45 °C. Comparing cold-start FPS against minute-5 FPS highlights how well a mobile SoC holds sustained gaming performance."
+        }
+      ],
+      "clientSideOnly": true,
+      "noServerUploads": true
+    },
+    {
+      "id": "hall_effect_socd_tester",
+      "name": "Hall-Effect Keyboard Rapid-Trigger & SOCD Tester",
+      "title": "Hall-Effect SOCD & Snap Tap Test | Toolkit Gen",
+      "description": "Test keyboard SOCD (Snap Tap), A/D counter-strafe overlap in milliseconds, and Rapid-Trigger repeat speed locally in your browser.",
+      "category": "Gaming / Input",
+      "url": "https://toolkitgen.com/tool/hall_effect_socd_tester",
+      "supportedLanguages": [
+        "en"
+      ],
+      "tags": [
+        "socd keyboard test online",
+        "snap tap tester",
+        "rapid trigger test online",
+        "counter strafe overlap test",
+        "wooting hall effect test",
+        "cs2 socd check",
+        "keyboard overlap timer",
+        "magnetic switch tester"
+      ],
+      "features": [
+        "Live SOCD Resolution Classifier (Last-Input Priority / Neutral / Standard Both-Held)",
+        "10-Strafe Counter-Strafe Overlap (+ms) & Dead-Gap (-ms) Timer With Consistency Score",
+        "Rapid-Trigger Press-Release-Press Reset Cycle Speed Benchmark",
+        "Strict e.repeat Filtering & Active-Only Arrow Key Scroll Lock",
+        "Exportable PNG Result Card, Shareable Preset Links & window.ToolkitAPI"
+      ],
+      "howTo": [
+        {
+          "name": "Start keyboard capture",
+          "text": "Click Start Keyboard Test to begin capturing non-repeat A/D or ArrowLeft/ArrowRight keydown and keyup timestamps locally."
+        },
+        {
+          "name": "Test SOCD / Snap Tap resolution",
+          "text": "Hold A (or Left Arrow) and press D (or Right Arrow) without lifting A to classify Last-Input Priority, Neutral Cancellation, or Standard Both-Held."
+        },
+        {
+          "name": "Measure 10 counter-strafes and Rapid Trigger",
+          "text": "Alternate A and D 10 times for overlap/gap stats, then tap rapidly to benchmark press-release-press reset cycles and export a PNG card."
+        }
+      ],
+      "faq": [
+        {
+          "q": "How does the tester detect Snap Tap or SOCD firmware?",
+          "a": "When you hold A and press D simultaneously, Last-Input Priority firmware emits an automatic keyup for A within 12 ms of D pressing. Standard keyboards keep both keys reported as held simultaneously."
+        },
+        {
+          "q": "Can a web browser measure exact millimeter Hall-Effect actuation depth?",
+          "a": "No. Browser KeyboardEvent timestamps reflect OS and browser event-loop polling granularity and cannot read raw analog millimeter switch travel directly."
+        },
+        {
+          "q": "Why does the page stay still when I test ArrowLeft and ArrowRight?",
+          "a": "While keyboard capture is active, the tester calls preventDefault() on ArrowLeft and ArrowRight so arrow-key strafing never scrolls the viewport, while keeping normal scrolling intact when paused."
+        },
+        {
+          "q": "Does this keyboard tester log or transmit my keystrokes?",
+          "a": "No. Key events are processed strictly in memory inside your browser tab with zero network requests and zero analytics logging of keystrokes."
         }
       ],
       "clientSideOnly": true,

@@ -283,6 +283,23 @@ async function main() {
             },
           })
         );
+      } else if (slug === 'hall_effect_socd_tester') {
+        results.push(
+          await runToolCheck(browser, baseUrl, slug, {
+            readySelector: '[data-testid="socd-tester-root"]',
+            interact: async (page) => {
+              await page.click('#socd-demo-btn');
+              const mode = await page.textContent('#socd-mode-readout');
+              if (!mode || !mode.includes('Last-Input Priority')) {
+                throw new Error('Offline SOCD demo run failed');
+              }
+              const strafe = await page.textContent('#strafe-mean-readout');
+              if (!strafe || !strafe.includes('ms')) {
+                throw new Error('Offline SOCD strafe readout failed');
+              }
+            },
+          })
+        );
       }
     }
   } finally {

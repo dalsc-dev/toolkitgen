@@ -5,6 +5,7 @@ import { TOUCHSCREEN_PRESETS } from '@tools/touchscreen_deadzone_ghost_test/pres
 import { BT_LATENCY_PRESETS } from '@tools/bluetooth_audio_latency_test/presets';
 import { GAMEPAD_CIRCULARITY_PRESETS } from '@tools/gamepad_drift_circularity_tester/presets';
 import { IEM_DIAGNOSTIC_PRESETS } from '@tools/earphone_iem_diagnostic_suite/presets';
+import { HALL_EFFECT_SOCD_PRESETS } from '@tools/hall_effect_socd_tester/presets';
 
 export interface PresetConfig {
   toolId:
@@ -659,6 +660,7 @@ export const TOOL_PRESETS: PresetConfig[] = [
   ...BT_LATENCY_PRESETS,
   ...GAMEPAD_CIRCULARITY_PRESETS,
   ...IEM_DIAGNOSTIC_PRESETS,
+  ...HALL_EFFECT_SOCD_PRESETS,
 ];
 
 export function getPresetConfig(toolId: string, presetSlug: string): PresetConfig | undefined {

@@ -6,7 +6,7 @@
 - Homepage: https://toolkitgen.com
 - Framework: Static Astro Architecture
 - Execution Boundary: Client-side JavaScript / WebAssembly / Web APIs (WebHID, WebCodecs, WebGPU, WebCrypto)
-- Total Active Tools: 131
+- Total Active Tools: 132
 - Total Technical Guides: 27
 - Total Specialized Hubs: 1
 
@@ -1576,6 +1576,99 @@
   * Q: Can I use Voice Pitch Analyzer on mobile devices?
     A: Yes, the tool is fully responsive and optimized for touchscreens on iOS and Android devices, as well as desktop browsers.
 
+## Category: Productivity / Utility
+
+### Bank Statement Converter (CSV, MT940, CAMT.053 to QBO/OFX)
+- URL: https://toolkitgen.com/tool/bank_statement_qbo_ofx_converter
+- Summary: Convert bank CSV, SWIFT MT940, and ISO 20022 CAMT.053 XML statements to QuickBooks QBO, OFX, QIF, or clean CSV locally with balance reconciliation.
+- Overview: Convert bank CSV exports, SWIFT MT940 (.sta/.mt940), and ISO 20022 CAMT.053 XML statements into QuickBooks QBO (with editable INTU.BID and deterministic FITIDs), OFX, QIF, or clean UTF-8 CSV strictly in local browser memory. Statements are never uploaded or saved to localStorage.
+- Key Capabilities:
+  * CSV, SWIFT MT940 (:61:/:86:), ISO 20022 CAMT.053 XML & OFX/QBO Parser
+  * QuickBooks .QBO Export With Editable INTU.BID & Deterministic Unique FITIDs
+  * Opening/Closing Balance Reconciliation Checker & Duplicate Transaction Remover
+  * Stripe/PayPal/Wise Payout Fee Splitter & Multi-File Statement Merger
+  * Zero Network Uploads, Zero localStorage Persistence & PNG Reconciliation Card
+- Procedure Steps:
+  * Upload or paste your statement locally: Drop CSV, MT940, CAMT.053 XML, or OFX/QBO files; all parsing runs strictly in memory with zero network uploads.
+  * Configure INTU.BID, deduplication, and reconciliation: Set your QuickBooks INTU.BID (default 3000), optionally split payout fees, and verify your opening and closing balances.
+  * Download QBO, OFX, QIF, or Clean CSV: Export your accounting-ready file and double-check balances before importing into QuickBooks, Xero, or Wave.
+- Frequent Questions:
+  * Q: Are my bank statements uploaded or stored in browser storage?
+    A: No. Statements are processed strictly in volatile browser memory with zero network requests and zero localStorage persistence.
+  * Q: What INTU.BID should I use for QuickBooks QBO imports?
+    A: INTU.BID 3000 is the widely accepted default for QuickBooks Web Connect imports, and you can edit it to match your bank's specific FID.
+  * Q: Why are deterministic FITIDs important?
+    A: Deterministic unique FITIDs (derived from date, amount, payee, and occurrence index) ensure QuickBooks and Xero import every row cleanly without duplicating transactions on re-import.
+
+### Black-Scholes Options Greeks & Volatility Matrix
+- URL: https://toolkitgen.com/tool/black_scholes_heatmap
+- Summary: Calculate Black-Scholes European call/put pricing, Delta, Gamma, Theta, and Vega across strike and expiration surfaces with CSV volatility export.
+- Overview: Calculate theoretical option prices and sensitivity Greeks (Delta, Gamma, Theta, Vega, Rho) across a 2D volatility and expiration surface. Uses the Black-Scholes-Merton model with continuous dividend yield adjustments and exportable matrix CSV data.
+- Key Capabilities:
+  * No server uploads & Zero Logging
+  * Works Offline in Browser Memory
+  * Enter Asset & Strike Parameters
+  * Adjust Implied Volatility
+  * Toggle Greek Sensitivity Surfaces
+- Procedure Steps:
+  * Enter Asset & Strike Parameters: Input current underlying stock price ($S$), option strike price ($K$), days to expiration ($T$), and annual risk-free rate ($r$).
+  * Adjust Implied Volatility: Set implied volatility ($\\sigma$) and continuous dividend yield ($q$) to match real-time market options chain pricing.
+  * Toggle Greek Sensitivity Surfaces: Switch between Option Price, Delta, Gamma, Theta (daily decay), and Vega heatmaps to visualize risk exposure across price intervals.
+  * Export Surface Matrix: Export the complete calculated Greek matrix to a CSV file for financial modeling in Excel or Python.
+- Frequent Questions:
+  * Q: What are the limitations of the Black-Scholes model in modern markets?
+    A: Black-Scholes assumes constant volatility, constant interest rates, log-normal asset price distributions, and European exercise (no early exercise). Real-world markets exhibit volatility smiles/skews, fat-tailed returns, and American-style early exercise risk.
+  * Q: What does Option Theta measure?
+    A: Theta (\Theta) quantifies the rate of decline in the option's value with the passage of time (time decay), expressed in dollars per share per calendar day. Theta accelerates exponentially in the final 30 days before expiration for at-the-money options.
+  * Q: How does dividend yield affect European Call and Put prices?
+    A: Dividends decrease the future expected price of the underlying stock. A higher continuous dividend yield ($q$) lowers call prices and increases put prices.
+
+### Map Data Visualizer
+- URL: https://toolkitgen.com/tool/google_takeout_visualizer
+- Summary: Explore exported Google Takeout location history JSON on an interactive timeline and heatmap. Parse your personal archive locally in your web browser.
+- Overview: Map Data Visualizer is a free productivity / utility web tool. Explore exported Google Takeout location history JSON on an interactive timeline and heatmap. Parse your personal archive locally in your web browser.
+- Key Capabilities:
+  * No server uploads & Zero Logging
+  * Works Offline in Browser Memory
+  * Google Takeout Visualizer Support
+  * Location History Map Support
+  * Instant Workflow Calculators & Visual Planners
+- Procedure Steps:
+  * Open Tool: Launch Map Data Visualizer directly in your browser on ToolkitGen. No account creation or installation needed.
+  * Configure Input: Input your data, adjust slider parameters, or upload files directly into the client-side workspace.
+  * Instant Calculation: Review real-time calculations or interactive visualizations generated on-device with instant local execution.
+  * Export or Copy: Copy results to clipboard or download files with direct browser download and no data upload.
+- Frequent Questions:
+  * Q: Why is my map loading slowly?
+    A: A Google Takeout file can contain over 1,000,000 coordinate points. While our engine is optimized to skip redundant points, rendering a heatmap of a decade's worth of data requires significant GPU and RAM resources. For best performance, use a browser with Hardware Acceleration enabled.
+  * Q: Can I use this for non-Google data?
+    A: The parser is specifically tuned for the Google Semantic JSON schema. However, because the tool is modular, you can manually convert other datasets (like Apple Location History or GPX files) into a basic JSON array of [lat, lon] and our heatmap engine will render it accurately.
+  * Q: Is my data private?
+    A: client-side. This is the core of our architecture. Toolkit Gen's Location Map is a browser-only binary. We do not have a server capable of receiving your files. Your life's movement data stays on your device, exactly where it belongs.
+
+### Printer Test Page Generator
+- URL: https://toolkitgen.com/tool/printer_test_sheet
+- Summary: Print free CMYK color calibration, nozzle check, and black-and-white alignment test pages directly from your browser to diagnose inkjet and laser printers.
+- Overview: Printer Test Page Generator is a free productivity / utility web tool. Print free CMYK color calibration, nozzle check, and black-and-white alignment test pages directly from your browser to diagnose inkjet and laser printers.
+- Key Capabilities:
+  * No server uploads & Zero Logging
+  * Works Offline in Browser Memory
+  * Printer Test Page Support
+  * Cmyk Color Bars Support
+  * Instant Workflow Calculators & Visual Planners
+- Procedure Steps:
+  * Open Tool: Launch Printer Test Page Generator directly in your browser on ToolkitGen. No account creation or installation needed.
+  * Configure Input: Input your data, adjust slider parameters, or upload files directly into the client-side workspace.
+  * Instant Calculation: Review real-time calculations or interactive visualizations generated on-device with instant local execution.
+  * Export or Copy: Copy results to clipboard or download files with direct browser download and no data upload.
+- Frequent Questions:
+  * Q: Does this work on mobile/Android devices?
+    A: Absolutely. If your Android device is connected to a Wi-Fi printer via the "Print Service" plugin (Mopria, HP Smart, Epson iPrint, etc.), you can simply click "Execute Print Sequence" in your mobile browser. The page is designed with a responsive viewport that translates perfectly to standard A4 or Letter paper sizes.
+  * Q: Why should I use this instead of the printer's built-in test?
+    A: Many built-in printer tests are designed to conserve ink, often providing very small patterns that hide subtle defects. Our diagnostic page uses Broad Saturation Blocks and a Global Alignment Grid to force the printer into a "High-Demand" state, revealing clogs and mechanical jitters that a standard manufacturer test might skip over to save on warranty calls.
+  * Q: Is my input data private when using this tool?
+    A: Yes. Processing runs entirely in your local browser memory. Your inputs and configuration parameters are never uploaded to our servers.
+
 ## Category: Hardware / Diagnostics
 
 ### Battery Discharge & Drain Monitor
@@ -1922,77 +2015,6 @@
     A: ZFS uses a copy-on-write transaction model. When a pool exceeds 80% capacity, the space allocator switches from first-fit to best-fit algorithms, resulting in severe write performance degradation and fragmentation.
   * Q: What is the minimum recommended drive count for RAIDZ2?
     A: While RAIDZ2 can function with 4 drives, 6 to 8 drives per vdev is standard engineering practice to balance parity overhead (33% to 25%) with high fault tolerance.
-
-## Category: Productivity / Utility
-
-### Black-Scholes Options Greeks & Volatility Matrix
-- URL: https://toolkitgen.com/tool/black_scholes_heatmap
-- Summary: Calculate Black-Scholes European call/put pricing, Delta, Gamma, Theta, and Vega across strike and expiration surfaces with CSV volatility export.
-- Overview: Calculate theoretical option prices and sensitivity Greeks (Delta, Gamma, Theta, Vega, Rho) across a 2D volatility and expiration surface. Uses the Black-Scholes-Merton model with continuous dividend yield adjustments and exportable matrix CSV data.
-- Key Capabilities:
-  * No server uploads & Zero Logging
-  * Works Offline in Browser Memory
-  * Enter Asset & Strike Parameters
-  * Adjust Implied Volatility
-  * Toggle Greek Sensitivity Surfaces
-- Procedure Steps:
-  * Enter Asset & Strike Parameters: Input current underlying stock price ($S$), option strike price ($K$), days to expiration ($T$), and annual risk-free rate ($r$).
-  * Adjust Implied Volatility: Set implied volatility ($\\sigma$) and continuous dividend yield ($q$) to match real-time market options chain pricing.
-  * Toggle Greek Sensitivity Surfaces: Switch between Option Price, Delta, Gamma, Theta (daily decay), and Vega heatmaps to visualize risk exposure across price intervals.
-  * Export Surface Matrix: Export the complete calculated Greek matrix to a CSV file for financial modeling in Excel or Python.
-- Frequent Questions:
-  * Q: What are the limitations of the Black-Scholes model in modern markets?
-    A: Black-Scholes assumes constant volatility, constant interest rates, log-normal asset price distributions, and European exercise (no early exercise). Real-world markets exhibit volatility smiles/skews, fat-tailed returns, and American-style early exercise risk.
-  * Q: What does Option Theta measure?
-    A: Theta (\Theta) quantifies the rate of decline in the option's value with the passage of time (time decay), expressed in dollars per share per calendar day. Theta accelerates exponentially in the final 30 days before expiration for at-the-money options.
-  * Q: How does dividend yield affect European Call and Put prices?
-    A: Dividends decrease the future expected price of the underlying stock. A higher continuous dividend yield ($q$) lowers call prices and increases put prices.
-
-### Map Data Visualizer
-- URL: https://toolkitgen.com/tool/google_takeout_visualizer
-- Summary: Explore exported Google Takeout location history JSON on an interactive timeline and heatmap. Parse your personal archive locally in your web browser.
-- Overview: Map Data Visualizer is a free productivity / utility web tool. Explore exported Google Takeout location history JSON on an interactive timeline and heatmap. Parse your personal archive locally in your web browser.
-- Key Capabilities:
-  * No server uploads & Zero Logging
-  * Works Offline in Browser Memory
-  * Google Takeout Visualizer Support
-  * Location History Map Support
-  * Instant Workflow Calculators & Visual Planners
-- Procedure Steps:
-  * Open Tool: Launch Map Data Visualizer directly in your browser on ToolkitGen. No account creation or installation needed.
-  * Configure Input: Input your data, adjust slider parameters, or upload files directly into the client-side workspace.
-  * Instant Calculation: Review real-time calculations or interactive visualizations generated on-device with instant local execution.
-  * Export or Copy: Copy results to clipboard or download files with direct browser download and no data upload.
-- Frequent Questions:
-  * Q: Why is my map loading slowly?
-    A: A Google Takeout file can contain over 1,000,000 coordinate points. While our engine is optimized to skip redundant points, rendering a heatmap of a decade's worth of data requires significant GPU and RAM resources. For best performance, use a browser with Hardware Acceleration enabled.
-  * Q: Can I use this for non-Google data?
-    A: The parser is specifically tuned for the Google Semantic JSON schema. However, because the tool is modular, you can manually convert other datasets (like Apple Location History or GPX files) into a basic JSON array of [lat, lon] and our heatmap engine will render it accurately.
-  * Q: Is my data private?
-    A: client-side. This is the core of our architecture. Toolkit Gen's Location Map is a browser-only binary. We do not have a server capable of receiving your files. Your life's movement data stays on your device, exactly where it belongs.
-
-### Printer Test Page Generator
-- URL: https://toolkitgen.com/tool/printer_test_sheet
-- Summary: Print free CMYK color calibration, nozzle check, and black-and-white alignment test pages directly from your browser to diagnose inkjet and laser printers.
-- Overview: Printer Test Page Generator is a free productivity / utility web tool. Print free CMYK color calibration, nozzle check, and black-and-white alignment test pages directly from your browser to diagnose inkjet and laser printers.
-- Key Capabilities:
-  * No server uploads & Zero Logging
-  * Works Offline in Browser Memory
-  * Printer Test Page Support
-  * Cmyk Color Bars Support
-  * Instant Workflow Calculators & Visual Planners
-- Procedure Steps:
-  * Open Tool: Launch Printer Test Page Generator directly in your browser on ToolkitGen. No account creation or installation needed.
-  * Configure Input: Input your data, adjust slider parameters, or upload files directly into the client-side workspace.
-  * Instant Calculation: Review real-time calculations or interactive visualizations generated on-device with instant local execution.
-  * Export or Copy: Copy results to clipboard or download files with direct browser download and no data upload.
-- Frequent Questions:
-  * Q: Does this work on mobile/Android devices?
-    A: Absolutely. If your Android device is connected to a Wi-Fi printer via the "Print Service" plugin (Mopria, HP Smart, Epson iPrint, etc.), you can simply click "Execute Print Sequence" in your mobile browser. The page is designed with a responsive viewport that translates perfectly to standard A4 or Letter paper sizes.
-  * Q: Why should I use this instead of the printer's built-in test?
-    A: Many built-in printer tests are designed to conserve ink, often providing very small patterns that hide subtle defects. Our diagnostic page uses Broad Saturation Blocks and a Global Alignment Grid to force the printer into a "High-Demand" state, revealing clogs and mechanical jitters that a standard manufacturer test might skip over to save on warranty calls.
-  * Q: Is my input data private when using this tool?
-    A: Yes. Processing runs entirely in your local browser memory. Your inputs and configuration parameters are never uploaded to our servers.
 
 ## Category: Everyday / Fun
 

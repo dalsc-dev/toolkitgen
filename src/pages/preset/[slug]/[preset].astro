@@ -10,6 +10,7 @@ import GamepadCircularityIsland from '@tools/gamepad_drift_circularity_tester/Ga
 import IemDiagnosticIsland from '@tools/earphone_iem_diagnostic_suite/IemDiagnosticIsland';
 import HallEffectSocdIsland from '@tools/hall_effect_socd_tester/HallEffectSocdIsland';
 import CsvCleanerIsland from '@tools/csv_data_cleaner_suite/CsvCleanerIsland';
+import BankStatementIsland from '@tools/bank_statement_qbo_ofx_converter/BankStatementIsland';
 import { processMath } from '@lib/math';
 import { TOOL_PRESETS, getPresetLinks, type PresetConfig } from '@lib/presets';
 
@@ -212,6 +213,12 @@ const serializedPreset = JSON.stringify(presetConfig.queryParams);
         client:visible
         initialPreset={presetConfig.preset}
         initialTab={presetConfig.queryParams.tab as any}
+      />
+    ) : id === 'bank_statement_qbo_ofx_converter' ? (
+      <BankStatementIsland
+        client:visible
+        initialPreset={presetConfig.preset}
+        initialMode={presetConfig.queryParams.mode as any}
       />
     ) : (
       <div>

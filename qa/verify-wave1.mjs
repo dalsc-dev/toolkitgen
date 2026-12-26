@@ -312,6 +312,18 @@ async function main() {
             },
           })
         );
+      } else if (slug === 'bank_statement_qbo_ofx_converter') {
+        results.push(
+          await runToolCheck(browser, baseUrl, slug, {
+            readySelector: '[data-testid="bank-converter-root"]',
+            interact: async (page) => {
+              const status = await page.textContent('[data-testid="bank-recon-status"]');
+              if (!status || !status.includes('Reconciled')) {
+                throw new Error('Offline Bank converter reconciliation status missing');
+              }
+            },
+          })
+        );
       }
     }
   } finally {

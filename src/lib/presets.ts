@@ -7,6 +7,7 @@ import { GAMEPAD_CIRCULARITY_PRESETS } from '@tools/gamepad_drift_circularity_te
 import { IEM_DIAGNOSTIC_PRESETS } from '@tools/earphone_iem_diagnostic_suite/presets';
 import { HALL_EFFECT_SOCD_PRESETS } from '@tools/hall_effect_socd_tester/presets';
 import { CSV_CLEANER_PRESETS } from '@tools/csv_data_cleaner_suite/presets';
+import { BANK_CONVERTER_PRESETS } from '@tools/bank_statement_qbo_ofx_converter/presets';
 
 export interface PresetConfig {
   toolId:
@@ -667,6 +668,7 @@ export const TOOL_PRESETS: PresetConfig[] = [
   ...IEM_DIAGNOSTIC_PRESETS,
   ...HALL_EFFECT_SOCD_PRESETS,
   ...CSV_CLEANER_PRESETS,
+  ...BANK_CONVERTER_PRESETS,
 ];
 
 export function getPresetConfig(toolId: string, presetSlug: string): PresetConfig | undefined {

@@ -3,7 +3,7 @@
 > Free, high-performance browser-based tools, calculators, and hardware diagnostics. Calculations run in your browser, and inputs are not uploaded to our servers.
 
 ## Documentation & AI Manifests
-- [Machine-Readable Tools Registry](https://toolkitgen.com/tools.json): JSON catalog of all 131 tools, capabilities, tags, and procedures.
+- [Machine-Readable Tools Registry](https://toolkitgen.com/tools.json): JSON catalog of all 132 tools, capabilities, tags, and procedures.
 - [Full Documentation Manifest](https://toolkitgen.com/llms-full.txt): Comprehensive technical descriptions, feature specifications, and FAQs.
 - [XML Sitemap Index](https://toolkitgen.com/sitemap-index.xml): Authoritative index of all static tool, category, hub, and guide endpoints.
 - [All Tools Directory](https://toolkitgen.com/tool): Complete categorized browser utility directory.
@@ -19,8 +19,8 @@
 - [System / Network](https://toolkitgen.com/category/system-network): 4 interactive in-browser utilities
 - [Vision / Optometry](https://toolkitgen.com/category/vision-optometry): 11 interactive in-browser utilities
 - [Audio / Sound](https://toolkitgen.com/category/audio-sound): 21 interactive in-browser utilities
+- [Productivity / Utility](https://toolkitgen.com/category/productivity-utility): 4 interactive in-browser utilities
 - [Hardware / Diagnostics](https://toolkitgen.com/category/hardware-diagnostics): 15 interactive in-browser utilities
-- [Productivity / Utility](https://toolkitgen.com/category/productivity-utility): 3 interactive in-browser utilities
 - [Everyday / Fun](https://toolkitgen.com/category/everyday-fun): 3 interactive in-browser utilities
 - [Gaming / Input](https://toolkitgen.com/category/gaming-input): 23 interactive in-browser utilities
 - [Display / Screen](https://toolkitgen.com/category/display-screen): 18 interactive in-browser utilities
@@ -134,6 +134,12 @@
 - [Tinnitus Frequency & Pitch Matcher](https://toolkitgen.com/tool/tinnitus_frequency_matcher): Match your tonal tinnitus pitch in Hertz (Hz) safely in the browser with fine sine-wave controls, octave checks, and masking noise options.
 - [Voice Pitch Analyzer](https://toolkitgen.com/tool/voice_pitch_monitor): Track your live vocal pitch in Hz and musical notes with a real-time microphone tuner and pitch graph. Ideal for singers and speakers in your browser.
 
+## Productivity / Utility
+- [Bank Statement Converter (CSV, MT940, CAMT.053 to QBO/OFX)](https://toolkitgen.com/tool/bank_statement_qbo_ofx_converter): Convert bank CSV, SWIFT MT940, and ISO 20022 CAMT.053 XML statements to QuickBooks QBO, OFX, QIF, or clean CSV locally with balance reconciliation.
+- [Black-Scholes Options Greeks & Volatility Matrix](https://toolkitgen.com/tool/black_scholes_heatmap): Calculate Black-Scholes European call/put pricing, Delta, Gamma, Theta, and Vega across strike and expiration surfaces with CSV volatility export.
+- [Map Data Visualizer](https://toolkitgen.com/tool/google_takeout_visualizer): Explore exported Google Takeout location history JSON on an interactive timeline and heatmap. Parse your personal archive locally in your web browser.
+- [Printer Test Page Generator](https://toolkitgen.com/tool/printer_test_sheet): Print free CMYK color calibration, nozzle check, and black-and-white alignment test pages directly from your browser to diagnose inkjet and laser printers.
+
 ## Hardware / Diagnostics
 - [Battery Discharge & Drain Monitor](https://toolkitgen.com/tool/battery_discharge_monitor): Track laptop or Android battery percentage drop, live drain rate (%/hr), and remaining runtime curve in your browser locally.
 - [Bluetooth LE Device Scanner & GATT Explorer](https://toolkitgen.com/tool/web_bluetooth_scan): Discover nearby Bluetooth Low Energy peripherals and explore available GATT services and characteristics using Web Bluetooth in supported Chromium browsers.
@@ -150,11 +156,6 @@
 - [WebGPU Compute & TFLOPs Benchmark](https://toolkitgen.com/tool/webgpu_compute_flops_benchmark): Benchmark your GPU WebGPU compute shader throughput in FP32 GFLOPs/TFLOPs directly inside Chrome or Edge with no software download required.
 - [WebGPU VRAM & Thermal Stress Test](https://toolkitgen.com/tool/webgpu_vram_thermal_check): Stress test WebGPU compute shaders, VRAM buffer allocation ceilings, and sustained GPU thermal stability directly in Chrome or Edge.
 - [ZFS RAID Capacity Calculator](https://toolkitgen.com/tool/zfs_raid_calculator): Calculate usable storage capacity, parity overhead, and 80% pool fill limits for ZFS RAIDZ1, RAIDZ2, RAIDZ3, and mirrors with vdev planning.
-
-## Productivity / Utility
-- [Black-Scholes Options Greeks & Volatility Matrix](https://toolkitgen.com/tool/black_scholes_heatmap): Calculate Black-Scholes European call/put pricing, Delta, Gamma, Theta, and Vega across strike and expiration surfaces with CSV volatility export.
-- [Map Data Visualizer](https://toolkitgen.com/tool/google_takeout_visualizer): Explore exported Google Takeout location history JSON on an interactive timeline and heatmap. Parse your personal archive locally in your web browser.
-- [Printer Test Page Generator](https://toolkitgen.com/tool/printer_test_sheet): Print free CMYK color calibration, nozzle check, and black-and-white alignment test pages directly from your browser to diagnose inkjet and laser printers.
 
 ## Everyday / Fun
 - [Communication History Graph](https://toolkitgen.com/tool/chat_timeline_visualizer): Visualize WhatsApp or chat export timelines, active hours, word frequency, and messaging trends. Parse chat logs privately in your browser without uploads.

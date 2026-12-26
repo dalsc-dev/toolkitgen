@@ -4,8 +4,8 @@
   "version": "2.1.0",
   "description": "Structured index of client-side web utilities, calculators, programmatic presets, multilingual routes, and window.ToolkitAPI contracts for autonomous LLM agents.",
   "homepage": "https://toolkitgen.com",
-  "totalTools": 131,
-  "generatedAt": "2026-12-26T04:15:09.395Z",
+  "totalTools": 132,
+  "generatedAt": "2026-12-26T04:19:11.102Z",
   "tools": [
     {
       "id": "aes_gcm_vault_local",
@@ -565,6 +565,64 @@
         {
           "q": "Does this tool work on mobile devices and tablets?",
           "a": "Yes. The interface is responsive and works across all modern mobile, tablet, and desktop web browsers."
+        }
+      ],
+      "clientSideOnly": true,
+      "noServerUploads": true
+    },
+    {
+      "id": "bank_statement_qbo_ofx_converter",
+      "name": "Bank Statement Converter (CSV, MT940, CAMT.053 to QBO/OFX)",
+      "title": "Bank CSV, MT940 & CAMT.053 to QBO/OFX | Toolkit Gen",
+      "description": "Convert bank CSV, SWIFT MT940, and ISO 20022 CAMT.053 XML statements to QuickBooks QBO, OFX, QIF, or clean CSV locally with balance reconciliation.",
+      "category": "Productivity / Utility",
+      "url": "https://toolkitgen.com/tool/bank_statement_qbo_ofx_converter",
+      "supportedLanguages": [
+        "en"
+      ],
+      "tags": [
+        "csv to qbo converter",
+        "mt940 to csv converter",
+        "camt 053 xml to csv",
+        "ofx qbo file viewer",
+        "quickbooks web connect generator",
+        "bank statement reconciliation",
+        "stripe payout quickbooks splitter",
+        "local bank converter"
+      ],
+      "features": [
+        "CSV, SWIFT MT940 (:61:/:86:), ISO 20022 CAMT.053 XML & OFX/QBO Parser",
+        "QuickBooks .QBO Export With Editable INTU.BID & Deterministic Unique FITIDs",
+        "Opening/Closing Balance Reconciliation Checker & Duplicate Transaction Remover",
+        "Stripe/PayPal/Wise Payout Fee Splitter & Multi-File Statement Merger",
+        "Zero Network Uploads, Zero localStorage Persistence & PNG Reconciliation Card"
+      ],
+      "howTo": [
+        {
+          "name": "Upload or paste your statement locally",
+          "text": "Drop CSV, MT940, CAMT.053 XML, or OFX/QBO files; all parsing runs strictly in memory with zero network uploads."
+        },
+        {
+          "name": "Configure INTU.BID, deduplication, and reconciliation",
+          "text": "Set your QuickBooks INTU.BID (default 3000), optionally split payout fees, and verify your opening and closing balances."
+        },
+        {
+          "name": "Download QBO, OFX, QIF, or Clean CSV",
+          "text": "Export your accounting-ready file and double-check balances before importing into QuickBooks, Xero, or Wave."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are my bank statements uploaded or stored in browser storage?",
+          "a": "No. Statements are processed strictly in volatile browser memory with zero network requests and zero localStorage persistence."
+        },
+        {
+          "q": "What INTU.BID should I use for QuickBooks QBO imports?",
+          "a": "INTU.BID 3000 is the widely accepted default for QuickBooks Web Connect imports, and you can edit it to match your bank's specific FID."
+        },
+        {
+          "q": "Why are deterministic FITIDs important?",
+          "a": "Deterministic unique FITIDs (derived from date, amount, payee, and occurrence index) ensure QuickBooks and Xero import every row cleanly without duplicating transactions on re-import."
         }
       ],
       "clientSideOnly": true,

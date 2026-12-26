@@ -1,0 +1,76 @@
+{
+  "id": "bank_statement_qbo_ofx_converter",
+  "name": "Bank Statement Converter (CSV, MT940, CAMT.053 to QBO/OFX)",
+  "title": "Bank CSV, MT940 & CAMT.053 to QBO/OFX | Toolkit Gen",
+  "description": "Convert bank CSV, SWIFT MT940, and ISO 20022 CAMT.053 XML statements to QuickBooks QBO, OFX, QIF, or clean CSV locally with balance reconciliation.",
+  "category": "Productivity / Utility",
+  "tags": [
+    "csv to qbo converter",
+    "mt940 to csv converter",
+    "camt 053 xml to csv",
+    "ofx qbo file viewer",
+    "quickbooks web connect generator",
+    "bank statement reconciliation",
+    "stripe payout quickbooks splitter",
+    "local bank converter"
+  ],
+  "featured": true,
+  "datePublished": "2026-12-26T00:00:00Z",
+  "dateModified": "2026-12-26T00:00:00Z",
+  "author": "ToolkitGen Engineering Team",
+  "quickAnswer": "Convert bank CSV exports, SWIFT MT940 (.sta/.mt940), and ISO 20022 CAMT.053 XML statements into QuickBooks QBO (with editable INTU.BID and deterministic FITIDs), OFX, QIF, or clean UTF-8 CSV strictly in local browser memory. Statements are never uploaded or saved to localStorage.",
+  "features": [
+    "CSV, SWIFT MT940 (:61:/:86:), ISO 20022 CAMT.053 XML & OFX/QBO Parser",
+    "QuickBooks .QBO Export With Editable INTU.BID & Deterministic Unique FITIDs",
+    "Opening/Closing Balance Reconciliation Checker & Duplicate Transaction Remover",
+    "Stripe/PayPal/Wise Payout Fee Splitter & Multi-File Statement Merger",
+    "Zero Network Uploads, Zero localStorage Persistence & PNG Reconciliation Card"
+  ],
+  "howTo": [
+    {
+      "name": "Upload or paste your statement locally",
+      "text": "Drop CSV, MT940, CAMT.053 XML, or OFX/QBO files; all parsing runs strictly in memory with zero network uploads."
+    },
+    {
+      "name": "Configure INTU.BID, deduplication, and reconciliation",
+      "text": "Set your QuickBooks INTU.BID (default 3000), optionally split payout fees, and verify your opening and closing balances."
+    },
+    {
+      "name": "Download QBO, OFX, QIF, or Clean CSV",
+      "text": "Export your accounting-ready file and double-check balances before importing into QuickBooks, Xero, or Wave."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are my bank statements uploaded or stored in browser storage?",
+      "a": "No. Statements are processed strictly in volatile browser memory with zero network requests and zero localStorage persistence."
+    },
+    {
+      "q": "What INTU.BID should I use for QuickBooks QBO imports?",
+      "a": "INTU.BID 3000 is the widely accepted default for QuickBooks Web Connect imports, and you can edit it to match your bank's specific FID."
+    },
+    {
+      "q": "Why are deterministic FITIDs important?",
+      "a": "Deterministic unique FITIDs (derived from date, amount, payee, and occurrence index) ensure QuickBooks and Xero import every row cleanly without duplicating transactions on re-import."
+    }
+  ],
+  "related": [
+    {
+      "id": "csv_data_cleaner_suite",
+      "name": "CSV Cleaner, Splitter & UTF-8 Fixer"
+    },
+    {
+      "id": "duckdb_wasm_analytics",
+      "name": "DuckDB WASM Parquet & CSV SQL"
+    },
+    {
+      "id": "env_secret_scrubber",
+      "name": ".env & Stack-Trace Secret Scrubber"
+    },
+    {
+      "id": "data_anonymizer_local",
+      "name": "Local PII & Data Anonymizer"
+    }
+  ],
+  "articleHtml": "<section class=\"space-y-6\"><h2>Bank Statement Format &amp; Accounting Import Reference</h2><p>Bookkeepers and finance teams routinely receive mismatched bank exports across CSV, European SWIFT MT940, and ISO 20022 CAMT.053 XML. Converting those files locally in your browser avoids uploading sensitive transaction ledgers to third-party cloud converters while ensuring valid OFX/QBO headers, unique FITIDs, and reconciled opening/closing balances.</p><div class=\"overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm\" tabindex=\"0\" role=\"region\" aria-label=\"Bank statement format reference table\"><table class=\"min-w-full text-left text-sm whitespace-nowrap\"><thead class=\"bg-slate-900 text-white uppercase text-[10px] font-black tracking-widest\"><tr><th class=\"px-5 py-3\">Input / Output Format</th><th class=\"px-5 py-3\">Primary Region / Software</th><th class=\"px-5 py-3\">Key Validation Check</th></tr></thead><tbody class=\"divide-y divide-slate-100 bg-white text-slate-700\"><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">QuickBooks .QBO</td><td class=\"px-5 py-3\">US / CA / UK QuickBooks</td><td class=\"px-5 py-3\">Valid INTU.BID + unique FITID per row</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">OFX 102 (.OFX)</td><td class=\"px-5 py-3\">Xero, Wave, Sage, GnuCash</td><td class=\"px-5 py-3\">Signed TRNAMT + YYYYMMDD DTPOSTED</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">SWIFT MT940 (.STA)</td><td class=\"px-5 py-3\">EU / DACH / Benelux Banks</td><td class=\"px-5 py-3\">:61: debit/credit sign + :86: narrative</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">ISO 20022 CAMT.053</td><td class=\"px-5 py-3\">SEPA / Global Corporate Banks</td><td class=\"px-5 py-3\">Ntry Amt + CdtDbtInd (CRDT/DBIT)</td></tr></tbody></table></div><p>Need to clean raw CSV exports first? Open <a href=\"/tool/csv_data_cleaner_suite\">CSV Data Cleaner &amp; UTF-8 BOM Fixer</a>.</p></section>"
+}

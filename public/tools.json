@@ -4,8 +4,8 @@
   "version": "2.1.0",
   "description": "Structured index of client-side web utilities, calculators, programmatic presets, multilingual routes, and window.ToolkitAPI contracts for autonomous LLM agents.",
   "homepage": "https://toolkitgen.com",
-  "totalTools": 132,
-  "generatedAt": "2026-12-26T04:19:11.102Z",
+  "totalTools": 133,
+  "generatedAt": "2026-12-26T04:22:57.806Z",
   "tools": [
     {
       "id": "aes_gcm_vault_local",
@@ -3788,6 +3788,64 @@
         {
           "q": "How does sustained browser GPU load differ on smartphones and tablets vs. desktops?",
           "a": "Smartphones and thin tablets rely on passive chassis conduction rather than active fans, so they reach thermal soak much faster—often within 2 to 4 minutes—and trim GPU clocks by 20% to 40% to keep skin temperatures comfortable under 42–45 °C. Comparing cold-start FPS against minute-5 FPS highlights how well a mobile SoC holds sustained gaming performance."
+        }
+      ],
+      "clientSideOnly": true,
+      "noServerUploads": true
+    },
+    {
+      "id": "gs1_digital_link_suite",
+      "name": "GS1 Digital Link QR Generator & GTIN Validator",
+      "title": "GS1 Digital Link QR & GTIN Validator | Toolkit Gen",
+      "description": "Generate GS1 Digital Link URIs and vector SVG QR codes, validate GTIN/UPC/EAN check digits, convert to GTIN-14, and encode AI 10/11/17/21 locally.",
+      "category": "Productivity / Utility",
+      "url": "https://toolkitgen.com/tool/gs1_digital_link_suite",
+      "supportedLanguages": [
+        "en"
+      ],
+      "tags": [
+        "gs1 digital link qr generator",
+        "gtin check digit validator",
+        "upc to gtin 14 converter",
+        "gs1 sunrise 2027 qr code",
+        "gs1 application identifier encoder",
+        "ean 13 check digit calculator",
+        "barcode quiet zone calculator",
+        "bulk gs1 svg qr"
+      ],
+      "features": [
+        "GS1 Digital Link URI Builder (/01/, /10/, /21/, ?11=, ?17=) & Vector SVG QR Encoder",
+        "GTIN-8, UPC-A (12), EAN-13 & GTIN-14 Modulo-10 Check-Digit Validator & Fixer",
+        "UPC/EAN to GTIN-14 Case/Carton Converter (Indicator Digits 0-8)",
+        "GS1 Digital Link URI Syntax Decoder & Bulk CSV-to-SVG Generator",
+        "X-Dimension Print-Size & Mandatory 4X Quiet-Zone Calculator"
+      ],
+      "howTo": [
+        {
+          "name": "Enter your GTIN and resolver domain",
+          "text": "Provide any 8, 12, 13, or 14 digit GTIN/UPC/EAN and your brand resolver URL (or default id.gs1.org)."
+        },
+        {
+          "name": "Add optional GS1 Application Identifiers",
+          "text": "Include Batch/Lot (AI 10), Serial (AI 21), Production Date (AI 11), or Expiry Date (AI 17) in YYMMDD format."
+        },
+        {
+          "name": "Check print dimensions and download SVG",
+          "text": "Adjust the X-dimension slider to confirm 4X quiet-zone width and download a crisp vector SVG QR code."
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is GS1 Sunrise 2027?",
+          "a": "GS1 Sunrise 2027 is the global retail industry milestone where point-of-sale scanners become capable of reading 2D GS1 Digital Link QR codes alongside traditional 1D UPC/EAN barcodes."
+        },
+        {
+          "q": "Are my product SKUs or serial numbers uploaded to a server?",
+          "a": "No. URI construction, check-digit calculation, and ISO/IEC 18004 QR SVG encoding run strictly inside your browser with zero network requests."
+        },
+        {
+          "q": "Why does the QR SVG include a 4-module white border?",
+          "a": "ISO/IEC 18004 and GS1 General Specifications require a minimum 4X quiet zone around all four edges of a QR symbol for reliable POS scanning."
         }
       ],
       "clientSideOnly": true,

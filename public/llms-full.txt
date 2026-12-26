@@ -6,7 +6,7 @@
 - Homepage: https://toolkitgen.com
 - Framework: Static Astro Architecture
 - Execution Boundary: Client-side JavaScript / WebAssembly / Web APIs (WebHID, WebCodecs, WebGPU, WebCrypto)
-- Total Active Tools: 132
+- Total Active Tools: 133
 - Total Technical Guides: 27
 - Total Specialized Hubs: 1
 
@@ -1622,6 +1622,28 @@
     A: Theta (\Theta) quantifies the rate of decline in the option's value with the passage of time (time decay), expressed in dollars per share per calendar day. Theta accelerates exponentially in the final 30 days before expiration for at-the-money options.
   * Q: How does dividend yield affect European Call and Put prices?
     A: Dividends decrease the future expected price of the underlying stock. A higher continuous dividend yield ($q$) lowers call prices and increases put prices.
+
+### GS1 Digital Link QR Generator & GTIN Validator
+- URL: https://toolkitgen.com/tool/gs1_digital_link_suite
+- Summary: Generate GS1 Digital Link URIs and vector SVG QR codes, validate GTIN/UPC/EAN check digits, convert to GTIN-14, and encode AI 10/11/17/21 locally.
+- Overview: Build GS1 Sunrise 2027 Digital Link URIs (/01/{GTIN-14}/10/{Lot}/21/{Serial}?17={YYMMDD}) and download vector SVG QR codes with 4X quiet zones locally in your browser. Includes GTIN-8/12/13/14 modulo-10 check-digit validation, UPC-to-GTIN-14 conversion, URI decoding, and print-size calculations.
+- Key Capabilities:
+  * GS1 Digital Link URI Builder (/01/, /10/, /21/, ?11=, ?17=) & Vector SVG QR Encoder
+  * GTIN-8, UPC-A (12), EAN-13 & GTIN-14 Modulo-10 Check-Digit Validator & Fixer
+  * UPC/EAN to GTIN-14 Case/Carton Converter (Indicator Digits 0-8)
+  * GS1 Digital Link URI Syntax Decoder & Bulk CSV-to-SVG Generator
+  * X-Dimension Print-Size & Mandatory 4X Quiet-Zone Calculator
+- Procedure Steps:
+  * Enter your GTIN and resolver domain: Provide any 8, 12, 13, or 14 digit GTIN/UPC/EAN and your brand resolver URL (or default id.gs1.org).
+  * Add optional GS1 Application Identifiers: Include Batch/Lot (AI 10), Serial (AI 21), Production Date (AI 11), or Expiry Date (AI 17) in YYMMDD format.
+  * Check print dimensions and download SVG: Adjust the X-dimension slider to confirm 4X quiet-zone width and download a crisp vector SVG QR code.
+- Frequent Questions:
+  * Q: What is GS1 Sunrise 2027?
+    A: GS1 Sunrise 2027 is the global retail industry milestone where point-of-sale scanners become capable of reading 2D GS1 Digital Link QR codes alongside traditional 1D UPC/EAN barcodes.
+  * Q: Are my product SKUs or serial numbers uploaded to a server?
+    A: No. URI construction, check-digit calculation, and ISO/IEC 18004 QR SVG encoding run strictly inside your browser with zero network requests.
+  * Q: Why does the QR SVG include a 4-module white border?
+    A: ISO/IEC 18004 and GS1 General Specifications require a minimum 4X quiet zone around all four edges of a QR symbol for reliable POS scanning.
 
 ### Map Data Visualizer
 - URL: https://toolkitgen.com/tool/google_takeout_visualizer

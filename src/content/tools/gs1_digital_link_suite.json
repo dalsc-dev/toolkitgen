@@ -1,0 +1,76 @@
+{
+  "id": "gs1_digital_link_suite",
+  "name": "GS1 Digital Link QR Generator & GTIN Validator",
+  "title": "GS1 Digital Link QR & GTIN Validator | Toolkit Gen",
+  "description": "Generate GS1 Digital Link URIs and vector SVG QR codes, validate GTIN/UPC/EAN check digits, convert to GTIN-14, and encode AI 10/11/17/21 locally.",
+  "category": "Productivity / Utility",
+  "tags": [
+    "gs1 digital link qr generator",
+    "gtin check digit validator",
+    "upc to gtin 14 converter",
+    "gs1 sunrise 2027 qr code",
+    "gs1 application identifier encoder",
+    "ean 13 check digit calculator",
+    "barcode quiet zone calculator",
+    "bulk gs1 svg qr"
+  ],
+  "featured": true,
+  "datePublished": "2026-12-26T00:00:00Z",
+  "dateModified": "2026-12-26T00:00:00Z",
+  "author": "ToolkitGen Engineering Team",
+  "quickAnswer": "Build GS1 Sunrise 2027 Digital Link URIs (/01/{GTIN-14}/10/{Lot}/21/{Serial}?17={YYMMDD}) and download vector SVG QR codes with 4X quiet zones locally in your browser. Includes GTIN-8/12/13/14 modulo-10 check-digit validation, UPC-to-GTIN-14 conversion, URI decoding, and print-size calculations.",
+  "features": [
+    "GS1 Digital Link URI Builder (/01/, /10/, /21/, ?11=, ?17=) & Vector SVG QR Encoder",
+    "GTIN-8, UPC-A (12), EAN-13 & GTIN-14 Modulo-10 Check-Digit Validator & Fixer",
+    "UPC/EAN to GTIN-14 Case/Carton Converter (Indicator Digits 0-8)",
+    "GS1 Digital Link URI Syntax Decoder & Bulk CSV-to-SVG Generator",
+    "X-Dimension Print-Size & Mandatory 4X Quiet-Zone Calculator"
+  ],
+  "howTo": [
+    {
+      "name": "Enter your GTIN and resolver domain",
+      "text": "Provide any 8, 12, 13, or 14 digit GTIN/UPC/EAN and your brand resolver URL (or default id.gs1.org)."
+    },
+    {
+      "name": "Add optional GS1 Application Identifiers",
+      "text": "Include Batch/Lot (AI 10), Serial (AI 21), Production Date (AI 11), or Expiry Date (AI 17) in YYMMDD format."
+    },
+    {
+      "name": "Check print dimensions and download SVG",
+      "text": "Adjust the X-dimension slider to confirm 4X quiet-zone width and download a crisp vector SVG QR code."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is GS1 Sunrise 2027?",
+      "a": "GS1 Sunrise 2027 is the global retail industry milestone where point-of-sale scanners become capable of reading 2D GS1 Digital Link QR codes alongside traditional 1D UPC/EAN barcodes."
+    },
+    {
+      "q": "Are my product SKUs or serial numbers uploaded to a server?",
+      "a": "No. URI construction, check-digit calculation, and ISO/IEC 18004 QR SVG encoding run strictly inside your browser with zero network requests."
+    },
+    {
+      "q": "Why does the QR SVG include a 4-module white border?",
+      "a": "ISO/IEC 18004 and GS1 General Specifications require a minimum 4X quiet zone around all four edges of a QR symbol for reliable POS scanning."
+    }
+  ],
+  "related": [
+    {
+      "id": "csv_data_cleaner_suite",
+      "name": "CSV Cleaner, Splitter & UTF-8 Fixer"
+    },
+    {
+      "id": "offline_qr_airgap",
+      "name": "Air-Gapped Animated QR Transfer"
+    },
+    {
+      "id": "printer_test_sheet",
+      "name": "Printer Alignment & Color Test Sheet"
+    },
+    {
+      "id": "bank_statement_qbo_ofx_converter",
+      "name": "Bank CSV, MT940 & CAMT.053 to QBO/OFX"
+    }
+  ],
+  "articleHtml": "<section class=\"space-y-6\"><h2>GS1 Digital Link &amp; Sunrise 2027 Packaging Reference</h2><p>Brands preparing for GS1 Sunrise 2027 retail POS scanning and EU Digital Product Passport (DPP) traceability need valid GTIN-14 identifiers, properly ordered Application Identifier (AI) URIs, and print-ready vector QR codes with compliant 4X quiet zones. Use the reference below to verify packaging artwork before press sign-off.</p><div class=\"overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm\" tabindex=\"0\" role=\"region\" aria-label=\"GS1 Digital Link packaging reference table\"><table class=\"min-w-full text-left text-sm whitespace-nowrap\"><thead class=\"bg-slate-900 text-white uppercase text-[10px] font-black tracking-widest\"><tr><th class=\"px-5 py-3\">Specification Element</th><th class=\"px-5 py-3\">GS1 Requirement</th><th class=\"px-5 py-3\">Validation Rule</th></tr></thead><tbody class=\"divide-y divide-slate-100 bg-white text-slate-700\"><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Primary Key /01/</td><td class=\"px-5 py-3 font-mono\">14-digit GTIN</td><td class=\"px-5 py-3\">Zero-pad UPC/EAN to 14 digits + valid Mod-10 check</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Qualifiers /10/, /21/</td><td class=\"px-5 py-3 font-mono\">Lot &amp; Serial</td><td class=\"px-5 py-3\">URL-encoded alphanumeric up to 20 chars</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Dates ?11=, ?17=</td><td class=\"px-5 py-3 font-mono\">YYMMDD</td><td class=\"px-5 py-3\">6 numeric digits in query string</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">QR Quiet Zone</td><td class=\"px-5 py-3 font-mono\">>= 4X modules</td><td class=\"px-5 py-3\">Blank white margin on all 4 edges (300+ DPI)</td></tr></tbody></table></div><p>Cleaning bulk product catalog spreadsheets first? Open <a href=\"/tool/csv_data_cleaner_suite\">CSV Data Cleaner &amp; UTF-8 BOM Fixer</a>.</p></section>"
+}

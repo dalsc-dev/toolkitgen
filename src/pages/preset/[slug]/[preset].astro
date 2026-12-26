@@ -11,6 +11,7 @@ import IemDiagnosticIsland from '@tools/earphone_iem_diagnostic_suite/IemDiagnos
 import HallEffectSocdIsland from '@tools/hall_effect_socd_tester/HallEffectSocdIsland';
 import CsvCleanerIsland from '@tools/csv_data_cleaner_suite/CsvCleanerIsland';
 import BankStatementIsland from '@tools/bank_statement_qbo_ofx_converter/BankStatementIsland';
+import Gs1SuiteIsland from '@tools/gs1_digital_link_suite/Gs1SuiteIsland';
 import { processMath } from '@lib/math';
 import { TOOL_PRESETS, getPresetLinks, type PresetConfig } from '@lib/presets';
 
@@ -219,6 +220,12 @@ const serializedPreset = JSON.stringify(presetConfig.queryParams);
         client:visible
         initialPreset={presetConfig.preset}
         initialMode={presetConfig.queryParams.mode as any}
+      />
+    ) : id === 'gs1_digital_link_suite' ? (
+      <Gs1SuiteIsland
+        client:visible
+        initialPreset={presetConfig.preset}
+        initialTab={presetConfig.queryParams.tab as any}
       />
     ) : (
       <div>

@@ -324,6 +324,18 @@ async function main() {
             },
           })
         );
+      } else if (slug === 'gs1_digital_link_suite') {
+        results.push(
+          await runToolCheck(browser, baseUrl, slug, {
+            readySelector: '[data-testid="gs1-suite-root"]',
+            interact: async (page) => {
+              const uri = await page.textContent('[data-testid="gs1-uri-output"]');
+              if (!uri || !uri.includes('/01/09506000134352')) {
+                throw new Error('Offline GS1 Digital Link URI missing');
+              }
+            },
+          })
+        );
       }
     }
   } finally {

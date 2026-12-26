@@ -4,8 +4,8 @@
   "version": "2.1.0",
   "description": "Structured index of client-side web utilities, calculators, programmatic presets, multilingual routes, and window.ToolkitAPI contracts for autonomous LLM agents.",
   "homepage": "https://toolkitgen.com",
-  "totalTools": 134,
-  "generatedAt": "2026-12-26T04:27:48.896Z",
+  "totalTools": 135,
+  "generatedAt": "2026-12-26T04:41:07.812Z",
   "tools": [
     {
       "id": "aes_gcm_vault_local",
@@ -2461,6 +2461,64 @@
         {
           "q": "Does this tool upload audio or use my microphone?",
           "a": "No. All tones, pink noise, and sweeps are synthesized locally via WebAudio API with zero microphone access and zero network requests during processing."
+        }
+      ],
+      "clientSideOnly": true,
+      "noServerUploads": true
+    },
+    {
+      "id": "ecommerce_feed_validator_suite",
+      "name": "E-Commerce Product Feed & GMC Validator Suite",
+      "title": "GMC & E-Commerce Product Feed Validator | Toolkit Gen",
+      "description": "Validate Google Merchant Center XML/CSV feeds, convert Shopify CSV to Meta/TikTok/Pinterest, clean product titles, generate SKU matrices, and check local images.",
+      "category": "Productivity / Utility",
+      "url": "https://toolkitgen.com/tool/ecommerce_feed_validator_suite",
+      "supportedLanguages": [
+        "en"
+      ],
+      "tags": [
+        "google merchant center feed validator",
+        "shopify csv to meta feed",
+        "tiktok product feed converter",
+        "gmc product title cleaner",
+        "shopify variant sku matrix generator",
+        "gtin feed validator",
+        "product image dimension checker",
+        "google shopping xml validator"
+      ],
+      "features": [
+        "Namespace-Aware GMC XML (g:id, g:title, g:price, g:gtin) & CSV Feed Validator",
+        "Shopify CSV to Meta Commerce, TikTok Catalog & Pinterest CSV Converter",
+        "Bulk Product Title Cleaner (HTML, ALL CAPS, Promo Phrases) & Static Taxonomy Helper",
+        "Shopify Size x Color Variant & SKU Matrix CSV Generator",
+        "Local Product Image Dimension & Aspect-Ratio Checker (Zero Network, Memory-Safe)"
+      ],
+      "howTo": [
+        {
+          "name": "Upload or paste your XML/CSV product feed",
+          "text": "Drop a Google Shopping XML or Shopify CSV file; all validation runs strictly inside local browser memory."
+        },
+        {
+          "name": "Fix GMC disapproval errors or convert channels",
+          "text": "Review flagged SKUs, clean HTML/promo phrases from titles, or convert directly into Meta, TikTok, or Pinterest CSV."
+        },
+        {
+          "name": "Export clean CSV or PNG audit card",
+          "text": "Download your UTF-8 BOM feed or save a PNG audit card for client and agency reporting."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are my product catalogs or pricing feeds uploaded to a server?",
+          "a": "No. XML/CSV parsing, GTIN validation, SKU matrix generation, and local image dimension checks run strictly in your browser with zero network requests."
+        },
+        {
+          "q": "Does the XML parser handle Google Shopping g: prefixed tags?",
+          "a": "Yes. It inspects namespace-agnostic localName elements so g:id, g:title, g:price, g:availability, g:gtin, and g:image_link parse reliably."
+        },
+        {
+          "q": "What minimum image dimensions does Google Merchant Center require?",
+          "a": "GMC requires at least 100x100 px for standard products and 250x250 px for apparel products, with no promotional text overlays."
         }
       ],
       "clientSideOnly": true,

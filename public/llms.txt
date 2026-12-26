@@ -3,7 +3,7 @@
 > Free, high-performance browser-based tools, calculators, and hardware diagnostics. Calculations run in your browser, and inputs are not uploaded to our servers.
 
 ## Documentation & AI Manifests
-- [Machine-Readable Tools Registry](https://toolkitgen.com/tools.json): JSON catalog of all 134 tools, capabilities, tags, and procedures.
+- [Machine-Readable Tools Registry](https://toolkitgen.com/tools.json): JSON catalog of all 135 tools, capabilities, tags, and procedures.
 - [Full Documentation Manifest](https://toolkitgen.com/llms-full.txt): Comprehensive technical descriptions, feature specifications, and FAQs.
 - [XML Sitemap Index](https://toolkitgen.com/sitemap-index.xml): Authoritative index of all static tool, category, hub, and guide endpoints.
 - [All Tools Directory](https://toolkitgen.com/tool): Complete categorized browser utility directory.
@@ -19,7 +19,7 @@
 - [System / Network](https://toolkitgen.com/category/system-network): 4 interactive in-browser utilities
 - [Vision / Optometry](https://toolkitgen.com/category/vision-optometry): 11 interactive in-browser utilities
 - [Audio / Sound](https://toolkitgen.com/category/audio-sound): 21 interactive in-browser utilities
-- [Productivity / Utility](https://toolkitgen.com/category/productivity-utility): 5 interactive in-browser utilities
+- [Productivity / Utility](https://toolkitgen.com/category/productivity-utility): 6 interactive in-browser utilities
 - [Hardware / Diagnostics](https://toolkitgen.com/category/hardware-diagnostics): 15 interactive in-browser utilities
 - [Everyday / Fun](https://toolkitgen.com/category/everyday-fun): 3 interactive in-browser utilities
 - [Gaming / Input](https://toolkitgen.com/category/gaming-input): 23 interactive in-browser utilities
@@ -138,6 +138,7 @@
 ## Productivity / Utility
 - [Bank Statement Converter (CSV, MT940, CAMT.053 to QBO/OFX)](https://toolkitgen.com/tool/bank_statement_qbo_ofx_converter): Convert bank CSV, SWIFT MT940, and ISO 20022 CAMT.053 XML statements to QuickBooks QBO, OFX, QIF, or clean CSV locally with balance reconciliation.
 - [Black-Scholes Options Greeks & Volatility Matrix](https://toolkitgen.com/tool/black_scholes_heatmap): Calculate Black-Scholes European call/put pricing, Delta, Gamma, Theta, and Vega across strike and expiration surfaces with CSV volatility export.
+- [E-Commerce Product Feed & GMC Validator Suite](https://toolkitgen.com/tool/ecommerce_feed_validator_suite): Validate Google Merchant Center XML/CSV feeds, convert Shopify CSV to Meta/TikTok/Pinterest, clean product titles, generate SKU matrices, and check local images.
 - [GS1 Digital Link QR Generator & GTIN Validator](https://toolkitgen.com/tool/gs1_digital_link_suite): Generate GS1 Digital Link URIs and vector SVG QR codes, validate GTIN/UPC/EAN check digits, convert to GTIN-14, and encode AI 10/11/17/21 locally.
 - [Map Data Visualizer](https://toolkitgen.com/tool/google_takeout_visualizer): Explore exported Google Takeout location history JSON on an interactive timeline and heatmap. Parse your personal archive locally in your web browser.
 - [Printer Test Page Generator](https://toolkitgen.com/tool/printer_test_sheet): Print free CMYK color calibration, nozzle check, and black-and-white alignment test pages directly from your browser to diagnose inkjet and laser printers.

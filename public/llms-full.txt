@@ -6,7 +6,7 @@
 - Homepage: https://toolkitgen.com
 - Framework: Static Astro Architecture
 - Execution Boundary: Client-side JavaScript / WebAssembly / Web APIs (WebHID, WebCodecs, WebGPU, WebCrypto)
-- Total Active Tools: 134
+- Total Active Tools: 135
 - Total Technical Guides: 27
 - Total Specialized Hubs: 1
 
@@ -1644,6 +1644,28 @@
     A: Theta (\Theta) quantifies the rate of decline in the option's value with the passage of time (time decay), expressed in dollars per share per calendar day. Theta accelerates exponentially in the final 30 days before expiration for at-the-money options.
   * Q: How does dividend yield affect European Call and Put prices?
     A: Dividends decrease the future expected price of the underlying stock. A higher continuous dividend yield ($q$) lowers call prices and increases put prices.
+
+### E-Commerce Product Feed & GMC Validator Suite
+- URL: https://toolkitgen.com/tool/ecommerce_feed_validator_suite
+- Summary: Validate Google Merchant Center XML/CSV feeds, convert Shopify CSV to Meta/TikTok/Pinterest, clean product titles, generate SKU matrices, and check local images.
+- Overview: Validate Google Merchant Center XML (g:id, g:price, g:gtin) and CSV product feeds locally in your browser. Catch disapproval errors, convert Shopify CSVs to Meta/TikTok/Pinterest feeds, strip promo spam and HTML from titles, generate Size x Color SKU matrices, and check local product image dimensions.
+- Key Capabilities:
+  * Namespace-Aware GMC XML (g:id, g:title, g:price, g:gtin) & CSV Feed Validator
+  * Shopify CSV to Meta Commerce, TikTok Catalog & Pinterest CSV Converter
+  * Bulk Product Title Cleaner (HTML, ALL CAPS, Promo Phrases) & Static Taxonomy Helper
+  * Shopify Size x Color Variant & SKU Matrix CSV Generator
+  * Local Product Image Dimension & Aspect-Ratio Checker (Zero Network, Memory-Safe)
+- Procedure Steps:
+  * Upload or paste your XML/CSV product feed: Drop a Google Shopping XML or Shopify CSV file; all validation runs strictly inside local browser memory.
+  * Fix GMC disapproval errors or convert channels: Review flagged SKUs, clean HTML/promo phrases from titles, or convert directly into Meta, TikTok, or Pinterest CSV.
+  * Export clean CSV or PNG audit card: Download your UTF-8 BOM feed or save a PNG audit card for client and agency reporting.
+- Frequent Questions:
+  * Q: Are my product catalogs or pricing feeds uploaded to a server?
+    A: No. XML/CSV parsing, GTIN validation, SKU matrix generation, and local image dimension checks run strictly in your browser with zero network requests.
+  * Q: Does the XML parser handle Google Shopping g: prefixed tags?
+    A: Yes. It inspects namespace-agnostic localName elements so g:id, g:title, g:price, g:availability, g:gtin, and g:image_link parse reliably.
+  * Q: What minimum image dimensions does Google Merchant Center require?
+    A: GMC requires at least 100x100 px for standard products and 250x250 px for apparel products, with no promotional text overlays.
 
 ### GS1 Digital Link QR Generator & GTIN Validator
 - URL: https://toolkitgen.com/tool/gs1_digital_link_suite

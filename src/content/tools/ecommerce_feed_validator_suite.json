@@ -1,0 +1,76 @@
+{
+  "id": "ecommerce_feed_validator_suite",
+  "name": "E-Commerce Product Feed & GMC Validator Suite",
+  "title": "GMC & E-Commerce Product Feed Validator | Toolkit Gen",
+  "description": "Validate Google Merchant Center XML/CSV feeds, convert Shopify CSV to Meta/TikTok/Pinterest, clean product titles, generate SKU matrices, and check local images.",
+  "category": "Productivity / Utility",
+  "tags": [
+    "google merchant center feed validator",
+    "shopify csv to meta feed",
+    "tiktok product feed converter",
+    "gmc product title cleaner",
+    "shopify variant sku matrix generator",
+    "gtin feed validator",
+    "product image dimension checker",
+    "google shopping xml validator"
+  ],
+  "featured": true,
+  "datePublished": "2026-12-26T00:00:00Z",
+  "dateModified": "2026-12-26T00:00:00Z",
+  "author": "ToolkitGen Engineering Team",
+  "quickAnswer": "Validate Google Merchant Center XML (g:id, g:price, g:gtin) and CSV product feeds locally in your browser. Catch disapproval errors, convert Shopify CSVs to Meta/TikTok/Pinterest feeds, strip promo spam and HTML from titles, generate Size x Color SKU matrices, and check local product image dimensions.",
+  "features": [
+    "Namespace-Aware GMC XML (g:id, g:title, g:price, g:gtin) & CSV Feed Validator",
+    "Shopify CSV to Meta Commerce, TikTok Catalog & Pinterest CSV Converter",
+    "Bulk Product Title Cleaner (HTML, ALL CAPS, Promo Phrases) & Static Taxonomy Helper",
+    "Shopify Size x Color Variant & SKU Matrix CSV Generator",
+    "Local Product Image Dimension & Aspect-Ratio Checker (Zero Network, Memory-Safe)"
+  ],
+  "howTo": [
+    {
+      "name": "Upload or paste your XML/CSV product feed",
+      "text": "Drop a Google Shopping XML or Shopify CSV file; all validation runs strictly inside local browser memory."
+    },
+    {
+      "name": "Fix GMC disapproval errors or convert channels",
+      "text": "Review flagged SKUs, clean HTML/promo phrases from titles, or convert directly into Meta, TikTok, or Pinterest CSV."
+    },
+    {
+      "name": "Export clean CSV or PNG audit card",
+      "text": "Download your UTF-8 BOM feed or save a PNG audit card for client and agency reporting."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are my product catalogs or pricing feeds uploaded to a server?",
+      "a": "No. XML/CSV parsing, GTIN validation, SKU matrix generation, and local image dimension checks run strictly in your browser with zero network requests."
+    },
+    {
+      "q": "Does the XML parser handle Google Shopping g: prefixed tags?",
+      "a": "Yes. It inspects namespace-agnostic localName elements so g:id, g:title, g:price, g:availability, g:gtin, and g:image_link parse reliably."
+    },
+    {
+      "q": "What minimum image dimensions does Google Merchant Center require?",
+      "a": "GMC requires at least 100x100 px for standard products and 250x250 px for apparel products, with no promotional text overlays."
+    }
+  ],
+  "related": [
+    {
+      "id": "gs1_digital_link_suite",
+      "name": "GS1 Digital Link QR & GTIN Validator"
+    },
+    {
+      "id": "csv_data_cleaner_suite",
+      "name": "CSV Cleaner, Splitter & UTF-8 Fixer"
+    },
+    {
+      "id": "bank_statement_qbo_ofx_converter",
+      "name": "Bank CSV, MT940 & CAMT.053 to QBO/OFX"
+    },
+    {
+      "id": "i18n_localization_fixer_suite",
+      "name": "i18n JSON, PO, XLIFF & ICU Validator"
+    }
+  ],
+  "articleHtml": "<section class=\"space-y-6\"><h2>Multi-Channel Product Feed Compliance Reference</h2><p>Google Merchant Center, Meta Commerce Manager, TikTok Shop, and Pinterest Catalogs each enforce strict attribute schemas and editorial rules. Auditing XML/CSV feeds locally before upload catches missing ISO currency codes, invalid GTIN check digits, and promo-spam titles before they trigger account-level disapprovals.</p><div class=\"overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm\" tabindex=\"0\" role=\"region\" aria-label=\"Multi-channel feed compliance reference table\"><table class=\"min-w-full text-left text-sm whitespace-nowrap\"><thead class=\"bg-slate-900 text-white uppercase text-[10px] font-black tracking-widest\"><tr><th class=\"px-5 py-3\">Attribute</th><th class=\"px-5 py-3\">Google Merchant Center</th><th class=\"px-5 py-3\">Meta / TikTok / Pinterest</th></tr></thead><tbody class=\"divide-y divide-slate-100 bg-white text-slate-700\"><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Primary ID</td><td class=\"px-5 py-3 font-mono\">g:id (max 50 chars)</td><td class=\"px-5 py-3 font-mono\">id (Meta/Pin) / sku_id (TikTok)</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Price</td><td class=\"px-5 py-3 font-mono\">49.99 USD</td><td class=\"px-5 py-3 font-mono\">49.99 USD (ISO 4217)</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Availability</td><td class=\"px-5 py-3 font-mono\">in_stock / out_of_stock</td><td class=\"px-5 py-3 font-mono\">in stock / out of stock</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Image Size</td><td class=\"px-5 py-3 font-mono\">&gt;= 250x250 px (apparel)</td><td class=\"px-5 py-3 font-mono\">&gt;= 500x500 px recommended</td></tr></tbody></table></div><p>Need GS1 Digital Link QR codes or GTIN-14 carton conversions? Open <a href=\"/tool/gs1_digital_link_suite\">GS1 Digital Link QR &amp; GTIN Validator</a>.</p></section>"
+}

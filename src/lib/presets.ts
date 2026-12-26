@@ -10,6 +10,7 @@ import { CSV_CLEANER_PRESETS } from '@tools/csv_data_cleaner_suite/presets';
 import { BANK_CONVERTER_PRESETS } from '@tools/bank_statement_qbo_ofx_converter/presets';
 import { GS1_SUITE_PRESETS } from '@tools/gs1_digital_link_suite/presets';
 import { I18N_SUITE_PRESETS } from '@tools/i18n_localization_fixer_suite/presets';
+import { ECOMMERCE_FEED_PRESETS } from '@tools/ecommerce_feed_validator_suite/presets';
 
 export interface PresetConfig {
   toolId:
@@ -28,7 +29,10 @@ export interface PresetConfig {
     | 'csv_data_cleaner_suite'
     | 'bank_statement_qbo_ofx_converter'
     | 'gs1_digital_link_suite'
-    | 'i18n_localization_fixer_suite';
+    | 'i18n_localization_fixer_suite'
+    | 'ecommerce_feed_validator_suite'
+    | 'subtitle_caption_qc_suite'
+    | 'email_dmarc_header_analyzer';
   preset: string;
   label: string;
   name: string;
@@ -673,6 +677,7 @@ export const TOOL_PRESETS: PresetConfig[] = [
   ...BANK_CONVERTER_PRESETS,
   ...GS1_SUITE_PRESETS,
   ...I18N_SUITE_PRESETS,
+  ...ECOMMERCE_FEED_PRESETS,
 ];
 
 export function getPresetConfig(toolId: string, presetSlug: string): PresetConfig | undefined {

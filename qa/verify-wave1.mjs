@@ -349,6 +349,18 @@ async function main() {
             },
           })
         );
+      } else if (slug === 'ecommerce_feed_validator_suite') {
+        results.push(
+          await runToolCheck(browser, baseUrl, slug, {
+            readySelector: '[data-testid="feed-suite-root"]',
+            interact: async (page) => {
+              const stats = await page.textContent('[data-testid="feed-audit-stats"]');
+              if (!stats || !stats.includes('GMC Errors')) {
+                throw new Error('Offline GMC feed audit stats missing');
+              }
+            },
+          })
+        );
       }
     }
   } finally {

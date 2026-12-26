@@ -471,6 +471,66 @@ export const TOOL_REFERENCES: Record<string, ExternalReference[]> = {
       note: 'Defines msgid, msgstr, and plural syntax for gettext localization files.',
     },
   ],
+  ecommerce_feed_validator_suite: [
+    {
+      title: 'Google Merchant Center Product Data Specification',
+      url: 'https://support.google.com/merchants/answer/7052112',
+      publisher: 'Google',
+      note: 'Official attribute rules for g:id, g:price, g:availability, g:gtin, and image minimums.',
+    },
+    {
+      title: 'IETF RFC 4180: Common Format and MIME Type for CSV Files',
+      url: 'https://datatracker.ietf.org/doc/html/rfc4180',
+      publisher: 'IETF',
+      note: 'Governs quoted field escaping for Shopify, Meta, TikTok, and Pinterest CSV feeds.',
+    },
+    {
+      title: 'GS1 Global Trade Item Number (GTIN) Standard',
+      url: 'https://www.gs1.org/standards/id-keys/gtin',
+      publisher: 'GS1',
+      note: 'Defines GTIN-8/12/13/14 structure and Mod-10 check-digit validation.',
+    },
+  ],
+  subtitle_caption_qc_suite: [
+    {
+      title: 'W3C WebVTT: The Web Video Text Tracks Format',
+      url: 'https://www.w3.org/TR/webvtt1/',
+      publisher: 'W3C',
+      note: 'Normative WebVTT cue timestamp syntax and header structure.',
+    },
+    {
+      title: 'Netflix Timed Text Style Guide: General Requirements',
+      url: 'https://partnerhelp.netflixstudios.com/hc/en-us/articles/215758617-Timed-Text-Style-Guide-General-Requirements',
+      publisher: 'Netflix Partner Help',
+      note: 'Industry 42-character line-length and 17-20 CPS reading-speed benchmarks.',
+    },
+    {
+      title: 'W3C Web Audio API Specification',
+      url: 'https://www.w3.org/TR/webaudio/',
+      publisher: 'W3C',
+      note: 'Used for local decodeAudioData() RMS silence and dead-air scanning.',
+    },
+  ],
+  email_dmarc_header_analyzer: [
+    {
+      title: 'IETF RFC 7489: Domain-based Message Authentication, Reporting, and Conformance (DMARC)',
+      url: 'https://datatracker.ietf.org/doc/html/rfc7489',
+      publisher: 'IETF',
+      note: 'Defines DMARC aggregate XML report schema, SPF/DKIM alignment, and disposition.',
+    },
+    {
+      title: 'IETF RFC 5322: Internet Message Format',
+      url: 'https://datatracker.ietf.org/doc/html/rfc5322',
+      publisher: 'IETF',
+      note: 'Specification for raw email headers, Received hop chains, and date fields.',
+    },
+    {
+      title: 'BIMI Group Implementation Guide (SVG Tiny PS 1.2)',
+      url: 'https://bimigroup.org/implementation-guide/',
+      publisher: 'BIMI Group',
+      note: 'Requirements for baseProfile="tiny-ps", version="1.2", title, and script-free logos.',
+    },
+  ],
 };
 
 const CATEGORY_FALLBACK_REFERENCES: Record<string, ExternalReference[]> = {

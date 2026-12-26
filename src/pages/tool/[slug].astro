@@ -12,6 +12,7 @@ import BluetoothLatencyIsland from '@tools/bluetooth_audio_latency_test/Bluetoot
 import GamepadCircularityIsland from '@tools/gamepad_drift_circularity_tester/GamepadCircularityIsland';
 import IemDiagnosticIsland from '@tools/earphone_iem_diagnostic_suite/IemDiagnosticIsland';
 import HallEffectSocdIsland from '@tools/hall_effect_socd_tester/HallEffectSocdIsland';
+import CsvCleanerIsland from '@tools/csv_data_cleaner_suite/CsvCleanerIsland';
 import { processMath } from '@lib/math';
 import { I18N_TOOL_SLUGS, getToolAlternates } from '@lib/i18n-tools';
 import { getPresetLinks } from '@lib/presets';
@@ -234,7 +235,7 @@ const contentWordCount = plainContentText ? plainContentText.split(' ').length :
   alternates={alternates}
   presetLinks={presetLinks}
   references={references}
-  schemaMode={['env_secret_scrubber', 'mcp_config_converter', 'smd_resistor_capacitor_decoder', 'touchscreen_deadzone_ghost_test', 'bluetooth_audio_latency_test', 'gamepad_drift_circularity_tester', 'earphone_iem_diagnostic_suite', 'hall_effect_socd_tester'].includes(id) ? 'breadcrumb-only' : 'full'}
+  schemaMode={['env_secret_scrubber', 'mcp_config_converter', 'smd_resistor_capacitor_decoder', 'touchscreen_deadzone_ghost_test', 'bluetooth_audio_latency_test', 'gamepad_drift_circularity_tester', 'earphone_iem_diagnostic_suite', 'hall_effect_socd_tester', 'csv_data_cleaner_suite', 'bank_statement_qbo_ofx_converter', 'gs1_digital_link_suite', 'i18n_localization_fixer_suite'].includes(id) ? 'breadcrumb-only' : 'full'}
 >
   <div slot="tool-ui">
     {externalScripts && externalScripts.length > 0 && externalScripts.map((src) => (
@@ -270,8 +271,9 @@ const contentWordCount = plainContentText ? plainContentText.split(' ').length :
     {id === 'gamepad_drift_circularity_tester' && <GamepadCircularityIsland client:visible />}
     {id === 'earphone_iem_diagnostic_suite' && <IemDiagnosticIsland client:visible />}
     {id === 'hall_effect_socd_tester' && <HallEffectSocdIsland client:visible />}
+    {id === 'csv_data_cleaner_suite' && <CsvCleanerIsland client:visible />}
 
-    {!['amsler_grid_macular', 'docker_compose_linter', 'airdrop_web_universal', 'env_secret_scrubber', 'mcp_config_converter', 'smd_resistor_capacitor_decoder', 'touchscreen_deadzone_ghost_test', 'bluetooth_audio_latency_test', 'gamepad_drift_circularity_tester', 'earphone_iem_diagnostic_suite', 'hall_effect_socd_tester'].includes(id) && (
+    {!['amsler_grid_macular', 'docker_compose_linter', 'airdrop_web_universal', 'env_secret_scrubber', 'mcp_config_converter', 'smd_resistor_capacitor_decoder', 'touchscreen_deadzone_ghost_test', 'bluetooth_audio_latency_test', 'gamepad_drift_circularity_tester', 'earphone_iem_diagnostic_suite', 'hall_effect_socd_tester', 'csv_data_cleaner_suite'].includes(id) && (
       <div>
         <div class="tool-stage-card overflow-hidden" set:html={sanitizedToolHtml} />
         <script is:inline>

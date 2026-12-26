@@ -391,6 +391,86 @@ export const TOOL_REFERENCES: Record<string, ExternalReference[]> = {
       note: 'Monotonic performance.now() clock used to time counter-strafe overlap and rapid-trigger cycles.',
     },
   ],
+  csv_data_cleaner_suite: [
+    {
+      title: 'IETF RFC 4180: Common Format and MIME Type for CSV Files',
+      url: 'https://datatracker.ietf.org/doc/html/rfc4180',
+      publisher: 'IETF',
+      note: 'Defines quoted fields, escaped double-quotes, and multiline record syntax.',
+    },
+    {
+      title: 'Unicode FAQ — UTF-8, UTF-16, UTF-32 & BOM',
+      url: 'https://www.unicode.org/faq/utf_bom.html',
+      publisher: 'Unicode Consortium',
+      note: 'Documents Byte Order Mark (U+FEFF) behavior across spreadsheet importers.',
+    },
+    {
+      title: 'WHATWG Encoding Standard',
+      url: 'https://encoding.spec.whatwg.org/',
+      publisher: 'WHATWG',
+      note: 'Browser UTF-8 decoding and BOM handling rules.',
+    },
+  ],
+  bank_statement_qbo_ofx_converter: [
+    {
+      title: 'ISO 20022 Financial Messaging (CAMT.053 Bank-to-Customer Statement)',
+      url: 'https://www.iso20022.org/',
+      publisher: 'ISO 20022',
+      note: 'International XML bank statement schema for CAMT.053 exports.',
+    },
+    {
+      title: 'Financial Data Exchange (OFX / Open Financial Exchange)',
+      url: 'https://www.financialdataexchange.org/',
+      publisher: 'FDX / OFX',
+      note: 'Specification governing OFX/QBO transaction tags, FITID uniqueness, and ledger balances.',
+    },
+    {
+      title: 'MDN DOMParser API',
+      url: 'https://developer.mozilla.org/en-US/docs/Web/API/DOMParser',
+      publisher: 'MDN Web Docs',
+      note: 'Used to parse CAMT.053 XML statements locally in browser memory.',
+    },
+  ],
+  gs1_digital_link_suite: [
+    {
+      title: 'GS1 Digital Link Standard (URI Syntax)',
+      url: 'https://ref.gs1.org/standards/digital-link/',
+      publisher: 'GS1',
+      note: 'Normative /01/{GTIN} URI path and Application Identifier query rules.',
+    },
+    {
+      title: 'GS1 General Specifications',
+      url: 'https://ref.gs1.org/standards/genspecs/',
+      publisher: 'GS1',
+      note: 'Defines GTIN-8/12/13/14 structure, AIs (10/11/17/21), and barcode quiet zones.',
+    },
+    {
+      title: 'GS1 Check Digit Calculation Standard',
+      url: 'https://www.gs1.org/services/how-calculate-check-digit-manually',
+      publisher: 'GS1',
+      note: 'Official modulo-10 weighted check-digit algorithm for GTIN validation.',
+    },
+  ],
+  i18n_localization_fixer_suite: [
+    {
+      title: 'Unicode ICU MessageFormat User Guide',
+      url: 'https://unicode-org.github.io/icu/userguide/format_parse/messages/',
+      publisher: 'Unicode ICU',
+      note: 'Normative plural, select, and balanced-brace argument syntax.',
+    },
+    {
+      title: 'OASIS XLIFF Version 2.0 Specification',
+      url: 'https://docs.oasis-open.org/xliff/xliff-core/v2.0/xliff-core-v2.0.html',
+      publisher: 'OASIS',
+      note: 'Standard XML localization interchange format for unit/source/target pairs.',
+    },
+    {
+      title: 'GNU Gettext Manual — The Format of PO Files',
+      url: 'https://www.gnu.org/software/gettext/manual/html_node/PO-Files.html',
+      publisher: 'GNU',
+      note: 'Defines msgid, msgstr, and plural syntax for gettext localization files.',
+    },
+  ],
 };
 
 const CATEGORY_FALLBACK_REFERENCES: Record<string, ExternalReference[]> = {

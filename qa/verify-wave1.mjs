@@ -300,6 +300,18 @@ async function main() {
             },
           })
         );
+      } else if (slug === 'csv_data_cleaner_suite') {
+        results.push(
+          await runToolCheck(browser, baseUrl, slug, {
+            readySelector: '[data-testid="csv-cleaner-root"]',
+            interact: async (page) => {
+              const stats = await page.textContent('[data-testid="csv-stats"]');
+              if (!stats || !stats.includes('Clean Rows')) {
+                throw new Error('Offline CSV cleaner stats missing');
+              }
+            },
+          })
+        );
       }
     }
   } finally {

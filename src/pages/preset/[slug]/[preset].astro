@@ -9,6 +9,7 @@ import BluetoothLatencyIsland from '@tools/bluetooth_audio_latency_test/Bluetoot
 import GamepadCircularityIsland from '@tools/gamepad_drift_circularity_tester/GamepadCircularityIsland';
 import IemDiagnosticIsland from '@tools/earphone_iem_diagnostic_suite/IemDiagnosticIsland';
 import HallEffectSocdIsland from '@tools/hall_effect_socd_tester/HallEffectSocdIsland';
+import CsvCleanerIsland from '@tools/csv_data_cleaner_suite/CsvCleanerIsland';
 import { processMath } from '@lib/math';
 import { TOOL_PRESETS, getPresetLinks, type PresetConfig } from '@lib/presets';
 
@@ -205,6 +206,12 @@ const serializedPreset = JSON.stringify(presetConfig.queryParams);
       <HallEffectSocdIsland
         client:visible
         initialPreset={presetConfig.preset}
+      />
+    ) : id === 'csv_data_cleaner_suite' ? (
+      <CsvCleanerIsland
+        client:visible
+        initialPreset={presetConfig.preset}
+        initialTab={presetConfig.queryParams.tab as any}
       />
     ) : (
       <div>

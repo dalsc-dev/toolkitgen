@@ -6,6 +6,7 @@ import { BT_LATENCY_PRESETS } from '@tools/bluetooth_audio_latency_test/presets'
 import { GAMEPAD_CIRCULARITY_PRESETS } from '@tools/gamepad_drift_circularity_tester/presets';
 import { IEM_DIAGNOSTIC_PRESETS } from '@tools/earphone_iem_diagnostic_suite/presets';
 import { HALL_EFFECT_SOCD_PRESETS } from '@tools/hall_effect_socd_tester/presets';
+import { CSV_CLEANER_PRESETS } from '@tools/csv_data_cleaner_suite/presets';
 
 export interface PresetConfig {
   toolId:
@@ -20,7 +21,11 @@ export interface PresetConfig {
     | 'bluetooth_audio_latency_test'
     | 'gamepad_drift_circularity_tester'
     | 'earphone_iem_diagnostic_suite'
-    | 'hall_effect_socd_tester';
+    | 'hall_effect_socd_tester'
+    | 'csv_data_cleaner_suite'
+    | 'bank_statement_qbo_ofx_converter'
+    | 'gs1_digital_link_suite'
+    | 'i18n_localization_fixer_suite';
   preset: string;
   label: string;
   name: string;
@@ -661,6 +666,7 @@ export const TOOL_PRESETS: PresetConfig[] = [
   ...GAMEPAD_CIRCULARITY_PRESETS,
   ...IEM_DIAGNOSTIC_PRESETS,
   ...HALL_EFFECT_SOCD_PRESETS,
+  ...CSV_CLEANER_PRESETS,
 ];
 
 export function getPresetConfig(toolId: string, presetSlug: string): PresetConfig | undefined {

@@ -3,7 +3,7 @@
 > Free, high-performance browser-based tools, calculators, and hardware diagnostics. Calculations run in your browser, and inputs are not uploaded to our servers.
 
 ## Documentation & AI Manifests
-- [Machine-Readable Tools Registry](https://toolkitgen.com/tools.json): JSON catalog of all 130 tools, capabilities, tags, and procedures.
+- [Machine-Readable Tools Registry](https://toolkitgen.com/tools.json): JSON catalog of all 131 tools, capabilities, tags, and procedures.
 - [Full Documentation Manifest](https://toolkitgen.com/llms-full.txt): Comprehensive technical descriptions, feature specifications, and FAQs.
 - [XML Sitemap Index](https://toolkitgen.com/sitemap-index.xml): Authoritative index of all static tool, category, hub, and guide endpoints.
 - [All Tools Directory](https://toolkitgen.com/tool): Complete categorized browser utility directory.
@@ -14,7 +14,7 @@
 
 ## Category Hubs (12 Categories)
 - [Crypto / Security](https://toolkitgen.com/category/crypto-security): 13 interactive in-browser utilities
-- [Developer / Data](https://toolkitgen.com/category/developer-data): 8 interactive in-browser utilities
+- [Developer / Data](https://toolkitgen.com/category/developer-data): 9 interactive in-browser utilities
 - [Camera / Sensor](https://toolkitgen.com/category/camera-sensor): 9 interactive in-browser utilities
 - [System / Network](https://toolkitgen.com/category/system-network): 4 interactive in-browser utilities
 - [Vision / Optometry](https://toolkitgen.com/category/vision-optometry): 11 interactive in-browser utilities
@@ -73,6 +73,7 @@
 ## Developer / Data
 - [AI LLM API Cost & Prompt Caching Calculator](https://toolkitgen.com/tool/ai_api_cost_comparator): Compare monthly LLM API costs across Gemini 2.5, GPT-4.1, o3, Claude 4, and DeepSeek R1 with prompt caching hit-rate modeling, Batch API discounts, and CSV export.
 - [AI Prompt Token Optimizer & Compressor](https://toolkitgen.com/tool/text_token_reducer): Count and compress LLM prompt tokens locally, minify JSON/code context, inspect context window fill, and estimate monthly API savings across 2026 models.
+- [CSV Data Cleaner, Splitter & UTF-8 BOM Fixer](https://toolkitgen.com/tool/csv_data_cleaner_suite): Clean, deduplicate, split large CSVs, fix Excel UTF-8 BOM encoding, diff CSV versions, and flatten nested JSON to CSV 100% locally in your browser.
 - [DuckDB-WASM Parquet & CSV SQL Explorer](https://toolkitgen.com/tool/duckdb_wasm_analytics): Query local Parquet and CSV files using client-side SQL in browser memory. Fast columnar analytics, zero data uploads, and exportable result sets.
 - [HAR File Sanitizer and Filter](https://toolkitgen.com/tool/har_sanitizer_viewer): Sanitize HTTP Archive HAR files by removing cookies, authorization tokens, and API keys locally in your browser before sharing support bundles.
 - [Local LLM VRAM Calculator](https://toolkitgen.com/tool/llm_vram_calculator): Calculate exact VRAM memory requirements for running local LLMs: analyze model weights, quantization formats (Q4_K_M, Q8, FP16), and KV cache context length.

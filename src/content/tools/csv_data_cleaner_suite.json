@@ -1,0 +1,76 @@
+{
+  "id": "csv_data_cleaner_suite",
+  "name": "CSV Data Cleaner, Splitter & UTF-8 BOM Fixer",
+  "title": "CSV Cleaner, Splitter & UTF-8 Fixer | Toolkit Gen",
+  "description": "Clean, deduplicate, split large CSVs, fix Excel UTF-8 BOM encoding, diff CSV versions, and flatten nested JSON to CSV 100% locally in your browser.",
+  "category": "Developer / Data",
+  "tags": [
+    "csv utf8 bom fixer excel",
+    "large csv splitter online",
+    "csv deduplicator online",
+    "nested json to csv converter",
+    "csv diff checker browser",
+    "rfc 4180 csv cleaner",
+    "excel mojibake fix",
+    "client side csv tool"
+  ],
+  "featured": true,
+  "datePublished": "2026-12-26T00:00:00Z",
+  "dateModified": "2026-12-26T00:00:00Z",
+  "author": "ToolkitGen Engineering Team",
+  "quickAnswer": "Clean, deduplicate, normalize dates and currency, fix Excel UTF-8 BOM encoding, split large CSVs asynchronously, diff two CSV files, and flatten nested JSON to RFC 4180 CSV strictly in your browser. Files never leave your device with zero uploads and zero network requests.",
+  "features": [
+    "RFC 4180 Parser Safe for Quoted Commas, Escaped Quotes & Multiline Fields",
+    "Excel UTF-8 BOM (U+FEFF) Fixer to Prevent Garbled Accents",
+    "Async Non-Blocking Large CSV Splitter With Header Preservation",
+    "Row & Column-Key Deduplicator, Blank-Row Stripper, Date/Number/Contact Normalizer",
+    "CSV Diff Checker & Nested JSON-to-Flat-CSV Converter With PNG Audit Card"
+  ],
+  "howTo": [
+    {
+      "name": "Drop or paste your CSV or JSON locally",
+      "text": "Upload a file or edit the sample dataset; all parsing runs strictly inside local browser memory."
+    },
+    {
+      "name": "Toggle cleaning, splitting, diff, or JSON flattening",
+      "text": "Enable UTF-8 BOM for Excel, deduplicate by row or key column, normalize dates/numbers, or split large files into chunks."
+    },
+    {
+      "name": "Download clean RFC 4180 output",
+      "text": "Export your cleaned CSV or numbered split parts, and optionally save a PNG audit card."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are my CSV files uploaded to a server?",
+      "a": "No. Every parsing, cleaning, splitting, and flattening step runs 100% locally in your browser memory with zero network requests."
+    },
+    {
+      "q": "Does this parser break on commas or line breaks inside quoted cells?",
+      "a": "No. It uses a full RFC 4180 state-machine parser rather than naive line splitting, preserving quoted commas, escaped quotes, and multiline text fields."
+    },
+    {
+      "q": "Why should I keep Excel UTF-8 BOM enabled?",
+      "a": "Desktop Microsoft Excel needs the 3-byte UTF-8 BOM (U+FEFF) at the start of a CSV to display accented letters and symbols without mojibake."
+    }
+  ],
+  "related": [
+    {
+      "id": "duckdb_wasm_analytics",
+      "name": "DuckDB WASM Parquet & CSV SQL"
+    },
+    {
+      "id": "sqlite_wasm_explorer",
+      "name": "SQLite WASM Explorer"
+    },
+    {
+      "id": "env_secret_scrubber",
+      "name": ".env & Stack-Trace Secret Scrubber"
+    },
+    {
+      "id": "data_anonymizer_local",
+      "name": "Local PII & Data Anonymizer"
+    }
+  ],
+  "articleHtml": "<section class=\"space-y-6\"><h2>RFC 4180 CSV Hygiene &amp; Encoding Reference</h2><p>Spreadsheet exports from CRMs, ERP systems, and ecommerce platforms frequently break downstream imports due to missing UTF-8 BOM headers, duplicate rows, mixed date formats, or unescaped multiline fields. Use the reference below to keep your B2B datasets clean before importing into Excel, HubSpot, Shopify, or SQL warehouses.</p><div class=\"overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm\" tabindex=\"0\" role=\"region\" aria-label=\"CSV cleaning and encoding reference table\"><table class=\"min-w-full text-left text-sm whitespace-nowrap\"><thead class=\"bg-slate-900 text-white uppercase text-[10px] font-black tracking-widest\"><tr><th class=\"px-5 py-3\">Common CSV Issue</th><th class=\"px-5 py-3\">Root Cause</th><th class=\"px-5 py-3\">Local Browser Fix</th></tr></thead><tbody class=\"divide-y divide-slate-100 bg-white text-slate-700\"><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Garbled Accents in Excel</td><td class=\"px-5 py-3\">UTF-8 saved without BOM</td><td class=\"px-5 py-3\">Prepend U+FEFF UTF-8 BOM</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Shifted Columns on Import</td><td class=\"px-5 py-3\">Naive parser broke on quoted commas/newlines</td><td class=\"px-5 py-3\">RFC 4180 state-machine re-serialization</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Rejected Large Upload</td><td class=\"px-5 py-3\">Exceeds SaaS 5k - 50k row limit</td><td class=\"px-5 py-3\">Async header-preserving chunk splitter</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Mixed EU / US Currency</td><td class=\"px-5 py-3\">$1,250.50 vs 1.234,56 decimals</td><td class=\"px-5 py-3\">Standardize to plain decimal 1250.50</td></tr></tbody></table></div><p>Need SQL querying on large CSVs or PII redaction before sharing? Open <a href=\"/tool/duckdb_wasm_analytics\">DuckDB WASM Analytics</a> or <a href=\"/tool/env_secret_scrubber\">.env &amp; Stack-Trace Secret Scrubber</a>.</p></section>"
+}

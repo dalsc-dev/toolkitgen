@@ -6,7 +6,7 @@
 - Homepage: https://toolkitgen.com
 - Framework: Static Astro Architecture
 - Execution Boundary: Client-side JavaScript / WebAssembly / Web APIs (WebHID, WebCodecs, WebGPU, WebCrypto)
-- Total Active Tools: 130
+- Total Active Tools: 131
 - Total Technical Guides: 27
 - Total Specialized Hubs: 1
 
@@ -359,6 +359,28 @@
     A: No. Removing indentation spaces and pretty-printed newlines from valid JSON payloads preserves 100% of structural keys and values while commonly cutting token consumption by 18% to 35%.
   * Q: When should I avoid aggressive stopword pruning?
     A: Use lossless whitespace and JSON minification for legal documents, exact code generation, or strict instruction prompts. Reserve aggressive stopword removal for bulk RAG summaries, classification pipelines, or rough semantic extraction.
+
+### CSV Data Cleaner, Splitter & UTF-8 BOM Fixer
+- URL: https://toolkitgen.com/tool/csv_data_cleaner_suite
+- Summary: Clean, deduplicate, split large CSVs, fix Excel UTF-8 BOM encoding, diff CSV versions, and flatten nested JSON to CSV 100% locally in your browser.
+- Overview: Clean, deduplicate, normalize dates and currency, fix Excel UTF-8 BOM encoding, split large CSVs asynchronously, diff two CSV files, and flatten nested JSON to RFC 4180 CSV strictly in your browser. Files never leave your device with zero uploads and zero network requests.
+- Key Capabilities:
+  * RFC 4180 Parser Safe for Quoted Commas, Escaped Quotes & Multiline Fields
+  * Excel UTF-8 BOM (U+FEFF) Fixer to Prevent Garbled Accents
+  * Async Non-Blocking Large CSV Splitter With Header Preservation
+  * Row & Column-Key Deduplicator, Blank-Row Stripper, Date/Number/Contact Normalizer
+  * CSV Diff Checker & Nested JSON-to-Flat-CSV Converter With PNG Audit Card
+- Procedure Steps:
+  * Drop or paste your CSV or JSON locally: Upload a file or edit the sample dataset; all parsing runs strictly inside local browser memory.
+  * Toggle cleaning, splitting, diff, or JSON flattening: Enable UTF-8 BOM for Excel, deduplicate by row or key column, normalize dates/numbers, or split large files into chunks.
+  * Download clean RFC 4180 output: Export your cleaned CSV or numbered split parts, and optionally save a PNG audit card.
+- Frequent Questions:
+  * Q: Are my CSV files uploaded to a server?
+    A: No. Every parsing, cleaning, splitting, and flattening step runs 100% locally in your browser memory with zero network requests.
+  * Q: Does this parser break on commas or line breaks inside quoted cells?
+    A: No. It uses a full RFC 4180 state-machine parser rather than naive line splitting, preserving quoted commas, escaped quotes, and multiline text fields.
+  * Q: Why should I keep Excel UTF-8 BOM enabled?
+    A: Desktop Microsoft Excel needs the 3-byte UTF-8 BOM (U+FEFF) at the start of a CSV to display accented letters and symbols without mojibake.
 
 ### DuckDB-WASM Parquet & CSV SQL Explorer
 - URL: https://toolkitgen.com/tool/duckdb_wasm_analytics

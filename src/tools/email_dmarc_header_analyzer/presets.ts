@@ -124,8 +124,8 @@ export const EMAIL_DMARC_PRESETS: PresetConfig[] = [
       ['Requirement', 'Expected Value', 'Auto-Fixed Here?'],
       [
         ['SVG Version & Profile', 'version="1.2" baseProfile="tiny-ps"', 'Yes'],
-        ['Active Scripts / Handlers', 'Zero <script>, <foreignObject>, or on* attrs', 'Yes (stripped pre-render)'],
-        ['Title Element', 'Non-empty <title> child inside <svg>', 'Yes'],
+        ['Active Scripts / Handlers', 'Zero &lt;script&gt;, &lt;foreignObject&gt;, or on* attrs', 'Yes (stripped pre-render)'],
+        ['Title Element', 'Non-empty &lt;title&gt; child inside &lt;svg&gt;', 'Yes'],
         ['Aspect Ratio', 'Square viewBox (1:1) centered for circular crop', 'Checked & flagged'],
       ]
     ),

@@ -339,10 +339,13 @@ export default function EmailDmarcIsland({ initialPreset, initialTab }: Props) {
                 Sanitized Preview ({bimiResult.compliant ? 'BIMI Tiny-PS Ready' : 'Review Issues'})
               </div>
               {bimiResult.sanitizedSvg && (
-                <div
-                  class="w-28 h-28 bg-white rounded-full p-2 border border-slate-200 mx-auto overflow-hidden"
-                  dangerouslySetInnerHTML={{ __html: bimiResult.sanitizedSvg }}
-                />
+                <div class="w-28 h-28 bg-white rounded-full p-2 border border-slate-200 mx-auto overflow-hidden flex items-center justify-center">
+                  <img
+                    src={`data:image/svg+xml;charset=utf-8,${encodeURIComponent(bimiResult.sanitizedSvg)}`}
+                    alt="Sanitized BIMI Tiny-PS SVG preview"
+                    class="w-full h-full object-contain"
+                  />
+                </div>
               )}
               {bimiResult.fixesApplied.length > 0 && (
                 <div class="text-emerald-800">

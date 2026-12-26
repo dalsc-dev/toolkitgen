@@ -13,6 +13,7 @@ import { I18N_SUITE_PRESETS } from '@tools/i18n_localization_fixer_suite/presets
 import { ECOMMERCE_FEED_PRESETS } from '@tools/ecommerce_feed_validator_suite/presets';
 import { SUBTITLE_QC_PRESETS } from '@tools/subtitle_caption_qc_suite/presets';
 import { EMAIL_DMARC_PRESETS } from '@tools/email_dmarc_header_analyzer/presets';
+import { WEBHOOK_SUITE_PRESETS } from '@tools/webhook_hmac_schema_suite/presets';
 
 export interface PresetConfig {
   toolId:
@@ -34,7 +35,10 @@ export interface PresetConfig {
     | 'i18n_localization_fixer_suite'
     | 'ecommerce_feed_validator_suite'
     | 'subtitle_caption_qc_suite'
-    | 'email_dmarc_header_analyzer';
+    | 'email_dmarc_header_analyzer'
+    | 'webhook_hmac_schema_suite'
+    | 'ai_text_prompt_cleaner_suite'
+    | 'utm_ga4_campaign_suite';
   preset: string;
   label: string;
   name: string;
@@ -682,6 +686,7 @@ export const TOOL_PRESETS: PresetConfig[] = [
   ...ECOMMERCE_FEED_PRESETS,
   ...SUBTITLE_QC_PRESETS,
   ...EMAIL_DMARC_PRESETS,
+  ...WEBHOOK_SUITE_PRESETS,
 ];
 
 export function getPresetConfig(toolId: string, presetSlug: string): PresetConfig | undefined {

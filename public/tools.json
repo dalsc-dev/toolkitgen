@@ -4,8 +4,8 @@
   "version": "2.1.0",
   "description": "Structured index of client-side web utilities, calculators, programmatic presets, multilingual routes, and window.ToolkitAPI contracts for autonomous LLM agents.",
   "homepage": "https://toolkitgen.com",
-  "totalTools": 137,
-  "generatedAt": "2026-12-26T05:00:37.492Z",
+  "totalTools": 138,
+  "generatedAt": "2026-12-26T05:12:38.572Z",
   "tools": [
     {
       "id": "aes_gcm_vault_local",
@@ -9587,6 +9587,64 @@
         {
           "q": "What are Hall Effect sensors and do they eliminate drift?",
           "a": "Hall Effect sensors use permanent magnets and non-contact semiconductor sensors to measure magnetic flux density. Because the moving parts never physically touch, they do not suffer from carbon track wear, effectively eliminating physical wear drift for the lifespan of the controller."
+        }
+      ],
+      "clientSideOnly": true,
+      "noServerUploads": true
+    },
+    {
+      "id": "webhook_hmac_schema_suite",
+      "name": "Webhook HMAC, cURL, Cron & JSON Schema Suite",
+      "title": "Webhook HMAC, cURL, Cron & JSON Schema | Toolkit Gen",
+      "description": "Verify Stripe/GitHub/Shopify/Meta HMAC-SHA256 webhooks locally via WebCrypto, convert cURL to Fetch/Python/n8n, generate TS/Zod schemas, and simulate Cron.",
+      "category": "Developer / Data",
+      "url": "https://toolkitgen.com/tool/webhook_hmac_schema_suite",
+      "supportedLanguages": [
+        "en"
+      ],
+      "tags": [
+        "webhook hmac signature verifier",
+        "stripe webhook signature test",
+        "curl to fetch python n8n converter",
+        "json to typescript zod schema",
+        "cron expression next run simulator",
+        "shopify hmac sha256 verifier",
+        "api rate limit payload calculator",
+        "webcrypto hmac tester"
+      ],
+      "features": [
+        "Byte-Exact Webhook HMAC-SHA256 Verifier (Stripe, GitHub, Shopify, Meta) via WebCrypto",
+        "cURL to JavaScript fetch(), Python requests, n8n & Zapier Converter",
+        "JSON to TypeScript Interface, Zod & JSON Schema (Draft 2020-12) Generator",
+        "5-Field Cron Next-10-Run Simulator With 4-Year Bounded Loop Protection",
+        "API Rate-Limit & Monthly Egress Bandwidth Calculator + PNG Audit Card"
+      ],
+      "howTo": [
+        {
+          "name": "Select HMAC, cURL, JSON Schema, Cron, or Rate-Limit tab",
+          "text": "All cryptographic signing, tokenization, and schema inference run strictly inside local browser memory."
+        },
+        {
+          "name": "Paste raw payloads or commands without server uploads",
+          "text": "Verify constant-time HMAC matches, generate typed schemas, or simulate upcoming UTC cron runs."
+        },
+        {
+          "name": "Copy code or export a PNG audit card",
+          "text": "Drop generated code directly into your repository or export a shareable PNG summary."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are my webhook signing secrets or Bearer tokens sent to a server?",
+          "a": "No. WebCrypto crypto.subtle HMAC signing and cURL tokenization run strictly in volatile browser memory with zero network requests and zero localStorage persistence."
+        },
+        {
+          "q": "Why must HMAC be computed on the exact raw payload string?",
+          "a": "Re-serializing JSON alters whitespace or key ordering, producing a completely different SHA-256 digest than the provider sent."
+        },
+        {
+          "q": "Does the Cron simulator freeze on impossible dates like Feb 31?",
+          "a": "No. The simulator enforces a bounded 4-year search window and immediately reports a clean error for impossible calendar dates."
         }
       ],
       "clientSideOnly": true,

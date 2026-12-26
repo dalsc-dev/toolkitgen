@@ -6,7 +6,7 @@
 - Homepage: https://toolkitgen.com
 - Framework: Static Astro Architecture
 - Execution Boundary: Client-side JavaScript / WebAssembly / Web APIs (WebHID, WebCodecs, WebGPU, WebCrypto)
-- Total Active Tools: 137
+- Total Active Tools: 138
 - Total Technical Guides: 27
 - Total Specialized Hubs: 1
 
@@ -540,6 +540,28 @@
     A: All standard SQLite 3 binary database formats (.db, .sqlite, .sqlite3, .db3), including WAL (Write-Ahead Logging) and rollback journal files.
   * Q: Can I modify data or export the modified database file?
     A: Yes. You can execute INSERT, UPDATE, and CREATE TABLE queries in memory and export the updated database file directly to your downloads.
+
+### Webhook HMAC, cURL, Cron & JSON Schema Suite
+- URL: https://toolkitgen.com/tool/webhook_hmac_schema_suite
+- Summary: Verify Stripe/GitHub/Shopify/Meta HMAC-SHA256 webhooks locally via WebCrypto, convert cURL to Fetch/Python/n8n, generate TS/Zod schemas, and simulate Cron.
+- Overview: Verify Stripe, GitHub, Shopify, and Meta/WhatsApp HMAC-SHA256 webhook signatures over exact raw bodies locally via WebCrypto, convert cURL to Fetch/Python/n8n/Zapier, generate TypeScript/Zod/JSON Schema, simulate 5-field Cron runs, and estimate API egress bandwidth with zero network requests.
+- Key Capabilities:
+  * Byte-Exact Webhook HMAC-SHA256 Verifier (Stripe, GitHub, Shopify, Meta) via WebCrypto
+  * cURL to JavaScript fetch(), Python requests, n8n & Zapier Converter
+  * JSON to TypeScript Interface, Zod & JSON Schema (Draft 2020-12) Generator
+  * 5-Field Cron Next-10-Run Simulator With 4-Year Bounded Loop Protection
+  * API Rate-Limit & Monthly Egress Bandwidth Calculator + PNG Audit Card
+- Procedure Steps:
+  * Select HMAC, cURL, JSON Schema, Cron, or Rate-Limit tab: All cryptographic signing, tokenization, and schema inference run strictly inside local browser memory.
+  * Paste raw payloads or commands without server uploads: Verify constant-time HMAC matches, generate typed schemas, or simulate upcoming UTC cron runs.
+  * Copy code or export a PNG audit card: Drop generated code directly into your repository or export a shareable PNG summary.
+- Frequent Questions:
+  * Q: Are my webhook signing secrets or Bearer tokens sent to a server?
+    A: No. WebCrypto crypto.subtle HMAC signing and cURL tokenization run strictly in volatile browser memory with zero network requests and zero localStorage persistence.
+  * Q: Why must HMAC be computed on the exact raw payload string?
+    A: Re-serializing JSON alters whitespace or key ordering, producing a completely different SHA-256 digest than the provider sent.
+  * Q: Does the Cron simulator freeze on impossible dates like Feb 31?
+    A: No. The simulator enforces a bounded 4-year search window and immediately reports a clean error for impossible calendar dates.
 
 ## Category: Camera / Sensor
 

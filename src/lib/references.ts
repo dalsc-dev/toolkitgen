@@ -531,6 +531,66 @@ export const TOOL_REFERENCES: Record<string, ExternalReference[]> = {
       note: 'Requirements for baseProfile="tiny-ps", version="1.2", title, and script-free logos.',
     },
   ],
+  webhook_hmac_schema_suite: [
+    {
+      title: 'IETF RFC 2104: HMAC — Keyed-Hashing for Message Authentication',
+      url: 'https://datatracker.ietf.org/doc/html/rfc2104',
+      publisher: 'IETF',
+      note: 'Normative HMAC-SHA256 authentication standard used by Stripe, GitHub, Shopify, and Meta.',
+    },
+    {
+      title: 'W3C Web Cryptography API Specification',
+      url: 'https://www.w3.org/TR/WebCryptoAPI/',
+      publisher: 'W3C',
+      note: 'Native browser crypto.subtle.importKey and sign primitives executed locally.',
+    },
+    {
+      title: 'JSON Schema Specification (Draft 2020-12)',
+      url: 'https://json-schema.org/specification',
+      publisher: 'JSON Schema',
+      note: 'Standard schema grammar emitted by the JSON-to-Schema generator.',
+    },
+  ],
+  ai_text_prompt_cleaner_suite: [
+    {
+      title: 'Unicode Standard Annex #44: Unicode Character Database',
+      url: 'https://unicode.org/reports/tr44/',
+      publisher: 'Unicode Consortium',
+      note: 'Defines zero-width format characters (U+200B, U+200C, U+200D, U+FEFF) and punctuation.',
+    },
+    {
+      title: 'IETF RFC 8259: The JavaScript Object Notation (JSON) Data Interchange Format',
+      url: 'https://datatracker.ietf.org/doc/html/rfc8259',
+      publisher: 'IETF',
+      note: 'Strict JSON grammar enforced during string-aware LLM output repair.',
+    },
+    {
+      title: 'W3C Clipboard API and Events',
+      url: 'https://www.w3.org/TR/clipboard-apis/',
+      publisher: 'W3C',
+      note: 'Governs ClipboardItem rich-text and plain-text copy fallbacks.',
+    },
+  ],
+  utm_ga4_campaign_suite: [
+    {
+      title: 'Google Analytics 4: Event Naming Rules & Limits',
+      url: 'https://support.google.com/analytics/answer/9267744',
+      publisher: 'Google',
+      note: 'Official 40-char event name, 25 custom parameter, and 100-char value limits.',
+    },
+    {
+      title: 'IETF RFC 9309: Robots Exclusion Protocol',
+      url: 'https://datatracker.ietf.org/doc/html/rfc9309',
+      publisher: 'IETF',
+      note: 'Normative robots.txt longest-match precedence, wildcards (*), and end anchors ($).',
+    },
+    {
+      title: 'The Open Graph Protocol Specification',
+      url: 'https://ogp.me/',
+      publisher: 'Open Graph',
+      note: 'Defines og:title, og:description, og:image, and og:url social metadata tags.',
+    },
+  ],
 };
 
 const CATEGORY_FALLBACK_REFERENCES: Record<string, ExternalReference[]> = {

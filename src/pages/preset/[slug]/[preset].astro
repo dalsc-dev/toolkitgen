@@ -16,6 +16,7 @@ import I18nSuiteIsland from '@tools/i18n_localization_fixer_suite/I18nSuiteIslan
 import EcommerceFeedIsland from '@tools/ecommerce_feed_validator_suite/EcommerceFeedIsland';
 import SubtitleQcIsland from '@tools/subtitle_caption_qc_suite/SubtitleQcIsland';
 import EmailDmarcIsland from '@tools/email_dmarc_header_analyzer/EmailDmarcIsland';
+import WebhookSuiteIsland from '@tools/webhook_hmac_schema_suite/WebhookSuiteIsland';
 import { processMath } from '@lib/math';
 import { TOOL_PRESETS, getPresetLinks, type PresetConfig } from '@lib/presets';
 
@@ -251,6 +252,12 @@ const serializedPreset = JSON.stringify(presetConfig.queryParams);
       />
     ) : id === 'email_dmarc_header_analyzer' ? (
       <EmailDmarcIsland
+        client:visible
+        initialPreset={presetConfig.preset}
+        initialTab={presetConfig.queryParams.tab as any}
+      />
+    ) : id === 'webhook_hmac_schema_suite' ? (
+      <WebhookSuiteIsland
         client:visible
         initialPreset={presetConfig.preset}
         initialTab={presetConfig.queryParams.tab as any}

@@ -1,0 +1,76 @@
+{
+  "id": "webhook_hmac_schema_suite",
+  "name": "Webhook HMAC, cURL, Cron & JSON Schema Suite",
+  "title": "Webhook HMAC, cURL, Cron & JSON Schema | Toolkit Gen",
+  "description": "Verify Stripe/GitHub/Shopify/Meta HMAC-SHA256 webhooks locally via WebCrypto, convert cURL to Fetch/Python/n8n, generate TS/Zod schemas, and simulate Cron.",
+  "category": "Developer / Data",
+  "tags": [
+    "webhook hmac signature verifier",
+    "stripe webhook signature test",
+    "curl to fetch python n8n converter",
+    "json to typescript zod schema",
+    "cron expression next run simulator",
+    "shopify hmac sha256 verifier",
+    "api rate limit payload calculator",
+    "webcrypto hmac tester"
+  ],
+  "featured": true,
+  "datePublished": "2026-12-26T00:00:00Z",
+  "dateModified": "2026-12-26T00:00:00Z",
+  "author": "ToolkitGen Engineering Team",
+  "quickAnswer": "Verify Stripe, GitHub, Shopify, and Meta/WhatsApp HMAC-SHA256 webhook signatures over exact raw bodies locally via WebCrypto, convert cURL to Fetch/Python/n8n/Zapier, generate TypeScript/Zod/JSON Schema, simulate 5-field Cron runs, and estimate API egress bandwidth with zero network requests.",
+  "features": [
+    "Byte-Exact Webhook HMAC-SHA256 Verifier (Stripe, GitHub, Shopify, Meta) via WebCrypto",
+    "cURL to JavaScript fetch(), Python requests, n8n & Zapier Converter",
+    "JSON to TypeScript Interface, Zod & JSON Schema (Draft 2020-12) Generator",
+    "5-Field Cron Next-10-Run Simulator With 4-Year Bounded Loop Protection",
+    "API Rate-Limit & Monthly Egress Bandwidth Calculator + PNG Audit Card"
+  ],
+  "howTo": [
+    {
+      "name": "Select HMAC, cURL, JSON Schema, Cron, or Rate-Limit tab",
+      "text": "All cryptographic signing, tokenization, and schema inference run strictly inside local browser memory."
+    },
+    {
+      "name": "Paste raw payloads or commands without server uploads",
+      "text": "Verify constant-time HMAC matches, generate typed schemas, or simulate upcoming UTC cron runs."
+    },
+    {
+      "name": "Copy code or export a PNG audit card",
+      "text": "Drop generated code directly into your repository or export a shareable PNG summary."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are my webhook signing secrets or Bearer tokens sent to a server?",
+      "a": "No. WebCrypto crypto.subtle HMAC signing and cURL tokenization run strictly in volatile browser memory with zero network requests and zero localStorage persistence."
+    },
+    {
+      "q": "Why must HMAC be computed on the exact raw payload string?",
+      "a": "Re-serializing JSON alters whitespace or key ordering, producing a completely different SHA-256 digest than the provider sent."
+    },
+    {
+      "q": "Does the Cron simulator freeze on impossible dates like Feb 31?",
+      "a": "No. The simulator enforces a bounded 4-year search window and immediately reports a clean error for impossible calendar dates."
+    }
+  ],
+  "related": [
+    {
+      "id": "jwt_debugger_offline",
+      "name": "JWT Decoder & Debugger"
+    },
+    {
+      "id": "har_sanitizer_viewer",
+      "name": "HAR File Sanitizer & Viewer"
+    },
+    {
+      "id": "x509_certificate_decoder",
+      "name": "X.509 SSL/TLS Certificate Decoder"
+    },
+    {
+      "id": "env_secret_scrubber",
+      "name": ".env & Stack-Trace Secret Scrubber"
+    }
+  ],
+  "articleHtml": "<section class=\"space-y-6\"><h2>Webhook Security, Schema Typing &amp; Cron Engineering Reference</h2><p>Debugging production webhooks and third-party APIs often requires handling sensitive signing secrets, Bearer tokens, and raw customer payloads. Running WebCrypto HMAC verification, cURL conversion, TypeScript/Zod schema generation, and Cron simulation locally inside your browser eliminates accidental credential leaks.</p><div class=\"overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm\" tabindex=\"0\" role=\"region\" aria-label=\"Webhook and API engineering reference table\"><table class=\"min-w-full text-left text-sm whitespace-nowrap\"><thead class=\"bg-slate-900 text-white uppercase text-[10px] font-black tracking-widest\"><tr><th class=\"px-5 py-3\">Workflow</th><th class=\"px-5 py-3\">Key Standard / Spec</th><th class=\"px-5 py-3\">Common Production Bug</th></tr></thead><tbody class=\"divide-y divide-slate-100 bg-white text-slate-700\"><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Stripe / GitHub HMAC</td><td class=\"px-5 py-3 font-mono\">RFC 2104 (HMAC-SHA256)</td><td class=\"px-5 py-3\">Hashing parsed JSON instead of raw bytes</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Shopify HMAC</td><td class=\"px-5 py-3 font-mono\">Base64 HMAC-SHA256</td><td class=\"px-5 py-3\">Comparing hex instead of Base64 digest</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Payload Validation</td><td class=\"px-5 py-3 font-mono\">Zod / JSON Schema 2020-12</td><td class=\"px-5 py-3\">Unvalidated nullable fields crashing workers</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Scheduled Jobs</td><td class=\"px-5 py-3 font-mono\">5-Field UTC Cron</td><td class=\"px-5 py-3\">Timezone offset or impossible calendar dates</td></tr></tbody></table></div><p>Debugging JWT tokens, HAR traces, or SSL certificates too? Open <a href=\"/tool/jwt_debugger_offline\">JWT Decoder &amp; Debugger</a>, <a href=\"/tool/har_sanitizer_viewer\">HAR File Sanitizer</a>, or <a href=\"/tool/x509_certificate_decoder\">X.509 Certificate Decoder</a>.</p></section>"
+}

@@ -3,7 +3,7 @@
 > Free, high-performance browser-based tools, calculators, and hardware diagnostics. Calculations run in your browser, and inputs are not uploaded to our servers.
 
 ## Documentation & AI Manifests
-- [Machine-Readable Tools Registry](https://toolkitgen.com/tools.json): JSON catalog of all 137 tools, capabilities, tags, and procedures.
+- [Machine-Readable Tools Registry](https://toolkitgen.com/tools.json): JSON catalog of all 138 tools, capabilities, tags, and procedures.
 - [Full Documentation Manifest](https://toolkitgen.com/llms-full.txt): Comprehensive technical descriptions, feature specifications, and FAQs.
 - [XML Sitemap Index](https://toolkitgen.com/sitemap-index.xml): Authoritative index of all static tool, category, hub, and guide endpoints.
 - [All Tools Directory](https://toolkitgen.com/tool): Complete categorized browser utility directory.
@@ -14,7 +14,7 @@
 
 ## Category Hubs (12 Categories)
 - [Crypto / Security](https://toolkitgen.com/category/crypto-security): 13 interactive in-browser utilities
-- [Developer / Data](https://toolkitgen.com/category/developer-data): 10 interactive in-browser utilities
+- [Developer / Data](https://toolkitgen.com/category/developer-data): 11 interactive in-browser utilities
 - [Camera / Sensor](https://toolkitgen.com/category/camera-sensor): 9 interactive in-browser utilities
 - [System / Network](https://toolkitgen.com/category/system-network): 5 interactive in-browser utilities
 - [Vision / Optometry](https://toolkitgen.com/category/vision-optometry): 11 interactive in-browser utilities
@@ -81,6 +81,7 @@
 - [MCP Config Converter (JSON & TOML)](https://toolkitgen.com/tool/mcp_config_converter): Convert MCP server configs between Claude Code, Cursor, VS Code, Gemini CLI, OpenAI Codex TOML, and OpenCode locally in your browser.
 - [OKLCH Perceptual Color Palette & APCA Contrast Studio](https://toolkitgen.com/tool/css_oklch_palette_studio): Generate perceptually uniform 50-950 OKLCH color scales with live sRGB gamut mapping, WCAG 2.1 and APCA Lc contrast audits, and Tailwind v4 @theme export.
 - [SQLite WASM Explorer & In-Browser SQL Sandbox](https://toolkitgen.com/tool/sqlite_wasm_explorer): Inspect SQLite .db databases, run custom queries, and export results to CSV/JSON in your browser. Powered by WebAssembly with local file processing.
+- [Webhook HMAC, cURL, Cron & JSON Schema Suite](https://toolkitgen.com/tool/webhook_hmac_schema_suite): Verify Stripe/GitHub/Shopify/Meta HMAC-SHA256 webhooks locally via WebCrypto, convert cURL to Fetch/Python/n8n, generate TS/Zod schemas, and simulate Cron.
 
 ## Camera / Sensor
 - [Camera Dead & Hot Pixel Sensor Tester](https://toolkitgen.com/tool/camera_dead_pixel_test): Scan camera lens-cap dark frames and white reference photos in your browser to detect hot, stuck RGB, or dead sensor pixels and exact megapixel specs.

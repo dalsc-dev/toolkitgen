@@ -386,6 +386,19 @@ async function main() {
             },
           })
         );
+      } else if (slug === 'webhook_hmac_schema_suite') {
+        results.push(
+          await runToolCheck(browser, baseUrl, slug, {
+            readySelector: '[data-testid="webhook-suite-root"]',
+            interact: async (page) => {
+              await page.waitForSelector('[data-testid="hmac-output-box"]');
+              const out = await page.textContent('[data-testid="hmac-output-box"]');
+              if (!out || !out.includes('Expected Signature')) {
+                throw new Error('Offline WebCrypto HMAC output missing');
+              }
+            },
+          })
+        );
       }
     }
   } finally {

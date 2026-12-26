@@ -4,8 +4,8 @@
   "version": "2.1.0",
   "description": "Structured index of client-side web utilities, calculators, programmatic presets, multilingual routes, and window.ToolkitAPI contracts for autonomous LLM agents.",
   "homepage": "https://toolkitgen.com",
-  "totalTools": 135,
-  "generatedAt": "2026-12-26T04:41:07.812Z",
+  "totalTools": 136,
+  "generatedAt": "2026-12-26T04:47:03.337Z",
   "tools": [
     {
       "id": "aes_gcm_vault_local",
@@ -8163,6 +8163,64 @@
         {
           "q": "Does this tool work on mobile devices and tablets?",
           "a": "Yes. The interface is responsive and works across all modern mobile, tablet, and desktop web browsers."
+        }
+      ],
+      "clientSideOnly": true,
+      "noServerUploads": true
+    },
+    {
+      "id": "subtitle_caption_qc_suite",
+      "name": "Subtitle, Transcript & Podcast Caption QC Suite",
+      "title": "Subtitle Converter, FPS Sync & CPS QC | Toolkit Gen",
+      "description": "Convert SRT/VTT/ASS captions, time-shift and fix FPS drift, audit 42-char/20-CPS limits, generate YouTube chapters, and detect audio silence locally.",
+      "category": "Audio / Sound",
+      "url": "https://toolkitgen.com/tool/subtitle_caption_qc_suite",
+      "supportedLanguages": [
+        "en"
+      ],
+      "tags": [
+        "srt to vtt converter",
+        "subtitle time shifter online",
+        "subtitle fps sync fixer",
+        "subtitle cps reading speed checker",
+        "youtube chapters from srt",
+        "transcript cleaner online",
+        "audio silence detector browser",
+        "netflix subtitle qc"
+      ],
+      "features": [
+        "SRT (comma ms) <-> WebVTT (dot ms) <-> ASS Subtitle Converter",
+        "Timestamp Shifter (Clamped >= 00:00:00.000) & 23.976/25/29.97/30 FPS Drift Fixer",
+        "Netflix/Broadcast QC Auditor (Overlaps, 42-Char Line Length & 20 CPS Reading Speed)",
+        "Whisper/Zoom Transcript Cleaner & 00:00 YouTube Chapters Generator",
+        "Local WebAudio RMS Silence & Dead-Air Detector (Auto-Closing AudioContext)"
+      ],
+      "howTo": [
+        {
+          "name": "Upload or paste SRT, VTT, ASS, or local audio",
+          "text": "Load subtitle tracks or audio files strictly inside local browser memory with zero network uploads."
+        },
+        {
+          "name": "Convert, resync FPS, or audit CPS & line length",
+          "text": "Switch tabs to convert formats, apply +/- ms or FPS sync, check 42-char/20-CPS flags, or build YouTube chapters."
+        },
+        {
+          "name": "Download clean captions or PNG QC card",
+          "text": "Export valid .vtt/.srt/.ass files and optionally check loudness with our dedicated LUFS Loudness Meter."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are my video transcripts or podcast audio files uploaded?",
+          "a": "No. Subtitle parsing, FPS rescaling, CPS auditing, and WebAudio silence scanning run strictly inside your browser with zero network requests."
+        },
+        {
+          "q": "Can this tool also measure EBU R128 / -14 LUFS loudness?",
+          "a": "For dedicated broadcast and YouTube -14 LUFS loudness metering, open our companion LUFS Loudness Meter linked directly inside the Audio Silence tab."
+        },
+        {
+          "q": "How does negative time-shifting handle cues near the start of a video?",
+          "a": "Any cue shifted below zero is safely clamped to 00:00:00.000 so WebVTT and SRT players never fail to parse the file."
         }
       ],
       "clientSideOnly": true,

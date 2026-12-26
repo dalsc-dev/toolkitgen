@@ -361,6 +361,19 @@ async function main() {
             },
           })
         );
+      } else if (slug === 'subtitle_caption_qc_suite') {
+        results.push(
+          await runToolCheck(browser, baseUrl, slug, {
+            readySelector: '[data-testid="subtitle-qc-root"]',
+            interact: async (page) => {
+              await page.locator('button', { hasText: '3. Line-Length & CPS QC' }).click();
+              const stats = await page.textContent('[data-testid="subtitle-qc-stats"]');
+              if (!stats || !stats.includes('QC issue(s) flagged')) {
+                throw new Error('Offline subtitle QC stats missing');
+              }
+            },
+          })
+        );
       }
     }
   } finally {

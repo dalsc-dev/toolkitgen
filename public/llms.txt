@@ -3,7 +3,7 @@
 > Free, high-performance browser-based tools, calculators, and hardware diagnostics. Calculations run in your browser, and inputs are not uploaded to our servers.
 
 ## Documentation & AI Manifests
-- [Machine-Readable Tools Registry](https://toolkitgen.com/tools.json): JSON catalog of all 135 tools, capabilities, tags, and procedures.
+- [Machine-Readable Tools Registry](https://toolkitgen.com/tools.json): JSON catalog of all 136 tools, capabilities, tags, and procedures.
 - [Full Documentation Manifest](https://toolkitgen.com/llms-full.txt): Comprehensive technical descriptions, feature specifications, and FAQs.
 - [XML Sitemap Index](https://toolkitgen.com/sitemap-index.xml): Authoritative index of all static tool, category, hub, and guide endpoints.
 - [All Tools Directory](https://toolkitgen.com/tool): Complete categorized browser utility directory.
@@ -18,7 +18,7 @@
 - [Camera / Sensor](https://toolkitgen.com/category/camera-sensor): 9 interactive in-browser utilities
 - [System / Network](https://toolkitgen.com/category/system-network): 4 interactive in-browser utilities
 - [Vision / Optometry](https://toolkitgen.com/category/vision-optometry): 11 interactive in-browser utilities
-- [Audio / Sound](https://toolkitgen.com/category/audio-sound): 21 interactive in-browser utilities
+- [Audio / Sound](https://toolkitgen.com/category/audio-sound): 22 interactive in-browser utilities
 - [Productivity / Utility](https://toolkitgen.com/category/productivity-utility): 6 interactive in-browser utilities
 - [Hardware / Diagnostics](https://toolkitgen.com/category/hardware-diagnostics): 15 interactive in-browser utilities
 - [Everyday / Fun](https://toolkitgen.com/category/everyday-fun): 3 interactive in-browser utilities
@@ -132,6 +132,7 @@
 - [Room Acoustic Mode & Speaker Placement Calculator](https://toolkitgen.com/tool/web_audio_room_eq_analyzer): Calculate studio room standing-wave modes (axial, tangential, oblique), Bolt ratio quality, Schroeder frequency, and SBIR speaker bass nulls with click-to-audition tones.
 - [Spatial Audio HRTF 3D Sound Test](https://toolkitgen.com/tool/hrtf_spatial_audio_profiler): Test headphone 3D binaural imaging, azimuth localization, elevation cues, and front-back separation using the Web Audio API HRTF panner locally.
 - [Speaker Phase & Polarity Test](https://toolkitgen.com/tool/stereo_phase_test): Test speaker and headphone stereo phase and polarity alignment online. Compare in-phase and out-of-phase audio signals to fix reversed wiring in your browser.
+- [Subtitle, Transcript & Podcast Caption QC Suite](https://toolkitgen.com/tool/subtitle_caption_qc_suite): Convert SRT/VTT/ASS captions, time-shift and fix FPS drift, audit 42-char/20-CPS limits, generate YouTube chapters, and detect audio silence locally.
 - [Tinnitus Frequency & Pitch Matcher](https://toolkitgen.com/tool/tinnitus_frequency_matcher): Match your tonal tinnitus pitch in Hertz (Hz) safely in the browser with fine sine-wave controls, octave checks, and masking noise options.
 - [Voice Pitch Analyzer](https://toolkitgen.com/tool/voice_pitch_monitor): Track your live vocal pitch in Hz and musical notes with a real-time microphone tuner and pitch graph. Ideal for singers and speakers in your browser.
 

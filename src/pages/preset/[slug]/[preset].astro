@@ -14,6 +14,7 @@ import BankStatementIsland from '@tools/bank_statement_qbo_ofx_converter/BankSta
 import Gs1SuiteIsland from '@tools/gs1_digital_link_suite/Gs1SuiteIsland';
 import I18nSuiteIsland from '@tools/i18n_localization_fixer_suite/I18nSuiteIsland';
 import EcommerceFeedIsland from '@tools/ecommerce_feed_validator_suite/EcommerceFeedIsland';
+import SubtitleQcIsland from '@tools/subtitle_caption_qc_suite/SubtitleQcIsland';
 import { processMath } from '@lib/math';
 import { TOOL_PRESETS, getPresetLinks, type PresetConfig } from '@lib/presets';
 
@@ -237,6 +238,12 @@ const serializedPreset = JSON.stringify(presetConfig.queryParams);
       />
     ) : id === 'ecommerce_feed_validator_suite' ? (
       <EcommerceFeedIsland
+        client:visible
+        initialPreset={presetConfig.preset}
+        initialTab={presetConfig.queryParams.tab as any}
+      />
+    ) : id === 'subtitle_caption_qc_suite' ? (
+      <SubtitleQcIsland
         client:visible
         initialPreset={presetConfig.preset}
         initialTab={presetConfig.queryParams.tab as any}

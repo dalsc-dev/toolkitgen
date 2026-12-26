@@ -6,7 +6,7 @@
 - Homepage: https://toolkitgen.com
 - Framework: Static Astro Architecture
 - Execution Boundary: Client-side JavaScript / WebAssembly / Web APIs (WebHID, WebCodecs, WebGPU, WebCrypto)
-- Total Active Tools: 135
+- Total Active Tools: 136
 - Total Technical Guides: 27
 - Total Specialized Hubs: 1
 
@@ -1550,6 +1550,28 @@
     A: In 3-way speakers, it is possible for the Tweeter to be out of phase with the Woofer inside the cabinet. This is a common manufacturing error. If your vocals sound thin but your bass is strong, use the 4kHz (Crisp) test. If that setting sounds hollow while 80Hz sounds solid, your tweeter wiring is likely reversed.
   * Q: Why do I feel pressure in my head during the Out-of-Phase test?
     A: This is a physiological reaction to Phase Incoherence. Because the sound waves are arriving at your ears with inverted pressure, your brain's spatial processing center (the Medial Superior Olive) cannot reconcile the data. It feels like 'anti-sound' or a vacuum. This is a normal part of the test and is the most reliable way to confirm an out-of-phase condition!
+
+### Subtitle, Transcript & Podcast Caption QC Suite
+- URL: https://toolkitgen.com/tool/subtitle_caption_qc_suite
+- Summary: Convert SRT/VTT/ASS captions, time-shift and fix FPS drift, audit 42-char/20-CPS limits, generate YouTube chapters, and detect audio silence locally.
+- Overview: Convert SRT, WebVTT, and ASS captions, shift timestamps or fix 23.976/25/29.97/30 fps drift, audit overlapping cues, 42-character line limits, and 20 CPS reading speed, build 00:00 YouTube chapters, and scan local audio files for dead-air silence strictly in your browser.
+- Key Capabilities:
+  * SRT (comma ms) <-> WebVTT (dot ms) <-> ASS Subtitle Converter
+  * Timestamp Shifter (Clamped >= 00:00:00.000) & 23.976/25/29.97/30 FPS Drift Fixer
+  * Netflix/Broadcast QC Auditor (Overlaps, 42-Char Line Length & 20 CPS Reading Speed)
+  * Whisper/Zoom Transcript Cleaner & 00:00 YouTube Chapters Generator
+  * Local WebAudio RMS Silence & Dead-Air Detector (Auto-Closing AudioContext)
+- Procedure Steps:
+  * Upload or paste SRT, VTT, ASS, or local audio: Load subtitle tracks or audio files strictly inside local browser memory with zero network uploads.
+  * Convert, resync FPS, or audit CPS & line length: Switch tabs to convert formats, apply +/- ms or FPS sync, check 42-char/20-CPS flags, or build YouTube chapters.
+  * Download clean captions or PNG QC card: Export valid .vtt/.srt/.ass files and optionally check loudness with our dedicated LUFS Loudness Meter.
+- Frequent Questions:
+  * Q: Are my video transcripts or podcast audio files uploaded?
+    A: No. Subtitle parsing, FPS rescaling, CPS auditing, and WebAudio silence scanning run strictly inside your browser with zero network requests.
+  * Q: Can this tool also measure EBU R128 / -14 LUFS loudness?
+    A: For dedicated broadcast and YouTube -14 LUFS loudness metering, open our companion LUFS Loudness Meter linked directly inside the Audio Silence tab.
+  * Q: How does negative time-shifting handle cues near the start of a video?
+    A: Any cue shifted below zero is safely clamped to 00:00:00.000 so WebVTT and SRT players never fail to parse the file.
 
 ### Tinnitus Frequency & Pitch Matcher
 - URL: https://toolkitgen.com/tool/tinnitus_frequency_matcher

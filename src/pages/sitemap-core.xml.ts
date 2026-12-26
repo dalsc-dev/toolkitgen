@@ -22,6 +22,7 @@ export const GET: APIRoute = async () => {
   const coreUrls = [
     { loc: `${site}/`, lastmod: latestToolDate, priority: '1.0', changefreq: 'daily' },
     { loc: `${site}/tool`, lastmod: latestToolDate, priority: '0.9', changefreq: 'daily' },
+    { loc: `${site}/b2b`, lastmod: latestToolDate, priority: '0.9', changefreq: 'weekly' },
     { loc: `${site}/guide`, lastmod: coreUpdatedDate, priority: '0.9', changefreq: 'weekly' },
     { loc: `${site}/about`, lastmod: '2026-11-19', priority: '0.6', changefreq: 'monthly' },
     { loc: `${site}/contact`, lastmod: coreUpdatedDate, priority: '0.6', changefreq: 'monthly' },

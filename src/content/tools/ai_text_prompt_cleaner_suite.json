@@ -1,0 +1,76 @@
+{
+  "id": "ai_text_prompt_cleaner_suite",
+  "name": "AI Output Cleaner, Zero-Width & LLM JSON Fixer",
+  "title": "AI Text Cleaner, Zero-Width & JSON Fix | Toolkit Gen",
+  "description": "Format AI text for Word/Google Docs, strip hidden zero-width Unicode spaces, normalize smart quotes & em-dashes, repair broken LLM JSON, and diff prompts locally.",
+  "category": "Productivity / Utility",
+  "tags": [
+    "ai text to clean word docs",
+    "invisible zero width space remover",
+    "broken llm json fixer",
+    "em dash smart quotes normalizer",
+    "prompt diff comparator",
+    "strip hidden unicode characters",
+    "chatgpt paste formatter",
+    "fix malformed json online"
+  ],
+  "featured": true,
+  "datePublished": "2026-12-26T00:00:00Z",
+  "dateModified": "2026-12-26T00:00:00Z",
+  "author": "ToolkitGen Engineering Team",
+  "quickAnswer": "Clean ChatGPT/Claude text for Word and Google Docs, detect and strip hidden zero-width Unicode characters (U+200B, U+FEFF, U+00A0), normalize curly quotes and em-dashes, repair broken LLM JSON with a string-aware tokenizer, and diff prompt versions strictly inside local browser memory.",
+  "features": [
+    "AI-to-Clean-Word / Google Docs Formatter With ClipboardItem Rich-Text & Plain Fallback",
+    "Hidden Unicode & Zero-Width Character Scanner (U+200B, U+200C, U+200D, U+FEFF, U+00A0)",
+    "Em-Dash, En-Dash, Ellipsis & Smart-Quotes ASCII Normalizer",
+    "String-Aware Broken LLM JSON Repairer (Preserves Apostrophes & URLs Inside Strings)",
+    "Line-by-Line LCS Prompt & Output Diff Comparator + PNG Audit Card"
+  ],
+  "howTo": [
+    {
+      "name": "Paste AI output, broken JSON, or two prompt versions",
+      "text": "All cleaning, Unicode inspection, and JSON tokenization run strictly inside local browser memory."
+    },
+    {
+      "name": "Clean formatting, strip hidden spaces, or repair JSON",
+      "text": "Switch tabs to copy clean Word/Docs text, inspect zero-width codepoints, or repair RFC 8259 JSON."
+    },
+    {
+      "name": "Copy clean output without uploading drafts",
+      "text": "Use Copy Clean Rich Text (with automatic plain-text fallback) or export a PNG audit card."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are my prompts or AI drafts uploaded to a server?",
+      "a": "No. Every formatting, Unicode scanning, JSON repair, and diff step runs strictly in local browser memory with zero network requests."
+    },
+    {
+      "q": "Does the JSON fixer corrupt apostrophes inside string values?",
+      "a": "No. It uses a string-aware state-machine tokenizer that keeps apostrophes and URL colons inside double-quoted strings intact."
+    },
+    {
+      "q": "Where can I redact PII or API keys before pasting into an LLM?",
+      "a": "Use our companion .env & Stack-Trace Secret Scrubber or Local PII Anonymizer linked below."
+    }
+  ],
+  "related": [
+    {
+      "id": "env_secret_scrubber",
+      "name": ".env & Stack-Trace Secret Scrubber"
+    },
+    {
+      "id": "data_anonymizer_local",
+      "name": "Local PII & Data Anonymizer"
+    },
+    {
+      "id": "text_token_reducer",
+      "name": "LLM Prompt Token Reducer"
+    },
+    {
+      "id": "ai_api_cost_comparator",
+      "name": "AI API Token & Cost Comparator"
+    }
+  ],
+  "articleHtml": "<section class=\"space-y-6\"><h2>AI Output Hygiene, Unicode &amp; Structured JSON Reference</h2><p>Pasting LLM outputs directly into Word, Google Docs, CMS editors, or JSON APIs often introduces invisible zero-width spaces, smart quotes, markdown fences, and trailing commas. Cleaning and repairing outputs locally protects confidential business drafts while preventing silent parser failures.</p><div class=\"overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm\" tabindex=\"0\" role=\"region\" aria-label=\"AI output cleanup reference table\"><table class=\"min-w-full text-left text-sm whitespace-nowrap\"><thead class=\"bg-slate-900 text-white uppercase text-[10px] font-black tracking-widest\"><tr><th class=\"px-5 py-3\">Cleanup Task</th><th class=\"px-5 py-3\">Common Symptom</th><th class=\"px-5 py-3\">Local Browser Fix</th></tr></thead><tbody class=\"divide-y divide-slate-100 bg-white text-slate-700\"><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Word / Docs Paste</td><td class=\"px-5 py-3\">Grey boxes &amp; raw **asterisks**</td><td class=\"px-5 py-3\">Semantic HTML ClipboardItem + plain fallback</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Invisible Unicode</td><td class=\"px-5 py-3\">U+200B / U+FEFF breaking code/SQL</td><td class=\"px-5 py-3\">Codepoint counter + 1-click strip</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Malformed LLM JSON</td><td class=\"px-5 py-3\">Trailing commas, fences, single quotes</td><td class=\"px-5 py-3\">String-aware tokenizer -> valid RFC 8259</td></tr></tbody></table></div><p>Scrubbing secrets before prompting or estimating token costs? Open <a href=\"/tool/env_secret_scrubber\">.env Secret Scrubber</a>, <a href=\"/tool/text_token_reducer\">Text Token Reducer</a>, or <a href=\"/tool/ai_api_cost_comparator\">AI API Cost Comparator</a>.</p></section>"
+}

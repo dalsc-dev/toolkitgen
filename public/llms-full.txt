@@ -6,7 +6,7 @@
 - Homepage: https://toolkitgen.com
 - Framework: Static Astro Architecture
 - Execution Boundary: Client-side JavaScript / WebAssembly / Web APIs (WebHID, WebCodecs, WebGPU, WebCrypto)
-- Total Active Tools: 138
+- Total Active Tools: 139
 - Total Technical Guides: 27
 - Total Specialized Hubs: 1
 
@@ -772,6 +772,165 @@
     A: Yes, Webcam True FPS & Sensor Benchmark is completely free on Toolkit Gen with no registration, subscription, or usage limits required.
   * Q: Can I use Webcam True FPS & Sensor Benchmark on mobile devices?
     A: Yes, the tool is fully responsive and optimized for touchscreens on iOS and Android devices, as well as desktop browsers.
+
+## Category: Productivity / Utility
+
+### AI Output Cleaner, Zero-Width & LLM JSON Fixer
+- URL: https://toolkitgen.com/tool/ai_text_prompt_cleaner_suite
+- Summary: Format AI text for Word/Google Docs, strip hidden zero-width Unicode spaces, normalize smart quotes & em-dashes, repair broken LLM JSON, and diff prompts locally.
+- Overview: Clean ChatGPT/Claude text for Word and Google Docs, detect and strip hidden zero-width Unicode characters (U+200B, U+FEFF, U+00A0), normalize curly quotes and em-dashes, repair broken LLM JSON with a string-aware tokenizer, and diff prompt versions strictly inside local browser memory.
+- Key Capabilities:
+  * AI-to-Clean-Word / Google Docs Formatter With ClipboardItem Rich-Text & Plain Fallback
+  * Hidden Unicode & Zero-Width Character Scanner (U+200B, U+200C, U+200D, U+FEFF, U+00A0)
+  * Em-Dash, En-Dash, Ellipsis & Smart-Quotes ASCII Normalizer
+  * String-Aware Broken LLM JSON Repairer (Preserves Apostrophes & URLs Inside Strings)
+  * Line-by-Line LCS Prompt & Output Diff Comparator + PNG Audit Card
+- Procedure Steps:
+  * Paste AI output, broken JSON, or two prompt versions: All cleaning, Unicode inspection, and JSON tokenization run strictly inside local browser memory.
+  * Clean formatting, strip hidden spaces, or repair JSON: Switch tabs to copy clean Word/Docs text, inspect zero-width codepoints, or repair RFC 8259 JSON.
+  * Copy clean output without uploading drafts: Use Copy Clean Rich Text (with automatic plain-text fallback) or export a PNG audit card.
+- Frequent Questions:
+  * Q: Are my prompts or AI drafts uploaded to a server?
+    A: No. Every formatting, Unicode scanning, JSON repair, and diff step runs strictly in local browser memory with zero network requests.
+  * Q: Does the JSON fixer corrupt apostrophes inside string values?
+    A: No. It uses a string-aware state-machine tokenizer that keeps apostrophes and URL colons inside double-quoted strings intact.
+  * Q: Where can I redact PII or API keys before pasting into an LLM?
+    A: Use our companion .env & Stack-Trace Secret Scrubber or Local PII Anonymizer linked below.
+
+### Bank Statement Converter (CSV, MT940, CAMT.053 to QBO/OFX)
+- URL: https://toolkitgen.com/tool/bank_statement_qbo_ofx_converter
+- Summary: Convert bank CSV, SWIFT MT940, and ISO 20022 CAMT.053 XML statements to QuickBooks QBO, OFX, QIF, or clean CSV locally with balance reconciliation.
+- Overview: Convert bank CSV exports, SWIFT MT940 (.sta/.mt940), and ISO 20022 CAMT.053 XML statements into QuickBooks QBO (with editable INTU.BID and deterministic FITIDs), OFX, QIF, or clean UTF-8 CSV strictly in local browser memory. Statements are never uploaded or saved to localStorage.
+- Key Capabilities:
+  * CSV, SWIFT MT940 (:61:/:86:), ISO 20022 CAMT.053 XML & OFX/QBO Parser
+  * QuickBooks .QBO Export With Editable INTU.BID & Deterministic Unique FITIDs
+  * Opening/Closing Balance Reconciliation Checker & Duplicate Transaction Remover
+  * Stripe/PayPal/Wise Payout Fee Splitter & Multi-File Statement Merger
+  * Zero Network Uploads, Zero localStorage Persistence & PNG Reconciliation Card
+- Procedure Steps:
+  * Upload or paste your statement locally: Drop CSV, MT940, CAMT.053 XML, or OFX/QBO files; all parsing runs strictly in memory with zero network uploads.
+  * Configure INTU.BID, deduplication, and reconciliation: Set your QuickBooks INTU.BID (default 3000), optionally split payout fees, and verify your opening and closing balances.
+  * Download QBO, OFX, QIF, or Clean CSV: Export your accounting-ready file and double-check balances before importing into QuickBooks, Xero, or Wave.
+- Frequent Questions:
+  * Q: Are my bank statements uploaded or stored in browser storage?
+    A: No. Statements are processed strictly in volatile browser memory with zero network requests and zero localStorage persistence.
+  * Q: What INTU.BID should I use for QuickBooks QBO imports?
+    A: INTU.BID 3000 is the widely accepted default for QuickBooks Web Connect imports, and you can edit it to match your bank's specific FID.
+  * Q: Why are deterministic FITIDs important?
+    A: Deterministic unique FITIDs (derived from date, amount, payee, and occurrence index) ensure QuickBooks and Xero import every row cleanly without duplicating transactions on re-import.
+
+### Black-Scholes Options Greeks & Volatility Matrix
+- URL: https://toolkitgen.com/tool/black_scholes_heatmap
+- Summary: Calculate Black-Scholes European call/put pricing, Delta, Gamma, Theta, and Vega across strike and expiration surfaces with CSV volatility export.
+- Overview: Calculate theoretical option prices and sensitivity Greeks (Delta, Gamma, Theta, Vega, Rho) across a 2D volatility and expiration surface. Uses the Black-Scholes-Merton model with continuous dividend yield adjustments and exportable matrix CSV data.
+- Key Capabilities:
+  * No server uploads & Zero Logging
+  * Works Offline in Browser Memory
+  * Enter Asset & Strike Parameters
+  * Adjust Implied Volatility
+  * Toggle Greek Sensitivity Surfaces
+- Procedure Steps:
+  * Enter Asset & Strike Parameters: Input current underlying stock price ($S$), option strike price ($K$), days to expiration ($T$), and annual risk-free rate ($r$).
+  * Adjust Implied Volatility: Set implied volatility ($\\sigma$) and continuous dividend yield ($q$) to match real-time market options chain pricing.
+  * Toggle Greek Sensitivity Surfaces: Switch between Option Price, Delta, Gamma, Theta (daily decay), and Vega heatmaps to visualize risk exposure across price intervals.
+  * Export Surface Matrix: Export the complete calculated Greek matrix to a CSV file for financial modeling in Excel or Python.
+- Frequent Questions:
+  * Q: What are the limitations of the Black-Scholes model in modern markets?
+    A: Black-Scholes assumes constant volatility, constant interest rates, log-normal asset price distributions, and European exercise (no early exercise). Real-world markets exhibit volatility smiles/skews, fat-tailed returns, and American-style early exercise risk.
+  * Q: What does Option Theta measure?
+    A: Theta (\Theta) quantifies the rate of decline in the option's value with the passage of time (time decay), expressed in dollars per share per calendar day. Theta accelerates exponentially in the final 30 days before expiration for at-the-money options.
+  * Q: How does dividend yield affect European Call and Put prices?
+    A: Dividends decrease the future expected price of the underlying stock. A higher continuous dividend yield ($q$) lowers call prices and increases put prices.
+
+### E-Commerce Product Feed & GMC Validator Suite
+- URL: https://toolkitgen.com/tool/ecommerce_feed_validator_suite
+- Summary: Validate Google Merchant Center XML/CSV feeds, convert Shopify CSV to Meta/TikTok/Pinterest, clean product titles, generate SKU matrices, and check local images.
+- Overview: Validate Google Merchant Center XML (g:id, g:price, g:gtin) and CSV product feeds locally in your browser. Catch disapproval errors, convert Shopify CSVs to Meta/TikTok/Pinterest feeds, strip promo spam and HTML from titles, generate Size x Color SKU matrices, and check local product image dimensions.
+- Key Capabilities:
+  * Namespace-Aware GMC XML (g:id, g:title, g:price, g:gtin) & CSV Feed Validator
+  * Shopify CSV to Meta Commerce, TikTok Catalog & Pinterest CSV Converter
+  * Bulk Product Title Cleaner (HTML, ALL CAPS, Promo Phrases) & Static Taxonomy Helper
+  * Shopify Size x Color Variant & SKU Matrix CSV Generator
+  * Local Product Image Dimension & Aspect-Ratio Checker (Zero Network, Memory-Safe)
+- Procedure Steps:
+  * Upload or paste your XML/CSV product feed: Drop a Google Shopping XML or Shopify CSV file; all validation runs strictly inside local browser memory.
+  * Fix GMC disapproval errors or convert channels: Review flagged SKUs, clean HTML/promo phrases from titles, or convert directly into Meta, TikTok, or Pinterest CSV.
+  * Export clean CSV or PNG audit card: Download your UTF-8 BOM feed or save a PNG audit card for client and agency reporting.
+- Frequent Questions:
+  * Q: Are my product catalogs or pricing feeds uploaded to a server?
+    A: No. XML/CSV parsing, GTIN validation, SKU matrix generation, and local image dimension checks run strictly in your browser with zero network requests.
+  * Q: Does the XML parser handle Google Shopping g: prefixed tags?
+    A: Yes. It inspects namespace-agnostic localName elements so g:id, g:title, g:price, g:availability, g:gtin, and g:image_link parse reliably.
+  * Q: What minimum image dimensions does Google Merchant Center require?
+    A: GMC requires at least 100x100 px for standard products and 250x250 px for apparel products, with no promotional text overlays.
+
+### GS1 Digital Link QR Generator & GTIN Validator
+- URL: https://toolkitgen.com/tool/gs1_digital_link_suite
+- Summary: Generate GS1 Digital Link URIs and vector SVG QR codes, validate GTIN/UPC/EAN check digits, convert to GTIN-14, and encode AI 10/11/17/21 locally.
+- Overview: Build GS1 Sunrise 2027 Digital Link URIs (/01/{GTIN-14}/10/{Lot}/21/{Serial}?17={YYMMDD}) and download vector SVG QR codes with 4X quiet zones locally in your browser. Includes GTIN-8/12/13/14 modulo-10 check-digit validation, UPC-to-GTIN-14 conversion, URI decoding, and print-size calculations.
+- Key Capabilities:
+  * GS1 Digital Link URI Builder (/01/, /10/, /21/, ?11=, ?17=) & Vector SVG QR Encoder
+  * GTIN-8, UPC-A (12), EAN-13 & GTIN-14 Modulo-10 Check-Digit Validator & Fixer
+  * UPC/EAN to GTIN-14 Case/Carton Converter (Indicator Digits 0-8)
+  * GS1 Digital Link URI Syntax Decoder & Bulk CSV-to-SVG Generator
+  * X-Dimension Print-Size & Mandatory 4X Quiet-Zone Calculator
+- Procedure Steps:
+  * Enter your GTIN and resolver domain: Provide any 8, 12, 13, or 14 digit GTIN/UPC/EAN and your brand resolver URL (or default id.gs1.org).
+  * Add optional GS1 Application Identifiers: Include Batch/Lot (AI 10), Serial (AI 21), Production Date (AI 11), or Expiry Date (AI 17) in YYMMDD format.
+  * Check print dimensions and download SVG: Adjust the X-dimension slider to confirm 4X quiet-zone width and download a crisp vector SVG QR code.
+- Frequent Questions:
+  * Q: What is GS1 Sunrise 2027?
+    A: GS1 Sunrise 2027 is the global retail industry milestone where point-of-sale scanners become capable of reading 2D GS1 Digital Link QR codes alongside traditional 1D UPC/EAN barcodes.
+  * Q: Are my product SKUs or serial numbers uploaded to a server?
+    A: No. URI construction, check-digit calculation, and ISO/IEC 18004 QR SVG encoding run strictly inside your browser with zero network requests.
+  * Q: Why does the QR SVG include a 4-module white border?
+    A: ISO/IEC 18004 and GS1 General Specifications require a minimum 4X quiet zone around all four edges of a QR symbol for reliable POS scanning.
+
+### Map Data Visualizer
+- URL: https://toolkitgen.com/tool/google_takeout_visualizer
+- Summary: Explore exported Google Takeout location history JSON on an interactive timeline and heatmap. Parse your personal archive locally in your web browser.
+- Overview: Map Data Visualizer is a free productivity / utility web tool. Explore exported Google Takeout location history JSON on an interactive timeline and heatmap. Parse your personal archive locally in your web browser.
+- Key Capabilities:
+  * No server uploads & Zero Logging
+  * Works Offline in Browser Memory
+  * Google Takeout Visualizer Support
+  * Location History Map Support
+  * Instant Workflow Calculators & Visual Planners
+- Procedure Steps:
+  * Open Tool: Launch Map Data Visualizer directly in your browser on ToolkitGen. No account creation or installation needed.
+  * Configure Input: Input your data, adjust slider parameters, or upload files directly into the client-side workspace.
+  * Instant Calculation: Review real-time calculations or interactive visualizations generated on-device with instant local execution.
+  * Export or Copy: Copy results to clipboard or download files with direct browser download and no data upload.
+- Frequent Questions:
+  * Q: Why is my map loading slowly?
+    A: A Google Takeout file can contain over 1,000,000 coordinate points. While our engine is optimized to skip redundant points, rendering a heatmap of a decade's worth of data requires significant GPU and RAM resources. For best performance, use a browser with Hardware Acceleration enabled.
+  * Q: Can I use this for non-Google data?
+    A: The parser is specifically tuned for the Google Semantic JSON schema. However, because the tool is modular, you can manually convert other datasets (like Apple Location History or GPX files) into a basic JSON array of [lat, lon] and our heatmap engine will render it accurately.
+  * Q: Is my data private?
+    A: client-side. This is the core of our architecture. Toolkit Gen's Location Map is a browser-only binary. We do not have a server capable of receiving your files. Your life's movement data stays on your device, exactly where it belongs.
+
+### Printer Test Page Generator
+- URL: https://toolkitgen.com/tool/printer_test_sheet
+- Summary: Print free CMYK color calibration, nozzle check, and black-and-white alignment test pages directly from your browser to diagnose inkjet and laser printers.
+- Overview: Printer Test Page Generator is a free productivity / utility web tool. Print free CMYK color calibration, nozzle check, and black-and-white alignment test pages directly from your browser to diagnose inkjet and laser printers.
+- Key Capabilities:
+  * No server uploads & Zero Logging
+  * Works Offline in Browser Memory
+  * Printer Test Page Support
+  * Cmyk Color Bars Support
+  * Instant Workflow Calculators & Visual Planners
+- Procedure Steps:
+  * Open Tool: Launch Printer Test Page Generator directly in your browser on ToolkitGen. No account creation or installation needed.
+  * Configure Input: Input your data, adjust slider parameters, or upload files directly into the client-side workspace.
+  * Instant Calculation: Review real-time calculations or interactive visualizations generated on-device with instant local execution.
+  * Export or Copy: Copy results to clipboard or download files with direct browser download and no data upload.
+- Frequent Questions:
+  * Q: Does this work on mobile/Android devices?
+    A: Absolutely. If your Android device is connected to a Wi-Fi printer via the "Print Service" plugin (Mopria, HP Smart, Epson iPrint, etc.), you can simply click "Execute Print Sequence" in your mobile browser. The page is designed with a responsive viewport that translates perfectly to standard A4 or Letter paper sizes.
+  * Q: Why should I use this instead of the printer's built-in test?
+    A: Many built-in printer tests are designed to conserve ink, often providing very small patterns that hide subtle defects. Our diagnostic page uses Broad Saturation Blocks and a Global Alignment Grid to force the printer into a "High-Demand" state, revealing clogs and mechanical jitters that a standard manufacturer test might skip over to save on warranty calls.
+  * Q: Is my input data private when using this tool?
+    A: Yes. Processing runs entirely in your local browser memory. Your inputs and configuration parameters are never uploaded to our servers.
 
 ## Category: System / Network
 
@@ -1663,143 +1822,6 @@
     A: Yes, Voice Pitch Analyzer is completely free on Toolkit Gen with no registration, subscription, or usage limits required.
   * Q: Can I use Voice Pitch Analyzer on mobile devices?
     A: Yes, the tool is fully responsive and optimized for touchscreens on iOS and Android devices, as well as desktop browsers.
-
-## Category: Productivity / Utility
-
-### Bank Statement Converter (CSV, MT940, CAMT.053 to QBO/OFX)
-- URL: https://toolkitgen.com/tool/bank_statement_qbo_ofx_converter
-- Summary: Convert bank CSV, SWIFT MT940, and ISO 20022 CAMT.053 XML statements to QuickBooks QBO, OFX, QIF, or clean CSV locally with balance reconciliation.
-- Overview: Convert bank CSV exports, SWIFT MT940 (.sta/.mt940), and ISO 20022 CAMT.053 XML statements into QuickBooks QBO (with editable INTU.BID and deterministic FITIDs), OFX, QIF, or clean UTF-8 CSV strictly in local browser memory. Statements are never uploaded or saved to localStorage.
-- Key Capabilities:
-  * CSV, SWIFT MT940 (:61:/:86:), ISO 20022 CAMT.053 XML & OFX/QBO Parser
-  * QuickBooks .QBO Export With Editable INTU.BID & Deterministic Unique FITIDs
-  * Opening/Closing Balance Reconciliation Checker & Duplicate Transaction Remover
-  * Stripe/PayPal/Wise Payout Fee Splitter & Multi-File Statement Merger
-  * Zero Network Uploads, Zero localStorage Persistence & PNG Reconciliation Card
-- Procedure Steps:
-  * Upload or paste your statement locally: Drop CSV, MT940, CAMT.053 XML, or OFX/QBO files; all parsing runs strictly in memory with zero network uploads.
-  * Configure INTU.BID, deduplication, and reconciliation: Set your QuickBooks INTU.BID (default 3000), optionally split payout fees, and verify your opening and closing balances.
-  * Download QBO, OFX, QIF, or Clean CSV: Export your accounting-ready file and double-check balances before importing into QuickBooks, Xero, or Wave.
-- Frequent Questions:
-  * Q: Are my bank statements uploaded or stored in browser storage?
-    A: No. Statements are processed strictly in volatile browser memory with zero network requests and zero localStorage persistence.
-  * Q: What INTU.BID should I use for QuickBooks QBO imports?
-    A: INTU.BID 3000 is the widely accepted default for QuickBooks Web Connect imports, and you can edit it to match your bank's specific FID.
-  * Q: Why are deterministic FITIDs important?
-    A: Deterministic unique FITIDs (derived from date, amount, payee, and occurrence index) ensure QuickBooks and Xero import every row cleanly without duplicating transactions on re-import.
-
-### Black-Scholes Options Greeks & Volatility Matrix
-- URL: https://toolkitgen.com/tool/black_scholes_heatmap
-- Summary: Calculate Black-Scholes European call/put pricing, Delta, Gamma, Theta, and Vega across strike and expiration surfaces with CSV volatility export.
-- Overview: Calculate theoretical option prices and sensitivity Greeks (Delta, Gamma, Theta, Vega, Rho) across a 2D volatility and expiration surface. Uses the Black-Scholes-Merton model with continuous dividend yield adjustments and exportable matrix CSV data.
-- Key Capabilities:
-  * No server uploads & Zero Logging
-  * Works Offline in Browser Memory
-  * Enter Asset & Strike Parameters
-  * Adjust Implied Volatility
-  * Toggle Greek Sensitivity Surfaces
-- Procedure Steps:
-  * Enter Asset & Strike Parameters: Input current underlying stock price ($S$), option strike price ($K$), days to expiration ($T$), and annual risk-free rate ($r$).
-  * Adjust Implied Volatility: Set implied volatility ($\\sigma$) and continuous dividend yield ($q$) to match real-time market options chain pricing.
-  * Toggle Greek Sensitivity Surfaces: Switch between Option Price, Delta, Gamma, Theta (daily decay), and Vega heatmaps to visualize risk exposure across price intervals.
-  * Export Surface Matrix: Export the complete calculated Greek matrix to a CSV file for financial modeling in Excel or Python.
-- Frequent Questions:
-  * Q: What are the limitations of the Black-Scholes model in modern markets?
-    A: Black-Scholes assumes constant volatility, constant interest rates, log-normal asset price distributions, and European exercise (no early exercise). Real-world markets exhibit volatility smiles/skews, fat-tailed returns, and American-style early exercise risk.
-  * Q: What does Option Theta measure?
-    A: Theta (\Theta) quantifies the rate of decline in the option's value with the passage of time (time decay), expressed in dollars per share per calendar day. Theta accelerates exponentially in the final 30 days before expiration for at-the-money options.
-  * Q: How does dividend yield affect European Call and Put prices?
-    A: Dividends decrease the future expected price of the underlying stock. A higher continuous dividend yield ($q$) lowers call prices and increases put prices.
-
-### E-Commerce Product Feed & GMC Validator Suite
-- URL: https://toolkitgen.com/tool/ecommerce_feed_validator_suite
-- Summary: Validate Google Merchant Center XML/CSV feeds, convert Shopify CSV to Meta/TikTok/Pinterest, clean product titles, generate SKU matrices, and check local images.
-- Overview: Validate Google Merchant Center XML (g:id, g:price, g:gtin) and CSV product feeds locally in your browser. Catch disapproval errors, convert Shopify CSVs to Meta/TikTok/Pinterest feeds, strip promo spam and HTML from titles, generate Size x Color SKU matrices, and check local product image dimensions.
-- Key Capabilities:
-  * Namespace-Aware GMC XML (g:id, g:title, g:price, g:gtin) & CSV Feed Validator
-  * Shopify CSV to Meta Commerce, TikTok Catalog & Pinterest CSV Converter
-  * Bulk Product Title Cleaner (HTML, ALL CAPS, Promo Phrases) & Static Taxonomy Helper
-  * Shopify Size x Color Variant & SKU Matrix CSV Generator
-  * Local Product Image Dimension & Aspect-Ratio Checker (Zero Network, Memory-Safe)
-- Procedure Steps:
-  * Upload or paste your XML/CSV product feed: Drop a Google Shopping XML or Shopify CSV file; all validation runs strictly inside local browser memory.
-  * Fix GMC disapproval errors or convert channels: Review flagged SKUs, clean HTML/promo phrases from titles, or convert directly into Meta, TikTok, or Pinterest CSV.
-  * Export clean CSV or PNG audit card: Download your UTF-8 BOM feed or save a PNG audit card for client and agency reporting.
-- Frequent Questions:
-  * Q: Are my product catalogs or pricing feeds uploaded to a server?
-    A: No. XML/CSV parsing, GTIN validation, SKU matrix generation, and local image dimension checks run strictly in your browser with zero network requests.
-  * Q: Does the XML parser handle Google Shopping g: prefixed tags?
-    A: Yes. It inspects namespace-agnostic localName elements so g:id, g:title, g:price, g:availability, g:gtin, and g:image_link parse reliably.
-  * Q: What minimum image dimensions does Google Merchant Center require?
-    A: GMC requires at least 100x100 px for standard products and 250x250 px for apparel products, with no promotional text overlays.
-
-### GS1 Digital Link QR Generator & GTIN Validator
-- URL: https://toolkitgen.com/tool/gs1_digital_link_suite
-- Summary: Generate GS1 Digital Link URIs and vector SVG QR codes, validate GTIN/UPC/EAN check digits, convert to GTIN-14, and encode AI 10/11/17/21 locally.
-- Overview: Build GS1 Sunrise 2027 Digital Link URIs (/01/{GTIN-14}/10/{Lot}/21/{Serial}?17={YYMMDD}) and download vector SVG QR codes with 4X quiet zones locally in your browser. Includes GTIN-8/12/13/14 modulo-10 check-digit validation, UPC-to-GTIN-14 conversion, URI decoding, and print-size calculations.
-- Key Capabilities:
-  * GS1 Digital Link URI Builder (/01/, /10/, /21/, ?11=, ?17=) & Vector SVG QR Encoder
-  * GTIN-8, UPC-A (12), EAN-13 & GTIN-14 Modulo-10 Check-Digit Validator & Fixer
-  * UPC/EAN to GTIN-14 Case/Carton Converter (Indicator Digits 0-8)
-  * GS1 Digital Link URI Syntax Decoder & Bulk CSV-to-SVG Generator
-  * X-Dimension Print-Size & Mandatory 4X Quiet-Zone Calculator
-- Procedure Steps:
-  * Enter your GTIN and resolver domain: Provide any 8, 12, 13, or 14 digit GTIN/UPC/EAN and your brand resolver URL (or default id.gs1.org).
-  * Add optional GS1 Application Identifiers: Include Batch/Lot (AI 10), Serial (AI 21), Production Date (AI 11), or Expiry Date (AI 17) in YYMMDD format.
-  * Check print dimensions and download SVG: Adjust the X-dimension slider to confirm 4X quiet-zone width and download a crisp vector SVG QR code.
-- Frequent Questions:
-  * Q: What is GS1 Sunrise 2027?
-    A: GS1 Sunrise 2027 is the global retail industry milestone where point-of-sale scanners become capable of reading 2D GS1 Digital Link QR codes alongside traditional 1D UPC/EAN barcodes.
-  * Q: Are my product SKUs or serial numbers uploaded to a server?
-    A: No. URI construction, check-digit calculation, and ISO/IEC 18004 QR SVG encoding run strictly inside your browser with zero network requests.
-  * Q: Why does the QR SVG include a 4-module white border?
-    A: ISO/IEC 18004 and GS1 General Specifications require a minimum 4X quiet zone around all four edges of a QR symbol for reliable POS scanning.
-
-### Map Data Visualizer
-- URL: https://toolkitgen.com/tool/google_takeout_visualizer
-- Summary: Explore exported Google Takeout location history JSON on an interactive timeline and heatmap. Parse your personal archive locally in your web browser.
-- Overview: Map Data Visualizer is a free productivity / utility web tool. Explore exported Google Takeout location history JSON on an interactive timeline and heatmap. Parse your personal archive locally in your web browser.
-- Key Capabilities:
-  * No server uploads & Zero Logging
-  * Works Offline in Browser Memory
-  * Google Takeout Visualizer Support
-  * Location History Map Support
-  * Instant Workflow Calculators & Visual Planners
-- Procedure Steps:
-  * Open Tool: Launch Map Data Visualizer directly in your browser on ToolkitGen. No account creation or installation needed.
-  * Configure Input: Input your data, adjust slider parameters, or upload files directly into the client-side workspace.
-  * Instant Calculation: Review real-time calculations or interactive visualizations generated on-device with instant local execution.
-  * Export or Copy: Copy results to clipboard or download files with direct browser download and no data upload.
-- Frequent Questions:
-  * Q: Why is my map loading slowly?
-    A: A Google Takeout file can contain over 1,000,000 coordinate points. While our engine is optimized to skip redundant points, rendering a heatmap of a decade's worth of data requires significant GPU and RAM resources. For best performance, use a browser with Hardware Acceleration enabled.
-  * Q: Can I use this for non-Google data?
-    A: The parser is specifically tuned for the Google Semantic JSON schema. However, because the tool is modular, you can manually convert other datasets (like Apple Location History or GPX files) into a basic JSON array of [lat, lon] and our heatmap engine will render it accurately.
-  * Q: Is my data private?
-    A: client-side. This is the core of our architecture. Toolkit Gen's Location Map is a browser-only binary. We do not have a server capable of receiving your files. Your life's movement data stays on your device, exactly where it belongs.
-
-### Printer Test Page Generator
-- URL: https://toolkitgen.com/tool/printer_test_sheet
-- Summary: Print free CMYK color calibration, nozzle check, and black-and-white alignment test pages directly from your browser to diagnose inkjet and laser printers.
-- Overview: Printer Test Page Generator is a free productivity / utility web tool. Print free CMYK color calibration, nozzle check, and black-and-white alignment test pages directly from your browser to diagnose inkjet and laser printers.
-- Key Capabilities:
-  * No server uploads & Zero Logging
-  * Works Offline in Browser Memory
-  * Printer Test Page Support
-  * Cmyk Color Bars Support
-  * Instant Workflow Calculators & Visual Planners
-- Procedure Steps:
-  * Open Tool: Launch Printer Test Page Generator directly in your browser on ToolkitGen. No account creation or installation needed.
-  * Configure Input: Input your data, adjust slider parameters, or upload files directly into the client-side workspace.
-  * Instant Calculation: Review real-time calculations or interactive visualizations generated on-device with instant local execution.
-  * Export or Copy: Copy results to clipboard or download files with direct browser download and no data upload.
-- Frequent Questions:
-  * Q: Does this work on mobile/Android devices?
-    A: Absolutely. If your Android device is connected to a Wi-Fi printer via the "Print Service" plugin (Mopria, HP Smart, Epson iPrint, etc.), you can simply click "Execute Print Sequence" in your mobile browser. The page is designed with a responsive viewport that translates perfectly to standard A4 or Letter paper sizes.
-  * Q: Why should I use this instead of the printer's built-in test?
-    A: Many built-in printer tests are designed to conserve ink, often providing very small patterns that hide subtle defects. Our diagnostic page uses Broad Saturation Blocks and a Global Alignment Grid to force the printer into a "High-Demand" state, revealing clogs and mechanical jitters that a standard manufacturer test might skip over to save on warranty calls.
-  * Q: Is my input data private when using this tool?
-    A: Yes. Processing runs entirely in your local browser memory. Your inputs and configuration parameters are never uploaded to our servers.
 
 ## Category: Hardware / Diagnostics
 

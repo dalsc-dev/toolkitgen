@@ -14,6 +14,7 @@ import { ECOMMERCE_FEED_PRESETS } from '@tools/ecommerce_feed_validator_suite/pr
 import { SUBTITLE_QC_PRESETS } from '@tools/subtitle_caption_qc_suite/presets';
 import { EMAIL_DMARC_PRESETS } from '@tools/email_dmarc_header_analyzer/presets';
 import { WEBHOOK_SUITE_PRESETS } from '@tools/webhook_hmac_schema_suite/presets';
+import { AI_CLEANER_PRESETS } from '@tools/ai_text_prompt_cleaner_suite/presets';
 
 export interface PresetConfig {
   toolId:
@@ -687,6 +688,7 @@ export const TOOL_PRESETS: PresetConfig[] = [
   ...SUBTITLE_QC_PRESETS,
   ...EMAIL_DMARC_PRESETS,
   ...WEBHOOK_SUITE_PRESETS,
+  ...AI_CLEANER_PRESETS,
 ];
 
 export function getPresetConfig(toolId: string, presetSlug: string): PresetConfig | undefined {

@@ -4,8 +4,8 @@
   "version": "2.1.0",
   "description": "Structured index of client-side web utilities, calculators, programmatic presets, multilingual routes, and window.ToolkitAPI contracts for autonomous LLM agents.",
   "homepage": "https://toolkitgen.com",
-  "totalTools": 138,
-  "generatedAt": "2026-12-26T05:12:38.572Z",
+  "totalTools": 139,
+  "generatedAt": "2026-12-26T05:17:16.660Z",
   "tools": [
     {
       "id": "aes_gcm_vault_local",
@@ -191,6 +191,64 @@
         {
           "q": "Does this tool work on mobile devices and tablets?",
           "a": "Yes. The interface is responsive and works across all modern mobile, tablet, and desktop web browsers."
+        }
+      ],
+      "clientSideOnly": true,
+      "noServerUploads": true
+    },
+    {
+      "id": "ai_text_prompt_cleaner_suite",
+      "name": "AI Output Cleaner, Zero-Width & LLM JSON Fixer",
+      "title": "AI Text Cleaner, Zero-Width & JSON Fix | Toolkit Gen",
+      "description": "Format AI text for Word/Google Docs, strip hidden zero-width Unicode spaces, normalize smart quotes & em-dashes, repair broken LLM JSON, and diff prompts locally.",
+      "category": "Productivity / Utility",
+      "url": "https://toolkitgen.com/tool/ai_text_prompt_cleaner_suite",
+      "supportedLanguages": [
+        "en"
+      ],
+      "tags": [
+        "ai text to clean word docs",
+        "invisible zero width space remover",
+        "broken llm json fixer",
+        "em dash smart quotes normalizer",
+        "prompt diff comparator",
+        "strip hidden unicode characters",
+        "chatgpt paste formatter",
+        "fix malformed json online"
+      ],
+      "features": [
+        "AI-to-Clean-Word / Google Docs Formatter With ClipboardItem Rich-Text & Plain Fallback",
+        "Hidden Unicode & Zero-Width Character Scanner (U+200B, U+200C, U+200D, U+FEFF, U+00A0)",
+        "Em-Dash, En-Dash, Ellipsis & Smart-Quotes ASCII Normalizer",
+        "String-Aware Broken LLM JSON Repairer (Preserves Apostrophes & URLs Inside Strings)",
+        "Line-by-Line LCS Prompt & Output Diff Comparator + PNG Audit Card"
+      ],
+      "howTo": [
+        {
+          "name": "Paste AI output, broken JSON, or two prompt versions",
+          "text": "All cleaning, Unicode inspection, and JSON tokenization run strictly inside local browser memory."
+        },
+        {
+          "name": "Clean formatting, strip hidden spaces, or repair JSON",
+          "text": "Switch tabs to copy clean Word/Docs text, inspect zero-width codepoints, or repair RFC 8259 JSON."
+        },
+        {
+          "name": "Copy clean output without uploading drafts",
+          "text": "Use Copy Clean Rich Text (with automatic plain-text fallback) or export a PNG audit card."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are my prompts or AI drafts uploaded to a server?",
+          "a": "No. Every formatting, Unicode scanning, JSON repair, and diff step runs strictly in local browser memory with zero network requests."
+        },
+        {
+          "q": "Does the JSON fixer corrupt apostrophes inside string values?",
+          "a": "No. It uses a string-aware state-machine tokenizer that keeps apostrophes and URL colons inside double-quoted strings intact."
+        },
+        {
+          "q": "Where can I redact PII or API keys before pasting into an LLM?",
+          "a": "Use our companion .env & Stack-Trace Secret Scrubber or Local PII Anonymizer linked below."
         }
       ],
       "clientSideOnly": true,

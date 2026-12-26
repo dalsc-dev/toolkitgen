@@ -399,6 +399,18 @@ async function main() {
             },
           })
         );
+      } else if (slug === 'ai_text_prompt_cleaner_suite') {
+        results.push(
+          await runToolCheck(browser, baseUrl, slug, {
+            readySelector: '[data-testid="ai-cleaner-root"]',
+            interact: async (page) => {
+              const out = await page.textContent('[data-testid="ai-docs-output"]');
+              if (!out || !out.includes('Executive Summary')) {
+                throw new Error('Offline AI docs output missing');
+              }
+            },
+          })
+        );
       }
     }
   } finally {

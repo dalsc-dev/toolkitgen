@@ -4,8 +4,8 @@
   "version": "2.1.0",
   "description": "Structured index of client-side web utilities, calculators, programmatic presets, multilingual routes, and window.ToolkitAPI contracts for autonomous LLM agents.",
   "homepage": "https://toolkitgen.com",
-  "totalTools": 133,
-  "generatedAt": "2026-12-26T04:22:57.806Z",
+  "totalTools": 134,
+  "generatedAt": "2026-12-26T04:27:48.896Z",
   "tools": [
     {
       "id": "aes_gcm_vault_local",
@@ -4564,6 +4564,64 @@
         {
           "q": "Should I train HRV when feeling sick?",
           "a": "When you're sick, your HRV typically drops as your body allocates resources to immune function. This is a normal and adaptive response. While gentle breathing for relaxation is fine, avoid intense HRV training during acute illness. Listen to your body—rest is often the better choice when fighting infection."
+        }
+      ],
+      "clientSideOnly": true,
+      "noServerUploads": true
+    },
+    {
+      "id": "i18n_localization_fixer_suite",
+      "name": "i18n Localization Converter, Placeholder & ICU Validator",
+      "title": "i18n JSON, PO, XLIFF & ICU Validator | Toolkit Gen",
+      "description": "Convert i18n JSON, PO, XLIFF 2.0, ARB, and .strings files, audit missing keys and placeholders ({{var}}, %1$s, HTML), and validate ICU plurals locally.",
+      "category": "Developer / Data",
+      "url": "https://toolkitgen.com/tool/i18n_localization_fixer_suite",
+      "supportedLanguages": [
+        "en"
+      ],
+      "tags": [
+        "i18n json to po xliff converter",
+        "icu messageformat validator",
+        "i18n missing keys checker",
+        "i18n placeholder integrity check",
+        "nested to flat json i18n",
+        "flutter arb converter",
+        "apple strings converter",
+        "rtl text expansion preview"
+      ],
+      "features": [
+        "6-Format i18n Converter (JSON, GNU PO, XLIFF 2.0, Flutter ARB, Apple .strings, CSV)",
+        "Missing, Untranslated & Unused Key Auditor Across Source and Target Locales",
+        "Placeholder Integrity Checker ({{var}}, {var}, %s, %1$s, %d, and HTML Tags)",
+        "Balanced-Brace ICU MessageFormat Plural & Select Syntax Validator",
+        "Nested <-> Flat Alphabetical JSON Key Sorter + RTL & Text-Expansion Previewer"
+      ],
+      "howTo": [
+        {
+          "name": "Upload or paste your locale file locally",
+          "text": "Load JSON, PO, XLIFF, ARB, .strings, or CSV files; all parsing runs strictly in local browser memory."
+        },
+        {
+          "name": "Convert formats or run placeholder & ICU QA",
+          "text": "Switch tabs to convert formats, audit missing keys and placeholders, validate ICU plural braces, or preview +35% German/RTL expansion."
+        },
+        {
+          "name": "Download clean sorted output or PNG audit card",
+          "text": "Export deterministically sorted localization files ready for git or share a PNG QA summary."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are my translation files or unreleased product strings uploaded?",
+          "a": "No. Every conversion, placeholder check, and ICU validation step runs strictly in local browser memory with zero network requests."
+        },
+        {
+          "q": "Which placeholder formats does the integrity checker validate?",
+          "a": "It detects mismatches across {{var}}, {var}, %s, %1$s, %d, and inline HTML tags like <strong> or </a>."
+        },
+        {
+          "q": "What ICU MessageFormat errors are caught?",
+          "a": "It checks balanced curly braces, mandatory other {...} fallback branches in plural/select blocks, and valid CLDR plural keywords."
         }
       ],
       "clientSideOnly": true,

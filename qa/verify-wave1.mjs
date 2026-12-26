@@ -336,6 +336,19 @@ async function main() {
             },
           })
         );
+      } else if (slug === 'i18n_localization_fixer_suite') {
+        results.push(
+          await runToolCheck(browser, baseUrl, slug, {
+            readySelector: '[data-testid="i18n-suite-root"]',
+            interact: async (page) => {
+              await page.locator('button', { hasText: '2. Missing Keys & Placeholders' }).click();
+              const stats = await page.textContent('[data-testid="i18n-audit-stats"]');
+              if (!stats || !stats.includes('Placeholder Errors')) {
+                throw new Error('Offline i18n audit stats missing');
+              }
+            },
+          })
+        );
       }
     }
   } finally {

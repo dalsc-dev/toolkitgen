@@ -6,7 +6,7 @@
 - Homepage: https://toolkitgen.com
 - Framework: Static Astro Architecture
 - Execution Boundary: Client-side JavaScript / WebAssembly / Web APIs (WebHID, WebCodecs, WebGPU, WebCrypto)
-- Total Active Tools: 133
+- Total Active Tools: 134
 - Total Technical Guides: 27
 - Total Specialized Hubs: 1
 
@@ -425,6 +425,28 @@
     A: The tool systematically purges Authorization, Proxy-Authorization, Cookie, Set-Cookie, and custom API token headers, along with query parameters containing keywords such as token, secret, password, key, or apikey.
   * Q: Does sanitization break the network timing data needed by support?
     A: No. Request methods, URLs, response status codes, timing metrics (DNS, SSL, TTFB, download), and header structures remain intact so technical teams can effectively diagnose latency and network errors.
+
+### i18n Localization Converter, Placeholder & ICU Validator
+- URL: https://toolkitgen.com/tool/i18n_localization_fixer_suite
+- Summary: Convert i18n JSON, PO, XLIFF 2.0, ARB, and .strings files, audit missing keys and placeholders ({{var}}, %1$s, HTML), and validate ICU plurals locally.
+- Overview: Convert localization files between JSON, GNU Gettext PO, OASIS XLIFF 2.0, Flutter ARB, Apple .strings, and CSV locally in your browser. Audit missing/unused keys, verify {{var}}, {var}, %1$s, %s, and HTML tag placeholders, validate balanced-brace ICU plurals, and preview RTL/text-expansion overflow.
+- Key Capabilities:
+  * 6-Format i18n Converter (JSON, GNU PO, XLIFF 2.0, Flutter ARB, Apple .strings, CSV)
+  * Missing, Untranslated & Unused Key Auditor Across Source and Target Locales
+  * Placeholder Integrity Checker ({{var}}, {var}, %s, %1$s, %d, and HTML Tags)
+  * Balanced-Brace ICU MessageFormat Plural & Select Syntax Validator
+  * Nested <-> Flat Alphabetical JSON Key Sorter + RTL & Text-Expansion Previewer
+- Procedure Steps:
+  * Upload or paste your locale file locally: Load JSON, PO, XLIFF, ARB, .strings, or CSV files; all parsing runs strictly in local browser memory.
+  * Convert formats or run placeholder & ICU QA: Switch tabs to convert formats, audit missing keys and placeholders, validate ICU plural braces, or preview +35% German/RTL expansion.
+  * Download clean sorted output or PNG audit card: Export deterministically sorted localization files ready for git or share a PNG QA summary.
+- Frequent Questions:
+  * Q: Are my translation files or unreleased product strings uploaded?
+    A: No. Every conversion, placeholder check, and ICU validation step runs strictly in local browser memory with zero network requests.
+  * Q: Which placeholder formats does the integrity checker validate?
+    A: It detects mismatches across {{var}}, {var}, %s, %1$s, %d, and inline HTML tags like <strong> or </a>.
+  * Q: What ICU MessageFormat errors are caught?
+    A: It checks balanced curly braces, mandatory other {...} fallback branches in plural/select blocks, and valid CLDR plural keywords.
 
 ### Local LLM VRAM Calculator
 - URL: https://toolkitgen.com/tool/llm_vram_calculator

@@ -9,6 +9,7 @@ import { HALL_EFFECT_SOCD_PRESETS } from '@tools/hall_effect_socd_tester/presets
 import { CSV_CLEANER_PRESETS } from '@tools/csv_data_cleaner_suite/presets';
 import { BANK_CONVERTER_PRESETS } from '@tools/bank_statement_qbo_ofx_converter/presets';
 import { GS1_SUITE_PRESETS } from '@tools/gs1_digital_link_suite/presets';
+import { I18N_SUITE_PRESETS } from '@tools/i18n_localization_fixer_suite/presets';
 
 export interface PresetConfig {
   toolId:
@@ -671,6 +672,7 @@ export const TOOL_PRESETS: PresetConfig[] = [
   ...CSV_CLEANER_PRESETS,
   ...BANK_CONVERTER_PRESETS,
   ...GS1_SUITE_PRESETS,
+  ...I18N_SUITE_PRESETS,
 ];
 
 export function getPresetConfig(toolId: string, presetSlug: string): PresetConfig | undefined {

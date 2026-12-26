@@ -1,0 +1,76 @@
+{
+  "id": "email_dmarc_header_analyzer",
+  "name": "DMARC XML, Email Header & BIMI SVG Suite",
+  "title": "DMARC XML, Email Header & BIMI SVG Tool | Toolkit Gen",
+  "description": "Visualize DMARC .xml/.gz/.zip aggregate reports, analyze raw email header hops & SPF/DKIM/DMARC verdicts, sanitize BIMI SVG Tiny PS, and check spam triggers locally.",
+  "category": "System / Network",
+  "tags": [
+    "dmarc xml report visualizer",
+    "dmarc gz zip parser online",
+    "raw email header analyzer",
+    "spf dkim dmarc header check",
+    "bimi svg tiny ps validator",
+    "cold email spam word checker",
+    "email hop latency analyzer",
+    "offline dmarc viewer"
+  ],
+  "featured": true,
+  "datePublished": "2026-12-26T00:00:00Z",
+  "dateModified": "2026-12-26T00:00:00Z",
+  "author": "ToolkitGen Engineering Team",
+  "quickAnswer": "Decompress and visualize DMARC .xml, .gz, and .zip aggregate reports, trace raw RFC 5322 email header hops with SPF/DKIM/DMARC verdicts, sanitize BIMI SVG Tiny PS 1.2 logos (stripping scripts and external refs), and audit cold email spam triggers strictly in local browser memory.",
+  "features": [
+    "DMARC Aggregate Report Visualizer Supporting .xml, .gz & Single-Entry .zip Locally",
+    "RFC 5322 Raw Email Header Analyzer With Chronological Hop-by-Hop Latency Deltas",
+    "XSS-Safe BIMI SVG Tiny PS 1.2 Validator & Cleaner (Strips Scripts, on*, External Hrefs)",
+    "Cold Email Spam-Trigger Phrase, ALL CAPS & Link-Density Checker",
+    "Offline Browser Processing With Zero DNS/RBL Queries & PNG Audit Card Export"
+  ],
+  "howTo": [
+    {
+      "name": "Upload a DMARC .xml/.gz/.zip report or paste raw headers",
+      "text": "All decompression, XML parsing, and SVG sanitization run strictly in local browser memory."
+    },
+    {
+      "name": "Inspect SPF/DKIM alignment, hop delays, or BIMI SVG fixes",
+      "text": "Switch tabs to review source-IP alignment rates, mail relay latency, or Tiny-PS 1.2 compliance."
+    },
+    {
+      "name": "Download sanitized BIMI SVG or PNG audit card",
+      "text": "Export a clean BIMI Tiny-PS SVG or save a PNG summary card for IT and deliverability teams."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are my corporate DMARC reports or email headers uploaded?",
+      "a": "No. Gzip/Zip decompression, XML parsing, header tracing, and SVG sanitization run strictly inside your browser with zero network requests."
+    },
+    {
+      "q": "Does this tool query live DNS records or IP blacklists?",
+      "a": "No. It is strictly an offline analyzer for uploaded reports, pasted headers, BIMI SVGs, and email copy."
+    },
+    {
+      "q": "Is the BIMI SVG preview safe against XSS?",
+      "a": "Yes. Every SVG is parsed and stripped of <script>, <foreignObject>, on* attributes, and external href/xlink:href URLs before rendering any preview."
+    }
+  ],
+  "related": [
+    {
+      "id": "x509_certificate_decoder",
+      "name": "X.509 SSL/TLS Certificate Decoder"
+    },
+    {
+      "id": "har_sanitizer_viewer",
+      "name": "HAR File Sanitizer & Viewer"
+    },
+    {
+      "id": "env_secret_scrubber",
+      "name": ".env & Stack-Trace Secret Scrubber"
+    },
+    {
+      "id": "csv_data_cleaner_suite",
+      "name": "CSV Cleaner, Splitter & UTF-8 Fixer"
+    }
+  ],
+  "articleHtml": "<section class=\"space-y-6\"><h2>Email Authentication, DMARC &amp; BIMI Deliverability Reference</h2><p>Modern inbox providers (Google, Yahoo, Microsoft) require authenticated SPF, DKIM, and DMARC alignment for bulk and transactional senders. Inspecting DMARC aggregate XML reports, raw RFC 5322 headers, and BIMI SVG Tiny PS 1.2 logos locally protects internal infrastructure metadata while accelerating deliverability troubleshooting.</p><div class=\"overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm\" tabindex=\"0\" role=\"region\" aria-label=\"Email deliverability standards reference table\"><table class=\"min-w-full text-left text-sm whitespace-nowrap\"><thead class=\"bg-slate-900 text-white uppercase text-[10px] font-black tracking-widest\"><tr><th class=\"px-5 py-3\">Artifact</th><th class=\"px-5 py-3\">Standard</th><th class=\"px-5 py-3\">What This Offline Tool Audits</th></tr></thead><tbody class=\"divide-y divide-slate-100 bg-white text-slate-700\"><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">DMARC Report (.xml/.gz/.zip)</td><td class=\"px-5 py-3 font-mono\">RFC 7489</td><td class=\"px-5 py-3\">Source IP volume, DKIM/SPF alignment &amp; pass %</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Raw Email Headers</td><td class=\"px-5 py-3 font-mono\">RFC 5322</td><td class=\"px-5 py-3\">Chronological Received hop delays &amp; auth verdicts</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">BIMI Brand Logo</td><td class=\"px-5 py-3 font-mono\">SVG Tiny PS 1.2</td><td class=\"px-5 py-3\">baseProfile, title, script/external-ref stripping</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Outreach Copy</td><td class=\"px-5 py-3 font-mono\">Deliverability QC</td><td class=\"px-5 py-3\">Spam trigger phrases, link density &amp; opt-out cue</td></tr></tbody></table></div><p>Inspecting TLS certificates or scrubbing HAR traces too? Open <a href=\"/tool/x509_certificate_decoder\">X.509 Certificate Decoder</a> or <a href=\"/tool/har_sanitizer_viewer\">HAR File Sanitizer</a>.</p></section>"
+}

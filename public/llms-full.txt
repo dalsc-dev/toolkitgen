@@ -6,7 +6,7 @@
 - Homepage: https://toolkitgen.com
 - Framework: Static Astro Architecture
 - Execution Boundary: Client-side JavaScript / WebAssembly / Web APIs (WebHID, WebCodecs, WebGPU, WebCrypto)
-- Total Active Tools: 136
+- Total Active Tools: 137
 - Total Technical Guides: 27
 - Total Specialized Hubs: 1
 
@@ -752,6 +752,28 @@
     A: Yes, the tool is fully responsive and optimized for touchscreens on iOS and Android devices, as well as desktop browsers.
 
 ## Category: System / Network
+
+### DMARC XML, Email Header & BIMI SVG Suite
+- URL: https://toolkitgen.com/tool/email_dmarc_header_analyzer
+- Summary: Visualize DMARC .xml/.gz/.zip aggregate reports, analyze raw email header hops & SPF/DKIM/DMARC verdicts, sanitize BIMI SVG Tiny PS, and check spam triggers locally.
+- Overview: Decompress and visualize DMARC .xml, .gz, and .zip aggregate reports, trace raw RFC 5322 email header hops with SPF/DKIM/DMARC verdicts, sanitize BIMI SVG Tiny PS 1.2 logos (stripping scripts and external refs), and audit cold email spam triggers strictly in local browser memory.
+- Key Capabilities:
+  * DMARC Aggregate Report Visualizer Supporting .xml, .gz & Single-Entry .zip Locally
+  * RFC 5322 Raw Email Header Analyzer With Chronological Hop-by-Hop Latency Deltas
+  * XSS-Safe BIMI SVG Tiny PS 1.2 Validator & Cleaner (Strips Scripts, on*, External Hrefs)
+  * Cold Email Spam-Trigger Phrase, ALL CAPS & Link-Density Checker
+  * Offline Browser Processing With Zero DNS/RBL Queries & PNG Audit Card Export
+- Procedure Steps:
+  * Upload a DMARC .xml/.gz/.zip report or paste raw headers: All decompression, XML parsing, and SVG sanitization run strictly in local browser memory.
+  * Inspect SPF/DKIM alignment, hop delays, or BIMI SVG fixes: Switch tabs to review source-IP alignment rates, mail relay latency, or Tiny-PS 1.2 compliance.
+  * Download sanitized BIMI SVG or PNG audit card: Export a clean BIMI Tiny-PS SVG or save a PNG summary card for IT and deliverability teams.
+- Frequent Questions:
+  * Q: Are my corporate DMARC reports or email headers uploaded?
+    A: No. Gzip/Zip decompression, XML parsing, header tracing, and SVG sanitization run strictly inside your browser with zero network requests.
+  * Q: Does this tool query live DNS records or IP blacklists?
+    A: No. It is strictly an offline analyzer for uploaded reports, pasted headers, BIMI SVGs, and email copy.
+  * Q: Is the BIMI SVG preview safe against XSS?
+    A: Yes. Every SVG is parsed and stripped of <script>, <foreignObject>, on* attributes, and external href/xlink:href URLs before rendering any preview.
 
 ### Docker Compose Validator
 - URL: https://toolkitgen.com/tool/docker_compose_linter

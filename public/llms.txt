@@ -3,7 +3,7 @@
 > Free, high-performance browser-based tools, calculators, and hardware diagnostics. Calculations run in your browser, and inputs are not uploaded to our servers.
 
 ## Documentation & AI Manifests
-- [Machine-Readable Tools Registry](https://toolkitgen.com/tools.json): JSON catalog of all 136 tools, capabilities, tags, and procedures.
+- [Machine-Readable Tools Registry](https://toolkitgen.com/tools.json): JSON catalog of all 137 tools, capabilities, tags, and procedures.
 - [Full Documentation Manifest](https://toolkitgen.com/llms-full.txt): Comprehensive technical descriptions, feature specifications, and FAQs.
 - [XML Sitemap Index](https://toolkitgen.com/sitemap-index.xml): Authoritative index of all static tool, category, hub, and guide endpoints.
 - [All Tools Directory](https://toolkitgen.com/tool): Complete categorized browser utility directory.
@@ -16,7 +16,7 @@
 - [Crypto / Security](https://toolkitgen.com/category/crypto-security): 13 interactive in-browser utilities
 - [Developer / Data](https://toolkitgen.com/category/developer-data): 10 interactive in-browser utilities
 - [Camera / Sensor](https://toolkitgen.com/category/camera-sensor): 9 interactive in-browser utilities
-- [System / Network](https://toolkitgen.com/category/system-network): 4 interactive in-browser utilities
+- [System / Network](https://toolkitgen.com/category/system-network): 5 interactive in-browser utilities
 - [Vision / Optometry](https://toolkitgen.com/category/vision-optometry): 11 interactive in-browser utilities
 - [Audio / Sound](https://toolkitgen.com/category/audio-sound): 22 interactive in-browser utilities
 - [Productivity / Utility](https://toolkitgen.com/category/productivity-utility): 6 interactive in-browser utilities
@@ -94,6 +94,7 @@
 - [Webcam True FPS & Sensor Benchmark](https://toolkitgen.com/tool/webcam_hardware_fps_test): Measure your webcam true frame rate (FPS), resolution, and shutter smoothness online. Verify 30fps or 60fps camera output locally in your browser.
 
 ## System / Network
+- [DMARC XML, Email Header & BIMI SVG Suite](https://toolkitgen.com/tool/email_dmarc_header_analyzer): Visualize DMARC .xml/.gz/.zip aggregate reports, analyze raw email header hops & SPF/DKIM/DMARC verdicts, sanitize BIMI SVG Tiny PS, and check spam triggers locally.
 - [Docker Compose Validator](https://toolkitgen.com/tool/docker_compose_linter): Validate and lint docker-compose.yml files online for YAML syntax errors, deprecated keys, port conflicts, and security risks locally in your browser.
 - [Internet Stability Test](https://toolkitgen.com/tool/wifi_speed_stability): Test internet connection stability, jitter, and latency consistency over time in your browser. Spot micro-disconnects and bufferbloat affecting calls or games.
 - [Manual AR Wi-Fi Heatmap Planner & Signal Drop Estimator](https://toolkitgen.com/tool/wifi_dead_zone_logger): Plan indoor Wi-Fi coverage by mapping estimated router signal drop across rooms and walls. Visual home network attenuation planner inside your browser.

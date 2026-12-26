@@ -4,8 +4,8 @@
   "version": "2.1.0",
   "description": "Structured index of client-side web utilities, calculators, programmatic presets, multilingual routes, and window.ToolkitAPI contracts for autonomous LLM agents.",
   "homepage": "https://toolkitgen.com",
-  "totalTools": 136,
-  "generatedAt": "2026-12-26T04:47:03.337Z",
+  "totalTools": 137,
+  "generatedAt": "2026-12-26T05:00:37.492Z",
   "tools": [
     {
       "id": "aes_gcm_vault_local",
@@ -2519,6 +2519,64 @@
         {
           "q": "What minimum image dimensions does Google Merchant Center require?",
           "a": "GMC requires at least 100x100 px for standard products and 250x250 px for apparel products, with no promotional text overlays."
+        }
+      ],
+      "clientSideOnly": true,
+      "noServerUploads": true
+    },
+    {
+      "id": "email_dmarc_header_analyzer",
+      "name": "DMARC XML, Email Header & BIMI SVG Suite",
+      "title": "DMARC XML, Email Header & BIMI SVG Tool | Toolkit Gen",
+      "description": "Visualize DMARC .xml/.gz/.zip aggregate reports, analyze raw email header hops & SPF/DKIM/DMARC verdicts, sanitize BIMI SVG Tiny PS, and check spam triggers locally.",
+      "category": "System / Network",
+      "url": "https://toolkitgen.com/tool/email_dmarc_header_analyzer",
+      "supportedLanguages": [
+        "en"
+      ],
+      "tags": [
+        "dmarc xml report visualizer",
+        "dmarc gz zip parser online",
+        "raw email header analyzer",
+        "spf dkim dmarc header check",
+        "bimi svg tiny ps validator",
+        "cold email spam word checker",
+        "email hop latency analyzer",
+        "offline dmarc viewer"
+      ],
+      "features": [
+        "DMARC Aggregate Report Visualizer Supporting .xml, .gz & Single-Entry .zip Locally",
+        "RFC 5322 Raw Email Header Analyzer With Chronological Hop-by-Hop Latency Deltas",
+        "XSS-Safe BIMI SVG Tiny PS 1.2 Validator & Cleaner (Strips Scripts, on*, External Hrefs)",
+        "Cold Email Spam-Trigger Phrase, ALL CAPS & Link-Density Checker",
+        "Offline Browser Processing With Zero DNS/RBL Queries & PNG Audit Card Export"
+      ],
+      "howTo": [
+        {
+          "name": "Upload a DMARC .xml/.gz/.zip report or paste raw headers",
+          "text": "All decompression, XML parsing, and SVG sanitization run strictly in local browser memory."
+        },
+        {
+          "name": "Inspect SPF/DKIM alignment, hop delays, or BIMI SVG fixes",
+          "text": "Switch tabs to review source-IP alignment rates, mail relay latency, or Tiny-PS 1.2 compliance."
+        },
+        {
+          "name": "Download sanitized BIMI SVG or PNG audit card",
+          "text": "Export a clean BIMI Tiny-PS SVG or save a PNG summary card for IT and deliverability teams."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are my corporate DMARC reports or email headers uploaded?",
+          "a": "No. Gzip/Zip decompression, XML parsing, header tracing, and SVG sanitization run strictly inside your browser with zero network requests."
+        },
+        {
+          "q": "Does this tool query live DNS records or IP blacklists?",
+          "a": "No. It is strictly an offline analyzer for uploaded reports, pasted headers, BIMI SVGs, and email copy."
+        },
+        {
+          "q": "Is the BIMI SVG preview safe against XSS?",
+          "a": "Yes. Every SVG is parsed and stripped of <script>, <foreignObject>, on* attributes, and external href/xlink:href URLs before rendering any preview."
         }
       ],
       "clientSideOnly": true,

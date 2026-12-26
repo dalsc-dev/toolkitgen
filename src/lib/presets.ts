@@ -12,6 +12,7 @@ import { GS1_SUITE_PRESETS } from '@tools/gs1_digital_link_suite/presets';
 import { I18N_SUITE_PRESETS } from '@tools/i18n_localization_fixer_suite/presets';
 import { ECOMMERCE_FEED_PRESETS } from '@tools/ecommerce_feed_validator_suite/presets';
 import { SUBTITLE_QC_PRESETS } from '@tools/subtitle_caption_qc_suite/presets';
+import { EMAIL_DMARC_PRESETS } from '@tools/email_dmarc_header_analyzer/presets';
 
 export interface PresetConfig {
   toolId:
@@ -680,6 +681,7 @@ export const TOOL_PRESETS: PresetConfig[] = [
   ...I18N_SUITE_PRESETS,
   ...ECOMMERCE_FEED_PRESETS,
   ...SUBTITLE_QC_PRESETS,
+  ...EMAIL_DMARC_PRESETS,
 ];
 
 export function getPresetConfig(toolId: string, presetSlug: string): PresetConfig | undefined {

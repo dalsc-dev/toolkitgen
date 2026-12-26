@@ -374,6 +374,18 @@ async function main() {
             },
           })
         );
+      } else if (slug === 'email_dmarc_header_analyzer') {
+        results.push(
+          await runToolCheck(browser, baseUrl, slug, {
+            readySelector: '[data-testid="email-dmarc-root"]',
+            interact: async (page) => {
+              const stats = await page.textContent('[data-testid="dmarc-summary-stats"]');
+              if (!stats || !stats.includes('Aligned Pass Rate')) {
+                throw new Error('Offline DMARC summary stats missing');
+              }
+            },
+          })
+        );
       }
     }
   } finally {

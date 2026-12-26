@@ -15,6 +15,7 @@ import Gs1SuiteIsland from '@tools/gs1_digital_link_suite/Gs1SuiteIsland';
 import I18nSuiteIsland from '@tools/i18n_localization_fixer_suite/I18nSuiteIsland';
 import EcommerceFeedIsland from '@tools/ecommerce_feed_validator_suite/EcommerceFeedIsland';
 import SubtitleQcIsland from '@tools/subtitle_caption_qc_suite/SubtitleQcIsland';
+import EmailDmarcIsland from '@tools/email_dmarc_header_analyzer/EmailDmarcIsland';
 import { processMath } from '@lib/math';
 import { TOOL_PRESETS, getPresetLinks, type PresetConfig } from '@lib/presets';
 
@@ -244,6 +245,12 @@ const serializedPreset = JSON.stringify(presetConfig.queryParams);
       />
     ) : id === 'subtitle_caption_qc_suite' ? (
       <SubtitleQcIsland
+        client:visible
+        initialPreset={presetConfig.preset}
+        initialTab={presetConfig.queryParams.tab as any}
+      />
+    ) : id === 'email_dmarc_header_analyzer' ? (
+      <EmailDmarcIsland
         client:visible
         initialPreset={presetConfig.preset}
         initialTab={presetConfig.queryParams.tab as any}

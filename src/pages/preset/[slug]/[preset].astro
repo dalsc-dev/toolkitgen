@@ -18,6 +18,7 @@ import SubtitleQcIsland from '@tools/subtitle_caption_qc_suite/SubtitleQcIsland'
 import EmailDmarcIsland from '@tools/email_dmarc_header_analyzer/EmailDmarcIsland';
 import WebhookSuiteIsland from '@tools/webhook_hmac_schema_suite/WebhookSuiteIsland';
 import AiCleanerIsland from '@tools/ai_text_prompt_cleaner_suite/AiCleanerIsland';
+import UtmGa4Island from '@tools/utm_ga4_campaign_suite/UtmGa4Island';
 import { processMath } from '@lib/math';
 import { TOOL_PRESETS, getPresetLinks, type PresetConfig } from '@lib/presets';
 
@@ -265,6 +266,12 @@ const serializedPreset = JSON.stringify(presetConfig.queryParams);
       />
     ) : id === 'ai_text_prompt_cleaner_suite' ? (
       <AiCleanerIsland
+        client:visible
+        initialPreset={presetConfig.preset}
+        initialTab={presetConfig.queryParams.tab as any}
+      />
+    ) : id === 'utm_ga4_campaign_suite' ? (
+      <UtmGa4Island
         client:visible
         initialPreset={presetConfig.preset}
         initialTab={presetConfig.queryParams.tab as any}

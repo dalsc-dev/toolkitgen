@@ -1,0 +1,76 @@
+{
+  "id": "utm_ga4_campaign_suite",
+  "name": "Bulk UTM Builder, Robots.txt & GA4 Payload Suite",
+  "title": "Bulk UTM Builder, Robots.txt & GA4 Tool | Toolkit Gen",
+  "description": "Build bulk UTM links, strip fbclid/gclid tracking params, test RFC 9309 robots.txt & pasted <head> meta-robots, and validate GA4 event payloads locally.",
+  "category": "Productivity / Utility",
+  "tags": [
+    "bulk utm builder validator",
+    "utm tracking parameter stripper",
+    "robots txt tester rfc 9309",
+    "meta robots noindex checker",
+    "ga4 event payload validator",
+    "fbclid gclid url cleaner",
+    "open graph head checker",
+    "measurement protocol validator"
+  ],
+  "featured": true,
+  "datePublished": "2026-12-26T00:00:00Z",
+  "dateModified": "2026-12-26T00:00:00Z",
+  "author": "ToolkitGen Engineering Team",
+  "quickAnswer": "Build validated multi-row UTM campaign links, strip utm_*/fbclid/gclid tracking tokens while preserving #hash fragments, test robots.txt per RFC 9309 (wildcards, $ anchors, Allow tie-breaks), audit pasted <head> HTML via DOMParser, and validate GA4 event payload limits locally.",
+  "features": [
+    "Bulk UTM Campaign Builder & Lowercase Validator (Preserves Query Params & #hash)",
+    "Bulk Tracking Parameter Stripper (utm_*, fbclid, gclid, msclkid, mc_eid)",
+    "RFC 9309 Robots.txt Evaluator (Longest-Match, Allow Tie-Break, * Wildcards & $ Anchors)",
+    "XSS-Safe DOMParser Pasted <head> Meta-Robots, Canonical & OpenGraph Auditor",
+    "GA4 Event & Measurement Protocol Payload Limit Validator (40-char / 25-param / 100-char)"
+  ],
+  "howTo": [
+    {
+      "name": "Choose UTM Builder, Stripper, Robots.txt, or GA4 Validator",
+      "text": "All URL parsing, RFC 9309 rule evaluation, and GA4 schema validation run strictly inside browser memory."
+    },
+    {
+      "name": "Paste campaign rows, robots.txt, <head> HTML, or GA4 JSON",
+      "text": "Validate lowercase naming, test crawl rules, or catch GA4 truncation limits with zero network requests."
+    },
+    {
+      "name": "Download Bulk UTM CSV or PNG Audit Card",
+      "text": "Export UTF-8 BOM campaign spreadsheets or save a PNG audit card for marketing and SEO reviews."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does the robots.txt or <head> checker fetch live URLs?",
+      "a": "No. It evaluates pasted robots.txt files and pasted <head> HTML strictly inside local browser memory via DOMParser with zero external requests."
+    },
+    {
+      "q": "Does stripping UTM parameters delete functional query params or #hash anchors?",
+      "a": "No. Only utm_* and known ad-click tokens (fbclid, gclid, msclkid, mc_eid, etc.) are removed; other parameters and #hash fragments stay intact."
+    },
+    {
+      "q": "Which GA4 payload rules are validated?",
+      "a": "Event name syntax (<=40 chars, letter start, reserved-name warnings), <=25 custom parameters, <=40-char parameter names, and <=100-char string values."
+    }
+  ],
+  "related": [
+    {
+      "id": "offline_qr_airgap",
+      "name": "Air-Gapped Animated QR Transfer"
+    },
+    {
+      "id": "csv_data_cleaner_suite",
+      "name": "CSV Cleaner, Splitter & UTF-8 Fixer"
+    },
+    {
+      "id": "webhook_hmac_schema_suite",
+      "name": "Webhook HMAC, cURL, Cron & JSON Schema"
+    },
+    {
+      "id": "ecommerce_feed_validator_suite",
+      "name": "GMC & E-Commerce Product Feed Validator"
+    }
+  ],
+  "articleHtml": "<section class=\"space-y-6\"><h2>Campaign Attribution, Robots.txt &amp; GA4 Telemetry Reference</h2><p>Clean UTM governance, accurate RFC 9309 crawl directives, and valid GA4 Measurement Protocol payloads prevent silent analytics data loss and accidental search de-indexing. Audit all four workflows locally in your browser before launching campaigns or site releases.</p><div class=\"overflow-x-auto my-6 rounded-2xl border border-slate-200 shadow-sm\" tabindex=\"0\" role=\"region\" aria-label=\"Marketing SEO and GA4 checklist table\"><table class=\"min-w-full text-left text-sm whitespace-nowrap\"><thead class=\"bg-slate-900 text-white uppercase text-[10px] font-black tracking-widest\"><tr><th class=\"px-5 py-3\">Audit Area</th><th class=\"px-5 py-3\">Standard / Spec</th><th class=\"px-5 py-3\">Key Failure Prevented</th></tr></thead><tbody class=\"divide-y divide-slate-100 bg-white text-slate-700\"><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Bulk UTM Tagging</td><td class=\"px-5 py-3 font-mono\">Lowercase + #hash safe</td><td class=\"px-5 py-3\">Split GA4 rows &amp; broken anchor links</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Robots.txt Rules</td><td class=\"px-5 py-3 font-mono\">IETF RFC 9309</td><td class=\"px-5 py-3\">Accidental Googlebot blocks on key routes</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">Pasted &lt;head&gt; HTML</td><td class=\"px-5 py-3 font-mono\">OpenGraph / Meta Robots</td><td class=\"px-5 py-3\">Staging noindex leaked to production</td></tr><tr><td class=\"px-5 py-3 font-semibold text-slate-900\">GA4 Event Payload</td><td class=\"px-5 py-3 font-mono\">40c / 25p / 100v limits</td><td class=\"px-5 py-3\">Silently dropped or truncated conversion events</td></tr></tbody></table></div><p>Need to clean exported campaign CSVs or validate product feeds? Open <a href=\"/tool/csv_data_cleaner_suite\">CSV Data Cleaner Suite</a> or <a href=\"/tool/ecommerce_feed_validator_suite\">E-Commerce Feed Validator</a>.</p></section>"
+}

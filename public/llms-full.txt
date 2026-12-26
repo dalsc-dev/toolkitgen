@@ -6,7 +6,7 @@
 - Homepage: https://toolkitgen.com
 - Framework: Static Astro Architecture
 - Execution Boundary: Client-side JavaScript / WebAssembly / Web APIs (WebHID, WebCodecs, WebGPU, WebCrypto)
-- Total Active Tools: 139
+- Total Active Tools: 140
 - Total Technical Guides: 27
 - Total Specialized Hubs: 1
 
@@ -841,6 +841,28 @@
     A: Theta (\Theta) quantifies the rate of decline in the option's value with the passage of time (time decay), expressed in dollars per share per calendar day. Theta accelerates exponentially in the final 30 days before expiration for at-the-money options.
   * Q: How does dividend yield affect European Call and Put prices?
     A: Dividends decrease the future expected price of the underlying stock. A higher continuous dividend yield ($q$) lowers call prices and increases put prices.
+
+### Bulk UTM Builder, Robots.txt & GA4 Payload Suite
+- URL: https://toolkitgen.com/tool/utm_ga4_campaign_suite
+- Summary: Build bulk UTM links, strip fbclid/gclid tracking params, test RFC 9309 robots.txt & pasted <head> meta-robots, and validate GA4 event payloads locally.
+- Overview: Build validated multi-row UTM campaign links, strip utm_*/fbclid/gclid tracking tokens while preserving #hash fragments, test robots.txt per RFC 9309 (wildcards, $ anchors, Allow tie-breaks), audit pasted <head> HTML via DOMParser, and validate GA4 event payload limits locally.
+- Key Capabilities:
+  * Bulk UTM Campaign Builder & Lowercase Validator (Preserves Query Params & #hash)
+  * Bulk Tracking Parameter Stripper (utm_*, fbclid, gclid, msclkid, mc_eid)
+  * RFC 9309 Robots.txt Evaluator (Longest-Match, Allow Tie-Break, * Wildcards & $ Anchors)
+  * XSS-Safe DOMParser Pasted <head> Meta-Robots, Canonical & OpenGraph Auditor
+  * GA4 Event & Measurement Protocol Payload Limit Validator (40-char / 25-param / 100-char)
+- Procedure Steps:
+  * Choose UTM Builder, Stripper, Robots.txt, or GA4 Validator: All URL parsing, RFC 9309 rule evaluation, and GA4 schema validation run strictly inside browser memory.
+  * Paste campaign rows, robots.txt, <head> HTML, or GA4 JSON: Validate lowercase naming, test crawl rules, or catch GA4 truncation limits with zero network requests.
+  * Download Bulk UTM CSV or PNG Audit Card: Export UTF-8 BOM campaign spreadsheets or save a PNG audit card for marketing and SEO reviews.
+- Frequent Questions:
+  * Q: Does the robots.txt or <head> checker fetch live URLs?
+    A: No. It evaluates pasted robots.txt files and pasted <head> HTML strictly inside local browser memory via DOMParser with zero external requests.
+  * Q: Does stripping UTM parameters delete functional query params or #hash anchors?
+    A: No. Only utm_* and known ad-click tokens (fbclid, gclid, msclkid, mc_eid, etc.) are removed; other parameters and #hash fragments stay intact.
+  * Q: Which GA4 payload rules are validated?
+    A: Event name syntax (<=40 chars, letter start, reserved-name warnings), <=25 custom parameters, <=40-char parameter names, and <=100-char string values.
 
 ### E-Commerce Product Feed & GMC Validator Suite
 - URL: https://toolkitgen.com/tool/ecommerce_feed_validator_suite

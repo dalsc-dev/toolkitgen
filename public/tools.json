@@ -4,8 +4,8 @@
   "version": "2.1.0",
   "description": "Structured index of client-side web utilities, calculators, programmatic presets, multilingual routes, and window.ToolkitAPI contracts for autonomous LLM agents.",
   "homepage": "https://toolkitgen.com",
-  "totalTools": 139,
-  "generatedAt": "2026-12-26T05:17:16.660Z",
+  "totalTools": 140,
+  "generatedAt": "2026-12-26T05:30:37.875Z",
   "tools": [
     {
       "id": "aes_gcm_vault_local",
@@ -8828,6 +8828,64 @@
         {
           "q": "Which browsers support the Web Serial API?",
           "a": "The Web Serial API is supported in Chromium-based desktop browsers (Google Chrome, Microsoft Edge, Opera) on Windows, macOS, Linux, and ChromeOS. It is not supported in Mozilla Firefox, Apple Safari, or mobile browsers."
+        }
+      ],
+      "clientSideOnly": true,
+      "noServerUploads": true
+    },
+    {
+      "id": "utm_ga4_campaign_suite",
+      "name": "Bulk UTM Builder, Robots.txt & GA4 Payload Suite",
+      "title": "Bulk UTM Builder, Robots.txt & GA4 Tool | Toolkit Gen",
+      "description": "Build bulk UTM links, strip fbclid/gclid tracking params, test RFC 9309 robots.txt & pasted <head> meta-robots, and validate GA4 event payloads locally.",
+      "category": "Productivity / Utility",
+      "url": "https://toolkitgen.com/tool/utm_ga4_campaign_suite",
+      "supportedLanguages": [
+        "en"
+      ],
+      "tags": [
+        "bulk utm builder validator",
+        "utm tracking parameter stripper",
+        "robots txt tester rfc 9309",
+        "meta robots noindex checker",
+        "ga4 event payload validator",
+        "fbclid gclid url cleaner",
+        "open graph head checker",
+        "measurement protocol validator"
+      ],
+      "features": [
+        "Bulk UTM Campaign Builder & Lowercase Validator (Preserves Query Params & #hash)",
+        "Bulk Tracking Parameter Stripper (utm_*, fbclid, gclid, msclkid, mc_eid)",
+        "RFC 9309 Robots.txt Evaluator (Longest-Match, Allow Tie-Break, * Wildcards & $ Anchors)",
+        "XSS-Safe DOMParser Pasted <head> Meta-Robots, Canonical & OpenGraph Auditor",
+        "GA4 Event & Measurement Protocol Payload Limit Validator (40-char / 25-param / 100-char)"
+      ],
+      "howTo": [
+        {
+          "name": "Choose UTM Builder, Stripper, Robots.txt, or GA4 Validator",
+          "text": "All URL parsing, RFC 9309 rule evaluation, and GA4 schema validation run strictly inside browser memory."
+        },
+        {
+          "name": "Paste campaign rows, robots.txt, <head> HTML, or GA4 JSON",
+          "text": "Validate lowercase naming, test crawl rules, or catch GA4 truncation limits with zero network requests."
+        },
+        {
+          "name": "Download Bulk UTM CSV or PNG Audit Card",
+          "text": "Export UTF-8 BOM campaign spreadsheets or save a PNG audit card for marketing and SEO reviews."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Does the robots.txt or <head> checker fetch live URLs?",
+          "a": "No. It evaluates pasted robots.txt files and pasted <head> HTML strictly inside local browser memory via DOMParser with zero external requests."
+        },
+        {
+          "q": "Does stripping UTM parameters delete functional query params or #hash anchors?",
+          "a": "No. Only utm_* and known ad-click tokens (fbclid, gclid, msclkid, mc_eid, etc.) are removed; other parameters and #hash fragments stay intact."
+        },
+        {
+          "q": "Which GA4 payload rules are validated?",
+          "a": "Event name syntax (<=40 chars, letter start, reserved-name warnings), <=25 custom parameters, <=40-char parameter names, and <=100-char string values."
         }
       ],
       "clientSideOnly": true,

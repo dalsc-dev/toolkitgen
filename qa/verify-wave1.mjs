@@ -411,6 +411,18 @@ async function main() {
             },
           })
         );
+      } else if (slug === 'utm_ga4_campaign_suite') {
+        results.push(
+          await runToolCheck(browser, baseUrl, slug, {
+            readySelector: '[data-testid="utm-ga4-root"]',
+            interact: async (page) => {
+              const list = await page.textContent('[data-testid="utm-results-list"]');
+              if (!list || !list.includes('utm_source=linkedin')) {
+                throw new Error('Offline bulk UTM output missing');
+              }
+            },
+          })
+        );
       }
     }
   } finally {

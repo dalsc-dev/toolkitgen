@@ -74,8 +74,22 @@ describe('Cloudflare Worker canonical redirects, retired .html 301s, and X-Robot
       '/tool/bionic_reading_engine',
       '/tool/option_strategy_builder',
       '/tool/cron_job_visualizer',
+      '/tool/curl_to_fetch_axios',
       '/tool/posture_guard_ai',
     ];
+
+    expect(redirectMap.get('/tool/cron_job_visualizer')).toBe(
+      '/preset/webhook_hmac_schema_suite/cron-expression-next-run-simulator'
+    );
+    expect(redirectMap.get('/tool/cron_job_visualizer.html')).toBe(
+      '/preset/webhook_hmac_schema_suite/cron-expression-next-run-simulator'
+    );
+    expect(redirectMap.get('/tool/curl_to_fetch_axios')).toBe(
+      '/preset/webhook_hmac_schema_suite/curl-to-fetch-python-n8n-converter'
+    );
+    expect(redirectMap.get('/tool/curl_to_fetch_axios.html')).toBe(
+      '/preset/webhook_hmac_schema_suite/curl-to-fetch-python-n8n-converter'
+    );
 
     for (const slug of retiredSlugs) {
       const expectedTarget = redirectMap.get(slug);

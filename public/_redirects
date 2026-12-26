@@ -117,10 +117,12 @@
 /tool/zscore_pvalue_calc /category/developer-data 301
 /tool/svg_optimizer_pro /category/developer-data 301
 /tool/advanced_search_operator_builder /category/developer-data 301
-/tool/curl_to_fetch_axios /category/developer-data 301
+/tool/curl_to_fetch_axios /preset/webhook_hmac_schema_suite/curl-to-fetch-python-n8n-converter 301
+/tool/curl_to_fetch_axios.html /preset/webhook_hmac_schema_suite/curl-to-fetch-python-n8n-converter 301
 /tool/statistical_dist_plot /category/developer-data 301
 /tool/latex_equation_editor /category/developer-data 301
-/tool/cron_job_visualizer /category/developer-data 301
+/tool/cron_job_visualizer /preset/webhook_hmac_schema_suite/cron-expression-next-run-simulator 301
+/tool/cron_job_visualizer.html /preset/webhook_hmac_schema_suite/cron-expression-next-run-simulator 301
 /tool/regex_flowchart_gen /category/developer-data 301
 
 # Legacy exact slug aliases, hyphens, typos, and root paths
